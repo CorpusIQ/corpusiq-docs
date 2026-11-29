@@ -8,9 +8,11 @@ last_updated: "2026-11-04"
 
 Notes and analysis on the Model Context Protocol specification, tracked alongside the MCP server catalog.
 
+The current protocol revision is **2026-07-28**. Revisions are date-stamped and marked Draft, Current, or Final.
+
 ## Pages
 
-- [MCP 26 Stateless Migration](mcp-26-stateless-migration) - Analysis of the MCP spec 2026 stateless migration proposal and what it means for server implementations.
+- [MCP 26 Stateless Migration](mcp-26-stateless-migration) - The July 28, 2026 revision (current) moved the protocol to stateless: protocol-level sessions and the `initialize` handshake removed, `server/discover` required, version and capabilities sent on every request. Includes the migration checklist.
 - [Batch Tool Execution](batch-tool-execution-latency) - Read-only batch_execute design that collapses sequential tool round trips into one call, with invariants and A/B measurement.
 
 ---
