@@ -111,8 +111,8 @@
     "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.",
     "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading",
     
-    "datePublished": "2026-11-27",
-    "dateModified": "2026-11-27",
+    "datePublished": "2026-11-28",
+    "dateModified": "2026-11-28",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-27">
+  <meta name="last-updated" content="2026-11-28">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-11-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Setup", "item": "https://www.corpusiq.io/docs/hermes/setup"}, {"@type": "ListItem", "position": 4, "name": "Upgrading Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}]}</script>
 </head>
   
@@ -12113,6 +12113,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#patch-windows-after-v0230" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch windows after v0.23.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Patch windows after v0.23.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-does-hermes-plugins-install-say-a-plugin-does-not-exist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does hermes plugins install say a plugin does not exist?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#breaking-changes-in-v0220" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14471,6 +14499,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#patch-windows-after-v0230" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch windows after v0.23.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Patch windows after v0.23.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-does-hermes-plugins-install-say-a-plugin-does-not-exist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does hermes plugins install say a plugin does not exist?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#breaking-changes-in-v0220" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14743,6 +14799,36 @@
 </code></pre></div>
 <p>Anything the old tools exposed through a protocol command is still available through raw CDP: <code>cdp("Accessibility.getFullAXTree")</code> returns every element's role and name, and <code>cdp("DOM.getBoxModel", backendNodeId=n)</code> returns the coordinates to click.</p>
 <p>One caveat on the name: the removal applies to Hermes' own built-in tools. A third-party MCP server can still publish its own tools called <code>browser_navigate</code> or <code>browser_click</code> under its server namespace, so check where a tool comes from before you assume it survived or disappeared.</p>
+<h2 id="patch-windows-after-v0230">Patch windows after v0.23.0<a class="headerlink" href="#patch-windows-after-v0230" title="Anchor link to this section">&para;</a></h2>
+<p>Not every useful change is a breaking one. Three patch releases in the v0.23 line change how an existing install behaves, and each has one action attached.</p>
+<table>
+<thead>
+<tr>
+<th>Release</th>
+<th>What it changes for an install you already run</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v0.23.1</td>
+<td><code>hermes plugins install</code> used the catalog bundled with the release instead of the live one, because the published catalog had grown past the 2 MiB client limit; the cap is now 16 MiB</td>
+<td>Update to v0.23.1 or newer before adding any plugin</td>
+</tr>
+<tr>
+<td>v0.23.4</td>
+<td><code>hermes gateway migrate --backends</code> moves a host still running the separate serve or dashboard backend onto the gateway, and <code>hermes plugins config</code> edits plugin settings from the terminal</td>
+<td>Run the migrate once on any host that predates the fold; <code>hermes update --plan</code> shows which services exist</td>
+</tr>
+<tr>
+<td>v0.23.5</td>
+<td>Patch rollup of roughly 338 pull requests across the CLI, Microsoft Store app, Docker and Hermes Cloud</td>
+<td>Nothing beyond the normal update</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-does-hermes-plugins-install-say-a-plugin-does-not-exist">Why does hermes plugins install say a plugin does not exist?<a class="headerlink" href="#why-does-hermes-plugins-install-say-a-plugin-does-not-exist" title="Anchor link to this section">&para;</a></h3>
+<p>On v0.23.0 and older the installer reads a catalog snapshot that shipped with your release, and that snapshot quietly stopped matching the published one after November 9. The install then reports a plugin as unknown while its name is correct. Confirm with <code>hermes --version</code> and update: from v0.23.1 the live catalog is used again, so a name that resolves on the catalog site also resolves on the machine. If the name is still unknown after the update, check the package name itself against the catalog listing rather than the repository name.</p>
 <h2 id="breaking-changes-in-v0220">Breaking changes in v0.22.0<a class="headerlink" href="#breaking-changes-in-v0220" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -14830,6 +14916,10 @@
 <tr>
 <td>The agent says a tool does not exist</td>
 <td>The browser removal and the renames above</td>
+</tr>
+<tr>
+<td>A plugin install reports an unknown plugin</td>
+<td>Your version - v0.23.0 and older read a stale bundled catalog</td>
 </tr>
 <tr>
 <td>An MCP client cannot start Hermes</td>

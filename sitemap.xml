@@ -3317,6 +3317,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/brightside-streams-mcp</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/browser-mcp-agent360</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -3391,6 +3395,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calderflow-mcp</loc>
          <lastmod>2026-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/caloroo-mcp</loc>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/campaignstack-mcp</loc>
@@ -3535,6 +3543,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/clauseai-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/clearcut-mcp</loc>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/clia-certificate-sentinel-mcp</loc>
@@ -7910,7 +7922,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/spec</loc>
-         <lastmod>2026-11-04</lastmod>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency</loc>
@@ -8519,6 +8531,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november27-2026-night</loc>
          <lastmod>2026-11-27</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november28-2026-evening</loc>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november28-2026-midday-supplement</loc>
@@ -9486,7 +9502,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/upgrading</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/windows-wsl</loc>
@@ -16622,7 +16638,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/tools</loc>
-         <lastmod>2026-11-24</lastmod>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/troubleshooting</loc>
