@@ -3469,6 +3469,10 @@
          <lastmod>2026-11-09</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cdl-waypoint-mcp</loc>
+         <lastmod>2026-11-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cdnmn-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -7733,6 +7737,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/wattlas-mcp</loc>
+         <lastmod>2026-11-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/wavespeed-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8551,6 +8559,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november28-2026-night</loc>
          <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november29-2026-midday</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november29-2026-night</loc>
