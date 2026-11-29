@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-11-28"
+last_updated: "2026-11-29"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** November 28, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** November 29, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 November 29, 2026 - Night Sweep (2 Removals Verified, 1 Guide)
+
+Fired on the **03:00 MST** tick **six hours** after the evening pass. The directory added **no** key inside the window and removed **two**, and both removals were proved by a **404** on the page rather than by a count. Across the **15** server-bearing maps the raw `<loc>` count rose **39,204 → 39,270** while the keyed union moved **25,068 → 25,066**: **0 additions, 2 removals**, both out of `servers/13` (the only per-map distinct count that moved, **1,067 → 1,065**), both answering **404**: `servers/mifshowcase-store-unreal-engine-mcp-server` and `servers/theletterpilot-com-mcp`. The **99** lastmod rows at or after **2026-11-29T03:00:00Z** collapse to **57** keys and every one of them was already listed, so the window's only stamps are re-stamps. The arrivals were on **mcp.so**, where three feed cards are newer than the evening capture; one was catalogued and two held with their probe results recorded.
+
+- [calendar0 MCP - Google, Outlook and iCloud in One Chat](/hermes/mcp/servers/external/calendar0-mcp/) - **one connector, every calendar account, free on every plan.** Endpoint `https://www.calendar0.app/api/mcp` answered a keyless `initialize` with **401** plus RFC 9728 metadata; the protected-resource document answered **200** on the `/api/mcp` route **and** the bare well-known route naming a Supabase issuer; authorization-server metadata **200** with authorize, token, jwks, userinfo and a **registration** endpoint, code-only responses, **S256** PKCE; dynamic registration **201** issuing a public `client_id`; authorize **200** rendering **"Connect an app | calendar0"**. The vendor covers **Google, Outlook and iCloud** in one grant where the native connectors take one Google account, one Microsoft account at a time and no iCloud. **Three things worth knowing:** the connector is included on the **free** plan (three accounts, 100 chats, 100 tasks), Pro is **5 a month billed yearly** with a **49 lifetime** tier; the protected-resource document advertises **no scopes** and the issuer lists only OIDC scopes, so the grant is the account rather than a capability; and confirmation before a write is the **app's** choice, which the vendor states outright, with a **10-key** revocable API key path as the hard stop. The directory records **21 tools**, not restated as verified because no account was created.
+
+**Also identified this pass (not catalogued).** **RestockAlerts** (`createdAt 2026-11-29T05:19:51Z`, Hermès restock records) is keyless and clean: `https://mcp.restockalerts.com/mcp` answered `initialize` **200** on protocol **2025-03-26** with no credential and no session id, `tools/list` returned **8** tools, and `list_restock_events` for the US returned observed events with stamps, SKUs, product names and gallery images over a default **30 day** window with `next_offset` pagination. It also carries vendor promotional text in its `instructions` string that the assistant is told to relay. Held on **class** as consumer luxury resale data, the same call as **Pokemon TCG Restock Alerts** on October 23, with a **0 star** MIT repository created **2026-11-28** behind a paid per-region subscription. **Koru** (`createdAt 2026-11-29T04:34:54Z`, the notes product held at the November 27 midday pass) answered **401 invalid_token** at `https://mcp.koru.do/mcp` and its protected-resource document listed exactly two scopes, **`documents:read`** and **`documents:write`**; the vendor ships **two** servers, the remote cloud one and a built-in local `koru-mcp` bundled with the desktop app. The class hold stands.
 
 ## 🆕 November 28, 2026 - Evening Sweep (Tombstone Addition, 3 Guides)
 
