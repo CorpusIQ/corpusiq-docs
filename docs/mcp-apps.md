@@ -3,7 +3,7 @@ title: "MCP Apps - Interactive UI Inside the Chat"
 description: "MCP Apps render an interactive HTML interface inside the AI chat. How the extension works, its sandbox security model, client support, and what to verify"
 canonical: "https://www.corpusiq.io/docs/mcp-apps/"
 robots: "index,follow"
-last_updated: "2026-11-10"
+last_updated: "2026-11-29"
 tags: ["mcp apps", "model context protocol", "interactive ui", "mcp server"]
 ---
 
@@ -97,7 +97,7 @@ Three properties are deliberate:
 - **Every view degrades.** Where the client does not render app views, the same tool returns the structured result as cited text.
 - **The interface is served by us, not by the client.** That is the difference between a branded answer and a paragraph that any other server could have produced.
 
-For ChatGPT, CorpusIQ uses OpenAI's own app surface rather than the MCP Apps extension. For Claude and other clients that support the extension, the `ui://` resources are served directly. The data layer underneath is the same in both cases.
+For ChatGPT, CorpusIQ serves those same app views through the MCP Apps UI standard that ChatGPT implements, with OpenAI's documented MCP extensions covering the parts the standard leaves to the host. Claude and other MCP Apps-compatible clients get the identical versioned `ui://` resources. OpenAI's current guidance is to build against the MCP Apps UI specification rather than the pre-standard `window.openai` surface, and the data layer underneath is the same for every client.
 
 The MCP transport, tool naming, and scoping are covered in [MCP architecture](how-it-works/mcp-architecture.md). The data-retention rules that apply to every view are in [Privacy and security](how-it-works/privacy-and-security.md). The short community-hub summary of the same extension is [MCP Apps: interactive UIs inside Claude](hermes/mcp/mcp-apps-interactive-ui.md).
 
