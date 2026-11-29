@@ -8602,6 +8602,176 @@ Yes. Bing Webmaster Tools is exposed to ChatGPT, Claude and Perplexity through t
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
+# How to Connect Calendly to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-calendly-to-claude
+
+
+# How to Connect Calendly to Claude with CorpusIQ MCP
+
+A booking link is a record of intent. Someone chose a slot, answered the intake questions, and either showed up or did not. Most teams never read that record as data, because it lives in a tool nobody reports from.
+
+Connecting Calendly through CorpusIQ MCP turns the booking history into something you can question in plain language, next to the CRM and revenue data that explains what the meetings were worth.
+
+### Why Connect Calendly to Claude?
+
+- **Booked versus held.** "How many demos were booked last month, and how many actually happened?"
+- **Intent quality.** "Which event types bring in the highest-value prospects?" (with CRM connected)
+- **Intake answers.** "What do prospects say their budget is when they book a discovery call?"
+- **No-show patterns.** "Which day of the week has the most cancellations?"
+- **Source attribution.** "Which campaigns send people to the demo link, and how many convert?" (with ads connected)
+- **Read-only by scope.** The connection reads booking data. It cannot create, reschedule, or cancel anything.
+
+### How It Works
+
+1. **Connect Calendly to CorpusIQ** through the Calendly consent screen and approve read access.
+2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+3. **CorpusIQ translates** the question into Calendly queries, retrieves the matching events, invitees and answers, and returns them.
+4. **Claude answers** from that retrieved content, naming the events it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Select **Calendly**.
+3. Sign in to Calendly when the consent screen appears and approve the read access it asks for.
+4. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+5. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+6. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+7. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+8. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Scheduled events and their full details
+- Event types, meaning the booking links you publish
+- Invitees on any event, including answers to your intake questions
+- Organization members
+- Availability schedules
+- Your Calendly profile
+
+The connection issues read calls only. Your Calendly events and booking links are not modified.
+
+### Example Claude Questions
+
+**Booking volume**
+
+- "How many events were booked through each of my event types this quarter?"
+- "Show me every discovery call booked in the last 30 days with the invitee name."
+
+**Show rate**
+
+- "How many bookings last month were cancelled, and by whom?"
+- "Which event type has the worst attended-to-booked ratio?"
+
+**Intake quality**
+
+- "Summarise the intake answers on the demo calls booked this month."
+- "Which prospects gave a team size above 50 when they booked?"
+
+**Cross-source**
+
+- "For meetings with accounts that have an open deal, how did the deal stage change afterwards?" (requires the CRM connector)
+- "Which ad campaign drove the most demo bookings last quarter?" (requires an ads connector)
+
+### Security
+
+- **Read access only.** Calendly grants the connection read access to events, invitees and event types. Claude cannot change your calendar or your booking links.
+- **Account-scoped.** Access follows the Calendly account you approve. A second account, personal or work, is authorized separately.
+- **Revocable at any time.** Disconnect in CorpusIQ, or revoke the grant from your Calendly account settings. Either ends the connection.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Calendly, CorpusIQ, and Claude.
+
+### Comparison: Calendly Reports vs Calendly Through Claude
+
+| Aspect | Calendly analytics | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Fixed report views and date filters | A question about a period or a segment |
+| Output | Charts and counts | An answer with the events behind it |
+| Invitee answers | Export and inspect by hand | Asked directly, summarised across bookings |
+| Cross-source | Manual comparison | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+Calendly analytics tells you how many booked. Claude answers why the bookings converted.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude book or cancel meetings through this connection?</strong></summary>
+
+No. The connection reads events, invitees, event types and availability. Creating, rescheduling, cancelling and inviting are not available, and no write permission is requested.
+</details>
+
+<details>
+<summary><strong>Does it work with a free Calendly account?</strong></summary>
+
+Yes. Any Calendly tier can be connected. The amount of history available depends on what the account holds.
+</details>
+
+<details>
+<summary><strong>Why are invitee answers missing on some events?</strong></summary>
+
+Calendly exposes intake answers only for event types where you enabled custom questions. Events booked through a link without questions return the invitee record and nothing more.
+</details>
+
+<details>
+<summary><strong>Can it see a second Calendly account?</strong></summary>
+
+Each account is authorized on its own. Connect the work account and the personal account independently, and ask questions against whichever one holds the bookings you need.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Events are read at the moment you ask, so a booking made an hour ago is visible to the next question.
+</details>
+
+<details>
+<summary><strong>Where is my booking data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Connect Google Calendar to Claude](connect-google-calendar-to-claude.md) - the calendar itself, read the same way
+- [Connect Close to Claude](connect-close-to-claude.md) - the pipeline the booked calls feed
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - deals and contacts behind each meeting
+- [Connect Google Analytics to Claude](connect-google-analytics-to-claude.md) - the campaigns that send people to the booking link
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Calendly](https://www.corpusiq.io/pricing)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
 # How to Connect CallRail to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-callrail-to-chatgpt
 
@@ -9007,6 +9177,181 @@ Yes. CallRail is exposed to ChatGPT, Claude and Perplexity through the same endp
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
+
+---
+# How to Connect Close to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-close-to-claude
+
+
+# How to Connect Close to Claude with CorpusIQ MCP
+
+Outbound sales data has a shape that reports flatten: a lead, the calls and emails against it, the opportunity it became, and the moment it went quiet. The gap between the last activity and today is usually the answer, and it lives between three screens.
+
+Connecting Close through CorpusIQ MCP lets you ask that question directly, and get an answer with the leads and activities behind it.
+
+### Why Connect Close to Claude?
+
+- **Stalled pipeline.** "Which opportunities have had no activity in 21 days?"
+- **Rep activity.** "What did each rep log last week, split by calls, emails and meetings?"
+- **Lead search.** "Find every lead or contact that mentions this domain."
+- **Forecast sanity.** "What is the total value of opportunities expected to close this quarter?"
+- **Sequence follow-through.** "Which leads are in an active sequence and not replying?"
+- **Read-only by key scope.** The connection reads leads, opportunities and activities. It cannot create leads, move stages, or log activity.
+
+### How It Works
+
+1. **Create an API key in Close** under Settings, API Keys.
+2. **Connect Close to CorpusIQ** by pasting the key into the connector form.
+3. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+4. **Claude answers** from the retrieved leads, opportunities and activities, naming the records it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In Close**
+
+1. Open **Settings, API Keys**.
+2. Generate a new key, or copy an existing one, preferably one with organization-wide read access.
+
+**In CorpusIQ**
+
+3. Log in and open **Connections**.
+4. Find **Close**, click **Connect**, paste the key and save.
+5. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+6. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+7. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+8. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+9. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Leads with status, contacts and addresses
+- Full lead detail, including custom fields
+- Opportunities with value, status and expected close date
+- Activities: calls, emails, notes and meetings with timestamps
+- Full-text search across leads, contacts and opportunities
+- Organization users, so activity can be attributed to a rep
+
+The connection issues read calls only. Your Close leads, opportunities and activity log are not modified.
+
+### Example Claude Questions
+
+**Pipeline health**
+
+- "Show me opportunities closing this month with a value above $10,000."
+- "Which deals have had no activity in the last 21 days?"
+- "What is open pipeline by stage and by rep?"
+
+**Rep activity**
+
+- "What did the team log last week, split by calls, emails and meetings?"
+- "Which rep has the most open opportunities, and the fewest logged calls?"
+
+**Lead research**
+
+- "Search Close for every lead and contact mentioning this company."
+- "Which leads came in from the website form last quarter and never got a call?"
+
+**Cross-source**
+
+- "For accounts with an open deal, what is the billing history?" (requires an accounting connector)
+- "Which booked demos turned into opportunities?" (requires Calendly connected)
+
+### Security
+
+- **Read access only.** The API key is used to read leads, opportunities and activities. Claude cannot create, update, or delete records.
+- **Key-scoped access.** What the connection sees is what the key can see. A user-scoped key returns that user's view; an organization-wide key returns the whole team's.
+- **Revocable at any time.** Revoke the key in Close, or disconnect the connector in CorpusIQ. Either ends the connection.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Close, CorpusIQ, and Claude.
+
+### Comparison: Close Reports vs Close Through Claude
+
+| Aspect | Close reports and smart views | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Saved views and filters you maintain | A question about a period or a segment |
+| Output | Lists and counts | An answer with the records behind it |
+| Activity gaps | Built one view at a time | Asked across every open opportunity |
+| Cross-source | Manual comparison | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The smart view shows the pipeline you asked for. Claude answers the question you did not think to build a view for.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude update a lead or move a deal?</strong></summary>
+
+No. The connection reads leads, opportunities and activities only. Stage changes, edits, new leads and logged calls all stay in Close, done by a person.
+</details>
+
+<details>
+<summary><strong>Why does Claude see fewer leads than I do in Close?</strong></summary>
+
+Close scopes what an API key can read. A key generated for one user returns that user's records. Generate a key with organization-wide access if the questions need the whole team's pipeline.
+</details>
+
+<details>
+<summary><strong>Does the key expire?</strong></summary>
+
+Close keeps a key until it is revoked. If a key is rotated in Close, update it in CorpusIQ Connections, or the connector reports an authentication failure.
+</details>
+
+<details>
+<summary><strong>Can it search across custom fields?</strong></summary>
+
+Lead detail includes custom fields, so questions about them work once you name the field. Full-text search covers leads, contacts and opportunities.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Each question reads Close at the moment you ask, so a call logged this morning shows up in the afternoon.
+</details>
+
+<details>
+<summary><strong>Where is my CRM data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - the same pipeline questions against HubSpot
+- [Connect Salesforce to Claude](connect-salesforce-to-claude.md) - enterprise CRM read the same way
+- [Connect Calendly to Claude](connect-calendly-to-claude.md) - the bookings that start the outbound motion
+- [Connect Stripe to Claude](connect-stripe-to-claude.md) - what closed deals actually paid
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Close](https://www.corpusiq.io/pricing)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Azure Cosmos DB to ChatGPT with CorpusIQ MCP
