@@ -24415,5 +24415,75 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-11-28T11:33:03.638949+00:00"
+  },
+  {
+    "repo": "reaperads/virtual-office-hermes",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633021+00:00"
+  },
+  {
+    "repo": "MrM0bi/bstack",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633035+00:00"
+  },
+  {
+    "repo": "mjcity/mjpetz-app",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633038+00:00"
+  },
+  {
+    "repo": "0xWhiteMage/hermes-tameru-plugin",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633040+00:00"
+  },
+  {
+    "repo": "shaozhengkun123/yarrow",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633042+00:00"
+  },
+  {
+    "repo": "PeterPoeplawaai/TOPdesk-Hermes-servicedesk-assistent-via-REST",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633044+00:00"
+  },
+  {
+    "repo": "DjabBkk/liteo-plugin",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633046+00:00"
+  },
+  {
+    "repo": "dorel14/hermes-whoosh-memory",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633048+00:00"
+  },
+  {
+    "repo": "moktogone/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633050+00:00"
+  },
+  {
+    "repo": "3gediana/hermes-archive",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-29T11:33:51.633051+00:00"
   }
 ]
