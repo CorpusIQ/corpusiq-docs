@@ -1,7 +1,7 @@
 ---
 title: "AI Business Intelligence"
 description: "Setup and usage guide for AI Business Intelligence: Connect Your Tools to ChatGPT, Claude, and Perplexity. Part of the Hermes resource directory."
-last_updated: 2026-11-01
+last_updated: "2026-11-29"
 canonical: "https://www.corpusiq.io/docs/hermes/seo/ai-business-intelligence/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -41,7 +41,7 @@ AI business intelligence eliminates the dashboard entirely. You ask questions in
 The infrastructure layer between your business tools and your AI requires:
 
 - 40+ pre-built connectors for common business tools
-- Read-only OAuth so no AI can modify your data
+- Read-only external-source retrieval with per-source authorization, so no AI can modify your data
 - Metric definitions that ensure consistent answers
 - Source citations on every number
 - Cross-AI compatibility (ChatGPT, Claude, Perplexity)

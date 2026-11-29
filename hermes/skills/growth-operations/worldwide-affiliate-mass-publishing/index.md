@@ -3,14 +3,14 @@ title: Worldwide Affiliate Mass Publishing
 description: Mass-publish affiliate program pages in 100+ languages via Rentry.co API. Drive signups through multilingual SEO.
 canonical: "https://www.corpusiq.io/docs/hermes/skills/growth-operations/worldwide-affiliate-mass-publishing/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-11-29"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
 
 # Worldwide Affiliate Mass Publishing
 
-Strategy for mass-publishing affiliate program landing pages across 100+ languages using the Rentry.co API. No authentication required - pure API POST calls.
+Strategy for mass-publishing affiliate program landing pages across 100+ languages. Termbin is the volume channel; Rentry.co is the secondary API channel and is rate-limited per burst.
 
 ## Contents
 
@@ -18,7 +18,8 @@ Strategy for mass-publishing affiliate program landing pages across 100+ languag
 
 ## Key Facts
 
-- **API:** Rentry.co (no auth, no rate limits)
+- **Channels:** Termbin (`nc termbin.com 9999`) carries the volume - no auth, no observed rate limits, pages persist about one month. Rentry.co is secondary.
+- **Rentry limits:** about 5 posts per burst, then a 30-second cooldown. Rentry can throttle globally after roughly 150 publications, so overflow goes to Termbin or Telegraph.
 - **Languages:** 100+ supported
 - **Results:** Proven to drive signups via multilingual SEO indexing
 

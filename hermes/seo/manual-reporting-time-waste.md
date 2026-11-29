@@ -3,7 +3,7 @@ title: "Manual Reports Waste 8 Hours a Week: How to Stop"
 description: Business owners spend hours pulling data from multiple tools. An AI intelligence layer replaces manual reporting with source-cited answers from live data.
 canonical: "https://www.corpusiq.io/docs/hermes/seo/manual-reporting-time-waste/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-11-29"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -54,4 +54,4 @@ Not pulling data. Not formatting spreadsheets. Not double-checking numbers.
 
 Getting answers. Making decisions. Running your business.
 
-[Get your Mondays back](https://corpusiq.io)
+[Get your Mondays back](https://www.corpusiq.io/?utm_source=docs&utm_medium=referral&utm_campaign=manual-reporting-time-waste)
