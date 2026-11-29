@@ -2066,7 +2066,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external</loc>
-         <lastmod>2026-11-28</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/1clickreport-mcp</loc>
@@ -3395,6 +3395,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calderflow-mcp</loc>
          <lastmod>2026-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calendar0-mcp</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/caloroo-mcp</loc>
@@ -7934,7 +7938,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps</loc>
-         <lastmod>2026-11-28</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-aug26-2026-afternoon</loc>
@@ -8547,6 +8551,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november28-2026-night</loc>
          <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november29-2026-night</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november3-2026-evening</loc>
