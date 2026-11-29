@@ -109,4 +109,4 @@ Every response carries its own dates rather than an overall stamp. The Denton do
 
 - [SEC EDGAR MCP](/hermes/mcp/servers/external/sec-edgar-mcp/) for full-text filing search across every form type, the complement to the dated filing list here
 - [SEC Filing Deadlines MCP](/hermes/mcp/servers/external/sec-filing-deadlines-mcp/) for the 10-K, 10-Q and 8-K calendar that a public operator such as Core Scientific files against
-- [Data & Analytics](/hermes/mcp/servers/external/#data--analytics) in the catalog index
+- [Analytics & Business Intelligence](/hermes/mcp/servers/external/#analytics-business-intelligence) in the catalog index

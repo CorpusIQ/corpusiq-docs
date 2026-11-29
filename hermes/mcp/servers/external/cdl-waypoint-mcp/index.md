@@ -92,4 +92,4 @@ Per source, in the server's own `data-dates.json` resource: rules checked **2026
 
 - [Ogarnio Mileage Rates MCP](/hermes/mcp/servers/external/ogarnio-mileage-rates-mcp/) for the IRS rate per mile with the statutory basis and in-force dates, the other half of a driver pay calculation
 - [eCFR.io MCP](/hermes/mcp/servers/external/ecfr-io-mcp/) for reading 49 CFR 391.45 and 395.3 directly when a case turns on the regulation rather than the summary
-- [Compliance](/hermes/mcp/servers/external/#compliance) in the catalog index
+- [Compliance & Regulatory](/hermes/mcp/servers/external/#compliance-regulatory) in the catalog index
