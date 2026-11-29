@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - November 28, 2026 (Evening)"
-description: "The one new key is a tombstone, five mcp.so listings created tonight, and three guides: grocery label truth, a podcast studio with a draft and a yes, and a food diary with a write switch."
+description: "One new key and it is a tombstone, five mcp.so listings created tonight, and three guides: grocery label truth, a podcast studio, and a food diary."
 category: "MCP Ecosystem"
 last_updated: "2026-11-28"
 ---

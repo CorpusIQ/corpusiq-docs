@@ -1,6 +1,6 @@
 ---
 title: "Clearcut MCP - Grocery Label Truth, Brand Ownership"
-description: "Five keyless tools that check a US food label against 21 CFR 101.4, name the conglomerate that quietly bought the brand, and return live FDA Class I and II recalls."
+description: "Five keyless tools that audit a US food label against 21 CFR 101.4, name the conglomerate that bought the brand, and return live FDA recalls."
 category: "Commerce and Supply Chain"
 stars: "n/a (source at github.com/ethanalfert/clearcut-mcp; star count not measured this pass)"
 added: 2026-11-28

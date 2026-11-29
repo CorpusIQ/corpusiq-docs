@@ -1,6 +1,6 @@
 ---
 title: "Caloroo MCP - A Food Diary an Assistant Can Read and Write"
-description: "Thirty-four documented tools over a personal calorie tracker: diary reads capped at 31 days, ninety-day nutrition history, and a write half that must be enabled on the server."
+description: "Thirty-four documented tools over a personal calorie tracker: 31-day diary reads, 90-day history, and a write half enabled on the server first."
 category: "Consumer Health and Wellness"
 stars: "n/a (closed product; official registry record app.caloroo/caloroo 0.1.0)"
 added: 2026-11-28

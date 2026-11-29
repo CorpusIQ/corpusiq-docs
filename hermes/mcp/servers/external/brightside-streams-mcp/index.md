@@ -1,6 +1,6 @@
 ---
 title: "BrightSide Streams MCP - Podcast Studio With a Draft"
-description: "Three OAuth endpoints at one host: read-only, the full connector, and a variant that adds AI artwork, with edits landing on a draft and publishing waiting for approval."
+description: "Three OAuth addresses at one host: read-only, the connector, and a variant that adds AI artwork, with edits on a draft and publishing waiting for a yes."
 category: "Media and Content Operations"
 stars: "n/a (closed product, no public repository; the mcp.so listing carries datePublished 2026-11-28 under BrightSide Media LLC)"
 added: 2026-11-28
