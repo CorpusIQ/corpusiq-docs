@@ -6,7 +6,7 @@ category: growth-operations
 trigger: Affiliate program promotion at scale, worldwide content push, driving signups through multilingual SEO
 canonical: "https://www.corpusiq.io/docs/hermes/skills/growth-operations/worldwide-affiliate-mass-publishing/SKILL/"
 robots: "index,follow"
-last_updated: "2026-11-19"
+last_updated: "2026-11-29"
 title: "Worldwide Affiliate Mass Publishing"
 tags: ["hermes agent", "ai agent", "nous research"]
 
@@ -15,7 +15,7 @@ tags: ["hermes agent", "ai agent", "nous research"]
 # Worldwide Affiliate Mass Publishing
 
 ## Strategy
-Mass-publish affiliate program pages in as many languages as possible via Rentry.co API (no auth, no rate limit on new pages). Each page is publicly indexed and serves as a landing page in that language.
+Mass-publish affiliate program pages in as many languages as possible via the Termbin channel (no auth, no observed rate limits) with Rentry.co as the secondary API channel (no auth required, but throttled per burst - see Pitfalls). Each page is publicly indexed and serves as a landing page in that language.
 
 ## Proven Results
 - 12 new users acquired through this method (July 6, 2026)

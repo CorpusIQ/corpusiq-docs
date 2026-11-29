@@ -1,7 +1,7 @@
 ---
 title: "Connect Shopify to ChatGPT: Real-Time Business Answers"
 description: "Setup and usage guide for Connect Shopify to ChatGPT: Real-Time Business Answers Without Dashboards. Part of the Hermes resource directory."
-last_updated: 2026-11-01
+last_updated: "2026-11-29"
 canonical: "https://www.corpusiq.io/docs/hermes/seo/connect-shopify-to-chatgpt/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -34,7 +34,7 @@ Connect Shopify directly to AI and the workflow becomes: ask your question. Get 
 
 ## How It Works
 
-The connection uses read-only external-source retrieval. You authorize once. Shopify grants access to view your data. The AI can query orders, products, customers, and analytics. It cannot modify anything. No orders can be changed. No products can be deleted. No customer data can be exported.
+The connection uses read-only external-source retrieval. You authorize once. Shopify grants access to view your data. The AI can query orders, products, customers, and analytics. It cannot modify anything. No orders can be changed, no products can be deleted, and no customer records can be edited.
 
 When you ask "what was revenue last month," the system:
 1. Queries Shopify for order data in the date range
