@@ -10,9 +10,9 @@ tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 496 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 468 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-> **Last updated:** November 30, 2026 · **Repos indexed:** 496 · **Categories:** 18
+> **Last updated:** November 30, 2026 · **Repos indexed:** 468 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -4677,18 +4677,18 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 461 |
+| Total repos indexed | 468 |
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 32 |
-| UI/Dashboard projects | 27 |
+| UI/Dashboard projects | 28 |
 | Memory systems | 36 |
-| MCP integrations | 51 |
+| MCP integrations | 52 |
 | Skill collections & plugins | 107 |
-| Tools & utilities | 62 |
+| Tools & utilities | 64 |
 | Research/benchmark projects | 12 |
 | Deployment & infra projects | 21 |
-| Domain applications | 27 |
+| Domain applications | 28 |
 | Forks & derivatives | 15 |
 | Language-specific resources | 12 (10 CN, 1 JP, 1 EN) |
 | Total community stars | 1M+ across all indexed repos |
@@ -4754,7 +4754,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 461 repos · 18 categories · 1M+ community stars · 107 skill collections · 51 MCP integrations · 27 domain applications
+> **📊 Ecosystem Stats:** 468 repos · 18 categories · 1M+ community stars · 107 skill collections · 52 MCP integrations · 28 domain applications
 
 ---
 
@@ -4762,7 +4762,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **496 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **468 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 
