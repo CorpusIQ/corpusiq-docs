@@ -115,5 +115,5 @@ The connection is included in the plan. Free carries 500 API and MCP requests a 
 ## See also
 
 - [SEO keyword and content tooling in the external catalog](/hermes/mcp/servers/external/) for the wider keyword and rank shelf
-- [CorpusIQ connectors](/connectors/) for the read-only sources CorpusIQ connects to business accounts
+- [CorpusIQ connectors](/connectors) for the read-only sources CorpusIQ connects to business accounts
 - [ASOClimb documentation](https://asoclimb.com/docs/mcp) for the per-client setup pages this entry summarises

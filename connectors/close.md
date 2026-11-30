@@ -46,6 +46,13 @@ CorpusIQ never creates leads, moves opportunities, or logs activities.
 - **Search returns unexpected results** - Close search uses its own query language. Try exact phrases or use the full-text search for broader matching.
 - **Auth fails after key rotation** - Update the key in your CorpusIQ Connections dashboard.
 
+## See also
+
+- [Connect Close to ChatGPT](../connect-close-to-chatgpt.md) - stalled deals, rep activity and lead research inside a ChatGPT thread.
+- [Connect Close to Claude](../connect-close-to-claude.md) - the same pipeline questions inside Claude Desktop.
+- [Connect Close to Perplexity](../connect-close-to-perplexity.md) - pipeline gaps beside the outside view of normal conversion.
+- [Connect HubSpot to ChatGPT](../connect-hubspot-to-chatgpt.md) - the same pipeline questions against HubSpot.
+
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*

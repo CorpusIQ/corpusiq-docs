@@ -184,6 +184,8 @@ nav:
   - Connect Etsy to ChatGPT: connect-etsy-to-chatgpt.md
   - Connect eBay to ChatGPT: connect-ebay-to-chatgpt.md
   - Connect SHOPLINE to ChatGPT: connect-shopline-to-chatgpt.md
+  - Connect Calendly to ChatGPT: connect-calendly-to-chatgpt.md
+  - Connect Close to ChatGPT: connect-close-to-chatgpt.md
 - Claude Integrations:
   - Connect Shopify to Claude: connect-shopify-to-claude.md
   - Connect QuickBooks to Claude: connect-quickbooks-to-claude.md
@@ -274,6 +276,9 @@ nav:
   - Connect eBay to Perplexity: connect-ebay-to-perplexity.md
   - Connect SHOPLINE to Perplexity: connect-shopline-to-perplexity.md
   - Connect OneDrive to Perplexity: connect-onedrive-to-perplexity.md
+  - Connect Calendly to Perplexity: connect-calendly-to-perplexity.md
+  - Connect Close to Perplexity: connect-close-to-perplexity.md
+  - Connect Etsy to Perplexity: connect-etsy-to-perplexity.md
 - Business AI Use Cases:
   - AI for Business Intelligence: ai-for-business-intelligence.md
   - AI for Financial Analysis: ai-for-financial-analysis.md

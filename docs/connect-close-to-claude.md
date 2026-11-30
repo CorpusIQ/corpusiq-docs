@@ -166,6 +166,8 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 - [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - the same pipeline questions against HubSpot
 - [Connect Salesforce to Claude](connect-salesforce-to-claude.md) - enterprise CRM read the same way
 - [Connect Calendly to Claude](connect-calendly-to-claude.md) - the bookings that start the outbound motion
+- [Connect Close to ChatGPT](connect-close-to-chatgpt.md) - the same pipeline questions inside a ChatGPT thread
+- [Connect Close to Perplexity](connect-close-to-perplexity.md) - pipeline gaps beside the outside view of normal conversion
 - [Connect Stripe to Claude](connect-stripe-to-claude.md) - what closed deals actually paid
 
 ---

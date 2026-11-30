@@ -159,6 +159,8 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 ### Related Pages
 
 - [Connect Google Calendar to Claude](connect-google-calendar-to-claude.md) - the calendar itself, read the same way
+- [Connect Calendly to ChatGPT](connect-calendly-to-chatgpt.md) - the same booking questions inside a ChatGPT thread
+- [Connect Calendly to Perplexity](connect-calendly-to-perplexity.md) - bookings beside the outside view of what a normal show rate is
 - [Connect Close to Claude](connect-close-to-claude.md) - the pipeline the booked calls feed
 - [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - deals and contacts behind each meeting
 - [Connect Google Analytics to Claude](connect-google-analytics-to-claude.md) - the campaigns that send people to the booking link
