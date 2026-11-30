@@ -466,6 +466,7 @@ nav:
       - Check an AI Answer Against Your Books: hermes/guides/check-ai-answer-against-your-books.md
       - Rewind a Conversation: hermes/guides/conversation-rewind.md
       - Run Hermes in a Browser Tab: hermes/guides/hermes-webapp.md
+      - Google Workspace MCP Requirement (Feb 2027): hermes/guides/google-workspace-mcp-requirement-2027.md
     - MCP Ecosystem: hermes/mcp-ecosystem.md
     - SEO Content:
       - Consistent AI Answers: hermes/seo/consistent-ai-answers.md
