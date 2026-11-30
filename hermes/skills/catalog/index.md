@@ -178,6 +178,22 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - November 30, 2026 Morning Sweep (13 publisher guides)
+
+- [TStack - Agentic Coding Workflow Skills](/hermes/skills/catalog/tstack-setup) - t3dotgg/tstack, 16,308 combined, 9 listings, 4465 stars, MIT licence, agentic coding loop skills (planning, PR babysitting, PR filing, takeover)
+- [AI Marketing Skills - GTM and Content Suite](/hermes/skills/catalog/brianrwagner-ai-marketing-skills-setup) - brianrwagner/ai-marketing-skills, 10,736 combined, 28 listings, 465 stars, MIT licence, twenty AI-executed marketing skills for positioning, LinkedIn, content and outreach
+- [Tartine Skills - Engineering and Swift Workflows](/hermes/skills/catalog/tartinerlabs-skills-setup) - tartinerlabs/skills, 10,505 combined, 42 listings, 9 stars, MIT licence, git and GitHub automation, refactoring, security audits and Swift/iOS specialists
+- [Agent Studio - 96-Skill Agent Toolkit](/hermes/skills/catalog/oimiragieo-agent-studio-setup) - oimiragieo/agent-studio, 10,456 combined, 96 listings, 48 stars, no LICENSE file, a large per-language and per-tool rules and skills library with expert packs
+- [Dalestudy Skills - Web and DevOps Skill Library](/hermes/skills/catalog/dalestudy-skills-setup) - dalestudy/skills, 5,374 combined, 11 listings, 4 stars, MIT licence, frontend (React, Storybook, Bun, TypeScript) and DevOps (GitHub Actions, MCP, Cloudflare) skills
+- [OpenRouter Agent Skills - Agent Builder](/hermes/skills/catalog/openrouter-agent-skills-setup) - openrouterarchived/agent-skills, 4,714 combined, 3 listings, 28 stars, no LICENSE file, build agents on the OpenRouter API (create-agent and TypeScript SDK), archived repo
+- [Minecraft Agent Skills - Mod and Datapack Suite](/hermes/skills/catalog/minecraft-agent-skills-setup) - jahrome907/minecraft-agent-skills, 4,511 combined, 13 listings, 219 stars, MIT licence, Minecraft modding, datapacks, resource packs, server admin and WorldEdit
+- [Pi Skills - Search, Media and Google Tools](/hermes/skills/catalog/pi-skills-setup) - badlogic/pi-skills, 4,500 combined, 8 listings, 2682 stars, MIT licence, web search, YouTube transcripts, transcription, browser tools and Google Calendar/Drive/Gmail CLIs
+- [Three Agent Skills - Three.js and R3F Standards](/hermes/skills/catalog/three-agent-skills-setup) - emalorenzo/three-agent-skills, 3,666 combined, 2 listings, 80 stars, no LICENSE file, best-practice skills for Three.js and React Three Fiber
+- [Spatie Guidelines - Laravel and PHP Standards](/hermes/skills/catalog/spatie-guidelines-skills-setup) - spatie/guidelines-skills, 3,356 combined, 4 listings, 101 stars, MIT licence, opinionated coding guidelines for Laravel/PHP, security, JavaScript and version control
+- [Kamui Skills - Review and Publish Loop Suite](/hermes/skills/catalog/kamui-skills-setup) - kamui/skills, 3,200 combined, 10 listings, 0 stars, no LICENSE file, autonomous code review, resolve-review and implement-and-publish loop skills
+- [AutoCLI Skill - Social and Web CLI Automation](/hermes/skills/catalog/autocli-skill-setup) - nashsu/autocli-skill, 2,975 combined, 2 listings, 938 stars, no LICENSE file, reach many social and web platforms through a CLI reusing an existing Chrome login, no API keys
+- [Schwepps Skills - SEO, LinkedIn and Music](/hermes/skills/catalog/schwepps-skills-setup) - schwepps/skills, 2,931 combined, 8 listings, 17 stars, MIT licence, SEO/AEO audits, LinkedIn personal branding, Suno music generation and Solidity auditing
+
 ### New - November 26, 2026 Evening Sweep (16 publisher guides)
 
 - [Chalk AI Plugins - Claude Code & Codex Marketplace Setup](/hermes/skills/catalog/chalk-ai-chalk-ai-plugins-setup) - chalk-ai/chalk-ai-plugins, 11,209 combined, 5 listings, 0 stars, no LICENSE file, Chalk's Claude Code and Codex plugin marketplace: five skills for resolver acceleration, vLLM model benchmarking, function deployment and plan-cache debugging
