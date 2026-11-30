@@ -24485,5 +24485,220 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-11-29T11:33:51.633051+00:00"
+  },
+  {
+    "repo": "Strugglechen1337/Hermes-Bot",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266841+00:00"
+  },
+  {
+    "repo": "Konsilion/Narragora",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266855+00:00"
+  },
+  {
+    "repo": "earakely-scale/OpenAgentSwarm",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266858+00:00"
+  },
+  {
+    "repo": "BipAgents/BipAgents",
+    "score": 56,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266860+00:00"
+  },
+  {
+    "repo": "october-dev/measure-code",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266862+00:00"
+  },
+  {
+    "repo": "DaBinBinah/dia-bridge",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266864+00:00"
+  },
+  {
+    "repo": "ms1963/Mercury-Agent-featuring-Jev",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266866+00:00"
+  },
+  {
+    "repo": "fungane/hermind",
+    "score": 34,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266868+00:00"
+  },
+  {
+    "repo": "darrenhaken/midgar-agent",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266870+00:00"
+  },
+  {
+    "repo": "isyuricunha/hermes-skill-write-guard",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266871+00:00"
+  },
+  {
+    "repo": "Satyenderparihar/hermes-agent",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266873+00:00"
+  },
+  {
+    "repo": "G356/codegraph",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266875+00:00"
+  },
+  {
+    "repo": "G356/claude-mem",
+    "score": 43,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266877+00:00"
+  },
+  {
+    "repo": "mysticalsin/codegraph",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266878+00:00"
+  },
+  {
+    "repo": "bigapuyo98-crypto/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266880+00:00"
+  },
+  {
+    "repo": "gulftalentguide-pixel/hermes-agent-cloud",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266882+00:00"
+  },
+  {
+    "repo": "guCiel/SessionFree",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-11-30T11:33:36.266884+00:00"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "DanielMaly/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "Kewe63/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "utio9527/hermes-agent-zh",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "jhjaggars/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "repo returns 404 - no longer exists"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "admariner/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "Chiron00/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "bkuri-org/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "lenardhuebner88-rgb/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "repo returns 404 - no longer exists"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "jarvisxyz/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "brandon-d-logan/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "hunterhcl/hermes-agent",
+    "score": 45,
+    "tier": "REVIEW",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "action": "rejected_fork_noise",
+    "repo": "rager306/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "timestamp": "2026-11-30T11:36:47.229619+00:00",
+    "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
   }
 ]
