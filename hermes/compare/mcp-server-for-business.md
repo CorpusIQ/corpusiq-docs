@@ -1,7 +1,10 @@
 ---
 title: "MCP Server for Business Data - CorpusIQ Docs"
-description: "A practical guide to using Model Context Protocol (MCP) servers for business data access, and how CorpusIQ fits.."
-last_updated: "2026-11-26"
+description: "How to choose an MCP server for business data: what production use needs, which server type fits which data, and where CorpusIQ fits."
+canonical: "https://www.corpusiq.io/docs/hermes/compare/mcp-server-for-business/"
+robots: "index,follow"
+tags: ["mcp server", "business data", "model context protocol"]
+last_updated: "2026-11-29"
 ---
 # MCP Server for Business Data
 
@@ -12,6 +15,16 @@ A practical guide to using Model Context Protocol (MCP) servers for business dat
 MCP (Model Context Protocol) is the open standard that lets AI assistants call external tools. An MCP server for business data exposes live information from tools like Shopify, QuickBooks, Stripe, GA4, and Google Ads to ChatGPT, Claude, and Perplexity.
 
 Instead of copying CSVs or building dashboards, you connect once and ask questions in plain English. The assistant calls the server, reads the live source, and returns an answer with citations.
+
+## Pick the server type by where the data lives
+
+| Data location | Server type | Examples |
+|---|---|---|
+| SaaS apps across vendors | Managed app-connector server | CorpusIQ, CData Connect AI |
+| Warehouse or relational database | Database server | Snowflake Managed MCP, Google MCP Toolbox for Databases, DBHub |
+| One vendor platform | Vendor-hosted server | Salesforce Hosted MCP Servers, HubSpot MCP |
+
+The full comparison, with published pricing, auth models and write behaviour for each, is [Best MCP Server for Business Data - 2026 Comparison](/docs/best-mcp-server-for-business).
 
 ## What production business MCP needs
 
