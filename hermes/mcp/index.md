@@ -351,6 +351,13 @@ hermes mcp configure
 hermes mcp reauth corpusiq
 ```
 
+### "New tool or changed description not showing"
+
+Hosted MCP clients (claude.ai connectors, ChatGPT apps) pin the tool catalog at the
+start of a session. When we ship a tool rename or a new description, a conversation
+that is already open keeps the old catalog. Reconnect the connector, or start a new
+conversation with the connector enabled, and the catalog refreshes on the next connect.
+
 ---
 
 ## Architecture Note
