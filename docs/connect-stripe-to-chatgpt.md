@@ -3,7 +3,7 @@ title: "Connect Stripe to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Stripe account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers"
 category: ChatGPT Integrations
 tags: ["connect Stripe to ChatGPT", "Stripe ChatGPT integration", "MCP Stripe connector", "Stripe data to ChatGPT", "AI for Stripe", "CorpusIQ MCP"]
-last_updated: "2026-11-11"
+last_updated: "2026-11-29"
 canonical: https://www.corpusiq.io/docs/connect-stripe-to-chatgpt
 robots: index,follow
 ---
@@ -15,6 +15,28 @@ Your **Stripe** account holds critical business data - but accessing insights us
 Once connected, ChatGPT can query your live Stripe data - charges, customers, payouts, balance transactions, refunds, and disputes. You ask questions in plain English and get cited answers from your Stripe account in real time.
 
 This page covers the connection architecture, what you can ask, reconciliation use cases, security, and how MCP compares to direct Stripe API integration.
+
+## Reading Stripe revenue without a data warehouse
+
+Short answer: yes, and you have three routes. None of them requires Snowflake, BigQuery, Redshift or an ETL pipeline.
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Stripe's own MCP server | Stripe publishes an MCP server at `mcp.stripe.com` (it answers 401 without authorization, so the endpoint is real) | every question is about Stripe | it cannot join Stripe to Shopify, QuickBooks or your ads |
+| Stripe Sigma | Stripe's own SQL reporting over your Stripe data | you want SQL written inside Stripe's dashboard | the query and the answer stay inside Stripe |
+| An MCP server with a Stripe connector | ChatGPT calls a server holding read-only Stripe OAuth | you want gross, minus refunds, minus fees, reconciled against what was booked and what shipped | it needs the MCP connector enabled in your client |
+
+The failure mode this page exists to prevent: asking an assistant for Stripe revenue and getting a confident number that is gross volume, while your finance team means net after refunds and fees. The connector returns the resolved figure and the window it used, so the two of you can tell them apart.
+
+## Three ways to hold Stripe data in ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Stripe's MCP server | Stripe's own remote MCP endpoint | single-source Stripe questions | no cross-source reconciliation |
+| Automation platform (Make, Zapier) | scheduled copies of charges and payouts | you accept stale copies and maintain the scenario | the copy lags, and reconciliation against other systems drifts |
+| CorpusIQ MCP | live read-only retrieval across Stripe and the rest of your stack | revenue, refunds and fees reconciled with the books | needs the MCP connector enabled in your client |
+
+This page documents the third route.
 
 ## FAQ: Common Questions
 

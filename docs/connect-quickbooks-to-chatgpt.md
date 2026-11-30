@@ -3,7 +3,7 @@ title: "Connect QuickBooks to ChatGPT via MCP - Live Data"
 description: "Connect your QuickBooks account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers"
 category: ChatGPT Integrations
 tags: ["connect QuickBooks to ChatGPT", "QuickBooks ChatGPT integration", "MCP QuickBooks connector", "QuickBooks data to ChatGPT", "AI for QuickBooks", "CorpusIQ MCP"]
-last_updated: "2026-11-11"
+last_updated: "2026-11-29"
 canonical: https://www.corpusiq.io/docs/connect-quickbooks-to-chatgpt
 robots: index,follow
 ---
@@ -15,6 +15,16 @@ Your **QuickBooks** account holds critical business data - but accessing insight
 Once connected, ChatGPT can query your live QuickBooks data. Ask about your Profit and Loss, balance sheet, overdue invoices, accounts receivable aging, and customer balances - all in plain English, all from live data.
 
 This page covers the connection, what you can ask, security considerations, setup steps, and why MCP is fundamentally different from direct QuickBooks API integration.
+
+## The three ways to get QuickBooks data into ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Intuit's own ChatGPT integration | Intuit documents a connection for eligible US QuickBooks Online customers, and OpenAI lists the [QuickBooks plugin](https://openai.com/business/plugins/quickbooks/) | every question stays inside QuickBooks, and you are on an eligible QuickBooks Online plan | it cannot reach Shopify, Stripe, your bank feed or your ads |
+| An automation platform | A Make or Zapier scenario that copies QuickBooks records to a place ChatGPT can read | you already run automations and accept scheduled copies | the copy is stale between runs, and you maintain the scenario |
+| An MCP server | A server ChatGPT calls at question time with read-only OAuth to QuickBooks | you want live figures, and you want them next to your other systems | it needs the MCP connector enabled in your client |
+
+This page documents the third route. Intuit's own connection is the right answer for a QuickBooks-only question on an eligible plan; CorpusIQ is the right answer when the question crosses systems, for example comparing booked revenue in QuickBooks with settled payments in Stripe.
 
 ## FAQ: Common Questions
 
