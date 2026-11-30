@@ -1,7 +1,7 @@
 ---
 title: Agent Plugins 1.0 - The Portable Skill Standard
 description: "Setup and usage guide for Agent Plugins 1.0 - The Portable Skill Standard. Part of the Hermes resource directory."
-last_updated: 2026-11-02
+last_updated: 2026-11-29
 canonical: "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -18,7 +18,7 @@ A simple directory structure:
 
 ```
 my-plugin/
-├── plugin.json          # name, version, description, requirements
+├── plugin.json          # $schema and name required; version, description optional
 ├── skills/              # Agent Skills in SKILL.md format
 │   └── summarize/
 │       ├── SKILL.md
@@ -32,7 +32,7 @@ That's it. One required manifest, two optional components. `plugin.json` must be
 
 ## Who Is Behind It
 
-Core Maintainers on the technical steering committee come from AWS, Cursor (Anysphere), Microsoft, OpenAI, and Vercel. Vercel initiated the proposal, and Anysphere and GitHub refined it collaboratively. Six of the largest names in AI agreed on a shared format, and the project is governed independently of any single vendor.
+Core Maintainers on the technical steering committee come from AWS, Cursor (Anysphere), Microsoft, OpenAI, and Vercel. Vercel initiated the proposal, and Anysphere and GitHub refined it collaboratively. Five of the largest names in AI agreed on a shared format, and the project is governed independently of any single vendor.
 
 ## Why This Matters for CorpusIQ
 
@@ -44,7 +44,7 @@ The distribution model flips: instead of users coming to CorpusIQ and connecting
 
 ## The SkillForge Ecosystem
 
-SkillForge ([tripleyak/SkillForge](https://github.com/tripleyak/SkillForge), 915 stars as of November 2, 2026) is building evidence-driven skill packaging: baseline-tested generation, per-skill regression evals, and cross-runtime compile for Claude Code and Codex. Skills shipped through it are portable across compatible agents.
+SkillForge ([tripleyak/SkillForge](https://github.com/tripleyak/SkillForge), 919 stars as of November 29, 2026) is building evidence-driven skill packaging: baseline-tested generation, per-skill regression evals, and cross-runtime compile for Claude Code and Codex. Skills shipped through it are portable across compatible agents.
 
 CorpusIQ should publish there. Every growth skill we have - Reddit commenting, Shopify outreach, email automation, competitive research - becomes a discoverable, installable plugin.
 
