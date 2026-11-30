@@ -111,8 +111,8 @@
     "description": "Setup and usage guide for Agent Plugins 1.0 - The Portable Skill Standard. Part of the Hermes resource directory.",
     "url": "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity",
     
-    "datePublished": "2026-11-02",
-    "dateModified": "2026-11-02",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-02">
+  <meta name="last-updated" content="2026-11-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Plugins 1.0 Opportunity", "url": "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity", "image": "https://www.corpusiq.io/og?title=Agent%20Plugins%201.0%20Opportunity&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity"}, "datePublished": "2026-11-01", "dateModified": "2026-11-02", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Agent Plugins 1.0 - The Portable Skill Standard. Part of the Hermes resource directory.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Plugins 1.0 Opportunity", "url": "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity", "image": "https://www.corpusiq.io/og?title=Agent%20Plugins%201.0%20Opportunity&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity"}, "datePublished": "2026-11-01", "dateModified": "2026-11-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Agent Plugins 1.0 - The Portable Skill Standard. Part of the Hermes resource directory.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://www.corpusiq.io/docs/hermes/guides"}, {"@type": "ListItem", "position": 4, "name": "Agent Plugins 1.0 Opportunity", "item": "https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity"}]}</script>
 </head>
   
@@ -4795,6 +4795,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -5137,6 +5141,62 @@
     
   
     Connect Google Calendar to Claude
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-calendly-to-claude" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect Calendly to Claude
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-close-to-claude" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect Close to Claude
   
 
     
@@ -14416,7 +14476,7 @@
 <h2 id="what-it-is">What It Is<a class="headerlink" href="#what-it-is" title="Anchor link to this section">&para;</a></h2>
 <p>A simple directory structure:</p>
 <div class="highlight"><pre><span></span><code>my-plugin/
-├── plugin.json          # name, version, description, requirements
+├── plugin.json          # $schema and name required; version, description optional
 ├── skills/              # Agent Skills in SKILL.md format
 │   └── summarize/
 │       ├── SKILL.md
@@ -14427,13 +14487,13 @@
 </code></pre></div>
 <p>That's it. One required manifest, two optional components. <code>plugin.json</code> must be present; <code>skills/</code> and <code>mcp.json</code> are optional, and a plugin that ships only one of them still loads.</p>
 <h2 id="who-is-behind-it">Who Is Behind It<a class="headerlink" href="#who-is-behind-it" title="Anchor link to this section">&para;</a></h2>
-<p>Core Maintainers on the technical steering committee come from AWS, Cursor (Anysphere), Microsoft, OpenAI, and Vercel. Vercel initiated the proposal, and Anysphere and GitHub refined it collaboratively. Six of the largest names in AI agreed on a shared format, and the project is governed independently of any single vendor.</p>
+<p>Core Maintainers on the technical steering committee come from AWS, Cursor (Anysphere), Microsoft, OpenAI, and Vercel. Vercel initiated the proposal, and Anysphere and GitHub refined it collaboratively. Five of the largest names in AI agreed on a shared format, and the project is governed independently of any single vendor.</p>
 <h2 id="why-this-matters-for-corpusiq">Why This Matters for CorpusIQ<a class="headerlink" href="#why-this-matters-for-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ has 100-plus Hermes skills covering growth operations, content creation, system management, email automation, social posting, and competitive research. Right now, these skills are locked inside a single Hermes profile.</p>
 <p>Agent Plugins 1.0 changes that. Every CorpusIQ skill can be packaged as a portable plugin. A business owner using Claude Code could install the CorpusIQ Shopify analytics skill. A developer using Cursor could install the CorpusIQ MCP server configuration. An agency using Codex could install the full CorpusIQ business intelligence plugin.</p>
 <p>The distribution model flips: instead of users coming to CorpusIQ and connecting their tools, the tools come to the user, inside whatever AI agent they already use.</p>
 <h2 id="the-skillforge-ecosystem">The SkillForge Ecosystem<a class="headerlink" href="#the-skillforge-ecosystem" title="Anchor link to this section">&para;</a></h2>
-<p>SkillForge (<a href="https://github.com/tripleyak/SkillForge">tripleyak/SkillForge</a>, 915 stars as of November 2, 2026) is building evidence-driven skill packaging: baseline-tested generation, per-skill regression evals, and cross-runtime compile for Claude Code and Codex. Skills shipped through it are portable across compatible agents.</p>
+<p>SkillForge (<a href="https://github.com/tripleyak/SkillForge">tripleyak/SkillForge</a>, 919 stars as of November 29, 2026) is building evidence-driven skill packaging: baseline-tested generation, per-skill regression evals, and cross-runtime compile for Claude Code and Codex. Skills shipped through it are portable across compatible agents.</p>
 <p>CorpusIQ should publish there. Every growth skill we have - Reddit commenting, Shopify outreach, email automation, competitive research - becomes a discoverable, installable plugin.</p>
 <h2 id="the-immediate-opportunity">The Immediate Opportunity<a class="headerlink" href="#the-immediate-opportunity" title="Anchor link to this section">&para;</a></h2>
 <ol>

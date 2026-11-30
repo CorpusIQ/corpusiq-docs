@@ -98,7 +98,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/best-mcp-server-for-business</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/best-way-to-connect-chatgpt-to-business-data</loc>
@@ -205,6 +205,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-calendly-to-claude</loc>
+         <lastmod>2026-11-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-callrail-to-chatgpt</loc>
          <lastmod>2026-11-20</lastmod>
     </url>
@@ -215,6 +219,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/connect-callrail-to-perplexity</loc>
          <lastmod>2026-11-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-close-to-claude</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-cosmosdb-to-chatgpt</loc>
@@ -522,7 +530,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-quickbooks-to-chatgpt</loc>
-         <lastmod>2026-11-11</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-quickbooks-to-claude</loc>
@@ -570,7 +578,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-shopify-to-chatgpt</loc>
-         <lastmod>2026-11-11</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-shopify-to-claude</loc>
@@ -606,7 +614,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-stripe-to-chatgpt</loc>
-         <lastmod>2026-11-11</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-stripe-to-claude</loc>
@@ -778,7 +786,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-apps</loc>
-         <lastmod>2026-11-10</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-accountants</loc>
@@ -1818,7 +1826,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/compare/mcp-server-for-business</loc>
-         <lastmod>2026-11-26</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/content-ops</loc>
@@ -1894,7 +1902,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/guides/agent-plugins-corpusiq-opportunity</loc>
-         <lastmod>2026-11-02</lastmod>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/guides/ai-agent-memory-landscape-aug2026</loc>
@@ -2751,6 +2759,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/admanage-mcp</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/admapix-mcp</loc>
@@ -5737,6 +5749,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/novamx-mcp</loc>
+         <lastmod>2026-11-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/nowistay-mcp</loc>
          <lastmod>2026-11-09</lastmod>
     </url>
@@ -6911,6 +6927,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/socialrobot-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/socialtap-mcp</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/soldfetch-mcp</loc>
@@ -8559,6 +8579,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november28-2026-night</loc>
          <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november29-2026-evening</loc>
+         <lastmod>2026-11-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november29-2026-midday</loc>

@@ -111,8 +111,8 @@
     "description": "MCP Apps render an interactive HTML interface inside the AI chat. How the extension works, its sandbox security model, client support, and what to verify",
     "url": "https://www.corpusiq.io/docs/mcp-apps",
     
-    "datePublished": "2026-11-10",
-    "dateModified": "2026-11-10",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-10">
+  <meta name="last-updated" content="2026-11-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "MCP Apps (Interactive UI)", "url": "https://www.corpusiq.io/docs/mcp-apps", "image": "https://www.corpusiq.io/og?title=MCP%20Apps%20%28Interactive%20UI%29&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/mcp-apps"}, "datePublished": "2026-11-01", "dateModified": "2026-11-10", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "MCP Apps render an interactive HTML interface inside the AI chat. How the extension works, its sandbox security model, client support, and what to verify"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "MCP Apps (Interactive UI)", "url": "https://www.corpusiq.io/docs/mcp-apps", "image": "https://www.corpusiq.io/og?title=MCP%20Apps%20%28Interactive%20UI%29&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/mcp-apps"}, "datePublished": "2026-11-01", "dateModified": "2026-11-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "MCP Apps render an interactive HTML interface inside the AI chat. How the extension works, its sandbox security model, client support, and what to verify"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "MCP Apps (Interactive UI)", "item": "https://www.corpusiq.io/docs/mcp-apps"}]}</script>
 </head>
   
@@ -4930,6 +4930,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -5272,6 +5276,62 @@
     
   
     Connect Google Calendar to Claude
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-calendly-to-claude" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect Calendly to Claude
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-close-to-claude" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect Close to Claude
   
 
     
@@ -14511,7 +14571,7 @@
 <li><strong>Every view degrades.</strong> Where the client does not render app views, the same tool returns the structured result as cited text.</li>
 <li><strong>The interface is served by us, not by the client.</strong> That is the difference between a branded answer and a paragraph that any other server could have produced.</li>
 </ul>
-<p>For ChatGPT, CorpusIQ uses OpenAI's own app surface rather than the MCP Apps extension. For Claude and other clients that support the extension, the <code>ui://</code> resources are served directly. The data layer underneath is the same in both cases.</p>
+<p>For ChatGPT, CorpusIQ serves those same app views through the MCP Apps UI standard that ChatGPT implements, with OpenAI's documented MCP extensions covering the parts the standard leaves to the host. Claude and other MCP Apps-compatible clients get the identical versioned <code>ui://</code> resources. OpenAI's current guidance is to build against the MCP Apps UI specification rather than the pre-standard <code>window.openai</code> surface, and the data layer underneath is the same for every client.</p>
 <p>The MCP transport, tool naming, and scoping are covered in <a href="https://www.corpusiq.io/docs/how-it-works/mcp-architecture">MCP architecture</a>. The data-retention rules that apply to every view are in <a href="https://www.corpusiq.io/docs/how-it-works/privacy-and-security">Privacy and security</a>. The short community-hub summary of the same extension is <a href="https://www.corpusiq.io/docs/hermes/mcp/mcp-apps-interactive-ui">MCP Apps: interactive UIs inside Claude</a>.</p>
 <h2 id="what-to-check-before-trusting-an-interactive-claim">What to check before trusting an "interactive" claim<a class="headerlink" href="#what-to-check-before-trusting-an-interactive-claim" title="Anchor link to this section">&para;</a></h2>
 <p>A vendor can say "interactive" about a static image, an embedded chart, or a link to a dashboard. Four checks separate the real thing from the label:</p>

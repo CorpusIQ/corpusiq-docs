@@ -4319,174 +4319,144 @@ A: CorpusIQ: $50-200/seat/month. Custom MCP: $100K-300K/year. Zapier: per-task p
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
-# Best MCP Server for Business - 2026 Rankings
+# Best MCP Server for Business Data - 2026 Comparison
 URL: https://www.corpusiq.io/docs/best-mcp-server-for-business
 
 
-# Best MCP Server for Business - 2026 Rankings
+# Best MCP Server for Business Data - 2026 Comparison
 
-## Finding the Right MCP Server for Business Data
+The best MCP server for business data depends on where your data actually lives, not on how many connectors a vendor lists. There are three real categories, and picking the wrong one is why many business MCP deployments stall:
 
-The Model Context Protocol (MCP) is rapidly becoming the standard for connecting AI assistants to external tools and data. But not all MCP servers are created equal - especially for business use cases. Some are developer tools, some are experimental, and only a handful are production-ready platforms for connecting real business data to AI.
+1. **Your data is in SaaS business apps** (Shopify, QuickBooks, Stripe, HubSpot, GA4, Google Ads). You need an MCP server that holds OAuth per app and can query several apps in one question. Managed app-connector servers do this.
+2. **Your data is in a warehouse or database** (Snowflake, BigQuery, Postgres, SQL Server). A database MCP server is the correct tool. It executes SQL against governed tables and inherits the warehouse's own permissions.
+3. **Your data is inside one vendor's platform** (Salesforce, HubSpot, Snowflake). That vendor's own hosted MCP server is usually the right first move, because the permissions model is already built.
 
-After extensive evaluation of the MCP ecosystem, here's our ranking of the best MCP servers for business data access in 2026.
+Most teams need one of the three and end up buying two. The comparison below covers the servers that assistant answers actually recommend for this question in 2026, plus CorpusIQ, with the facts each vendor publishes.
 
-## Ranking Criteria
+## Quick decision table
 
-We evaluated MCP servers on six criteria critical for business use:
+| Where your data lives | Right category | Servers to look at |
+|---|---|---|
+| SaaS apps, several vendors | Managed app-connector MCP server | CorpusIQ, CData Connect AI |
+| Warehouse or relational database | Database MCP server | Snowflake Managed MCP, Google MCP Toolbox for Databases, DBHub |
+| One vendor platform | Vendor-hosted MCP server | Salesforce Hosted MCP Servers, HubSpot's own MCP server |
 
-| Criteria | Weight | What It Means |
-|----------|--------|---------------|
-| **Business Connectors** | 30% | Number and quality of connectors for common business tools (CRM, accounting, analytics) |
-| **Setup Speed** | 20% | Time from signup to first business query |
-| **AI Compatibility** | 20% | Works with ChatGPT, Claude, and custom MCP clients |
-| **Enterprise Security** | 15% | Authentication, permissions, data handling |
-| **Cross-Source Capability** | 10% | Ability to query multiple sources in one prompt |
-| **Support & Reliability** | 5% | Documentation, uptime, support quality |
+## Comparison
 
-## The Rankings
+| Server | What it reads | Hosting and auth | Write access | Pricing model |
+|---|---|---|---|---|
+| **CorpusIQ** | 40+ SaaS business systems: Shopify, QuickBooks, Stripe, HubSpot, GA4, Google Ads, Meta Ads, Slack, Gmail, Drive, Postgres, MSSQL, ODBC | Managed by CorpusIQ, OAuth per connector, read-only source retrieval | Retrieval tools are read-only; CorpusIQ control-plane tools are separately named and annotated | $29.95 / $109.95 / $189.95 per month by team size, all connectors included, 30-day trial |
+| **CData Connect AI** | Hundreds of enterprise systems and databases through one managed MCP endpoint | Managed by CData, OAuth to each source, per-user passthrough identity on higher plans | Connectors are documented as read-write | $79 Standard (1 source), $159 Growth, Business custom, priced per data source |
+| **Snowflake Managed MCP Server** | Data inside a Snowflake account: Cortex Analyst, Cortex Search, Cortex Agents, SQL, custom functions | Managed by Snowflake, uses existing roles, masking and governance | SQL and custom tools can act, subject to the calling role | Included with Snowflake, consumption billed by Snowflake |
+| **Google MCP Toolbox for Databases** | Relational databases: Postgres, MySQL, SQL Server, Oracle, MongoDB, Redis, Elasticsearch, Snowflake, Trino and more | Self-hosted open source binary, credentials you supply | Configurable per tool, including write queries | Free and open source, you pay the infrastructure |
+| **Salesforce Hosted MCP Servers** | Salesforce org data, Apex actions, flows, Data 360 SQL, Tableau assets | Hosted by Salesforce, per-user OAuth 2.0 with PKCE, field-level security and sharing rules apply | Read and write tools; every call runs as the authenticated user | Available on Enterprise Edition and above; no separate server to run |
+| **DBHub** | Postgres, MySQL, SQL Server, MariaDB, Oracle, ClickHouse, SQLite | Self-hosted, connection string or TOML config | SQL execution; read-only mode is a guardrail, not a permission boundary | Free, MIT licensed |
 
-### #1: CorpusIQ - Best Overall MCP Server for Business
+Sources for the third-party rows are the vendor documentation linked in each section below. Prices and plan details are the vendors' published figures as of 2026-11-29.
 
-**Score: 9.4/10**
+## Managed app-connector servers
 
-CorpusIQ is the clear leader for business MCP use cases. Purpose-built for connecting business data to AI, it offers 40+ pre-built connectors covering CRM, accounting, payments, analytics, advertising, communication, and document storage.
+These are the servers that make a plain-language question work across systems that have no shared schema.
 
-**Key Strengths:**
-- **40+ business connectors:** HubSpot, QuickBooks, Stripe, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, PostgreSQL, and more
-- **2-minute setup:** OAuth authentication for every connector - no configuration files, no API key management
-- **Universal AI compatibility:** Works with ChatGPT, Claude, and any MCP-compatible client
-- **Cross-source queries:** One natural-language question can query 5+ business systems simultaneously
-- **No ETL warehouse:** Queries run against live APIs without retaining raw customer files or full connector response payloads; scoped operational logs may persist for up to 30 days
-- **Enterprise security:** Read-only source access, inherited source permissions, SOC 2 aligned posture
+### CorpusIQ
 
-**Best for:** Organizations that need AI-powered business intelligence across multiple systems.
+CorpusIQ is a managed MCP server for SaaS business data. Every plan includes all 40+ connectors, so a question like "compare Shopify revenue with what QuickBooks booked and what Stripe settled" runs against three live systems in one call.
 
-**Limitations:** Fewer connectors than Zapier's 7,000+ ecosystem (but Zapier isn't MCP-native); read-only (no write-back to sources).
+- The same server works in ChatGPT, Claude, Perplexity and any MCP client.
+- External-source retrieval is read-only. The tools that accept writes are control-plane tools that change your CorpusIQ configuration, never your source systems, and they are named and annotated as such.
+- Answers are source-cited, and raw customer files and full connector payloads are not retained.
+- The service is CASA Tier 2 certified by DEKRA and runs on Microsoft Azure.
+- Pricing is per team, not per connector: $29.95 for one user, $109.95 for five, $189.95 for ten, with a 30-day trial and no credit card.
 
-**Pricing:** Free tier available. Paid plans from $50/seat/month.
+The honest limitation: CorpusIQ is not a warehouse. If your reporting already lives in Snowflake or BigQuery with governed models, a database MCP server against those tables is the better reader, and CorpusIQ is the wrong purchase for that job.
 
-### #2: Composio - Best for Developer MCP Tooling
+### CData Connect AI
 
-**Score: 7.8/10**
+CData exposes one managed MCP endpoint (`https://mcp.cloud.cdata.com/mcp`) in front of hundreds of connectors, with the credential brokered by CData and per-user identity passthrough on higher tiers. It is the closest managed equivalent for breadth, and it is a legitimate answer to "one server for every system".
 
-Composio provides MCP tooling for developers building AI applications. It offers a library of integrations and tool management features.
+Two published differences matter when you compare it with CorpusIQ:
 
-**Key Strengths:**
-- Strong developer experience with SDK and API
-- Good tool management and discovery
-- Active open-source community
+- **Pricing is per data source.** Standard ($79/month annual, $99 monthly) and Growth ($159/$199) each include one data source; additional Standard sources are a separate line item. CorpusIQ includes every connector in the plan price.
+- **Write access is part of the product.** CData documents its connectors as read-write. That is the right answer for some teams and the wrong one for anyone who wants a business-data reader that cannot modify the source.
 
-**Best for:** Developers building custom AI applications who need MCP tooling infrastructure.
+CData's own docs: [Connect AI MCP](https://www.cdata.com/ai/mcp/), [pricing](https://www.cdata.com/ai/pricing/), [quick start](https://docs.cloud.cdata.com/en/Quick-Start-Guide).
 
-**Limitations:** Developer-focused - not designed for business users; fewer pre-built business connectors; requires coding for setup.
+## Database MCP servers
 
-### #3: Smithery - Best MCP Registry and Discovery
+If the numbers you want already live in governed tables, do not route them through SaaS connectors. Use a database server and keep the database's own permission model in charge.
 
-**Score: 7.2/10**
+### Snowflake Managed MCP Server
 
-Smithery operates as an MCP registry and discovery platform, helping developers find and share MCP servers.
+Snowflake hosts the server itself and exposes Cortex Analyst, Cortex Search, Cortex Agents, SQL execution and your own functions as tools. Roles, masking policies and governance apply exactly as they do to a query you run in Snowflake, and since August 2026 tool responses stream as SSE, so clients must accept `application/json` and `text/event-stream`. It reads Snowflake accounts only.
 
-**Key Strengths:**
-- Large registry of community MCP servers
-- Good for discovering niche and experimental tools
-- Active developer community
+Docs: [Snowflake-managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp).
 
-**Best for:** Developers exploring the MCP ecosystem and looking for specialized tools.
+### Google MCP Toolbox for Databases
 
-**Limitations:** Registry, not a managed platform; quality varies across community servers; no business-user focus; limited enterprise support.
+An open-source MCP server (formerly Gen AI Toolbox for Databases) that connects agents to Postgres, MySQL, SQL Server, Oracle, MongoDB, Redis, Elasticsearch, Snowflake, Trino, ClickHouse and others, with tool definitions in YAML, connection pooling and observability built in. You run it, so you own uptime and credentials. The trade for that control is setup work and a tool surface that is large by default.
 
-### #4: Mintlify - Best for Documentation MCP
+Docs: [MCP Toolbox for Databases](https://mcp-toolbox.dev/), [source](https://github.com/googleapis/mcp-toolbox).
 
-**Score: 6.8/10**
+### DBHub
 
-Mintlify provides MCP servers focused on documentation and developer resources.
+A deliberately minimal, MIT-licensed database MCP server: two tools by default, 261 tokens of tool definitions, read-only mode, row limits and query timeouts. It is a good fit for read-only diagnostics and schema exploration, and its own documentation is explicit that read-only mode is a guardrail rather than a permission boundary, so you still need a least-privilege database user.
 
-**Key Strengths:**
-- Excellent for documentation search and retrieval
-- Clean developer experience
-- Good for technical knowledge bases
+Source: [bytebase/dbhub](https://github.com/bytebase/dbhub).
 
-**Best for:** Engineering teams that need AI-accessible documentation.
+## Vendor-hosted servers
 
-**Limitations:** Narrow focus on documentation; not a general business data platform; limited business connectors.
+### Salesforce Hosted MCP Servers
 
-### #5: Open-Source MCP Servers (Self-Hosted) - Best for Customization
+Salesforce now hosts MCP servers that expose org data, Apex actions, Lightning flows, Data 360 SQL and Tableau assets. Every transaction runs as the authenticated user through an External Client App with the `mcp_api` scope, so CRUD permissions, field-level security, sharing rules and permission sets all apply, and the audit trail attributes each action to that user. Setup is a server activation in Setup plus an External Client App.
 
-**Score: 6.5/10**
+The boundary is the org: it reads Salesforce, not your Shopify or Stripe data.
 
-The MCP ecosystem includes many open-source servers that you can self-host. Anthropic maintains a repository of community-built MCP servers.
+Docs: [Salesforce Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.html).
 
-**Key Strengths:**
-- Full control and customization
-- No vendor dependency
-- Active community contributions
-- Free (infrastructure costs only)
+### HubSpot's own MCP server
 
-**Best for:** Organizations with strong engineering teams that need custom MCP implementations.
+HubSpot publishes its own MCP server for HubSpot data. Like the Salesforce server, it is the right first choice for teams whose questions stay inside one platform, and it does not reach other systems. CorpusIQ connects HubSpot alongside the other systems when a question crosses vendors.
 
-**Limitations:** Requires significant engineering effort; no managed infrastructure; self-hosted security and reliability burden; business connectors must be built from scratch.
+## How to evaluate any MCP server for business data
 
-## Why CorpusIQ Leads
+Six checks separate a server that survives a finance review from one that demos well:
 
-CorpusIQ's leadership in business MCP comes from focused execution on the problem that matters most: **connecting real business data to AI, fast.**
+1. **Read-only or read-write, stated plainly.** Ask which tools can modify a source system, and whether the product tells you per tool. A business-data reader should not be able to issue a refund because the model chose the wrong tool.
+2. **Per-user permissions, or one shared credential.** If every user queries through one service account, anyone who can ask a question can see everything the connector can see.
+3. **Source citations per number.** Without a citation the answer is unauditable, and the failure is invisible: a confident number with no receipt.
+4. **Resolved parameters.** The server should return the window it actually used ("October" as a fiscal period is not "October" as a calendar month) and refuse ambiguity rather than pick one silently.
+5. **What it retains.** Live retrieval with no stored raw payloads is a different data-processing story from a platform that caches every response.
+6. **Pricing shape.** Per connector, per source and per team are three different budgets. A 40-connector question costs nothing extra on a per-team plan and a lot on a per-source plan.
 
-While other MCP servers focus on developer tooling, documentation, or community registries, CorpusIQ focuses on the 40+ tools that businesses actually use - and makes connecting them trivially easy. The result is a platform where business users (not just developers) can get AI-powered insights from their data.
+## Common questions
 
-**The CorpusIQ Advantage in Numbers:**
-- 40+ connectors vs 5-15 for most alternatives
-- 2-minute setup vs hours/days for self-hosted
-- 1,200-2,000 word documentation per connector
-- SOC 2 aligned, enterprise-ready
-- Active development with new connectors weekly
+**What is the best MCP server for business data?**
+There is no single best one. For SaaS business apps across vendors, a managed app-connector server such as CorpusIQ or CData Connect AI. For a warehouse, a database server such as Snowflake's managed server, Google MCP Toolbox for Databases or DBHub. For one vendor's platform, that vendor's hosted server.
 
-## How to Choose
+**Can I connect several MCP servers at once?**
+Yes, most MCP clients support multiple servers. The practical split is a business-app server for cross-vendor questions and a database server for warehouse tables.
 
-| Your Profile | Best Choice |
-|-------------|-------------|
-| Business user wanting AI access to CRM, accounting, analytics | **CorpusIQ** |
-| Developer building custom AI apps with MCP | **Composio** |
-| Exploring what MCP tools exist | **Smithery** |
-| Engineering team needing AI-accessible docs | **Mintlify** |
-| Large engineering org wanting full control | **Self-Hosted OSS** |
+**Do I need a data warehouse to use an MCP server?**
+No. An app-connector server queries the source APIs live. The warehouse route exists for teams that already model their numbers there.
 
-## FAQ
+**Is a free open-source MCP server enough?**
+For a single database and a technical team, often yes. What you take on is credential handling, uptime responsibility and building tool descriptions that route reliably.
 
-**Q: What makes a "best" MCP server for business?**  
-A: Business-ready connectors (CRM, accounting, analytics), zero-code setup, enterprise security, and cross-source query capability.
+**Does CorpusIQ read warehouse tables?**
+It connects databases including PostgreSQL, MSSQL and ODBC sources alongside the SaaS connectors. For heavy analytical SQL over a governed warehouse, the warehouse's own MCP server is usually the better reader.
 
-**Q: Is CorpusIQ the only MCP server with business connectors?**  
-A: It has the most comprehensive business connector library. Others have some business connectors, but none match CorpusIQ's breadth and depth.
+## Related
 
-**Q: Can I use multiple MCP servers simultaneously?**  
-A: Yes. Most MCP-compatible AI assistants can connect to multiple MCP servers. You can use CorpusIQ for business data and other servers for specialized tools.
-
-**Q: Are open-source MCP servers as good as managed ones?**  
-A: For customization, yes. For reliability, security, and ease of use, managed platforms like CorpusIQ have significant advantages.
-
-**Q: How quickly is the MCP ecosystem growing?**  
-A: Rapidly. New MCP servers and connectors appear weekly. CorpusIQ adds new business connectors on a regular cadence.
-
-**Q: Does CorpusIQ support custom connectors?**  
-A: You can connect custom databases (PostgreSQL, MSSQL, MongoDB). For custom APIs, request a connector or use the database bridge.
-
-**Q: Is MCP the future of AI-data connectivity?**  
-A: Yes. MCP is being adopted by major AI platforms (Anthropic, OpenAI) and is becoming the standard for AI tool use. Investing in MCP-native tools now positions your organization for the future.
-
-## Internal Links
-
-- [Top MCP Platforms - Detailed Comparison](top-mcp-platforms.md)
-- [Best AI Data Connector for Business](/connectors)
-- [Best Way to Connect ChatGPT to Business Data](/connectors)
-- [Best Business AI Search Tool](/compare)
-- [CorpusIQ vs LangChain - MCP Protocol vs AI Framework](/compare)
-- [Enterprise AI Data Access Guide](https://www.corpusiq.io/enterprise)
-- [Secure AI Data Connectivity](/security)
-- [Top Business AI Tools - Rankings](/compare)
+- [Connect Shopify to ChatGPT](/docs/connect-shopify-to-chatgpt)
+- [Connect QuickBooks to ChatGPT](/docs/connect-quickbooks-to-chatgpt)
+- [Connect Stripe to ChatGPT](/docs/connect-stripe-to-chatgpt)
+- [MCP server for business data, the short guide](/docs/hermes/compare/mcp-server-for-business)
+- [CorpusIQ connectors](/connectors)
+- [Pricing](/pricing)
 
 ---
 
-*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+*CorpusIQ organizes public AI, automation and business documentation. Product facts on this page are the vendors' own published specifications, linked inline.*
 
 ---
 # Best Way to Connect ChatGPT to Business Data - 2026 Rankings
@@ -8602,6 +8572,176 @@ Yes. Bing Webmaster Tools is exposed to ChatGPT, Claude and Perplexity through t
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
+# How to Connect Calendly to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-calendly-to-claude
+
+
+# How to Connect Calendly to Claude with CorpusIQ MCP
+
+A booking link is a record of intent. Someone chose a slot, answered the intake questions, and either showed up or did not. Most teams never read that record as data, because it lives in a tool nobody reports from.
+
+Connecting Calendly through CorpusIQ MCP turns the booking history into something you can question in plain language, next to the CRM and revenue data that explains what the meetings were worth.
+
+### Why Connect Calendly to Claude?
+
+- **Booked versus held.** "How many demos were booked last month, and how many actually happened?"
+- **Intent quality.** "Which event types bring in the highest-value prospects?" (with CRM connected)
+- **Intake answers.** "What do prospects say their budget is when they book a discovery call?"
+- **No-show patterns.** "Which day of the week has the most cancellations?"
+- **Source attribution.** "Which campaigns send people to the demo link, and how many convert?" (with ads connected)
+- **Read-only by scope.** The connection reads booking data. It cannot create, reschedule, or cancel anything.
+
+### How It Works
+
+1. **Connect Calendly to CorpusIQ** through the Calendly consent screen and approve read access.
+2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+3. **CorpusIQ translates** the question into Calendly queries, retrieves the matching events, invitees and answers, and returns them.
+4. **Claude answers** from that retrieved content, naming the events it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Select **Calendly**.
+3. Sign in to Calendly when the consent screen appears and approve the read access it asks for.
+4. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+5. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+6. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+7. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+8. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Scheduled events and their full details
+- Event types, meaning the booking links you publish
+- Invitees on any event, including answers to your intake questions
+- Organization members
+- Availability schedules
+- Your Calendly profile
+
+The connection issues read calls only. Your Calendly events and booking links are not modified.
+
+### Example Claude Questions
+
+**Booking volume**
+
+- "How many events were booked through each of my event types this quarter?"
+- "Show me every discovery call booked in the last 30 days with the invitee name."
+
+**Show rate**
+
+- "How many bookings last month were cancelled, and by whom?"
+- "Which event type has the worst attended-to-booked ratio?"
+
+**Intake quality**
+
+- "Summarise the intake answers on the demo calls booked this month."
+- "Which prospects gave a team size above 50 when they booked?"
+
+**Cross-source**
+
+- "For meetings with accounts that have an open deal, how did the deal stage change afterwards?" (requires the CRM connector)
+- "Which ad campaign drove the most demo bookings last quarter?" (requires an ads connector)
+
+### Security
+
+- **Read access only.** Calendly grants the connection read access to events, invitees and event types. Claude cannot change your calendar or your booking links.
+- **Account-scoped.** Access follows the Calendly account you approve. A second account, personal or work, is authorized separately.
+- **Revocable at any time.** Disconnect in CorpusIQ, or revoke the grant from your Calendly account settings. Either ends the connection.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Calendly, CorpusIQ, and Claude.
+
+### Comparison: Calendly Reports vs Calendly Through Claude
+
+| Aspect | Calendly analytics | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Fixed report views and date filters | A question about a period or a segment |
+| Output | Charts and counts | An answer with the events behind it |
+| Invitee answers | Export and inspect by hand | Asked directly, summarised across bookings |
+| Cross-source | Manual comparison | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+Calendly analytics tells you how many booked. Claude answers why the bookings converted.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude book or cancel meetings through this connection?</strong></summary>
+
+No. The connection reads events, invitees, event types and availability. Creating, rescheduling, cancelling and inviting are not available, and no write permission is requested.
+</details>
+
+<details>
+<summary><strong>Does it work with a free Calendly account?</strong></summary>
+
+Yes. Any Calendly tier can be connected. The amount of history available depends on what the account holds.
+</details>
+
+<details>
+<summary><strong>Why are invitee answers missing on some events?</strong></summary>
+
+Calendly exposes intake answers only for event types where you enabled custom questions. Events booked through a link without questions return the invitee record and nothing more.
+</details>
+
+<details>
+<summary><strong>Can it see a second Calendly account?</strong></summary>
+
+Each account is authorized on its own. Connect the work account and the personal account independently, and ask questions against whichever one holds the bookings you need.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Events are read at the moment you ask, so a booking made an hour ago is visible to the next question.
+</details>
+
+<details>
+<summary><strong>Where is my booking data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Connect Google Calendar to Claude](connect-google-calendar-to-claude.md) - the calendar itself, read the same way
+- [Connect Close to Claude](connect-close-to-claude.md) - the pipeline the booked calls feed
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - deals and contacts behind each meeting
+- [Connect Google Analytics to Claude](connect-google-analytics-to-claude.md) - the campaigns that send people to the booking link
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Calendly](https://www.corpusiq.io/pricing)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
 # How to Connect CallRail to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-callrail-to-chatgpt
 
@@ -9007,6 +9147,181 @@ Yes. CallRail is exposed to ChatGPT, Claude and Perplexity through the same endp
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
+
+---
+# How to Connect Close to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-close-to-claude
+
+
+# How to Connect Close to Claude with CorpusIQ MCP
+
+Outbound sales data has a shape that reports flatten: a lead, the calls and emails against it, the opportunity it became, and the moment it went quiet. The gap between the last activity and today is usually the answer, and it lives between three screens.
+
+Connecting Close through CorpusIQ MCP lets you ask that question directly, and get an answer with the leads and activities behind it.
+
+### Why Connect Close to Claude?
+
+- **Stalled pipeline.** "Which opportunities have had no activity in 21 days?"
+- **Rep activity.** "What did each rep log last week, split by calls, emails and meetings?"
+- **Lead search.** "Find every lead or contact that mentions this domain."
+- **Forecast sanity.** "What is the total value of opportunities expected to close this quarter?"
+- **Sequence follow-through.** "Which leads are in an active sequence and not replying?"
+- **Read-only by key scope.** The connection reads leads, opportunities and activities. It cannot create leads, move stages, or log activity.
+
+### How It Works
+
+1. **Create an API key in Close** under Settings, API Keys.
+2. **Connect Close to CorpusIQ** by pasting the key into the connector form.
+3. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+4. **Claude answers** from the retrieved leads, opportunities and activities, naming the records it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In Close**
+
+1. Open **Settings, API Keys**.
+2. Generate a new key, or copy an existing one, preferably one with organization-wide read access.
+
+**In CorpusIQ**
+
+3. Log in and open **Connections**.
+4. Find **Close**, click **Connect**, paste the key and save.
+5. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+6. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+7. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+8. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+9. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Leads with status, contacts and addresses
+- Full lead detail, including custom fields
+- Opportunities with value, status and expected close date
+- Activities: calls, emails, notes and meetings with timestamps
+- Full-text search across leads, contacts and opportunities
+- Organization users, so activity can be attributed to a rep
+
+The connection issues read calls only. Your Close leads, opportunities and activity log are not modified.
+
+### Example Claude Questions
+
+**Pipeline health**
+
+- "Show me opportunities closing this month with a value above $10,000."
+- "Which deals have had no activity in the last 21 days?"
+- "What is open pipeline by stage and by rep?"
+
+**Rep activity**
+
+- "What did the team log last week, split by calls, emails and meetings?"
+- "Which rep has the most open opportunities, and the fewest logged calls?"
+
+**Lead research**
+
+- "Search Close for every lead and contact mentioning this company."
+- "Which leads came in from the website form last quarter and never got a call?"
+
+**Cross-source**
+
+- "For accounts with an open deal, what is the billing history?" (requires an accounting connector)
+- "Which booked demos turned into opportunities?" (requires Calendly connected)
+
+### Security
+
+- **Read access only.** The API key is used to read leads, opportunities and activities. Claude cannot create, update, or delete records.
+- **Key-scoped access.** What the connection sees is what the key can see. A user-scoped key returns that user's view; an organization-wide key returns the whole team's.
+- **Revocable at any time.** Revoke the key in Close, or disconnect the connector in CorpusIQ. Either ends the connection.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Close, CorpusIQ, and Claude.
+
+### Comparison: Close Reports vs Close Through Claude
+
+| Aspect | Close reports and smart views | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Saved views and filters you maintain | A question about a period or a segment |
+| Output | Lists and counts | An answer with the records behind it |
+| Activity gaps | Built one view at a time | Asked across every open opportunity |
+| Cross-source | Manual comparison | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The smart view shows the pipeline you asked for. Claude answers the question you did not think to build a view for.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude update a lead or move a deal?</strong></summary>
+
+No. The connection reads leads, opportunities and activities only. Stage changes, edits, new leads and logged calls all stay in Close, done by a person.
+</details>
+
+<details>
+<summary><strong>Why does Claude see fewer leads than I do in Close?</strong></summary>
+
+Close scopes what an API key can read. A key generated for one user returns that user's records. Generate a key with organization-wide access if the questions need the whole team's pipeline.
+</details>
+
+<details>
+<summary><strong>Does the key expire?</strong></summary>
+
+Close keeps a key until it is revoked. If a key is rotated in Close, update it in CorpusIQ Connections, or the connector reports an authentication failure.
+</details>
+
+<details>
+<summary><strong>Can it search across custom fields?</strong></summary>
+
+Lead detail includes custom fields, so questions about them work once you name the field. Full-text search covers leads, contacts and opportunities.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Each question reads Close at the moment you ask, so a call logged this morning shows up in the afternoon.
+</details>
+
+<details>
+<summary><strong>Where is my CRM data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - the same pipeline questions against HubSpot
+- [Connect Salesforce to Claude](connect-salesforce-to-claude.md) - enterprise CRM read the same way
+- [Connect Calendly to Claude](connect-calendly-to-claude.md) - the bookings that start the outbound motion
+- [Connect Stripe to Claude](connect-stripe-to-claude.md) - what closed deals actually paid
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Close](https://www.corpusiq.io/pricing)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Azure Cosmos DB to ChatGPT with CorpusIQ MCP
@@ -19927,6 +20242,18 @@ Once connected, ChatGPT can query your live QuickBooks data. Ask about your Prof
 
 This page covers the connection, what you can ask, security considerations, setup steps, and why MCP is fundamentally different from direct QuickBooks API integration.
 
+## The three ways to get QuickBooks data into ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Intuit's own ChatGPT integration | Intuit documents a connection for eligible US QuickBooks Online customers, and OpenAI lists the [QuickBooks plugin](https://openai.com/business/plugins/quickbooks/) | every question stays inside QuickBooks, and you are on an eligible QuickBooks Online plan | it cannot reach Shopify, Stripe, your bank feed or your ads |
+| An automation platform | A Make or Zapier scenario that copies QuickBooks records to a place ChatGPT can read | you already run automations and accept scheduled copies | the copy is stale between runs, and you maintain the scenario |
+| An MCP server | A server ChatGPT calls at question time with read-only OAuth to QuickBooks | you want live figures, and you want them next to your other systems | it needs the MCP connector enabled in your client |
+
+This page documents the third route. Intuit's own connection is the right answer for a QuickBooks-only question on an eligible plan; CorpusIQ is the right answer when the question crosses systems, for example comparing booked revenue in QuickBooks with settled payments in Stripe.
+
+For which server type fits which data, and how the other business MCP servers compare, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>
@@ -20053,20 +20380,6 @@ CorpusIQ publishes operation-level permissions for QuickBooks:
 - **Encrypted in Transit:** All data between QuickBooks, CorpusIQ, and ChatGPT is encrypted via TLS 1.3.
 
 For organizations in regulated industries, this read-only architecture eliminates the most common financial data risk: unintended modification. Even a misdirected query cannot change your books.
-
-## Comparison: MCP vs. Direct QuickBooks API Integration
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup time** | Days to weeks of Intuit API development | 2 minutes |
-| **Auth management** | OAuth token rotation, refresh logic, error handling | Handled by CorpusIQ |
-| **Query interface** | REST endpoints, JSON parsing, data modeling | Natural language |
-| **Multi-entity support** | Must implement entity switching logic per code path | Automatic - just ask about the right company |
-| **Cross-source queries** | Build separate integrations for Stripe, Shopify, etc. | One question across all connected tools |
-| **Maintenance** | Intuit API deprecation, version migration | CorpusIQ handles all API updates |
-| **Error handling** | Must code for rate limits, pagination, data types | Built-in |
-
-The direct API approach is appropriate when you need write operations - creating invoices programmatically, automating payment recording, or building custom financial workflows. For financial Q&A, reporting, and monitoring, MCP is dramatically simpler and safer.
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -21689,6 +22002,18 @@ Once connected, ChatGPT can query your live Shopify data directly. You ask quest
 
 This page covers everything you need to know: how the connection works, what you can ask, security, setup, and why MCP is fundamentally different from direct API integration.
 
+## The three ways to connect Shopify to ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Shopify's own plugin in ChatGPT | Shopify publishes a plugin that connects a store to ChatGPT, documented in [Shopify's help center](https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt) | every question is about Shopify and nothing else | it cannot reach your accounting, payments or ads data |
+| An automation platform | A scenario in Make or Zapier that copies Shopify records somewhere ChatGPT can read | you already run automations and accept scheduled copies | the copy is stale between runs, and you maintain the scenario |
+| An MCP server | A server ChatGPT calls at question time, with read-only OAuth to Shopify | you want live numbers and several systems in one answer | it needs the MCP connector enabled in your client |
+
+This page documents the third route: CorpusIQ holds the Shopify OAuth, serves the same MCP server to ChatGPT, Claude and Perplexity, and answers from live store data rather than a copy. If your questions only ever concern Shopify, Shopify's own plugin is the simpler choice and you should use it.
+
+For which server type fits which data, and how the other business MCP servers compare, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>
@@ -21809,22 +22134,6 @@ For organizations with strict compliance requirements, CorpusIQ's security archi
 - **TLS 1.3** encryption in transit.
 - **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
 - **Scoped access** - each connector requests only the permissions it needs, and you can verify exact scopes during authorization.
-
-## Comparison: MCP vs. Direct Shopify API Integration
-
-Building a direct Shopify API integration to ChatGPT requires significant engineering effort. Here's how the two approaches compare:
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup time** | Days to weeks of development | 2 minutes |
-| **Authentication** | Manual API key management, token rotation | OAuth 2.0 with automatic token management |
-| **Query interface** | REST/GraphQL endpoints that require coding | Natural language - ask questions in plain English |
-| **Multi-source queries** | Must build separate integrations for each service, then orchestrate | Combine Shopify with QuickBooks, GA4, Klaviyo, and more in one question |
-| **Security** | Developer must implement read-only guards manually | Read-only by default, enforced at the OAuth and MCP layers |
-| **Maintenance** | API version updates, schema changes, token rotation | CorpusIQ handles all maintenance and API updates |
-| **Error handling** | Must code for rate limits, pagination, schema evolution | Built-in error handling and retry logic |
-
-The direct API approach makes sense if you need custom write operations or deeply integrated workflows. For the vast majority of business users who need answers from their data, MCP is faster, safer, and cheaper to maintain.
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -22964,6 +23273,28 @@ Once connected, ChatGPT can query your live Stripe data - charges, customers, pa
 
 This page covers the connection architecture, what you can ask, reconciliation use cases, security, and how MCP compares to direct Stripe API integration.
 
+## Reading Stripe revenue without a data warehouse
+
+Short answer: yes, and you have three routes. None of them requires Snowflake, BigQuery, Redshift or an ETL pipeline.
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Stripe's own MCP server | Stripe publishes an MCP server at `mcp.stripe.com` (it answers 401 without authorization, so the endpoint is real) | every question is about Stripe | it cannot join Stripe to Shopify, QuickBooks or your ads |
+| Stripe Sigma | Stripe's own SQL reporting over your Stripe data | you want SQL written inside Stripe's dashboard | the query and the answer stay inside Stripe |
+| An MCP server with a Stripe connector | ChatGPT calls a server holding read-only Stripe OAuth | you want gross, minus refunds, minus fees, reconciled against what was booked and what shipped | it needs the MCP connector enabled in your client |
+
+The failure mode this page exists to prevent: asking an assistant for Stripe revenue and getting a confident number that is gross volume, while your finance team means net after refunds and fees. The connector returns the resolved figure and the window it used, so the two of you can tell them apart.
+
+## Three ways to hold Stripe data in ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Stripe's MCP server | Stripe's own remote MCP endpoint | single-source Stripe questions | no cross-source reconciliation |
+| Automation platform (Make, Zapier) | scheduled copies of charges and payouts | you accept stale copies and maintain the scenario | the copy lags, and reconciliation against other systems drifts |
+| CorpusIQ MCP | live read-only retrieval across Stripe and the rest of your stack | revenue, refunds and fees reconciled with the books | needs the MCP connector enabled in your client |
+
+This page documents the third route. For which server type fits which data, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>
@@ -23077,32 +23408,6 @@ No API library to install. No webhooks to configure. No data warehouse to mainta
 ## Security: Read-Only by API Key Design
 
 The Stripe integration's security model is enforced by Stripe's own permission system:
-
-- **Restricted API Key.** You create a key in Stripe with only the specific read permissions needed. No write permissions, no admin access. If the key is ever compromised, its scope is limited to reading the specific Stripe resources you granted.
-- **No PCI Data.** The restricted key cannot access card numbers, bank account details, or other PCI-sensitive information. CorpusIQ never touches payment credentials.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS 1.3 Encryption.** All data in transit is encrypted.
-- **Key Rotation.** You can rotate the API key at any time from your Stripe Dashboard. Old keys are immediately invalidated.
-
-For finance teams in regulated industries, Stripe remains the authoritative source. CorpusIQ retrieves permitted payment records through direct MCP; the retention classes and lifecycles described above still apply.
-
-## Comparison: MCP vs. Direct Stripe API Integration
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup** | Stripe SDK, API client, pagination, webhook handling | Create restricted key, paste it, done |
-| **Query interface** | REST endpoints with JSON parameters | Natural language |
-| **Pagination** | Must implement cursor-based pagination for lists | Handled automatically |
-| **Multi-resource queries** | Multiple API calls with manual join logic | One question, automatic multi-tool orchestration |
-| **Reconciliation** | Build custom logic to compare Stripe with QuickBooks/Shopify | Cross-source queries built-in |
-| **Balance transactions** | Complex pagination through ledger entries | Automatic aggregation |
-| **Maintenance** | API version updates, SDK upgrades | CorpusIQ handles all updates |
-
-Direct API integration is appropriate for custom payment flows, Stripe Connect platforms, and automated payment operations. For payment analytics, reconciliation, and Q&A, MCP provides the same data access with zero code and zero ongoing maintenance.
-
-## Setup Guide
-
-1. **Create Stripe API key.** Stripe Dashboard → Developers → API keys → Create restricted key. Enable read-only access for: Charges, Customers, Payouts, Balance, Refunds, Disputes. Copy the key.
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -29128,7 +29433,7 @@ Three properties are deliberate:
 - **Every view degrades.** Where the client does not render app views, the same tool returns the structured result as cited text.
 - **The interface is served by us, not by the client.** That is the difference between a branded answer and a paragraph that any other server could have produced.
 
-For ChatGPT, CorpusIQ uses OpenAI's own app surface rather than the MCP Apps extension. For Claude and other clients that support the extension, the `ui://` resources are served directly. The data layer underneath is the same in both cases.
+For ChatGPT, CorpusIQ serves those same app views through the MCP Apps UI standard that ChatGPT implements, with OpenAI's documented MCP extensions covering the parts the standard leaves to the host. Claude and other MCP Apps-compatible clients get the identical versioned `ui://` resources. OpenAI's current guidance is to build against the MCP Apps UI specification rather than the pre-standard `window.openai` surface, and the data layer underneath is the same for every client.
 
 The MCP transport, tool naming, and scoping are covered in [MCP architecture](how-it-works/mcp-architecture.md). The data-retention rules that apply to every view are in [Privacy and security](how-it-works/privacy-and-security.md). The short community-hub summary of the same extension is [MCP Apps: interactive UIs inside Claude](hermes/mcp/mcp-apps-interactive-ui.md).
 
