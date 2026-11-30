@@ -26,6 +26,8 @@ This page covers the connection, what you can ask, security considerations, setu
 
 This page documents the third route. Intuit's own connection is the right answer for a QuickBooks-only question on an eligible plan; CorpusIQ is the right answer when the question crosses systems, for example comparing booked revenue in QuickBooks with settled payments in Stripe.
 
+For which server type fits which data, and how the other business MCP servers compare, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>

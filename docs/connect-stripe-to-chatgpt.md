@@ -36,7 +36,7 @@ The failure mode this page exists to prevent: asking an assistant for Stripe rev
 | Automation platform (Make, Zapier) | scheduled copies of charges and payouts | you accept stale copies and maintain the scenario | the copy lags, and reconciliation against other systems drifts |
 | CorpusIQ MCP | live read-only retrieval across Stripe and the rest of your stack | revenue, refunds and fees reconciled with the books | needs the MCP connector enabled in your client |
 
-This page documents the third route.
+This page documents the third route. For which server type fits which data, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
 
 ## FAQ: Common Questions
 

@@ -20252,6 +20252,8 @@ This page covers the connection, what you can ask, security considerations, setu
 
 This page documents the third route. Intuit's own connection is the right answer for a QuickBooks-only question on an eligible plan; CorpusIQ is the right answer when the question crosses systems, for example comparing booked revenue in QuickBooks with settled payments in Stripe.
 
+For which server type fits which data, and how the other business MCP servers compare, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>
@@ -22010,6 +22012,8 @@ This page covers everything you need to know: how the connection works, what you
 
 This page documents the third route: CorpusIQ holds the Shopify OAuth, serves the same MCP server to ChatGPT, Claude and Perplexity, and answers from live store data rather than a copy. If your questions only ever concern Shopify, Shopify's own plugin is the simpler choice and you should use it.
 
+For which server type fits which data, and how the other business MCP servers compare, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>
@@ -22130,10 +22134,6 @@ For organizations with strict compliance requirements, CorpusIQ's security archi
 - **TLS 1.3** encryption in transit.
 - **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
 - **Scoped access** - each connector requests only the permissions it needs, and you can verify exact scopes during authorization.
-
-## Comparison: MCP vs. Direct Shopify API Integration
-
-Building a direct Shopify API integration to ChatGPT requires significant engineering effort. Here's how the two approaches compare:
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -23293,7 +23293,7 @@ The failure mode this page exists to prevent: asking an assistant for Stripe rev
 | Automation platform (Make, Zapier) | scheduled copies of charges and payouts | you accept stale copies and maintain the scenario | the copy lags, and reconciliation against other systems drifts |
 | CorpusIQ MCP | live read-only retrieval across Stripe and the rest of your stack | revenue, refunds and fees reconciled with the books | needs the MCP connector enabled in your client |
 
-This page documents the third route.
+This page documents the third route. For which server type fits which data, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
 
 ## FAQ: Common Questions
 

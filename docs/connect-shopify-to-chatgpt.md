@@ -26,6 +26,8 @@ This page covers everything you need to know: how the connection works, what you
 
 This page documents the third route: CorpusIQ holds the Shopify OAuth, serves the same MCP server to ChatGPT, Claude and Perplexity, and answers from live store data rather than a copy. If your questions only ever concern Shopify, Shopify's own plugin is the simpler choice and you should use it.
 
+For which server type fits which data, and how the other business MCP servers compare, see [Best MCP Server for Business Data](/docs/best-mcp-server-for-business).
+
 ## FAQ: Common Questions
 
 <details>
