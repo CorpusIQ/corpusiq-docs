@@ -1,6 +1,6 @@
 ---
 title: "Hermes Ecosystem - Complete Resource Directory"
-description: "The definitive directory of Hermes Agent resources - 461+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
+description: "The definitive directory of Hermes Agent resources - 468+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
 last_updated: "2026-11-30"
@@ -25,19 +25,19 @@ The most comprehensive directory of Hermes Agent resources in existence. 496 rep
 | [Core & Official](#core-official) | 15 | [↓](#core-official) |
 | [Documentation & Learning](#documentation-learning) | 4 | [↓](#documentation-learning) |
 | [Community & Awesome Lists](#community-awesome-lists) | 32 | [↓](#community-awesome-lists) |
-| [UI & Dashboards](#ui-dashboards) | 27 | [↓](#ui-dashboards) |
+| [UI & Dashboards](#ui-dashboards) | 28 | [↓](#ui-dashboards) |
 | [Memory & Knowledge](#memory-knowledge) | 36 | [↓](#memory-knowledge) |
-| [MCP & Integrations](#mcp-integrations) | 51 | [↓](#mcp-integrations) |
+| [MCP & Integrations](#mcp-integrations) | 52 | [↓](#mcp-integrations) |
 | [Skills & Plugins](#skills-plugins) | 107 | [↓](#skills-plugins) |
-| [Tools & Utilities](#tools-utilities) | 62 | [↓](#tools-utilities) |
+| [Tools & Utilities](#tools-utilities) | 64 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
-| [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 36 | [↓](#orchestration-multi-agent-swarms) |
+| [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 38 | [↓](#orchestration-multi-agent-swarms) |
 | [Deployment & Infrastructure](#deployment-infrastructure) | 21 | [↓](#deployment-infrastructure) |
 | [Security & Governance](#security-governance) | 5 | [↓](#security-governance) |
 | [Research & Benchmarks](#research-benchmarks) | 12 | [↓](#research-benchmarks) |
 | [Content & Media](#content-media) | 6 | [↓](#content-media) |
 | [Platform-Specific](#platform-specific) | 12 | [↓](#platform-specific) |
-| [Domain Applications](#domain-applications) | 27 | [↓](#domain-applications) |
+| [Domain Applications](#domain-applications) | 28 | [↓](#domain-applications) |
 | [Forks & Derivatives](#forks-derivatives) | 15 | [↓](#forks-derivatives) |
 | [Guides](#guides) | 1 | [↓](#guides) |
 
@@ -475,7 +475,7 @@ GitHub's official community-contributed instructions, agents, skills, and config
 ### CorpusIQ/corpusiq-docs/hermes ← YOU ARE HERE
 ⭐ **[Star this repo →](https://github.com/CorpusIQ/corpusiq-docs)**
 
-The most comprehensive Hermes production resource: 1,700+ pages, 461+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
+The most comprehensive Hermes production resource: 1,700+ pages, 468+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
 
 **Related:** [Architecture →](/hermes/architecture) · [Knowledge →](/hermes/knowledge) · [Crons →](/hermes/governance/scheduling) · [MCP →](/hermes/mcp)
 
@@ -1706,7 +1706,7 @@ Local-first MCP server for the Google Health API v4 (Fitbit and Pixel Watch): sl
 ### Cassette-Editor/oh-my-cassette
 ⭐ **221** · `Python` · [github.com/Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette)
 
-你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage — AI video editing plugin & MCP server for Claude Code, Codex, Hermes & OpenCode.
+你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage - AI video editing plugin & MCP server for Claude Code, Codex, Hermes & OpenCode.
 
 **Maintainer:** Cassette-Editor
 **Key capabilities:** AI video-montage co-editor shipped as a plugin and MCP server for Claude Code, Codex and Hermes
@@ -3390,7 +3390,7 @@ tested hermes agent recipes: configs, deploys, mcp, automations. copy, run, buil
 ### abundantbeing/hermes-browser-extension
 ⭐ **1,894** · `JavaScript` · [github.com/abundantbeing/hermes-browser-extension](https://github.com/abundantbeing/hermes-browser-extension)
 
-Browser-native side panel for Hermes Agent — connect web context to your local Hermes runtime.
+Browser-native side panel for Hermes Agent - connect web context to your local Hermes runtime.
 
 **Maintainer:** abundantbeing
 **Key capabilities:** Browser side panel that feeds live web context into a local Hermes runtime; Chrome and Edge
@@ -3752,7 +3752,7 @@ Give your Hermes agent a working life between messages: wakes, watchers and role
 ### EXboys/evotown
 ⭐ **157** · `Python` · [github.com/EXboys/evotown](https://github.com/EXboys/evotown)
 
-a middle platform for enterprise Agent runtime governance and capability assets — connect OpenClaw, Hermes, SkillLite, and custom runtimes in one place; accumulate Skills and enterprise knowledge; provide observability, review, and private distribution.
+a middle platform for enterprise Agent runtime governance and capability assets - connect OpenClaw, Hermes, SkillLite, and custom runtimes in one place; accumulate Skills and enterprise knowledge; provide observability, review, and private distribution.
 
 **Maintainer:** EXboys
 **Key capabilities:** Agent runtime governance and capability-asset platform bridging OpenClaw, Hermes and SkillLite; 34 open issues, active maintenance
