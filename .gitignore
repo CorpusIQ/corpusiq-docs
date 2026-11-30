@@ -11,3 +11,6 @@ build_out/
 
 # external link checker probe cache
 .link-check-cache.json
+
+# MkDocs build caches from local site builds (never content)
+cache-site-*/
