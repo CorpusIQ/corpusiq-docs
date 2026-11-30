@@ -398,5 +398,40 @@
     "rejected_at": "2026-11-30T11:36:47.229619+00:00",
     "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
     "rejection_class": "fork_noise"
+  },
+  {
+    "name": "Corebrum/corebrum-synapse",
+    "url": "https://github.com/Corebrum/corebrum-synapse",
+    "reason": "keyword_farm_signature (identical description to a zero-byte 141-star sibling repo; topics carry no hermes; robotics plugin claiming every agent CLI)",
+    "rejected_at": "2026-11-30",
+    "description": "ROS plugin for OpenClaw, Claude (Code,Desktop,Dispatch), Codex, Google Gemini, Hermes, MCP, etc."
+  },
+  {
+    "name": "agenticros/agenticros",
+    "url": "https://github.com/agenticros/agenticros",
+    "reason": "empty_repo",
+    "rejected_at": "2026-11-30",
+    "description": "ROS plugin for OpenClaw, Claude (Code,Desktop,Dispatch), Codex, Google Gemini, Hermes, MCP, etc."
+  },
+  {
+    "name": "asimons81/hermes-a2a-bridge",
+    "url": "https://github.com/asimons81/hermes-a2a-bridge",
+    "reason": "archived",
+    "rejected_at": "2026-11-30",
+    "description": "Archived — superseded by built-in Hermes A2A (https://hermes-agent.nousresearch.com/docs/user-guide/messaging/a2a)"
+  },
+  {
+    "name": "SouthpawIN/agent-wiki",
+    "url": "https://github.com/SouthpawIN/agent-wiki",
+    "reason": "empty_repo",
+    "rejected_at": "2026-11-30",
+    "description": "A self-documenting, self-extending multi-agent system. Topics are miniature GOOP instances. Markdown is the API between human and machine. Built on Hermes Agent by Nous Research."
+  },
+  {
+    "name": "subinium/agf",
+    "url": "https://github.com/subinium/agf",
+    "reason": "out_of_scope (no Hermes support declared in description or topics; generic AI-CLI session finder)",
+    "rejected_at": "2026-11-30",
+    "description": "AI Agent Session Finder — TUI to find, resume and manage sessions across Claude Code, Codex, Gemini, Kiro, OpenCode, Cursor, pi, Hermes"
   }
 ]

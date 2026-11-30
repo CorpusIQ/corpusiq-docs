@@ -17854,7 +17854,7 @@
   {
     "name": "pisces19860207/zhengdao",
     "url": "https://github.com/pisces19860207/zhengdao",
-    "description": "Android AI agent runtime \u2014 real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. \u5b89\u5353\u4e0a\u7684 AI Agent \u8fd0\u884c\u73af\u5883\uff1a\u514d root\u3001\u96f6\u547d\u4ee4\u3001\u4e00\u952e\u5b89\u88c5\u3002Requires Android 16 (API 36) + arm64.",
+    "description": "Android AI agent runtime — real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. 安卓上的 AI Agent 运行环境：免 root、零命令、一键安装。Requires Android 16 (API 36) + arm64.",
     "stars": 1,
     "forks": 0,
     "language": "Kotlin",
@@ -24700,5 +24700,542 @@
     "tier": "HIGH_PRIORITY",
     "timestamp": "2026-11-30T11:36:47.229619+00:00",
     "reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal"
+  },
+  {
+    "repo": "Xquik-dev/hermes-tweet",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "redoracle/hermes-ops-kit",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "0xNyk/openclaw-to-hermes",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "remoet-labs/agent-skills",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "joeynyc/hermes-hudui",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "xmbshwll/hermes-agent-docker",
+    "score": 57,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "0xrsydn/nix-hermes-agent",
+    "score": 57,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "mrpeter2025/clawsocial-hermes-plugin",
+    "score": 44,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "beardthelion/hermes-skill-distillation",
+    "score": 54,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Alexeyisme/hermes-spotify-skill",
+    "score": 54,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "nativ3ai/hermes-agent-camel",
+    "score": 63,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "jasperan/orahermes-agent",
+    "score": 48,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "anpicasso/hermes-plugin-chrome-profiles",
+    "score": 54,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "FahrenheitResearch/hermes-wxtrain-plugin",
+    "score": 47,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "FahrenheitResearch/hermes-weather-plugin",
+    "score": 57,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Agent-Analytics/agent-analytics-hermes-plugin",
+    "score": 53,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "1ilkhamov/opencode-hermes-multiagent",
+    "score": 59,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "teknium1/hermes-miniverse",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "rodmarkun/anihermes",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "robbyczgw-cla/hermes-web-search-plus",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "raulvidis/hermes-cloudflare",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "ogallotti/rtk-hermes",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "nativ3ai/hermes-payguard",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "metantonio/hermes-wsl-ubuntu",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "gizdusum/hermes-blockchain-oracle",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "ellickjohnson/portainer-stack-hermes",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "bigph00t/hermescraft",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Yonkoo11/hermes-dojo",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Snehal707/Hermes-mars-rover",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Hmbown/NemoHermes",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Cranot/super-hermes",
+    "score": 22,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "smartcontractkit/chainlink-agent-skills",
+    "score": 18,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "cablate/Agentic-MCP-Skill",
+    "score": 18,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "black-forest-labs/skills",
+    "score": 18,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "beiyuii/personal-api-skill",
+    "score": 15,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "wondelai/skills",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "tlehman/litprog-skill",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "tiann/execplan-skill",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "resemble-ai/detect-skill",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "chigwell/skilldock.io",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "armelhbobdad/bmad-module-skill-forge",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "ZeroPointRepo/youtube-skills",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "TheColonyCC/colony-skill",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "PederHP/skillsdotnet",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Merit-Systems/agentcash-skills",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "DougTrajano/pydantic-ai-skills",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Andrew-Girgis/microsoft-workspace-skill",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "AMAP-ML/SkillClaw",
+    "score": 10,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "unitedideas/nothumansearch-mcp",
+    "score": 8,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "42-evey/evey-bridge-plugin",
+    "score": 8,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "builderz-labs/mission-control",
+    "score": 5,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "vectorize-io/hindsight",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "plur-ai/plur",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "hxsteric/mercury",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "elkimek/honcho-self-hosted",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "amanning3390/flowstate-qmd",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "ReinaMacCredy/maestro",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "KYC-rip/ripley-xmr-gateway",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Hmbown/Wizards-of-the-Ghosts",
+    "score": 0,
+    "tier": "PENDING",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "NousResearch/Hermes-Bot-Mode",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "spinabot/brigade",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Delibread0601/askaipods",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "jefferyjob/awesome-hermes-agent-zh",
+    "score": 61,
+    "tier": "HIGH_PRIORITY",
+    "action": "reconciled_already_published",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Corebrum/corebrum-synapse",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_backlog_drain",
+    "reason": "keyword_farm_signature (identical description to a zero-byte 141-star sibling repo; topics carry no hermes; robotics plugin claiming every agent CLI)",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "agenticros/agenticros",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_backlog_drain",
+    "reason": "empty_repo",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "notwitcheer/hermes-recipes",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "abundantbeing/hermes-browser-extension",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "asimons81/hermes-a2a-bridge",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_backlog_drain",
+    "reason": "archived",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "getumbrel/murmur",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "electricsheephq/heartbeat2",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "SouthpawIN/agent-wiki",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_backlog_drain",
+    "reason": "empty_repo",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "EXboys/evotown",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "subinium/agf",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_backlog_drain",
+    "reason": "out_of_scope (no Hermes support declared in description or topics; generic AI-CLI session finder)",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Cassette-Editor/oh-my-cassette",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "davidmosiah/delx-wellness-hermes",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-11-30T12:07:43.478217+00:00"
   }
 ]
