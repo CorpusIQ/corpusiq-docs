@@ -13,7 +13,7 @@ Sweep of [skills.sh](https://skills.sh) for Hermes-relevant agent skills, cross-
 
 The standing 20-query window returned 887 unique listings with 72 uncovered rows, 181 partial rows and no failed queries. Every uncovered row in it was below 100 installs and its largest uncovered source carried 54 installs, so the window held nothing convertible and the discovery work fell to the cross-reference of four recent probe corpora with fresh exact-source sizing.
 
-This fire merged the standing window with 1,147 lanes of recent probe output into 5,671 distinct listings and cross-referenced their sources against the 1,616 Markdown files in the skills tree. That left a deep uncovered universe: 619 sources above 300 installs. The top 44 reachable candidates were checked against the GitHub repositories API and sized by exact-source filter on skills.sh, then ranked by last-pushed date, license and topical distinctness rather than probe install count alone. Every candidate here was sized by its own exact-source filter before it was drafted, because probe rows order a batch backwards.
+This fire merged the standing window with 1,447 lanes of recent probe output into 42,584 distinct listings and cross-referenced their sources against the 1,616 Markdown files in the skills tree. That left a deep uncovered universe: 619 sources above 300 installs. The top 44 reachable candidates were checked against the GitHub repositories API and sized by exact-source filter on skills.sh, then ranked by last-pushed date, license and topical distinctness rather than probe install count alone. Every candidate here was sized by its own exact-source filter before it was drafted, because probe rows order a batch backwards.
 
 ## Sweep Summary
 
@@ -24,8 +24,8 @@ This fire merged the standing window with 1,147 lanes of recent probe output int
 | Partial rows in the standing window | 181 |
 | Failed standing-window queries | 0 |
 | Top uncovered standing-window source | 54 installs |
-| Recent-probe lanes merged | 1,147 |
-| Distinct listings in the merged set | 5,671 |
+| Recent-probe lanes merged | 1,447 |
+| Distinct listings in the merged set | 42,584 |
 | Uncovered sources above 300 installs | 619 |
 | Candidates sized by exact source | 37 |
 | Publishers published | 13 |
