@@ -20242,6 +20242,16 @@ Once connected, ChatGPT can query your live QuickBooks data. Ask about your Prof
 
 This page covers the connection, what you can ask, security considerations, setup steps, and why MCP is fundamentally different from direct QuickBooks API integration.
 
+## The three ways to get QuickBooks data into ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Intuit's own ChatGPT integration | Intuit documents a connection for eligible US QuickBooks Online customers, and OpenAI lists the [QuickBooks plugin](https://openai.com/business/plugins/quickbooks/) | every question stays inside QuickBooks, and you are on an eligible QuickBooks Online plan | it cannot reach Shopify, Stripe, your bank feed or your ads |
+| An automation platform | A Make or Zapier scenario that copies QuickBooks records to a place ChatGPT can read | you already run automations and accept scheduled copies | the copy is stale between runs, and you maintain the scenario |
+| An MCP server | A server ChatGPT calls at question time with read-only OAuth to QuickBooks | you want live figures, and you want them next to your other systems | it needs the MCP connector enabled in your client |
+
+This page documents the third route. Intuit's own connection is the right answer for a QuickBooks-only question on an eligible plan; CorpusIQ is the right answer when the question crosses systems, for example comparing booked revenue in QuickBooks with settled payments in Stripe.
+
 ## FAQ: Common Questions
 
 <details>
@@ -20368,20 +20378,6 @@ CorpusIQ publishes operation-level permissions for QuickBooks:
 - **Encrypted in Transit:** All data between QuickBooks, CorpusIQ, and ChatGPT is encrypted via TLS 1.3.
 
 For organizations in regulated industries, this read-only architecture eliminates the most common financial data risk: unintended modification. Even a misdirected query cannot change your books.
-
-## Comparison: MCP vs. Direct QuickBooks API Integration
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup time** | Days to weeks of Intuit API development | 2 minutes |
-| **Auth management** | OAuth token rotation, refresh logic, error handling | Handled by CorpusIQ |
-| **Query interface** | REST endpoints, JSON parsing, data modeling | Natural language |
-| **Multi-entity support** | Must implement entity switching logic per code path | Automatic - just ask about the right company |
-| **Cross-source queries** | Build separate integrations for Stripe, Shopify, etc. | One question across all connected tools |
-| **Maintenance** | Intuit API deprecation, version migration | CorpusIQ handles all API updates |
-| **Error handling** | Must code for rate limits, pagination, data types | Built-in |
-
-The direct API approach is appropriate when you need write operations - creating invoices programmatically, automating payment recording, or building custom financial workflows. For financial Q&A, reporting, and monitoring, MCP is dramatically simpler and safer.
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -22004,6 +22000,16 @@ Once connected, ChatGPT can query your live Shopify data directly. You ask quest
 
 This page covers everything you need to know: how the connection works, what you can ask, security, setup, and why MCP is fundamentally different from direct API integration.
 
+## The three ways to connect Shopify to ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Shopify's own plugin in ChatGPT | Shopify publishes a plugin that connects a store to ChatGPT, documented in [Shopify's help center](https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt) | every question is about Shopify and nothing else | it cannot reach your accounting, payments or ads data |
+| An automation platform | A scenario in Make or Zapier that copies Shopify records somewhere ChatGPT can read | you already run automations and accept scheduled copies | the copy is stale between runs, and you maintain the scenario |
+| An MCP server | A server ChatGPT calls at question time, with read-only OAuth to Shopify | you want live numbers and several systems in one answer | it needs the MCP connector enabled in your client |
+
+This page documents the third route: CorpusIQ holds the Shopify OAuth, serves the same MCP server to ChatGPT, Claude and Perplexity, and answers from live store data rather than a copy. If your questions only ever concern Shopify, Shopify's own plugin is the simpler choice and you should use it.
+
 ## FAQ: Common Questions
 
 <details>
@@ -22128,18 +22134,6 @@ For organizations with strict compliance requirements, CorpusIQ's security archi
 ## Comparison: MCP vs. Direct Shopify API Integration
 
 Building a direct Shopify API integration to ChatGPT requires significant engineering effort. Here's how the two approaches compare:
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup time** | Days to weeks of development | 2 minutes |
-| **Authentication** | Manual API key management, token rotation | OAuth 2.0 with automatic token management |
-| **Query interface** | REST/GraphQL endpoints that require coding | Natural language - ask questions in plain English |
-| **Multi-source queries** | Must build separate integrations for each service, then orchestrate | Combine Shopify with QuickBooks, GA4, Klaviyo, and more in one question |
-| **Security** | Developer must implement read-only guards manually | Read-only by default, enforced at the OAuth and MCP layers |
-| **Maintenance** | API version updates, schema changes, token rotation | CorpusIQ handles all maintenance and API updates |
-| **Error handling** | Must code for rate limits, pagination, schema evolution | Built-in error handling and retry logic |
-
-The direct API approach makes sense if you need custom write operations or deeply integrated workflows. For the vast majority of business users who need answers from their data, MCP is faster, safer, and cheaper to maintain.
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -23279,6 +23273,28 @@ Once connected, ChatGPT can query your live Stripe data - charges, customers, pa
 
 This page covers the connection architecture, what you can ask, reconciliation use cases, security, and how MCP compares to direct Stripe API integration.
 
+## Reading Stripe revenue without a data warehouse
+
+Short answer: yes, and you have three routes. None of them requires Snowflake, BigQuery, Redshift or an ETL pipeline.
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Stripe's own MCP server | Stripe publishes an MCP server at `mcp.stripe.com` (it answers 401 without authorization, so the endpoint is real) | every question is about Stripe | it cannot join Stripe to Shopify, QuickBooks or your ads |
+| Stripe Sigma | Stripe's own SQL reporting over your Stripe data | you want SQL written inside Stripe's dashboard | the query and the answer stay inside Stripe |
+| An MCP server with a Stripe connector | ChatGPT calls a server holding read-only Stripe OAuth | you want gross, minus refunds, minus fees, reconciled against what was booked and what shipped | it needs the MCP connector enabled in your client |
+
+The failure mode this page exists to prevent: asking an assistant for Stripe revenue and getting a confident number that is gross volume, while your finance team means net after refunds and fees. The connector returns the resolved figure and the window it used, so the two of you can tell them apart.
+
+## Three ways to hold Stripe data in ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Stripe's MCP server | Stripe's own remote MCP endpoint | single-source Stripe questions | no cross-source reconciliation |
+| Automation platform (Make, Zapier) | scheduled copies of charges and payouts | you accept stale copies and maintain the scenario | the copy lags, and reconciliation against other systems drifts |
+| CorpusIQ MCP | live read-only retrieval across Stripe and the rest of your stack | revenue, refunds and fees reconciled with the books | needs the MCP connector enabled in your client |
+
+This page documents the third route.
+
 ## FAQ: Common Questions
 
 <details>
@@ -23392,32 +23408,6 @@ No API library to install. No webhooks to configure. No data warehouse to mainta
 ## Security: Read-Only by API Key Design
 
 The Stripe integration's security model is enforced by Stripe's own permission system:
-
-- **Restricted API Key.** You create a key in Stripe with only the specific read permissions needed. No write permissions, no admin access. If the key is ever compromised, its scope is limited to reading the specific Stripe resources you granted.
-- **No PCI Data.** The restricted key cannot access card numbers, bank account details, or other PCI-sensitive information. CorpusIQ never touches payment credentials.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS 1.3 Encryption.** All data in transit is encrypted.
-- **Key Rotation.** You can rotate the API key at any time from your Stripe Dashboard. Old keys are immediately invalidated.
-
-For finance teams in regulated industries, Stripe remains the authoritative source. CorpusIQ retrieves permitted payment records through direct MCP; the retention classes and lifecycles described above still apply.
-
-## Comparison: MCP vs. Direct Stripe API Integration
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup** | Stripe SDK, API client, pagination, webhook handling | Create restricted key, paste it, done |
-| **Query interface** | REST endpoints with JSON parameters | Natural language |
-| **Pagination** | Must implement cursor-based pagination for lists | Handled automatically |
-| **Multi-resource queries** | Multiple API calls with manual join logic | One question, automatic multi-tool orchestration |
-| **Reconciliation** | Build custom logic to compare Stripe with QuickBooks/Shopify | Cross-source queries built-in |
-| **Balance transactions** | Complex pagination through ledger entries | Automatic aggregation |
-| **Maintenance** | API version updates, SDK upgrades | CorpusIQ handles all updates |
-
-Direct API integration is appropriate for custom payment flows, Stripe Connect platforms, and automated payment operations. For payment analytics, reconciliation, and Q&A, MCP provides the same data access with zero code and zero ongoing maintenance.
-
-## Setup Guide
-
-1. **Create Stripe API key.** Stripe Dashboard → Developers → API keys → Create restricted key. Enable read-only access for: Charges, Customers, Payouts, Balance, Refunds, Disputes. Copy the key.
 
 [Content truncated; see the canonical page for the complete text.]
 

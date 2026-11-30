@@ -3,7 +3,7 @@ title: "Connect Shopify to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Shopify account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers"
 category: ChatGPT Integrations
 tags: ["connect Shopify to ChatGPT", "Shopify ChatGPT integration", "MCP Shopify connector", "Shopify data to ChatGPT", "AI for Shopify", "CorpusIQ MCP"]
-last_updated: "2026-11-11"
+last_updated: "2026-11-29"
 canonical: https://www.corpusiq.io/docs/connect-shopify-to-chatgpt
 robots: index,follow
 ---
@@ -15,6 +15,16 @@ Your **Shopify** account holds critical business data - but accessing insights u
 Once connected, ChatGPT can query your live Shopify data directly. You ask questions in plain English. You get cited answers from your actual store - not outdated exports, not screenshots, not guesswork.
 
 This page covers everything you need to know: how the connection works, what you can ask, security, setup, and why MCP is fundamentally different from direct API integration.
+
+## The three ways to connect Shopify to ChatGPT
+
+| Route | What it is | Best when | What it does not do |
+|---|---|---|---|
+| Shopify's own plugin in ChatGPT | Shopify publishes a plugin that connects a store to ChatGPT, documented in [Shopify's help center](https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt) | every question is about Shopify and nothing else | it cannot reach your accounting, payments or ads data |
+| An automation platform | A scenario in Make or Zapier that copies Shopify records somewhere ChatGPT can read | you already run automations and accept scheduled copies | the copy is stale between runs, and you maintain the scenario |
+| An MCP server | A server ChatGPT calls at question time, with read-only OAuth to Shopify | you want live numbers and several systems in one answer | it needs the MCP connector enabled in your client |
+
+This page documents the third route: CorpusIQ holds the Shopify OAuth, serves the same MCP server to ChatGPT, Claude and Perplexity, and answers from live store data rather than a copy. If your questions only ever concern Shopify, Shopify's own plugin is the simpler choice and you should use it.
 
 ## FAQ: Common Questions
 
