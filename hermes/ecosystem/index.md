@@ -10,9 +10,9 @@ tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 461+ repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 496 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-> **Last updated:** November 30, 2026 · **Repos indexed:** 461+ · **Categories:** 18
+> **Last updated:** November 30, 2026 · **Repos indexed:** 496 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -834,6 +834,13 @@ The complete Hermes Agent GUI - Flutter desktop + mobile app + Rails 8 web dashb
 
 Hermes Agent Web UI - cross-platform dashboard: sessions, agents, desktop, projects.
 
+### getumbrel/murmur
+⭐ **98** · `TypeScript` · [github.com/getumbrel/murmur](https://github.com/getumbrel/murmur)
+
+A beautiful home for your Hermes agents. Chat with them one at a time or all together, connect your apps, and reach them from the browser, your Mac or PC, your phone, WhatsApp and Telegram.
+
+**Maintainer:** getumbrel
+**Key capabilities:** Shared-home chat surface for multiple Hermes agents; app connections, one agent or all at once
 
 ---
 
@@ -1695,6 +1702,14 @@ Local-first MCP server for the Google Health API v4 (Fitbit and Pixel Watch): sl
 
 **Maintainer:** davidmosiah 
 **Topics:** agent-ready, ai-agent-tools, ai-agents, anthropic, claude, claude-desktop, cursor, fitbit, google-health, google-health-api
+
+### Cassette-Editor/oh-my-cassette
+⭐ **221** · `Python` · [github.com/Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette)
+
+你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage — AI video editing plugin & MCP server for Claude Code, Codex, Hermes & OpenCode.
+
+**Maintainer:** Cassette-Editor
+**Key capabilities:** AI video-montage co-editor shipped as a plugin and MCP server for Claude Code, Codex and Hermes
 
 ---
 
@@ -3362,6 +3377,24 @@ Open-source voice-AI SDK. The Vapi/Retell alternative for builders who want to o
 **Key capabilities:** Voice AI SDK, real-time voice, self-hosted, Vapi alternative, Retell alternative, open-source, Hermes-compatible
 **Related:** [Tools & Utilities →](#tools-utilities)
 
+### notwitcheer/hermes-recipes
+⭐ **155** · `Python` · [github.com/notwitcheer/hermes-recipes](https://github.com/notwitcheer/hermes-recipes)
+
+tested hermes agent recipes: configs, deploys, mcp, automations. copy, run, build.
+
+**Maintainer:** notwitcheer
+**Key capabilities:** Tested copy-and-run Hermes recipes: configs, deploys, MCP wiring, automations
+
+---
+
+### abundantbeing/hermes-browser-extension
+⭐ **1,894** · `JavaScript` · [github.com/abundantbeing/hermes-browser-extension](https://github.com/abundantbeing/hermes-browser-extension)
+
+Browser-native side panel for Hermes Agent — connect web context to your local Hermes runtime.
+
+**Maintainer:** abundantbeing
+**Key capabilities:** Browser side panel that feeds live web context into a local Hermes runtime; Chrome and Edge
+
 ---
 
 ## 🎯 Orchestration, Multi-Agent & Swarms
@@ -3705,6 +3738,24 @@ Zenith - a continuous-improvement harness for long-running agent tasks. Turns Cl
 
 **Topics:** `agent-client-protocol`, `agent-harness`, `ai-agents`, `claude-code`, `codex`, `llm`, `long-horizon-tasks`, `mcp`, `model-context-protocol`, `multi-agent`, `orchestration`
 **Related:** [Orchestration →](#orchestration-multi-agent-swarms)
+
+### electricsheephq/heartbeat2
+⭐ **26** · `Python` · [github.com/electricsheephq/heartbeat2](https://github.com/electricsheephq/heartbeat2)
+
+Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message caps.
+
+**Maintainer:** electricsheephq
+**Key capabilities:** Wakes, watchers and roles so an agent works between messages, inside daily turn and message caps
+
+---
+
+### EXboys/evotown
+⭐ **157** · `Python` · [github.com/EXboys/evotown](https://github.com/EXboys/evotown)
+
+a middle platform for enterprise Agent runtime governance and capability assets — connect OpenClaw, Hermes, SkillLite, and custom runtimes in one place; accumulate Skills and enterprise knowledge; provide observability, review, and private distribution.
+
+**Maintainer:** EXboys
+**Key capabilities:** Agent runtime governance and capability-asset platform bridging OpenClaw, Hermes and SkillLite; 34 open issues, active maintenance
 
 ---
 
@@ -4444,6 +4495,14 @@ A production-grade, open-source SaaS platform for predictive maintenance. This p
 
 **Topics:** `jules-annotation-20251001`
 
+### davidmosiah/delx-wellness-hermes
+⭐ **22** · `TypeScript` · [github.com/davidmosiah/delx-wellness-hermes](https://github.com/davidmosiah/delx-wellness-hermes)
+
+Turn Hermes into a local-first wellness agent with guided setup, onboarding, wellness skills and MCP connector presets.
+
+**Maintainer:** davidmosiah
+**Key capabilities:** Turns Hermes into a local-first wellness agent: guided setup, onboarding, wellness skills, MCP connector presets
+
 ---
 
 ## 🔀 Forks & Derivatives
@@ -4703,7 +4762,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **461+ repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **496 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 
