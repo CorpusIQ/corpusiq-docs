@@ -44,6 +44,13 @@ CorpusIQ never books, cancels, or modifies events.
 - **Invitee answers missing** - Calendly only exposes intake answers for event types where you enabled custom questions.
 - **"Token expired"** - Disconnect and reconnect Calendly from Dashboard → Connectors.
 
+## See also
+
+- [Connect Calendly to ChatGPT](../connect-calendly-to-chatgpt.md) - booking volume, show rate and intake answers inside a ChatGPT thread.
+- [Connect Calendly to Claude](../connect-calendly-to-claude.md) - the same booking questions inside Claude Desktop.
+- [Connect Calendly to Perplexity](../connect-calendly-to-perplexity.md) - your show rate beside what comparable teams report.
+- [Connect Google Calendar](../connect-google-calendar-to-chatgpt.md) - the calendar itself, read the same way.
+
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
