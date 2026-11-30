@@ -107,8 +107,8 @@
     "description": "SQL and NoSQL database connectors for CorpusIQ MCP. Query PostgreSQL, SQL Server, Azure Cosmos DB, and MongoDB through AI agents with read-only access.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/connectors/database",
     
-    "datePublished": "2026-11-02",
-    "dateModified": "2026-11-02",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-02">
+  <meta name="last-updated" content="2026-11-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "CorpusIQ Database Connectors - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/connectors/database", "image": "https://www.corpusiq.io/og?title=CorpusIQ%20Database%20Connectors%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/connectors/database"}, "datePublished": "2026-11-01", "dateModified": "2026-11-02", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "SQL and NoSQL database connectors for CorpusIQ MCP. Query PostgreSQL, SQL Server, Azure Cosmos DB, and MongoDB through AI agents with read-only access.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "CorpusIQ Database Connectors - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/connectors/database", "image": "https://www.corpusiq.io/og?title=CorpusIQ%20Database%20Connectors%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/connectors/database"}, "datePublished": "2026-11-01", "dateModified": "2026-11-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "SQL and NoSQL database connectors for CorpusIQ MCP. Query PostgreSQL, SQL Server, Azure Cosmos DB, and MongoDB through AI agents with read-only access.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Connectors", "item": "https://www.corpusiq.io/docs/hermes/mcp/connectors"}, {"@type": "ListItem", "position": 5, "name": "CorpusIQ Database Connectors - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/connectors/database"}]}</script>
 </head>
   
@@ -14258,10 +14258,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#available-connectors" class="md-nav__link">
+  <a href="#connectors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Available Connectors
+        Connectors
       
     </span>
   </a>
@@ -14313,35 +14313,41 @@
 <h1 id="corpusiq-database-connectors">CorpusIQ Database Connectors<a class="headerlink" href="#corpusiq-database-connectors" title="Anchor link to this section">&para;</a></h1>
 <h2 id="what-it-is">What It Is<a class="headerlink" href="#what-it-is" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ connects to operational databases, giving AI agents read-only query access. Agents can explore schemas, run SELECT-style queries, and analyze data for an answer without modifying the source system.</p>
-<h2 id="available-connectors">Available Connectors<a class="headerlink" href="#available-connectors" title="Anchor link to this section">&para;</a></h2>
+<h2 id="connectors">Connectors<a class="headerlink" href="#connectors" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>Connector</th>
 <th>Description</th>
+<th>Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>PostgreSQL connector</td>
 <td>Direct SQL queries, table listing, schema inspection</td>
+<td>Available</td>
 </tr>
 <tr>
 <td>Microsoft SQL Server connector</td>
 <td>Direct SQL queries, table listing, schema inspection</td>
+<td>Available</td>
 </tr>
 <tr>
 <td>Azure Cosmos DB connector</td>
 <td>SQL queries, container listing, partition-aware queries</td>
+<td>Available</td>
 </tr>
 <tr>
 <td>MongoDB connector</td>
 <td>Document queries, collection listing</td>
+<td>Request-only</td>
 </tr>
 </tbody>
 </table>
+<p>MySQL, MongoDB, and Supabase connectors are on the request list. Ask for one from the <a href="https://www.corpusiq.io/connectors">connectors page</a>.</p>
 <h2 id="quick-start">Quick Start<a class="headerlink" href="#quick-start" title="Anchor link to this section">&para;</a></h2>
-<p>Add the connector through the <a href="https://corpusiq.io/dashboard">CorpusIQ dashboard</a>. Each connector authenticates with a connection string you control, set to a read-only database user.</p>
+<p>Add the connector through the <a href="https://corpusiq.io/dashboard">CorpusIQ dashboard</a>. SQL databases authenticate with a connection you control, scoped to a read-only database user; Azure Cosmos DB uses a read-only API key.</p>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><a href="https://www.corpusiq.io/docs/hermes/mcp/connectors">All Connectors</a></li>
