@@ -27,8 +27,8 @@ Both skills pass all three skills.sh security audits (Gen Agent Trust Hub / Sock
 
 ## Setup Guides
 
-- [Sleek Design Mobile Apps - Setup Guide](/hermes/skills/catalog/sleek-design-mobile-apps-setup)
-- [Marketing Mindset - Setup Guide](/hermes/skills/catalog/marketing-mindset-setup)
+- [Sleek Design Mobile Apps - AI Mobile App Design Skill Setup](/hermes/skills/catalog/sleek-design-mobile-apps-setup)
+- [Marketing Mindset - B2B Marketing OS for AI Agents Setup](/hermes/skills/catalog/marketing-mindset-setup)
 
 ## Evaluated and Skipped
 

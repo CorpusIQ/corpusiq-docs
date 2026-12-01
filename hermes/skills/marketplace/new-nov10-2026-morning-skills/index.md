@@ -35,12 +35,12 @@ Every guide was built from a pre-verified pack holding the exact per-listing ins
 
 ## New Setup Guides
 
-- [RevenueCat AI Toolkit](/hermes/skills/catalog/revenuecat-ai-toolkit-setup) - revenuecat/ai-toolkit, 17,555 combined, 20 listings, 79 stars, MIT, Mobile monetization: in-app purchases, paywalls, entitlements and subscription analytics through the RevenueCat MCP server
-- [Alibaba Cloud Core Skills](/hermes/skills/catalog/alicloud-core-skills-setup) - cinience/alicloud-skills, 6,261 combined, 20 listings, 397 stars, MIT, Cloud platform: Model Studio and DashScope models, OSS, ECS, log service, key management and API discovery
-- [CCXT Skills](/hermes/skills/catalog/ccxt-setup) - ccxt/ccxt, 4,794 combined, 12 listings, 44846 stars, MIT, Market data and trading: exchange APIs, WebSocket streams, order execution and the official CCXT MCP server
-- [DDC Construction Skills](/hermes/skills/catalog/ddc-construction-skills-setup) - datadrivenconstruction/ddc_skills_for_ai_agents_in_construction, 4,538 combined, 20 listings, 402 stars, MIT, Construction operations: BIM analysis, CAD and IFC conversion, quantity takeoff, cost estimation and document control
-- [Novu Skills](/hermes/skills/catalog/novu-skills-setup) - novuhq/skills, 3,299 combined, 9 listings, 4 stars, MIT, Notifications: workflow design, multi-channel delivery, in-app inbox, subscriber and preference management
-- [Supply Chain Skills](/hermes/skills/catalog/awesome-supply-chain-skills-setup) - kishorkukreja/awesome-supply-chain, 2,137 combined, 20 listings, 96 stars, MIT, Supply chain and operations research: inventory, procurement, forecasting, routing, warehouse and vertical playbooks
+- [RevenueCat AI Toolkit - In-App Purchase Setup](/hermes/skills/catalog/revenuecat-ai-toolkit-setup) - revenuecat/ai-toolkit, 17,555 combined, 20 listings, 79 stars, MIT, Mobile monetization: in-app purchases, paywalls, entitlements and subscription analytics through the RevenueCat MCP server
+- [Alibaba Cloud Core Skills - Model Studio Setup](/hermes/skills/catalog/alicloud-core-skills-setup) - cinience/alicloud-skills, 6,261 combined, 20 listings, 397 stars, MIT, Cloud platform: Model Studio and DashScope models, OSS, ECS, log service, key management and API discovery
+- [CCXT Skills - Unified Crypto Exchange API Setup](/hermes/skills/catalog/ccxt-setup) - ccxt/ccxt, 4,794 combined, 12 listings, 44846 stars, MIT, Market data and trading: exchange APIs, WebSocket streams, order execution and the official CCXT MCP server
+- [DDC Construction Skills - BIM and Cost Takeoff Setup](/hermes/skills/catalog/ddc-construction-skills-setup) - datadrivenconstruction/ddc_skills_for_ai_agents_in_construction, 4,538 combined, 20 listings, 402 stars, MIT, Construction operations: BIM analysis, CAD and IFC conversion, quantity takeoff, cost estimation and document control
+- [Novu Skills - Multi-Channel Notification Setup](/hermes/skills/catalog/novu-skills-setup) - novuhq/skills, 3,299 combined, 9 listings, 4 stars, MIT, Notifications: workflow design, multi-channel delivery, in-app inbox, subscriber and preference management
+- [Supply Chain Skills - Operations Research Setup](/hermes/skills/catalog/awesome-supply-chain-skills-setup) - kishorkukreja/awesome-supply-chain, 2,137 combined, 20 listings, 96 stars, MIT, Supply chain and operations research: inventory, procurement, forecasting, routing, warehouse and vertical playbooks
 
 ## Held
 

@@ -58,9 +58,9 @@ npx skills add sickn33/antigravity-awesome-skills --skill x-twitter-scraper
 
 Detailed setup guides with prerequisites, capabilities, CLI reference, CorpusIQ use cases, and troubleshooting:
 
-- [CLI-Anything Hermes Setup Guide](/hermes/skills/catalog/cli-anything-hermes-setup)
-- [Hermes Client Web UI Setup Guide](/hermes/skills/catalog/hermes-client-web-ui-setup)
-- [X/Twitter Scraper Setup Guide](/hermes/skills/catalog/x-twitter-scraper-setup)
+- [CLI-Anything Hermes - Full Setup Guide for Hermes Agents](/hermes/skills/catalog/cli-anything-hermes-setup)
+- [Hermes Client Web UI - Full Setup Guide for Hermes Agents](/hermes/skills/catalog/hermes-client-web-ui-setup)
+- [X/Twitter Scraper - Full Setup Guide for Hermes Agents](/hermes/skills/catalog/x-twitter-scraper-setup)
 
 ---
 

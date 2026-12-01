@@ -24,7 +24,7 @@ Forty-three-query skills.sh API sweep (3,775 unique skills; 2 queries failed - `
 
 ## Setup Guides
 
-- [Apidojo Social Media Skills - Setup Guide](/hermes/skills/catalog/apidojo-social-media-skills-setup)
+- [Apidojo Social Media Skills - 3-Skill Scraper Suite Setup](/hermes/skills/catalog/apidojo-social-media-skills-setup)
 
 ## Evaluated and Skipped
 

@@ -78,10 +78,10 @@ npx skills add framix-team/openclaw-tavily/tavily-search
 
 Detailed setup guides are available for the most impactful skills:
 
-- [IMAP/SMTP Email - OpenClaw Email Integration](/hermes/skills/catalog/imap-smtp-email-setup)
-- [Auto Updater - OpenClaw Self-Updating](/hermes/skills/catalog/openclaw-auto-updater-setup)
-- [Security Hardening - OpenClaw Security Suite](/hermes/skills/catalog/openclaw-security-hardening-setup)
-- [Tavily Search - Web Search for OpenClaw](/hermes/skills/catalog/tavily-search-openclaw-setup)
+- [IMAP/SMTP Email - OpenClaw Email Integration Setup Guide](/hermes/skills/catalog/imap-smtp-email-setup)
+- [Auto Updater - OpenClaw Self-Updating Setup Guide](/hermes/skills/catalog/openclaw-auto-updater-setup)
+- [OpenClaw Security Hardening - Security Suite Setup Guide](/hermes/skills/catalog/openclaw-security-hardening-setup)
+- [Tavily Search - Web Search for OpenClaw Setup Guide](/hermes/skills/catalog/tavily-search-openclaw-setup)
 
 ---
 
