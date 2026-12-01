@@ -178,6 +178,22 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - November 30, 2026 Evening Sweep (13 publisher guides)
+
+- [Claude Settings - Claude Code Configuration Setup](/hermes/skills/catalog/jmsktm-claude-settings-setup) - jmsktm/claude-settings, 22,744 combined, 96 listings, 10 stars, no LICENSE file, 96 role and configuration skills for Claude Code, from construction estimating to YouTube optimisation
+- [GodotPrompter - Godot 4.x Agent Skills Framework](/hermes/skills/catalog/jame581-godotprompter-setup) - jame581/godotprompter, 14,121 combined, 68 listings, 1,009 stars, MIT licence, Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)
+- [QMD Skills - Local Markdown Search Engine Setup](/hermes/skills/catalog/tobi-qmd-setup) - tobi/qmd, 6,489 combined, 2 listings, 31,751 stars, MIT licence, mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
+- [CesiumJS Agent Skills - 3D Geospatial Suite Setup](/hermes/skills/catalog/cesiumgs-cesiumjs-skills-setup) - cesiumgs/cesiumjs-skills, 4,373 combined, 15 listings, 199 stars, Apache-2.0 licence, Curated agent skills for CesiumJS development
+- [AdsPower Browser - Skill, MCP and CLI Setup](/hermes/skills/catalog/adspower-adspower-browser-setup) - adspower/adspower-browser, 4,339 combined, 1 listings, 162 stars, MIT licence, AdsPower Skill & MCP & CLI for using the AdsPower LocalAPI
+- [Flight Search - Google Flights Agent Skill Setup](/hermes/skills/catalog/skillhq-flight-search-setup) - skillhq/flight-search, 3,213 combined, 1 listings, 36 stars, MIT licence, Google Flights search skill for Claude Code - find flight prices and schedules via browser automation
+- [Agent React DevTools - React Runtime Debugging Setup](/hermes/skills/catalog/callstackincubator-agent-react-devtools-setup) - callstackincubator/agent-react-devtools, 2,678 combined, 1 listings, 252 stars, MIT licence, Gives AI agents access to React DevTools ⚛️🤖
+- [Dev Browser - Browser Automation for Coding Agents Setup](/hermes/skills/catalog/sawyerhood-dev-browser-setup) - sawyerhood/dev-browser, 2,641 combined, 1 listings, 6,764 stars, MIT licence, A Claude Skill to give your agent the ability to use a web browser
+- [Captain Obvious - Dead-Test Cleanup Skill Setup](/hermes/skills/catalog/shmulc8-captain-obvious-setup) - shmulc8/captain-obvious, 2,636 combined, 1 listings, 18 stars, MIT licence, Deterministic scanner that deletes tests that can never fail - asks the type checker instead of an LLM. TypeScript (Jest/Vitest/bun:test) + Python (pytest/mypy)
+- [Deepgram Skills - Speech and Voice Agent Suite](/hermes/skills/catalog/deepgram-skills-setup) - deepgram/skills, 2,420 combined, 13 listings, 28 stars, no LICENSE file, Deepgram official agent skills for speech to text, text to speech and voice agent setup
+- [Runable Memory - Agent Memory Store Setup](/hermes/skills/catalog/runablehq-memory-setup) - runablehq/memory, 2,397 combined, 1 listings, 6 stars, no LICENSE file, A memory skill for your agents
+- [Unity Agent Plugin - Official Game Dev Skills Setup](/hermes/skills/catalog/unity-technologies-unity-agent-plugin-setup) - unity-technologies/unity-agent-plugin, 2,295 combined, 41 listings, 692 stars, NOASSERTION licence, Unity plugin for third-party agent platforms
+- [Upstash Redis JS - Serverless Redis Client Setup](/hermes/skills/catalog/upstash-redis-js-setup) - upstash/redis-js, 2,020 combined, 1 listings, 989 stars, MIT licence, HTTP based Redis Client for Serverless and Edge Functions
+
 ### New - November 30, 2026 Morning Sweep (13 publisher guides)
 
 - [TStack - Agentic Coding Workflow Skills](/hermes/skills/catalog/tstack-setup) - t3dotgg/tstack, 16,308 combined, 9 listings, 4465 stars, MIT licence, agentic coding loop skills (planning, PR babysitting, PR filing, takeover)
