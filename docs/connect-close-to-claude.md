@@ -3,7 +3,7 @@ title: "Connect Close to Claude via MCP - Pipeline in Chat"
 description: "Connect Close to Claude through CorpusIQ MCP. Ask which deals are stalled, what reps logged, and which leads went quiet, read from your live CRM."
 category: Claude Integrations
 tags: ["connect Close to Claude", "Close CRM Claude integration", "MCP Close connector", "Close CRM data to Claude", "outbound pipeline analysis", "CorpusIQ MCP"]
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 canonical: "https://www.corpusiq.io/docs/connect-close-to-claude"
 robots: "index,follow"
 ---
