@@ -16,6 +16,7 @@ Automated discovery of MCP servers and tools from across the ecosystem. These sw
 
 The sweep reports document newly discovered MCP servers, categorized by business function and evaluated for integration with the CorpusIQ platform.
 
+- [MCP Server Discovery - December 1, 2026 (Midday Supplement)](sweep-december1-2026-midday-supplement)
 - [MCP Server Discovery - December 1, 2026 (Midday)](sweep-december1-2026-midday)
 - [MCP Server Discovery - December 1, 2026 (Night)](sweep-december1-2026-night)
 - [MCP Server Discovery - November 30, 2026 (Evening)](sweep-november30-2026-evening)
