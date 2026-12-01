@@ -532,5 +532,19 @@
     "reason": "repo returns 404 on GitHub (deleted or private)",
     "class": "dead",
     "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "name": "micro/mu",
+    "reason": "No Hermes or Nous reference in the repo name, description or topics. Generic personal-assistant runtime, out of scope for a Hermes directory despite agent keywords.",
+    "score": 67,
+    "rejected_at": "2026-12-01T13:18:07.120425+00:00",
+    "source": "backlog_drain_2026-12-01"
+  },
+  {
+    "name": "magicwubiao/go-magic",
+    "reason": "No Hermes or Nous reference in the repo name, description or topics. Generic Go agent harness, out of scope for a Hermes directory.",
+    "score": 68,
+    "rejected_at": "2026-12-01T13:18:07.120425+00:00",
+    "source": "backlog_drain_2026-12-01"
   }
 ]

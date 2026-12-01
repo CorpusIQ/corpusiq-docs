@@ -5415,7 +5415,9 @@
       "Bo1202/Aivy-OS"
     ],
     "discovered_at": "2026-06-23T05:06:20.282237+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "RiggdAI/uniqent",
@@ -14767,7 +14769,9 @@
       "Panoramar8046/hermes-agent-metaharness"
     ],
     "discovered_at": "2026-07-13T05:03:50.633966+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "ferangarita01/MetaTraderHec",
@@ -34510,7 +34514,9 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-12T07:04:15.127063+00:00",
-    "status": "pending"
+    "status": "rejected",
+    "rejected_at": "2026-12-01T13:18:07.120425+00:00",
+    "reject_reason": "No Hermes or Nous reference in the repo name, description or topics. Generic Go agent harness, out of scope for a Hermes directory."
   },
   {
     "name": "jisuren/hermes-memory-stack",
@@ -35156,7 +35162,9 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-13T05:05:56.704054+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "Jeagermeister/Hermes-Cpp",
@@ -36562,7 +36570,9 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-14T07:04:47.032534+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "hew150/ha-addons",
@@ -38405,7 +38415,9 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-17T05:04:24.121839+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "MarcelRoozekrans/Thalos.NET",
@@ -43808,7 +43820,9 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-23T05:02:34.560955+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "clickmamaheti-prog/vectorhead",
@@ -47907,7 +47921,9 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-27T08:04:15.266113+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "RobsonOlievira/crm-hermes-agent",
@@ -50018,7 +50034,9 @@
       "sanchomuzax/hermes-webui"
     ],
     "discovered_at": "2026-08-29T08:03:27.181247+00:00",
-    "status": "pending"
+    "status": "rejected",
+    "rejected_at": "2026-12-01T13:18:07.120425+00:00",
+    "reject_reason": "No Hermes or Nous reference in the repo name, description or topics. Generic personal-assistant runtime, out of scope for a Hermes directory despite agent keywords."
   },
   {
     "name": "praxstack/gbrain",
@@ -99115,7 +99133,9 @@
       "gakonst/nanocodex"
     ],
     "discovered_at": "2026-11-20T11:31:44.873944+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "sovergarden-dev/viet-hoa-skills",
@@ -99307,7 +99327,9 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-11-21T11:30:33.356852+00:00",
-    "status": "pending"
+    "status": "approved",
+    "approved_at": "2026-12-01T13:18:07.120425+00:00",
+    "approved_source": "backlog_drain_2026-12-01"
   },
   {
     "name": "grundy40wk/contextslice",
