@@ -176,8 +176,8 @@ npx skills add 1018466411/openclaw-stock-data-skill --skill openclaw-stock-skill
 ---
 
 **Setup guides created:**
-- [Agent Flywheel Mega-Toolkit](/hermes/skills/catalog/agent-flywheel-setup)
-- [ClawDBot Feishu Suite](/hermes/skills/catalog/clawdbot-feishu-setup)
+- [Agent Flywheel Mega-Toolkit Setup Guide](/hermes/skills/catalog/agent-flywheel-setup)
+- [ClawDBot Feishu Suite Setup Guide](/hermes/skills/catalog/clawdbot-feishu-setup)
 
 *← [Previous Discovery: June 28 Update 2](/hermes/skills/marketplace/new-june28-2026-update2) | [Marketplace Home](/hermes/skills/marketplace) →*
 

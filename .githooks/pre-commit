@@ -161,6 +161,25 @@ if git diff --cached --name-only --diff-filter=ACM | grep -qE '\.(md|mdx)$'; the
   fi
 fi
 
+# --- guide link title gate (wired 2026-12-01) ---
+# Why: the catalog index and the marketplace batch pages listed the same guide
+# two ways - older sweeps wrote "<Name> - Setup Guide" (some doubled:
+# "... Suite Setup - Setup Guide"), newer sweeps used the page's own frontmatter
+# title. Measured 2026-12-01: 410 links across 12 files had drifted, so the
+# same catalog read one convention for December guides and another for
+# September ones. scripts/uniform_guide_link_titles.py aligns every link to its
+# target page's title; this gate stops a new sweep from reintroducing drift.
+# CI cannot host it yet (the repo token has no `workflow` scope), so the
+# versioned hook is the enforcement point.
+if git diff --cached --name-only --diff-filter=ACM | grep -qE '^hermes/skills/(catalog/index|marketplace/[^/]+/index)\.md$'; then
+  TITLE_OUT=$(python3 scripts/uniform_guide_link_titles.py --check 2>&1)
+  if [ $? -ne 0 ]; then
+    echo "$TITLE_OUT" | grep -E '^DRIFT|^drift=' | head -12
+    echo "[link-titles] blocked: run python3 scripts/uniform_guide_link_titles.py and stage the result"
+    FAILED=1
+  fi
+fi
+
 if [ "$FAILED" -eq 1 ]; then
   echo "[ops-gate] commit blocked by docs gate. Fix the findings above, or bypass once with: git commit --no-verify"
   exit 1

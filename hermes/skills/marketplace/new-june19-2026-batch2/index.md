@@ -187,9 +187,9 @@ git clone https://github.com/kyzqdcs1968-dcs/hermes-skill-local-ocr.git \
 ## Setup Guides
 
 New setup guides added for:
-- [Hermes Advanced Memory →](/hermes/skills/catalog/hermes-advanced-memory-setup)
-- [Hermes Session Maintenance →](/hermes/skills/catalog/hermes-session-maintenance-setup)
-- [Hermes Skill Cleaner →](/hermes/skills/catalog/hermes-skill-cleaner-setup)
+- [Hermes Advanced Memory - Setup Guide](/hermes/skills/catalog/hermes-advanced-memory-setup)
+- [Hermes Session Maintenance - Setup Guide](/hermes/skills/catalog/hermes-session-maintenance-setup)
+- [Hermes Skill Cleaner - Setup Guide](/hermes/skills/catalog/hermes-skill-cleaner-setup)
 
 ---
 
