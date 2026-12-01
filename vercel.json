@@ -1384,6 +1384,31 @@
       "statusCode": 301
     },
     {
+      "source": "/connectors/connect-hubspot-to-claude",
+      "destination": "/connect-hubspot-to-claude",
+      "statusCode": 301
+    },
+    {
+      "source": "/connectors/connect-quickbooks-to-claude",
+      "destination": "/connect-quickbooks-to-claude",
+      "statusCode": 301
+    },
+    {
+      "source": "/connectors/connect-shopify-to-claude",
+      "destination": "/connect-shopify-to-claude",
+      "statusCode": 301
+    },
+    {
+      "source": "/connectors/connect-slack-to-claude",
+      "destination": "/connect-slack-to-claude",
+      "statusCode": 301
+    },
+    {
+      "source": "/connectors/connect-stripe-to-claude",
+      "destination": "/connect-stripe-to-claude",
+      "statusCode": 301
+    },
+    {
       "source": "/hermes/mcp/sweep-july22-2026-cron",
       "destination": "/hermes/mcp/sweeps/sweep-july22-2026-cron",
       "statusCode": 301
