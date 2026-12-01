@@ -418,7 +418,7 @@
     "url": "https://github.com/asimons81/hermes-a2a-bridge",
     "reason": "archived",
     "rejected_at": "2026-11-30",
-    "description": "Archived — superseded by built-in Hermes A2A (https://hermes-agent.nousresearch.com/docs/user-guide/messaging/a2a)"
+    "description": "Archived \u2014 superseded by built-in Hermes A2A (https://hermes-agent.nousresearch.com/docs/user-guide/messaging/a2a)"
   },
   {
     "name": "SouthpawIN/agent-wiki",
@@ -432,6 +432,105 @@
     "url": "https://github.com/subinium/agf",
     "reason": "out_of_scope (no Hermes support declared in description or topics; generic AI-CLI session finder)",
     "rejected_at": "2026-11-30",
-    "description": "AI Agent Session Finder — TUI to find, resume and manage sessions across Claude Code, Codex, Gemini, Kiro, OpenCode, Cursor, pi, Hermes"
+    "description": "AI Agent Session Finder \u2014 TUI to find, resume and manage sessions across Claude Code, Codex, Gemini, Kiro, OpenCode, Cursor, pi, Hermes"
+  },
+  {
+    "full_name": "pnganga813-commits/Aether-desktop-orchestrator",
+    "name": "pnganga813-commits/Aether-desktop-orchestrator",
+    "stars": 0,
+    "score": 50,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "tcconnally/hermes-mimir",
+    "name": "tcconnally/hermes-mimir",
+    "stars": 0,
+    "score": 54,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "schultz0z0/projeto-ens-unificado",
+    "name": "schultz0z0/projeto-ens-unificado",
+    "stars": 0,
+    "score": 42,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "garoter-a11y/cross-window-agent-orchestrator",
+    "name": "garoter-a11y/cross-window-agent-orchestrator",
+    "stars": 0,
+    "score": 52,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "Alien0013/aegis",
+    "name": "Alien0013/aegis",
+    "stars": 0,
+    "score": 59,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "abdulrd98/youtube-shorts-clipper-skill",
+    "name": "abdulrd98/youtube-shorts-clipper-skill",
+    "stars": 0,
+    "score": 47,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "yanyintingyou/academic-research-suite-hermes",
+    "name": "yanyintingyou/academic-research-suite-hermes",
+    "stars": 0,
+    "score": 47,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "InverterNetwork/hermes-agent",
+    "name": "InverterNetwork/hermes-agent",
+    "stars": 0,
+    "score": 52,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "jc214-fullstack/openclaw-hermes-migration",
+    "name": "jc214-fullstack/openclaw-hermes-migration",
+    "stars": 0,
+    "score": 35,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "webdev0814/openclaw-to-hermes-orchestrator-migration",
+    "name": "webdev0814/openclaw-to-hermes-orchestrator-migration",
+    "stars": 0,
+    "score": 32,
+    "reason": "archived upstream (archived=true as of 2026-09-14T09:02:17Z)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "full_name": "Perseus-Computing-LLC/hermes-mimir",
+    "name": "Perseus-Computing-LLC/hermes-mimir",
+    "stars": 0,
+    "score": 54,
+    "reason": "repo returns 404 on GitHub (deleted or private)",
+    "class": "dead",
+    "rejected_at": "2026-12-01T11:45:00+00:00"
   }
 ]
