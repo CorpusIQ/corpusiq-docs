@@ -25412,5 +25412,89 @@
     "score": 54,
     "tier": "REJECTED",
     "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "repo": "liustack/modlens",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "nanocodexyz/nanocode",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "wainmann/agent-manager",
+    "score": null,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "Socialpranker/agentburn",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "xujfcn/crazyrouter-hermes",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "text2future/flowix",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "skynetcmd/m3-memory",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "aiconnai/agentshield",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "solomon2773/nora",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "iranee/fnos-hermes-agent",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "approved_backlog_drain",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "micro/mu",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_no_hermes_reference",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "magicwubiao/go-magic",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "rejected_no_hermes_reference",
+    "timestamp": "2026-12-01T13:18:07.120425+00:00"
   }
 ]

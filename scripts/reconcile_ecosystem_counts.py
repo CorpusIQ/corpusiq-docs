@@ -316,6 +316,12 @@ def main():
     fix("hermes/ecosystem/index.md", r"(\d+)\+ repos, docs", total, "description repos")
     fix("hermes/ecosystem/index.md", r"(\d+)\+ repositories", total, "body repositories")
     fix("hermes/ecosystem/index.md", r"\*\*Repos indexed:\*\* (\d+)\+", total, "repos indexed stamp")
+    # Two stamps carried no trailing "+" and were silently skipped on every
+    # reconcile until 2026-12-01, so the header sentence and the eyebrow line
+    # kept saying 468 while the nav table and the count table said 478.
+    fix("hermes/ecosystem/index.md", r"\*\*Repos indexed:\*\* (\d+) ·", total, "repos indexed eyebrow")
+    fix("hermes/ecosystem/index.md", r"(?<=existence\. )(\d+) repositories", total, "body repository count")
+    fix("hermes/ecosystem/index.md", r"\*\*(\d+) repositories\*\* organized", total, "FAQ repository count")
     fix("hermes/ecosystem/index.md", r"(\d+)\+ repos indexed", total, "self entry repos indexed")
 
     # --- the surfaces that link to it -----------------------------------
