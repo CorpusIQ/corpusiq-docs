@@ -17854,7 +17854,7 @@
   {
     "name": "pisces19860207/zhengdao",
     "url": "https://github.com/pisces19860207/zhengdao",
-    "description": "Android AI agent runtime — real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. 安卓上的 AI Agent 运行环境：免 root、零命令、一键安装。Requires Android 16 (API 36) + arm64.",
+    "description": "Android AI agent runtime \u2014 real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. \u5b89\u5353\u4e0a\u7684 AI Agent \u8fd0\u884c\u73af\u5883\uff1a\u514d root\u3001\u96f6\u547d\u4ee4\u3001\u4e00\u952e\u5b89\u88c5\u3002Requires Android 16 (API 36) + arm64.",
     "stars": 1,
     "forks": 0,
     "language": "Kotlin",
@@ -25237,5 +25237,180 @@
     "tier": "HIGH_PRIORITY",
     "action": "approved_backlog_drain",
     "timestamp": "2026-11-30T12:07:43.478217+00:00"
+  },
+  {
+    "repo": "Miku0139oao/go-agent",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944249+00:00"
+  },
+  {
+    "repo": "lina-system/lina",
+    "score": 39,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944263+00:00"
+  },
+  {
+    "repo": "kuwosaad/titan-pi-memory",
+    "score": 61,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944266+00:00"
+  },
+  {
+    "repo": "roundhere/hermes-agent-selfhosted",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944268+00:00"
+  },
+  {
+    "repo": "r0baqu/agent-quest-mcp",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944271+00:00"
+  },
+  {
+    "repo": "hermes-studio-org/hermes-studio",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944272+00:00"
+  },
+  {
+    "repo": "qy0214/stalker-localization-toolkit-ai-translate-2x",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944274+00:00"
+  },
+  {
+    "repo": "MillerKing0702/RelayPane",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944276+00:00"
+  },
+  {
+    "repo": "chenchen111qwer/hermes-astock-multi-agent-pipeline",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944278+00:00"
+  },
+  {
+    "repo": "EdwyReed/hermes-atlas",
+    "score": 32,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944280+00:00"
+  },
+  {
+    "repo": "troybrandonc-bit/hermes-fintan",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944282+00:00"
+  },
+  {
+    "repo": "rouh-land/rouh-core",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944283+00:00"
+  },
+  {
+    "repo": "MarjorieMaxwell/NousResearch__hermes-agent-LLM4GW",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944285+00:00"
+  },
+  {
+    "repo": "MarjorieMaxwell/NousResearch__hermes-agent-mini-swe-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-01T11:33:50.944287+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "pnganga813-commits/Aether-desktop-orchestrator",
+    "score": 50,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "tcconnally/hermes-mimir",
+    "score": 54,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "schultz0z0/projeto-ens-unificado",
+    "score": 42,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "garoter-a11y/cross-window-agent-orchestrator",
+    "score": 52,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "Alien0013/aegis",
+    "score": 59,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "abdulrd98/youtube-shorts-clipper-skill",
+    "score": 47,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "yanyintingyou/academic-research-suite-hermes",
+    "score": 47,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "InverterNetwork/hermes-agent",
+    "score": 52,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "jc214-fullstack/openclaw-hermes-migration",
+    "score": 35,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "webdev0814/openclaw-to-hermes-orchestrator-migration",
+    "score": 32,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
+  },
+  {
+    "action": "rejected_dead",
+    "repo": "Perseus-Computing-LLC/hermes-mimir",
+    "score": 54,
+    "tier": "REJECTED",
+    "timestamp": "2026-12-01T11:45:00+00:00"
   }
 ]

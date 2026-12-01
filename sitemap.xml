@@ -1866,7 +1866,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/contributors</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/data</loc>
@@ -1878,7 +1878,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/ecosystem</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/ecosystem/august-2026</loc>
@@ -9741,6 +9741,10 @@
          <lastmod>2026-11-06</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/adisinghstudent-ara-so-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/adjfks-corner-skills-setup</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -10011,6 +10015,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/alirezarezvani-claude-skills-setup</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/alpic-skybridge-setup</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/alterlab-academic-skills-setup</loc>
@@ -10785,6 +10793,10 @@
          <lastmod>2026-11-28</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/clanker-discipline-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/claude-ads-setup</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -11449,6 +11461,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/digitalsamba-agent-video-toolkit-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/dimillian-skills-setup</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -11697,6 +11713,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/eyadsibai-ltk-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/f-prompts.chat-setup</loc>
          <lastmod>2026-11-26</lastmod>
     </url>
@@ -11911,6 +11931,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/genshijin-skills-setup</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/genspark-genoffice-setup</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/geo-seo-claude-setup</loc>
@@ -12569,6 +12593,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/jakeschincariol-replica-skill-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/jame581-godotprompter-setup</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
@@ -13115,6 +13143,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/mcp-client-setup</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/mcp-ext-apps-setup</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/mcp-integration-setup</loc>
@@ -13709,6 +13741,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/opencode-power-pack-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/opencode-setup</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -13723,6 +13759,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/openfang-setup</loc>
          <lastmod>2026-11-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/openhands-extensions-setup</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/openmontage-video-skills-setup</loc>
@@ -14395,6 +14435,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/samhvw8-dot-claude-setup</loc>
          <lastmod>2026-11-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/sammcj-agentic-coding-setup</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/samuraigpt-generative-media-setup</loc>
@@ -15425,6 +15469,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/video-shotcraft-setup</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/video-use-setup</loc>
          <lastmod>2026-11-17</lastmod>
     </url>
@@ -16206,7 +16254,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-aug10-2026</loc>
@@ -16307,6 +16355,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-aug31-2026-evening</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-dec1-2026-morning-skills</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-july1-2026</loc>
