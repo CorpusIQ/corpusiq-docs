@@ -205,8 +205,16 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-calendly-to-chatgpt</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-calendly-to-claude</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-calendly-to-perplexity</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-callrail-to-chatgpt</loc>
@@ -221,8 +229,16 @@
          <lastmod>2026-11-20</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-close-to-chatgpt</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-close-to-claude</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-close-to-perplexity</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-cosmosdb-to-chatgpt</loc>
@@ -262,11 +278,15 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-etsy-to-chatgpt</loc>
-         <lastmod>2026-11-24</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-etsy-to-claude</loc>
          <lastmod>2026-11-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-etsy-to-perplexity</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-gmail-to-chatgpt</loc>
@@ -1046,7 +1066,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/calendly</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/chatgpt-business-data-connector</loc>
@@ -1054,7 +1074,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/close</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/connect-airtable-to-claude</loc>
@@ -2973,6 +2993,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/altitude-mcp</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/amazon-kuudo-mcp-suite</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -4095,6 +4119,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/easydocforms-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/easyweek-mcp</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/ecfr-io-mcp</loc>
@@ -5347,6 +5375,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/mailsenpai-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/mailshake-mcp</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/mailstream-mcp</loc>
@@ -8635,6 +8667,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november3-2026-night</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november30-2026-evening</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-november30-2026-midday-supplement</loc>
