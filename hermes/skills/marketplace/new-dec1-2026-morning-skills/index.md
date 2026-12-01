@@ -40,18 +40,18 @@ Agent Video Toolkit (digitalsamba/agent-video-toolkit, 41.2K combined, 18 listin
 
 ## The Guides
 
-- [Agent Video Toolkit - Setup Guide](/hermes/skills/catalog/digitalsamba-agent-video-toolkit-setup)
-- [Replica Skill - Setup Guide](/hermes/skills/catalog/jakeschincariol-replica-skill-setup)
-- [Video Shotcraft - Setup Guide](/hermes/skills/catalog/video-shotcraft-setup)
-- [LTK - Setup Guide](/hermes/skills/catalog/eyadsibai-ltk-setup)
-- [Agentic Coding - Setup Guide](/hermes/skills/catalog/sammcj-agentic-coding-setup)
-- [Skybridge - Setup Guide](/hermes/skills/catalog/alpic-skybridge-setup)
-- [Clanker Discipline - Setup Guide](/hermes/skills/catalog/clanker-discipline-setup)
-- [MCP Ext Apps - Setup Guide](/hermes/skills/catalog/mcp-ext-apps-setup)
-- [GenOffice - Setup Guide](/hermes/skills/catalog/genspark-genoffice-setup)
-- [OpenHands Extensions - Setup Guide](/hermes/skills/catalog/openhands-extensions-setup)
-- [OpenCode Power Pack - Setup Guide](/hermes/skills/catalog/opencode-power-pack-setup)
-- [ara.so OpenClaw Config - Setup Guide](/hermes/skills/catalog/adisinghstudent-ara-so-setup)
+- [Agent Video Toolkit - Video Pipeline Skills Setup](/hermes/skills/catalog/digitalsamba-agent-video-toolkit-setup)
+- [Replica Skill - App Cloning Suite Setup](/hermes/skills/catalog/jakeschincariol-replica-skill-setup)
+- [Video Shotcraft - Cinematic Product Video Skill Setup](/hermes/skills/catalog/video-shotcraft-setup)
+- [LTK - Claude Code Development Toolkit Setup](/hermes/skills/catalog/eyadsibai-ltk-setup)
+- [Agentic Coding - Agent Rules and Skills Setup](/hermes/skills/catalog/sammcj-agentic-coding-setup)
+- [Skybridge - MCP Apps Framework Setup](/hermes/skills/catalog/alpic-skybridge-setup)
+- [Clanker Discipline - Agent Coding Discipline Setup](/hermes/skills/catalog/clanker-discipline-setup)
+- [MCP Ext Apps - Interactive UI Skills Setup](/hermes/skills/catalog/mcp-ext-apps-setup)
+- [GenOffice Skills - Open-Source AI Office Suite Setup](/hermes/skills/catalog/genspark-genoffice-setup)
+- [OpenHands Extensions - Agent Skills Registry Setup](/hermes/skills/catalog/openhands-extensions-setup)
+- [OpenCode Power Pack - Multi-Harness Skills Setup](/hermes/skills/catalog/opencode-power-pack-setup)
+- [ara.so OpenClaw Config - Agent Operations Setup](/hermes/skills/catalog/adisinghstudent-ara-so-setup)
 
 Each guide follows the catalog template: source and GitHub facts, an install section, a What It Provides table sized by exact installs, Hermes-agent guidance, usage scenarios, verification commands, the skills.sh security verdicts and a limitations list.
 
