@@ -75,6 +75,58 @@ _SCRATCH_CLONE_RE = re.compile(r"^tmp-.+__\d+-\d{10,}-[0-9a-f]{8}$")
 _SCRATCH_COPY_RE = re.compile(r"^.{0,80}__[a-z0-9][a-z0-9._-]*$", re.I)
 _CLONE_SOURCE_SLUGS = ("hermes-agent", "hermes_agent", "hermes")
 
+# ── Intake relevance floor (2026-12-02) ─────────────────────
+# The 2026-12-02 intake audit measured the queue, not the score: all 15 of that
+# night's finds had 0-1 stars, one was a literal test repo, four carried no
+# Hermes/Nous reference anywhere, yet six still scored HIGH_PRIORITY at 52-59
+# because generic agent keywords ("agent", "mcp", "autonomous") carry points on
+# their own. Scoring cannot fix that from the inside, so the floor sits above it:
+# a find either names Hermes/Nous/OpenClaw somewhere a human would read it, or
+# it has earned >= 10 stars of real adoption. Everything else is noise that no
+# reviewer can ever act on, and it compounds the backlog nightly.
+_HERMES_SIGNALS = ("hermes", "nousresearch", "nous research", "nous-research", "openclaw")
+_TEST_NAME_MARKERS = ("test-repo", "test_repo", "testrepo", "test-repository", "my-test-repo")
+_TEST_DESC_MARKERS = ("test repository", "test repo", "repo for testing", "testing purposes", "initial commit")
+
+
+def has_hermes_signal(repo):
+    """True when the repo names Hermes/Nous/OpenClaw in name, description or topics."""
+    blob = " ".join(
+        [
+            (repo.get("full_name") or ""),
+            (repo.get("name") or ""),
+            (repo.get("description") or ""),
+            " ".join(repo.get("topics") or []),
+        ]
+    ).lower()
+    return any(sig in blob for sig in _HERMES_SIGNALS)
+
+
+def is_test_shell(repo):
+    """True for empty placeholder repos ('test-repo', 'initial commit')."""
+    full_name = (repo.get("full_name") or "").lower()
+    short = full_name.split("/")[-1] if full_name else ""
+    if any(marker in short for marker in _TEST_NAME_MARKERS):
+        return True
+    desc = (repo.get("description") or "").strip().lower()
+    return any(desc == marker or desc.startswith(marker) for marker in _TEST_DESC_MARKERS)
+
+
+def fails_relevance_floor(repo):
+    """True when a find must be rejected at intake instead of queued for review."""
+    if is_test_shell(repo):
+        return True
+    stars = repo.get("stargazers_count", 0) or 0
+    if not has_hermes_signal(repo) and stars < 10:
+        return True
+    # Zero stars and no description: there is nothing for a reviewer to read, so
+    # the row can only ever sit in the queue. Measured at 124 rows of the 3,360
+    # already pending (2026-12-02) - the single largest unreviewable class.
+    if stars == 0 and not (repo.get("description") or "").strip():
+        return True
+    return False
+
+
 
 def is_scratch_artifact(repo):
     """True for machine-generated scratch clones that are not real projects.
@@ -99,7 +151,7 @@ def is_scratch_artifact(repo):
         # (``...__hermes-agent-20261029``). Strip it before matching, otherwise the
         # dated variant scores into pending_review where it can never be catalogued.
         suffix = re.sub(r"[-_.]?\d{6,}$", "", suffix)
-        if any(suffix == slug or suffix.endswith(slug) for slug in _CLONE_SOURCE_SLUGS):
+        if any(suffix == slug or suffix.endswith(slug) or suffix.startswith(slug) for slug in _CLONE_SOURCE_SLUGS):
             return True
     lowered = short.lower()
     looks_scratch = lowered.startswith(("tmp-", "tmp_", "test-", "test_"))
@@ -495,6 +547,20 @@ def discover_repos(token, dry_run=False):
                     "timestamp": datetime.now(timezone.utc).isoformat(),
                 })
                 print(f"  🗑️  scratch: {full_name} (not a project)")
+                continue
+            if fails_relevance_floor(repo):
+                # No Hermes/Nous signal and no adoption: a reviewer can never act
+                # on it. Reject at intake so the pending queue only carries real
+                # candidates (see the intake relevance floor note above).
+                review_log.append({
+                    "repo": full_name,
+                    "score": score,
+                    "tier": "REJECTED",
+                    "action": "skipped_no_relevance",
+                    "reasons": reasons,
+                    "timestamp": datetime.now(timezone.utc).isoformat(),
+                })
+                print(f"  🚫 no relevance: {full_name} (score {score}, no hermes/nous signal, <10 stars)")
                 continue
             tier, color = score_to_tier(score)
             near = find_near_duplicates(repo, approved)
