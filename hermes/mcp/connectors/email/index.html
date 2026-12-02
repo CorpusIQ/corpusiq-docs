@@ -107,8 +107,8 @@
     "description": "Gmail and Outlook email connectors for CorpusIQ MCP. Read, search, and list email through AI agents with OAuth authentication.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/connectors/email",
     
-    "datePublished": "2026-11-02",
-    "dateModified": "2026-11-02",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-02">
+  <meta name="last-updated" content="2026-12-01">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "CorpusIQ Email Connectors - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/connectors/email", "image": "https://www.corpusiq.io/og?title=CorpusIQ%20Email%20Connectors%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/connectors/email"}, "datePublished": "2026-11-01", "dateModified": "2026-11-02", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Gmail and Outlook email connectors for CorpusIQ MCP. Read, search, and list email through AI agents with OAuth authentication.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "CorpusIQ Email Connectors - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/connectors/email", "image": "https://www.corpusiq.io/og?title=CorpusIQ%20Email%20Connectors%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/connectors/email"}, "datePublished": "2026-11-01", "dateModified": "2026-12-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Gmail and Outlook email connectors for CorpusIQ MCP. Read, search, and list email through AI agents with OAuth authentication.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Connectors", "item": "https://www.corpusiq.io/docs/hermes/mcp/connectors"}, {"@type": "ListItem", "position": 5, "name": "CorpusIQ Email Connectors - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/connectors/email"}]}</script>
 </head>
   
@@ -14492,7 +14492,7 @@
 
 <h1 id="corpusiq-email-connectors">CorpusIQ Email Connectors<a class="headerlink" href="#corpusiq-email-connectors" title="Anchor link to this section">&para;</a></h1>
 <h2 id="what-it-is">What It Is<a class="headerlink" href="#what-it-is" title="Anchor link to this section">&para;</a></h2>
-<p>CorpusIQ connects to Gmail and Microsoft Outlook via OAuth, giving AI agents read-only retrieval access to email. Agents can search an inbox, list recent messages, and read full message content - always with the user's own permissions. Nothing is written back to the mailbox.</p>
+<p>CorpusIQ connects to Gmail, Microsoft Outlook, and any standard IMAP mailbox, giving AI agents read-only retrieval access to email. Agents can search an inbox, list recent messages, and read full message content - always with the user's own permissions. Nothing is written back to the mailbox.</p>
 <h2 id="available-connectors">Available Connectors<a class="headerlink" href="#available-connectors" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -14508,12 +14508,16 @@
 </tr>
 <tr>
 <td>Outlook connector</td>
-<td>List and search Outlook/Microsoft 365 mail, read full message content, mailbox folder counts</td>
+<td>List and search Outlook/Microsoft 365 mail, read full message content, mailbox folder counts, calendar events</td>
+</tr>
+<tr>
+<td>IMAP connector</td>
+<td>Read any standard IMAP mailbox: folder list, message counts, unread counts, keyword search, full message content</td>
 </tr>
 </tbody>
 </table>
 <h2 id="quick-start">Quick Start<a class="headerlink" href="#quick-start" title="Anchor link to this section">&para;</a></h2>
-<p>Add the connector through the <a href="https://corpusiq.io/dashboard">CorpusIQ dashboard</a>. Both connectors authenticate with OAuth - no API keys to manage.</p>
+<p>Add the connector through the <a href="https://corpusiq.io/dashboard">CorpusIQ dashboard</a>. Gmail and Outlook authenticate with OAuth - no API keys to manage. The IMAP connector takes your mail host, port and an app password instead.</p>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><a href="https://www.corpusiq.io/docs/hermes/mcp/connectors">All Connectors</a></li>
