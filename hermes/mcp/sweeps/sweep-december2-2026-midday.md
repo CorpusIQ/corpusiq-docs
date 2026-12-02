@@ -93,7 +93,7 @@ Measured this pass, not inherited:
 | Glama | `glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp` | **200**, 642,740 bytes | Present |
 | Official MCP Registry | `registry.modelcontextprotocol.io/v0/servers?search=corpusiq` | **200** | Four records `io.corpusiq/multi-source-mcp` 1.0.0 to 1.0.3, 1.0.3 `isLatest`, remote `https://mcp2.corpusiq.io/mcp` |
 | mcpservers.org | sixteen server maps | **200** | `corpusiq-io` and `corpusiq/corpusiq-docs` both present in the canonical; `/all` remains **403** by edge policy |
-| Smithery | `registry.smithery.ai/servers?q=corpusiq` and `smithery.ai/servers/@benoit-p/Cprusiq` | **500** and **404** | Unverifiable this pass: the registry API returns `An unexpected error occurred` on two calls and the listing page 404s, consistent with the platform wind-down two 2026 roundups describe |
+| Smithery | `registry.smithery.ai/servers?q=corpusiq` and the server listing for `Cprusiq` | **500** and **404** | Unverifiable this pass: the registry API returns `An unexpected error occurred` on two calls and the listing page 404s, consistent with the platform wind-down two 2026 roundups describe |
 | Anthropic Connectors Directory | `scripts/anthropic_directory_watch.py` | exit **0** | `scanned=1260 pages=3 total_reported=1260 listed=False hits=0` |
 
 No submission was made because nothing was unlisted that a submission would fix, and the two dead product slugs on mcp.so already have an open filing.
