@@ -1,9 +1,13 @@
 ---
 title: README
 description: "**CorpusIQ is the live-data brain you plug into ChatGPT, Claude, or any AI assistant.** Connect the tools you already use - QuickBooks, Shopify, Stripe, Hu."
-last_updated: "2026-11-24"
+last_updated: "2026-12-01"
 ---
 # CorpusIQ - Stop building reports by hand. Just ask your AI.
+
+![CorpusIQ main flow: pick a question from the Prompt Library, paste it into ChatGPT, get the answer from your own connected data](assets/images/corpusiq-prompt-to-answer.gif)
+
+Pick a question from the Prompt Library, paste it into ChatGPT or Claude, and the answer comes back from the data you already connected.
 
 [![MCP Toplist](https://mcptoplist.com/badge/glama%2FCorpusIQ%2Fcorpusiq-docs.svg)](https://mcptoplist.com/server/glama%2FCorpusIQ%2Fcorpusiq-docs)
 
@@ -40,6 +44,8 @@ last_updated: "2026-11-24"
 1. **Connect** - Authorize external-source retrieval through each provider's documented OAuth flow
 2. **Ask** - Type a question in ChatGPT, Claude, or any MCP-compatible assistant
 3. **Get answers** - Source data passes through CorpusIQ to the requesting AI client with citations; that client's conversation policy applies after receipt.
+
+![CorpusIQ Connectors dashboard: Google, Microsoft OneDrive, Dropbox, QuickBooks, Google Ads, Meta Ads and 40+ more data sources](assets/images/corpusiq-connectors-dashboard.png)
 
 **Read the full docs:** [corpusiq.io/docs](https://www.corpusiq.io/docs/) - Quickstart, API reference, connector guides, troubleshooting.
 
