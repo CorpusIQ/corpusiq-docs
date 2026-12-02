@@ -3,7 +3,7 @@ title: "Upgrading Hermes Agent - Breaking Changes and Migration"
 description: "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step."
 category: setup
 tags: [hermes-agent, upgrade, migration, breaking-changes, release-notes, browser-tools]
-last_updated: 2026-11-28
+last_updated: 2026-12-02
 canonical: "https://www.corpusiq.io/docs/hermes/setup/upgrading/"
 robots: "index,follow"
 
@@ -78,13 +78,14 @@ One caveat on the name: the removal applies to Hermes' own built-in tools. A thi
 
 ## Patch windows after v0.23.0
 
-Not every useful change is a breaking one. Three patch releases in the v0.23 line change how an existing install behaves, and each has one action attached.
+Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached.
 
 | Release | What it changes for an install you already run | What to do |
 |---|---|---|
 | v0.23.1 | `hermes plugins install` used the catalog bundled with the release instead of the live one, because the published catalog had grown past the 2 MiB client limit; the cap is now 16 MiB | Update to v0.23.1 or newer before adding any plugin |
 | v0.23.4 | `hermes gateway migrate --backends` moves a host still running the separate serve or dashboard backend onto the gateway, and `hermes plugins config` edits plugin settings from the terminal | Run the migrate once on any host that predates the fold; `hermes update --plan` shows which services exist |
 | v0.23.5 | Patch rollup of roughly 338 pull requests across the CLI, Microsoft Store app, Docker and Hermes Cloud | Nothing beyond the normal update |
+| v0.23.6 | Patch rollup of roughly 586 pull requests across the CLI, Microsoft Store app, Docker and Hermes Cloud | Nothing beyond the normal update |
 
 ### Why does hermes plugins install say a plugin does not exist?
 
