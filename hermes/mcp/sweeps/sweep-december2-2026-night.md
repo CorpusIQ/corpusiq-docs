@@ -83,7 +83,9 @@ Union:          25,724, 0 additions and 0 removals in the window
 Stamps:         39,838 rows, 15,357 stamped, 0 in window, newest 2026-12-01T21:04:50Z
 Feed:           37 anchors, 37 distinct, 30 stamps, 3 new, all held but one
 Queue:          17 filings, 1 already catalogued, 16 held with class named
-Endpoints:      4 probed (1 keyless 200 and driven, 1 keyless 200 held, 1 401 keyed, 1 registry lookup)
+Endpoints:      6 probed - bizabee keyless 200 and driven, reelfinery keyless 200 held,
+                submagic 401 keyed, suppliers.net keyless 200 re-check, the preview 200
+                and the claim route 200 - plus 6 registry searches and the pricing page
 Shipped:        1 server, 1 guide
 Guide tree:     1,334 to 1,335 directories
 ```
