@@ -7,7 +7,7 @@ added: 2026-10-14
 source: "mcpservers.org /all (October 14, 2026 midday sweep)"
 relevance: ★★
 tags: [manufacturing, industrial-automation, plc, siemens, tia-portal, engineering, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-02"
 ---
 
 # TiaLink MCP
@@ -68,6 +68,17 @@ TiaLink puts the TIA Portal project itself behind MCP tools. The agent operates 
 
 Replace the host with the IP or hostname of the machine running TiaLink, and the token with the one configured on the gateway.
 
+## Packaging and versions
+
+Confirmed against the publisher's documentation and the public npm registry on 2026-12-02:
+
+- **Native endpoint**: Streamable HTTP at `http://<gateway-host>:8080/mcp` with an optional Bearer token.
+- **stdio bridge**: `tialink-mcp` on npm (MIT, bridge only - it contains no tools and forwards JSON-RPC to the gateway). Use it for clients that cannot speak Streamable HTTP.
+- **Supported TIA Portal versions**: V17, V18, V19, V20 and V21. Per the publisher, V17/V18 require TiaLink 1.6.0+ and V21 requires 1.5.0+; V15 and V16 are not supported.
+- **Requirements**: Windows, a licensed TIA Portal installation, and a licensed TiaLink gateway on the same machine.
+- **Pricing** (as published by the vendor, not independently verified): 99 CNY per month, or 999 CNY per year.
+- **Not affiliated with Siemens**: TiaLink is a third-party product built on the public Openness API, not a Siemens product.
+
 ## Business Relevance
 
 - **System integrators and automation teams** can have an agent draft hardware configuration, block skeletons and SCL from a change request, then review the diff in TIA Portal instead of starting from an empty block
@@ -85,7 +96,7 @@ Engineering work is one half of an automation project; the business picture is t
 - **Commercial gateway:** the documentation is CC BY 4.0, but the TiaLink software itself is commercial; terms and pricing are set by the publisher (Hubwiz)
 - **Capability-level docs:** the public listing documents capabilities, not a published tool list; there is no public endpoint to probe (the gateway is local by design)
 - **Safety scope:** per the vendor's FAQ, the agent handles the verifiable software part - safety functions must be implemented in hardware (safety relay or safety PLC), hard interlocks must be pneumatic or electrical, and time or sensor tuning happens on the real machine
-- **New listing (v1 at capture time):** version details and support are as the publisher states on the product page
+- **Vendor-stated support matrix:** version support (V17-V21, with V17/V18 needing 1.6.0+ and V21 needing 1.5.0+) is as the publisher states; no independent verification of the matrix has been published
 
 ## FAQ
 
