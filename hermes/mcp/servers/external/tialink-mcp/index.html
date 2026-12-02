@@ -107,8 +107,8 @@
     "description": "A local MCP gateway that lets an agent configure hardware, write SCL blocks, compile, simulate and read back Siemens TIA Portal projects.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/tialink-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-02">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "TiaLink MCP - Siemens TIA Portal Engineering", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/tialink-mcp", "image": "https://www.corpusiq.io/og?title=TiaLink%20MCP%20-%20Siemens%20TIA%20Portal%20Engineering&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/tialink-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A local MCP gateway that lets an agent configure hardware, write SCL blocks, compile, simulate and read back Siemens TIA Portal projects.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "TiaLink MCP - Siemens TIA Portal Engineering", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/tialink-mcp", "image": "https://www.corpusiq.io/og?title=TiaLink%20MCP%20-%20Siemens%20TIA%20Portal%20Engineering&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/tialink-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-02", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A local MCP gateway that lets an agent configure hardware, write SCL blocks, compile, simulate and read back Siemens TIA Portal projects.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "TiaLink MCP - Siemens TIA Portal Engineering", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/tialink-mcp"}]}</script>
 </head>
   
@@ -14471,6 +14471,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#packaging-and-versions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Packaging and versions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#business-relevance" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14663,6 +14674,16 @@ Listing: mcpservers.org /all, October 14, 2026 midday sweep
 <span class="p">}</span>
 </code></pre></div>
 <p>Replace the host with the IP or hostname of the machine running TiaLink, and the token with the one configured on the gateway.</p>
+<h2 id="packaging-and-versions">Packaging and versions<a class="headerlink" href="#packaging-and-versions" title="Anchor link to this section">&para;</a></h2>
+<p>Confirmed against the publisher's documentation and the public npm registry on 2026-12-02:</p>
+<ul>
+<li><strong>Native endpoint</strong>: Streamable HTTP at <code>http://&lt;gateway-host&gt;:8080/mcp</code> with an optional Bearer token.</li>
+<li><strong>stdio bridge</strong>: <code>tialink-mcp</code> on npm (MIT, bridge only - it contains no tools and forwards JSON-RPC to the gateway). Use it for clients that cannot speak Streamable HTTP.</li>
+<li><strong>Supported TIA Portal versions</strong>: V17, V18, V19, V20 and V21. Per the publisher, V17/V18 require TiaLink 1.6.0+ and V21 requires 1.5.0+; V15 and V16 are not supported.</li>
+<li><strong>Requirements</strong>: Windows, a licensed TIA Portal installation, and a licensed TiaLink gateway on the same machine.</li>
+<li><strong>Pricing</strong> (as published by the vendor, not independently verified): 99 CNY per month, or 999 CNY per year.</li>
+<li><strong>Not affiliated with Siemens</strong>: TiaLink is a third-party product built on the public Openness API, not a Siemens product.</li>
+</ul>
 <h2 id="business-relevance">Business Relevance<a class="headerlink" href="#business-relevance" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>System integrators and automation teams</strong> can have an agent draft hardware configuration, block skeletons and SCL from a change request, then review the diff in TIA Portal instead of starting from an empty block</li>
@@ -14678,7 +14699,7 @@ Listing: mcpservers.org /all, October 14, 2026 midday sweep
 <li><strong>Commercial gateway:</strong> the documentation is CC BY 4.0, but the TiaLink software itself is commercial; terms and pricing are set by the publisher (Hubwiz)</li>
 <li><strong>Capability-level docs:</strong> the public listing documents capabilities, not a published tool list; there is no public endpoint to probe (the gateway is local by design)</li>
 <li><strong>Safety scope:</strong> per the vendor's FAQ, the agent handles the verifiable software part - safety functions must be implemented in hardware (safety relay or safety PLC), hard interlocks must be pneumatic or electrical, and time or sensor tuning happens on the real machine</li>
-<li><strong>New listing (v1 at capture time):</strong> version details and support are as the publisher states on the product page</li>
+<li><strong>Vendor-stated support matrix:</strong> version support (V17-V21, with V17/V18 needing 1.6.0+ and V21 needing 1.5.0+) is as the publisher states; no independent verification of the matrix has been published</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="does-it-require-internet-access">Does it require internet access?<a class="headerlink" href="#does-it-require-internet-access" title="Anchor link to this section">&para;</a></h3>
