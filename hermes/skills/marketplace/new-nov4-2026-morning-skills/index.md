@@ -3,7 +3,7 @@ title: "New Skills - November 4, 2026 Morning"
 description: "Skills.sh sweep (Nov 4 morning): 14 publisher guides for 243.5K combined installs across 294 indexed listings, drained from the Nov 3 topic-probe queue."
 canonical: "https://www.corpusiq.io/docs/hermes/skills/marketplace/new-nov4-2026-morning-skills/"
 robots: "index,follow"
-last_updated: "2026-11-04"
+last_updated: "2026-12-01"
 tags: ["hermes skill", "agent skill", "skills.sh", "sweep", "marketplace", "hermes agent"]
 ---
 
