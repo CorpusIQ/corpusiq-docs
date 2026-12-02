@@ -45,7 +45,7 @@ November 27, 2026
 
 ---
 
-*← [v0.23.4 - Patch Release](/hermes/changelog/v0.23.4) | [Changelog Home](/hermes/changelog) →*
+*← [v0.23.4 - Patch Release](/hermes/changelog/v0.23.4) | [v0.23.6 - Patch Release](/hermes/changelog/v0.23.6) →*
 
 *↑ [Changelog Home](/hermes/changelog)*
 
