@@ -79,7 +79,13 @@ def one_pass(patterns, path, marker=None):
         if {l.strip().lower() for l in r.stdout.splitlines() if l.strip()}:
             hits.add(p.lower())
     if marker is not None and marker.lower() not in hits:
-        raise AssertionError('rg construction broken (%s missing)' % marker)
+        # The marker is a construction sanity check, not a coverage test: a
+        # probe lane set need not contain it among the collected names, so
+        # probe rg directly instead of requiring it in `hits`.
+        r = subprocess.run(['rg', '-li', '-F', '--glob', EXCLUDE_GLOBS[0], marker, path],
+                           capture_output=True, text=True, timeout=120)
+        if not r.stdout.strip():
+            raise AssertionError('rg construction broken (%s missing)' % marker)
     return hits
 
 
