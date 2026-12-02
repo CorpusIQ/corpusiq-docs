@@ -25496,5 +25496,110 @@
     "tier": "HIGH_PRIORITY",
     "action": "rejected_no_hermes_reference",
     "timestamp": "2026-12-01T13:18:07.120425+00:00"
+  },
+  {
+    "repo": "Megumiiiiii/hermes-hands",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703217+00:00"
+  },
+  {
+    "repo": "davidpeled/CVE-Skills",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703231+00:00"
+  },
+  {
+    "repo": "Smliences/hermes-desktop",
+    "score": 39,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703234+00:00"
+  },
+  {
+    "repo": "AI-Agent-Kyubi-no-Kitsune/test-repo-1796210792",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703236+00:00"
+  },
+  {
+    "repo": "samuelchen-ai/hermes-business-kit",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703238+00:00"
+  },
+  {
+    "repo": "Klafoutis/sav-agentique-hermes",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703240+00:00"
+  },
+  {
+    "repo": "MaxGierlachowski/hermes-paseo-bridge",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703242+00:00"
+  },
+  {
+    "repo": "RAMADHONE107/open-code-ai-studio",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703244+00:00"
+  },
+  {
+    "repo": "VictorAgahi/agora",
+    "score": 35,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703246+00:00"
+  },
+  {
+    "repo": "darimanner/agents-setup",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703247+00:00"
+  },
+  {
+    "repo": "StipecMV/hermex-android-pocket",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703249+00:00"
+  },
+  {
+    "repo": "Cesarus85/hermes-proactive",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703251+00:00"
+  },
+  {
+    "repo": "dorothy90/yield-hermes",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703253+00:00"
+  },
+  {
+    "repo": "aston668334/hermes-bin",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703255+00:00"
+  },
+  {
+    "repo": "JefterAdo/Api-X",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-02T11:33:41.703256+00:00"
   }
 ]
