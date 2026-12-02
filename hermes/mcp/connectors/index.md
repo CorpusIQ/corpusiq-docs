@@ -3,7 +3,7 @@ title: "CorpusIQ MCP Connectors - CorpusIQ Docs"
 description: Complete catalog of all available CorpusIQ MCP connectors for Hermes agents. Updated as connectors are added.
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/connectors/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-01"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 ---
@@ -83,6 +83,7 @@ To connect a new source, run `get_connector_status` to check availability, then 
 |-----------|-----------------|--------|
 | **Gmail** | Messages, search, full message content | Active |
 | **Outlook Mail** | Inbox, folders, full email content | Active |
+| **IMAP Mail** | Any standard IMAP mailbox: folder list and counts, unread counts, keyword search, full message content (host, port, app password) | Active |
 | **Google Calendar** | Events, search, availability | Active |
 | **Outlook Calendar** | Events, search, Microsoft 365 calendar access | Active |
 
@@ -116,6 +117,7 @@ To connect a new source, run `get_connector_status` to check availability, then 
 | **Microsoft SQL Server** | Direct SQL queries, table listing, schema inspection | Active |
 | **Azure Cosmos DB** | SQL queries, container listing, partition-aware queries | Active |
 | **MongoDB** | Document queries, collection listing | Active |
+| **ODBC** | Any ODBC data source: DSN or connection string, table and column metadata, bounded read-only SQL SELECT | Active |
 
 ## Platform Management
 
@@ -149,14 +151,14 @@ To connect a new source, run `get_connector_status` to check availability, then 
 | CRM & Sales | 5 |
 | Commerce & Payments | 8 |
 | Communication & Collaboration | 6 |
-| Email & Calendar | 4 |
+| Email & Calendar | 5 |
 | File Storage | 3 |
 | Content & Social | 2 |
 | Developer & Web | 2 |
-| Databases | 4 |
+| Databases | 5 |
 | Platform Management | 6 |
 | Knowledge & Governance | 5 |
-| **Total** | **62** |
+| **Total** | **64** |
 
 ---
 
