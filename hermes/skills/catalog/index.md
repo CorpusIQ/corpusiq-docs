@@ -178,6 +178,23 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 2, 2026 Evening Sweep (14 publisher guides)
+
+- [Second Brain - Obsidian Vault Maintained by Agents Setup](/hermes/skills/catalog/second-brain-setup) - nicholasspisak/second-brain, 10.9K combined, 4 listings, 792 stars, no LICENSE file licence, an LLM-maintained Obsidian vault with ingest, query and lint skills built on the LLM Wiki pattern
+- [OpenFilm - AI Video Agent for Coding Agents Setup](/hermes/skills/catalog/openfilm-setup) - openfilm/openfilm, 9.7K combined, 12 listings, 10,199 stars, MIT licence, an open source AI video agent that gives coding agents film, motion-graphics and editing skills
+- [DemoLab - Gemini Demo Build Skills Setup](/hermes/skills/catalog/demolab-setup) - google-gemini/demolab, 9.4K combined, 2 listings, 4,268 stars, Apache-2.0 licence, Google Gemini sample demos packaged as skills, led by gemini-frontend-design and deep-research
+- [Huashu Motion - Launch Film Production Setup](/hermes/skills/catalog/huashu-motion-setup) - alchaincyf/huashu-motion, 3.6K combined, 1 listings, 3,430 stars, MIT licence, commercial-grade product launch films composed and edited by a coding agent, frame by frame
+- [Roboflow Computer Vision - Detection Workflow Setup](/hermes/skills/catalog/roboflow-computer-vision-setup) - roboflow/computer-vision-skills, 3.3K combined, 13 listings, 57 stars, Apache-2.0 licence, thirteen Roboflow skills for dataset management, training, evaluation and inference workflows
+- [Kukapay Crypto Skills - Blockchain Operations Setup](/hermes/skills/catalog/crypto-skills-setup) - kukapay/crypto-skills, 3.1K combined, 6 listings, 41 stars, MIT licence, six blockchain operation skills covering EVM transactions, sentiment, meme scouting, strategy and token deploys
+- [VideoDB Skills - Server-Side Video Workflows Setup](/hermes/skills/catalog/video-db-skills-setup) - video-db/skills, 2.8K combined, 7 listings, 160 stars, MIT licence, server-side video ingest, search, clips, subtitles, editing and live streaming for agents
+- [Skywork Skills - AI Office Suite Setup](/hermes/skills/catalog/skywork-skills-setup) - skyworkai/skywork-skills, 2.5K combined, 6 listings, 209 stars, MIT licence, Skywork office suite skills for PPT, documents, spreadsheets, design, search and music generation
+- [Crypto.com Agent Trading - Exchange API Setup](/hermes/skills/catalog/crypto-com-agent-trading-setup) - crypto-com/crypto-agent-trading, 2.1K combined, 4 listings, 25 stars, Apache-2.0 licence, Crypto.com exchange skills for buying, selling, swapping and querying balances through the API
+- [OpenGame - Game Shipping Skills for Agents Setup](/hermes/skills/catalog/opengame-setup) - nexu-io/opengame, 1.7K combined, 15 listings, 5,013 stars, Apache-2.0 licence, a game shipping suite for Unity, Unreal and web engines with publishing to social and ad networks
+- [Mini Browser - Agent-First Browser CLI Setup](/hermes/skills/catalog/mini-browser-setup) - runablehq/mini-browser, 2.4K combined, 1 listings, 186 stars, no LICENSE file licence, an agent-first browser CLI for navigation, extraction and interaction from the terminal
+- [Resend Design Skills - Brand Identity Assets Setup](/hermes/skills/catalog/resend-design-skills-setup) - resend/design-skills, 1.2K combined, 5 listings, 43 stars, no LICENSE file licence, Resend's official brand identity, design system and marketing page skills
+- [Translate Book - Whole-Book Translation Setup](/hermes/skills/catalog/translate-book-setup) - deusyu/translate-book, 2.2K combined, 1 listings, 2,521 stars, MIT licence, whole-book translation for PDF, DOCX and EPUB using parallel worker agents
+- [PowerSync Agent Skills - Sync Engine Setup](/hermes/skills/catalog/powersync-agent-skills-setup) - powersync-ja/agent-skills, 1.4K combined, 1 listings, 23 stars, MIT licence, official PowerSync skills for local-first sync between SQLite clients and Postgres
+
 ### New - December 2, 2026 Morning Sweep (14 publisher guides)
 
 - [ARC-1 - SAP ABAP MCP Server Setup](/hermes/skills/catalog/arc-mcp-setup) - arc-mcp/arc-1, 7.2K combined, 23 listings, 279 stars, MIT licence, 23 SAP development skills that drive the ARC-1 SAP ADT MCP server, from ABAP explanation and clean-core audits to unit tests and transport review
