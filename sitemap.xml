@@ -1002,7 +1002,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/architecture</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/chat-apps</loc>
@@ -1402,7 +1402,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/architecture/source-of-truth-problem</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/architecture/stateless-mcp-july-2026</loc>
@@ -2074,7 +2074,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/directories/submission-guide-2026</loc>
-         <lastmod>2026-11-10</lastmod>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers</loc>
@@ -4331,6 +4331,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/figuredeck-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/fileclerk-mcp</loc>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/fillo-mcp</loc>
@@ -8273,6 +8277,10 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december2-2026-evening</loc>
+         <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december2-2026-midday</loc>
          <lastmod>2026-12-02</lastmod>
     </url>
@@ -9586,7 +9594,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/seo</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/seo/ai-business-intelligence</loc>
@@ -9622,7 +9630,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/seo/google-preferred-sources-badge</loc>
-         <lastmod>2026-11-11</lastmod>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/seo/manual-reporting-time-waste</loc>
@@ -9670,7 +9678,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/upgrading</loc>
-         <lastmod>2026-11-28</lastmod>
+         <lastmod>2026-12-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/windows-wsl</loc>

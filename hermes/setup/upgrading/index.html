@@ -111,8 +111,8 @@
     "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.",
     "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading",
     
-    "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-28">
+  <meta name="last-updated" content="2026-12-02">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-11-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-02", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Setup", "item": "https://www.corpusiq.io/docs/hermes/setup"}, {"@type": "ListItem", "position": 4, "name": "Upgrading Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}]}</script>
 </head>
   
@@ -15040,7 +15040,7 @@
 <p>Anything the old tools exposed through a protocol command is still available through raw CDP: <code>cdp("Accessibility.getFullAXTree")</code> returns every element's role and name, and <code>cdp("DOM.getBoxModel", backendNodeId=n)</code> returns the coordinates to click.</p>
 <p>One caveat on the name: the removal applies to Hermes' own built-in tools. A third-party MCP server can still publish its own tools called <code>browser_navigate</code> or <code>browser_click</code> under its server namespace, so check where a tool comes from before you assume it survived or disappeared.</p>
 <h2 id="patch-windows-after-v0230">Patch windows after v0.23.0<a class="headerlink" href="#patch-windows-after-v0230" title="Anchor link to this section">&para;</a></h2>
-<p>Not every useful change is a breaking one. Three patch releases in the v0.23 line change how an existing install behaves, and each has one action attached.</p>
+<p>Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached.</p>
 <table>
 <thead>
 <tr>
@@ -15063,6 +15063,11 @@
 <tr>
 <td>v0.23.5</td>
 <td>Patch rollup of roughly 338 pull requests across the CLI, Microsoft Store app, Docker and Hermes Cloud</td>
+<td>Nothing beyond the normal update</td>
+</tr>
+<tr>
+<td>v0.23.6</td>
+<td>Patch rollup of roughly 586 pull requests across the CLI, Microsoft Store app, Docker and Hermes Cloud</td>
 <td>Nothing beyond the normal update</td>
 </tr>
 </tbody>
