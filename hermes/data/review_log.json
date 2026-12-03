@@ -25938,5 +25938,21 @@
   "action": "rejected_intake_residual",
   "timestamp": "2026-12-03T11:37:32.314487+00:00",
   "note": "test shell"
+ },
+ {
+  "repo": "YoanWai/agent-manager",
+  "score": 67,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_rename_duplicate",
+  "timestamp": "2026-12-03T11:56:28.925775+00:00",
+  "note": "canonical wainmann/agent-manager"
+ },
+ {
+  "repo": "gakonst/nanocode",
+  "score": 67,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_rename_duplicate",
+  "timestamp": "2026-12-03T11:56:28.925775+00:00",
+  "note": "canonical nanocodexyz/nanocode"
  }
 ]

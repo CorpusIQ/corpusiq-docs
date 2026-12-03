@@ -67049,7 +67049,7 @@
    "MemTensor/memmy-agent"
   ],
   "discovered_at": "2026-10-02T11:35:57.773978+00:00",
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "name": "repolex-forx/NousResearch--hermes-example-plugins",
@@ -75493,7 +75493,7 @@
    "gakonst/nanocodex"
   ],
   "discovered_at": "2026-10-19T05:23:19.067480+00:00",
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "name": "zachristmas/hermes-kanban-attachment-preview",
