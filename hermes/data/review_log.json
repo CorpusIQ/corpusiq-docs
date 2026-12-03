@@ -25954,5 +25954,13 @@
   "action": "rejected_rename_duplicate",
   "timestamp": "2026-12-03T11:56:28.925775+00:00",
   "note": "canonical nanocodexyz/nanocode"
+ },
+ {
+  "repo": "akii-technologies/revenue-scout-plugins",
+  "score": 29,
+  "tier": "LOW_PRIORITY",
+  "action": "approved_from_submission",
+  "timestamp": "2026-12-03T14:02:54.303327+00:00",
+  "note": "submission #670; hosted MCP verified live at protocol level (401 JSON-RPC auth error on initialize), server.json registry manifest, no README/license"
  }
 ]
