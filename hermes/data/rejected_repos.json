@@ -1,550 +1,620 @@
 [
-  {
-    "name": "DanielMaly/hermes-agent",
-    "url": "https://github.com/DanielMaly/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T05:01:18Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T05:01:57.742409+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "Kewe63/hermes-agent",
-    "url": "https://github.com/Kewe63/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T04:59:48Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T05:02:00.747536+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "utio9527/hermes-agent-zh",
-    "url": "https://github.com/utio9527/hermes-agent-zh",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T04:59:11Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent"
-    ],
-    "discovered_at": "2026-06-17T05:02:02.250193+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "jhjaggars/hermes-agent",
-    "url": "https://github.com/jhjaggars/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 1,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T06:01:14Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T06:01:22.912690+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "repo returns 404 - no longer exists",
-    "rejection_class": "dead"
-  },
-  {
-    "name": "admariner/hermes-agent",
-    "url": "https://github.com/admariner/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T06:00:51Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T06:01:25.917799+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "Chiron00/hermes-agent",
-    "url": "https://github.com/Chiron00/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T06:00:48Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T06:01:27.420406+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "bkuri-org/hermes-agent",
-    "url": "https://github.com/bkuri-org/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T06:00:34Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T06:01:31.928224+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "lenardhuebner88-rgb/hermes-agent",
-    "url": "https://github.com/lenardhuebner88-rgb/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T08:01:18Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T08:01:24.653515+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "repo returns 404 - no longer exists",
-    "rejection_class": "dead"
-  },
-  {
-    "name": "jarvisxyz/hermes-agent",
-    "url": "https://github.com/jarvisxyz/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T08:01:08Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T08:01:26.156655+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "brandon-d-logan/hermes-agent",
-    "url": "https://github.com/brandon-d-logan/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T08:00:56Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T08:01:27.659504+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "hunterhcl/hermes-agent",
-    "url": "https://github.com/hunterhcl/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-05T03:10:03Z",
-    "category": "forks",
-    "score": 45,
-    "tier": "REVIEW",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_month",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T08:01:29.162367+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "rager306/hermes-agent",
-    "url": "https://github.com/rager306/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 0,
-    "forks": 0,
-    "language": "Python",
-    "topics": [],
-    "updated_at": "2026-06-17T08:00:04Z",
-    "category": "forks",
-    "score": 50,
-    "tier": "HIGH_PRIORITY",
-    "score_reasons": [
-      "direct_hermes_reference",
-      "active_week",
-      "has_homepage"
-    ],
-    "near_duplicates": [
-      "NousResearch/hermes-agent",
-      "alchaincyf/hermes-agent-orange-book",
-      "NousResearch/hermes-agent-self-evolution",
-      "0xNyk/awesome-hermes-agent",
-      "SamurAIGPT/awesome-hermes-agent",
-      "longyunfeigu/learn-hermes-agent",
-      "mudrii/hermes-agent-docs",
-      "aiunlocked1412/hermes-agent-pixel",
-      "Panoramar8046/hermes-agent-metaharness"
-    ],
-    "discovered_at": "2026-06-17T08:01:30.665223+00:00",
-    "status": "rejected",
-    "rejected_at": "2026-11-30T11:36:47.229619+00:00",
-    "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
-    "rejection_class": "fork_noise"
-  },
-  {
-    "name": "Corebrum/corebrum-synapse",
-    "url": "https://github.com/Corebrum/corebrum-synapse",
-    "reason": "keyword_farm_signature (identical description to a zero-byte 141-star sibling repo; topics carry no hermes; robotics plugin claiming every agent CLI)",
-    "rejected_at": "2026-11-30",
-    "description": "ROS plugin for OpenClaw, Claude (Code,Desktop,Dispatch), Codex, Google Gemini, Hermes, MCP, etc."
-  },
-  {
-    "name": "agenticros/agenticros",
-    "url": "https://github.com/agenticros/agenticros",
-    "reason": "empty_repo",
-    "rejected_at": "2026-11-30",
-    "description": "ROS plugin for OpenClaw, Claude (Code,Desktop,Dispatch), Codex, Google Gemini, Hermes, MCP, etc."
-  },
-  {
-    "name": "asimons81/hermes-a2a-bridge",
-    "url": "https://github.com/asimons81/hermes-a2a-bridge",
-    "reason": "archived",
-    "rejected_at": "2026-11-30",
-    "description": "Archived \u2014 superseded by built-in Hermes A2A (https://hermes-agent.nousresearch.com/docs/user-guide/messaging/a2a)"
-  },
-  {
-    "name": "SouthpawIN/agent-wiki",
-    "url": "https://github.com/SouthpawIN/agent-wiki",
-    "reason": "empty_repo",
-    "rejected_at": "2026-11-30",
-    "description": "A self-documenting, self-extending multi-agent system. Topics are miniature GOOP instances. Markdown is the API between human and machine. Built on Hermes Agent by Nous Research."
-  },
-  {
-    "name": "subinium/agf",
-    "url": "https://github.com/subinium/agf",
-    "reason": "out_of_scope (no Hermes support declared in description or topics; generic AI-CLI session finder)",
-    "rejected_at": "2026-11-30",
-    "description": "AI Agent Session Finder \u2014 TUI to find, resume and manage sessions across Claude Code, Codex, Gemini, Kiro, OpenCode, Cursor, pi, Hermes"
-  },
-  {
-    "full_name": "pnganga813-commits/Aether-desktop-orchestrator",
-    "name": "pnganga813-commits/Aether-desktop-orchestrator",
-    "stars": 0,
-    "score": 50,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "tcconnally/hermes-mimir",
-    "name": "tcconnally/hermes-mimir",
-    "stars": 0,
-    "score": 54,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "schultz0z0/projeto-ens-unificado",
-    "name": "schultz0z0/projeto-ens-unificado",
-    "stars": 0,
-    "score": 42,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "garoter-a11y/cross-window-agent-orchestrator",
-    "name": "garoter-a11y/cross-window-agent-orchestrator",
-    "stars": 0,
-    "score": 52,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "Alien0013/aegis",
-    "name": "Alien0013/aegis",
-    "stars": 0,
-    "score": 59,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "abdulrd98/youtube-shorts-clipper-skill",
-    "name": "abdulrd98/youtube-shorts-clipper-skill",
-    "stars": 0,
-    "score": 47,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "yanyintingyou/academic-research-suite-hermes",
-    "name": "yanyintingyou/academic-research-suite-hermes",
-    "stars": 0,
-    "score": 47,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "InverterNetwork/hermes-agent",
-    "name": "InverterNetwork/hermes-agent",
-    "stars": 0,
-    "score": 52,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "jc214-fullstack/openclaw-hermes-migration",
-    "name": "jc214-fullstack/openclaw-hermes-migration",
-    "stars": 0,
-    "score": 35,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "webdev0814/openclaw-to-hermes-orchestrator-migration",
-    "name": "webdev0814/openclaw-to-hermes-orchestrator-migration",
-    "stars": 0,
-    "score": 32,
-    "reason": "archived upstream (archived=true as of 2026-09-14T09:02:17Z)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "full_name": "Perseus-Computing-LLC/hermes-mimir",
-    "name": "Perseus-Computing-LLC/hermes-mimir",
-    "stars": 0,
-    "score": 54,
-    "reason": "repo returns 404 on GitHub (deleted or private)",
-    "class": "dead",
-    "rejected_at": "2026-12-01T11:45:00+00:00"
-  },
-  {
-    "name": "micro/mu",
-    "reason": "No Hermes or Nous reference in the repo name, description or topics. Generic personal-assistant runtime, out of scope for a Hermes directory despite agent keywords.",
-    "score": 67,
-    "rejected_at": "2026-12-01T13:18:07.120425+00:00",
-    "source": "backlog_drain_2026-12-01"
-  },
-  {
-    "name": "magicwubiao/go-magic",
-    "reason": "No Hermes or Nous reference in the repo name, description or topics. Generic Go agent harness, out of scope for a Hermes directory.",
-    "score": 68,
-    "rejected_at": "2026-12-01T13:18:07.120425+00:00",
-    "source": "backlog_drain_2026-12-01"
-  }
+ {
+  "name": "DanielMaly/hermes-agent",
+  "url": "https://github.com/DanielMaly/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T05:01:18Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T05:01:57.742409+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "Kewe63/hermes-agent",
+  "url": "https://github.com/Kewe63/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T04:59:48Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T05:02:00.747536+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "utio9527/hermes-agent-zh",
+  "url": "https://github.com/utio9527/hermes-agent-zh",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T04:59:11Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent"
+  ],
+  "discovered_at": "2026-06-17T05:02:02.250193+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "jhjaggars/hermes-agent",
+  "url": "https://github.com/jhjaggars/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 1,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T06:01:14Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T06:01:22.912690+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "repo returns 404 - no longer exists",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "admariner/hermes-agent",
+  "url": "https://github.com/admariner/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T06:00:51Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T06:01:25.917799+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "Chiron00/hermes-agent",
+  "url": "https://github.com/Chiron00/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T06:00:48Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T06:01:27.420406+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "bkuri-org/hermes-agent",
+  "url": "https://github.com/bkuri-org/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T06:00:34Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T06:01:31.928224+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "lenardhuebner88-rgb/hermes-agent",
+  "url": "https://github.com/lenardhuebner88-rgb/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T08:01:18Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T08:01:24.653515+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "repo returns 404 - no longer exists",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "jarvisxyz/hermes-agent",
+  "url": "https://github.com/jarvisxyz/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T08:01:08Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T08:01:26.156655+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "brandon-d-logan/hermes-agent",
+  "url": "https://github.com/brandon-d-logan/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T08:00:56Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T08:01:27.659504+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "hunterhcl/hermes-agent",
+  "url": "https://github.com/hunterhcl/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-05T03:10:03Z",
+  "category": "forks",
+  "score": 45,
+  "tier": "REVIEW",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_month",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T08:01:29.162367+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "rager306/hermes-agent",
+  "url": "https://github.com/rager306/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-06-17T08:00:04Z",
+  "category": "forks",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "NousResearch/hermes-agent",
+   "alchaincyf/hermes-agent-orange-book",
+   "NousResearch/hermes-agent-self-evolution",
+   "0xNyk/awesome-hermes-agent",
+   "SamurAIGPT/awesome-hermes-agent",
+   "longyunfeigu/learn-hermes-agent",
+   "mudrii/hermes-agent-docs",
+   "aiunlocked1412/hermes-agent-pixel",
+   "Panoramar8046/hermes-agent-metaharness"
+  ],
+  "discovered_at": "2026-06-17T08:01:30.665223+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-11-30T11:36:47.229619+00:00",
+  "rejection_reason": "unmodified stock fork of NousResearch/hermes-agent, 0 stars, no divergence signal",
+  "rejection_class": "fork_noise"
+ },
+ {
+  "name": "Corebrum/corebrum-synapse",
+  "url": "https://github.com/Corebrum/corebrum-synapse",
+  "reason": "keyword_farm_signature (identical description to a zero-byte 141-star sibling repo; topics carry no hermes; robotics plugin claiming every agent CLI)",
+  "rejected_at": "2026-11-30",
+  "description": "ROS plugin for OpenClaw, Claude (Code,Desktop,Dispatch), Codex, Google Gemini, Hermes, MCP, etc."
+ },
+ {
+  "name": "agenticros/agenticros",
+  "url": "https://github.com/agenticros/agenticros",
+  "reason": "empty_repo",
+  "rejected_at": "2026-11-30",
+  "description": "ROS plugin for OpenClaw, Claude (Code,Desktop,Dispatch), Codex, Google Gemini, Hermes, MCP, etc."
+ },
+ {
+  "name": "asimons81/hermes-a2a-bridge",
+  "url": "https://github.com/asimons81/hermes-a2a-bridge",
+  "reason": "archived",
+  "rejected_at": "2026-11-30",
+  "description": "Archived \u2014 superseded by built-in Hermes A2A (https://hermes-agent.nousresearch.com/docs/user-guide/messaging/a2a)"
+ },
+ {
+  "name": "SouthpawIN/agent-wiki",
+  "url": "https://github.com/SouthpawIN/agent-wiki",
+  "reason": "empty_repo",
+  "rejected_at": "2026-11-30",
+  "description": "A self-documenting, self-extending multi-agent system. Topics are miniature GOOP instances. Markdown is the API between human and machine. Built on Hermes Agent by Nous Research."
+ },
+ {
+  "name": "subinium/agf",
+  "url": "https://github.com/subinium/agf",
+  "reason": "out_of_scope (no Hermes support declared in description or topics; generic AI-CLI session finder)",
+  "rejected_at": "2026-11-30",
+  "description": "AI Agent Session Finder \u2014 TUI to find, resume and manage sessions across Claude Code, Codex, Gemini, Kiro, OpenCode, Cursor, pi, Hermes"
+ },
+ {
+  "full_name": "pnganga813-commits/Aether-desktop-orchestrator",
+  "name": "pnganga813-commits/Aether-desktop-orchestrator",
+  "stars": 0,
+  "score": 50,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "tcconnally/hermes-mimir",
+  "name": "tcconnally/hermes-mimir",
+  "stars": 0,
+  "score": 54,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "schultz0z0/projeto-ens-unificado",
+  "name": "schultz0z0/projeto-ens-unificado",
+  "stars": 0,
+  "score": 42,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "garoter-a11y/cross-window-agent-orchestrator",
+  "name": "garoter-a11y/cross-window-agent-orchestrator",
+  "stars": 0,
+  "score": 52,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "Alien0013/aegis",
+  "name": "Alien0013/aegis",
+  "stars": 0,
+  "score": 59,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "abdulrd98/youtube-shorts-clipper-skill",
+  "name": "abdulrd98/youtube-shorts-clipper-skill",
+  "stars": 0,
+  "score": 47,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "yanyintingyou/academic-research-suite-hermes",
+  "name": "yanyintingyou/academic-research-suite-hermes",
+  "stars": 0,
+  "score": 47,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "InverterNetwork/hermes-agent",
+  "name": "InverterNetwork/hermes-agent",
+  "stars": 0,
+  "score": 52,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "jc214-fullstack/openclaw-hermes-migration",
+  "name": "jc214-fullstack/openclaw-hermes-migration",
+  "stars": 0,
+  "score": 35,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "webdev0814/openclaw-to-hermes-orchestrator-migration",
+  "name": "webdev0814/openclaw-to-hermes-orchestrator-migration",
+  "stars": 0,
+  "score": 32,
+  "reason": "archived upstream (archived=true as of 2026-09-14T09:02:17Z)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "full_name": "Perseus-Computing-LLC/hermes-mimir",
+  "name": "Perseus-Computing-LLC/hermes-mimir",
+  "stars": 0,
+  "score": 54,
+  "reason": "repo returns 404 on GitHub (deleted or private)",
+  "class": "dead",
+  "rejected_at": "2026-12-01T11:45:00+00:00"
+ },
+ {
+  "name": "micro/mu",
+  "reason": "No Hermes or Nous reference in the repo name, description or topics. Generic personal-assistant runtime, out of scope for a Hermes directory despite agent keywords.",
+  "score": 67,
+  "rejected_at": "2026-12-01T13:18:07.120425+00:00",
+  "source": "backlog_drain_2026-12-01"
+ },
+ {
+  "name": "magicwubiao/go-magic",
+  "reason": "No Hermes or Nous reference in the repo name, description or topics. Generic Go agent harness, out of scope for a Hermes directory.",
+  "score": 68,
+  "rejected_at": "2026-12-01T13:18:07.120425+00:00",
+  "source": "backlog_drain_2026-12-01"
+ },
+ {
+  "name": "kerviaHerve/kervia-vault",
+  "reason": "repo page not live (404) at drain time 2026-12-03",
+  "score": 67,
+  "rejected_at": "2026-12-03T11:36:33.883179+00:00",
+  "source": "backlog_drain_2026-12-03"
+ },
+ {
+  "name": "BarnsL/hermes-squad",
+  "reason": "repo page not live (404) at drain time 2026-12-03",
+  "score": 65,
+  "rejected_at": "2026-12-03T11:36:33.883179+00:00",
+  "source": "backlog_drain_2026-12-03"
+ },
+ {
+  "name": "HYC925/hy-c38-test",
+  "reason": "Intake gate replay: test shell - not a reviewable project",
+  "score": 40,
+  "rejected_at": "2026-12-03T11:37:32.314487+00:00",
+  "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "Sw0rdddd/tmp-NousResearch_hermes-agent__390-1792900871-def88b8d",
+  "reason": "Intake gate replay: scratch artifact - not a reviewable project",
+  "score": 47,
+  "rejected_at": "2026-12-03T11:37:32.314487+00:00",
+  "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "Sw0rdddd/tmp-NousResearch_hermes-agent__390-1792900981-313f6804",
+  "reason": "Intake gate replay: scratch artifact - not a reviewable project",
+  "score": 47,
+  "rejected_at": "2026-12-03T11:37:32.314487+00:00",
+  "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "MarjorieMaxwell/NousResearch__hermes-agent-LLM4GW",
+  "reason": "Intake gate replay: scratch artifact - not a reviewable project",
+  "score": 47,
+  "rejected_at": "2026-12-03T11:37:32.314487+00:00",
+  "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "MarjorieMaxwell/NousResearch__hermes-agent-mini-swe-agent",
+  "reason": "Intake gate replay: scratch artifact - not a reviewable project",
+  "score": 47,
+  "rejected_at": "2026-12-03T11:37:32.314487+00:00",
+  "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "AI-Agent-Kyubi-no-Kitsune/test-repo-1796210792",
+  "reason": "Intake gate replay: test shell - not a reviewable project",
+  "score": 47,
+  "rejected_at": "2026-12-03T11:37:32.314487+00:00",
+  "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "YoanWai/agent-manager",
+  "reason": "Duplicate: GitHub redirects to wainmann/agent-manager, which is already published in the directory",
+  "score": 67,
+  "rejected_at": "2026-12-03T11:56:28.925775+00:00",
+  "source": "drain_rename_dedup_2026-12-03"
+ },
+ {
+  "name": "gakonst/nanocode",
+  "reason": "Duplicate: GitHub redirects to nanocodexyz/nanocode, which is already published in the directory",
+  "score": 67,
+  "rejected_at": "2026-12-03T11:56:28.925775+00:00",
+  "source": "drain_rename_dedup_2026-12-03"
+ }
 ]

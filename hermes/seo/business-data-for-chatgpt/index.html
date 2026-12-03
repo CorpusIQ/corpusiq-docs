@@ -107,8 +107,8 @@
     "description": "Setup and usage guide for Business Data for ChatGPT: Stop Guessing, Start Knowing. Part of the Hermes resource directory.",
     "url": "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-03">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Business Data for ChatGPT: Stop Guessing, Start Knowing", "url": "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt", "image": "https://www.corpusiq.io/og?title=Business%20Data%20for%20ChatGPT%3A%20Stop%20Guessing%2C%20Start%20Knowing&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Business Data for ChatGPT: Stop Guessing, Start Knowing. Part of the Hermes resource directory.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Business Data for ChatGPT: Stop Guessing, Start Knowing", "url": "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt", "image": "https://www.corpusiq.io/og?title=Business%20Data%20for%20ChatGPT%3A%20Stop%20Guessing%2C%20Start%20Knowing&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt"}, "datePublished": "2026-11-01", "dateModified": "2026-12-03", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Business Data for ChatGPT: Stop Guessing, Start Knowing. Part of the Hermes resource directory.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "SEO", "item": "https://www.corpusiq.io/docs/hermes/seo"}, {"@type": "ListItem", "position": 4, "name": "Business Data for ChatGPT: Stop Guessing, Start Knowing", "item": "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt"}]}</script>
 </head>
   
@@ -14533,7 +14533,7 @@
 - Stripe via restricted API key for payment data
 - GA4 via Google Analytics API for traffic data
 - HubSpot via OAuth for CRM data</p>
-<p>When you ask a question, ChatGPT queries the relevant tools in real time. Direct MCP does not retain raw customer files or full connector response payloads; scoped operational logs may be retained for up to 30 days. Data handling inside ChatGPT follows the policy of the ChatGPT plan and settings you choose.</p>
+<p>When you ask a question, ChatGPT queries the relevant tools in real time. The direct path fetches source records live and does not retain raw customer files or full connector response payloads, and it does not build embeddings, file indexes, or cached summaries. Scoped audit logs record query text and tool parameters plus bounded result summaries, and are retained for 30 days in our Azure Log Analytics workspace. Optional indexed search is separate and keeps embeddings and minimal metadata until you revoke the connector or delete the account. Data handling inside ChatGPT follows the policy of the ChatGPT plan and settings you choose.</p>
 <h2 id="why-this-works-better-than-dashboards">Why This Works Better Than Dashboards<a class="headerlink" href="#why-this-works-better-than-dashboards" title="Anchor link to this section">&para;</a></h2>
 <p>Dashboards solve the human viewing problem. They put multiple data sources on one screen. But they do not solve the AI access problem. ChatGPT still cannot see the dashboard.</p>
 <p>And dashboards create their own issues. Each tool defines metrics differently. The Shopify revenue number and the QuickBooks revenue number are different numbers. The dashboard shows both but cannot tell you which one is right or why they differ.</p>
