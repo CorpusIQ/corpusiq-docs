@@ -1,15 +1,61 @@
 {
-  "run_time": "2026-12-02T11:33:41.796620+00:00",
-  "new_approved": [],
+  "run_time": "2026-12-03T11:34:09.361541+00:00",
+  "new_approved": [
+    {
+      "name": "elie222/rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "stars": 10890,
+      "forks": 1926,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "autonomous-agents",
+        "chatgpt",
+        "claude",
+        "docker",
+        "electron",
+        "exact",
+        "expo",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "hermes-agent",
+        "llm",
+        "mcp",
+        "open-source",
+        "openclaw-alternative",
+        "personal-assistant",
+        "self-hosted",
+        "typescript"
+      ],
+      "updated_at": "2026-12-03T11:31:18Z",
+      "category": "forks",
+      "score": 72,
+      "tier": "AUTO_APPROVE",
+      "score_reasons": [
+        "hermes_topic",
+        "agent_ecosystem",
+        "high_stars_1000+",
+        "active_week",
+        "has_homepage"
+      ],
+      "near_duplicates": [],
+      "discovered_at": "2026-12-03T11:32:02.134568+00:00",
+      "status": "approved",
+      "approved_at": "2026-12-03T11:34:09.264033+00:00"
+    }
+  ],
   "integration": {
     "published_file": "hermes/ecosystem/index.md",
     "note": "Add every approved repo to hermes/ecosystem/index.md - it is the page users see at /hermes/ecosystem/. The old ecosystem.md twin is gone (collision closed Nov 3 2026); there is no mirror to keep."
   },
   "stats": {
-    "total_found": 15,
-    "auto_approved": 0,
-    "pending_review": 15,
-    "total_approved": 236,
-    "total_pending": 3453
+    "total_found": 14,
+    "auto_approved": 1,
+    "pending_review": 13,
+    "total_approved": 237,
+    "total_pending": 3466
   }
 }
