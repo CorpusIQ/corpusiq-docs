@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 3, 2026 (Night)"
-description: "Night sweep: a 312-key wave stamped inside one hour at 00:16Z, two new feed cards, twenty-six queue filings, and three servers catalogued from the wave."
+description: "Night sweep: a 312-key wave stamped inside a 21-minute span at 00:16Z, two new feed cards, twenty-six queue filings, and three servers catalogued from the wave."
 category: "Research"
 added: 2026-12-03
 source: "mcpservers.org /sitemap.xml and its sixteen server-bearing maps read 2026-12-03 at 10:01Z, the mcp.so feed read the same minute, the chatmcp/mcpso issue queue #8712 to #8737, the official MCP registry, and keyless endpoints of Craft Quantities, Royalty Clerk and French Company Enrichment with eleven tools driven across them"
@@ -10,7 +10,7 @@ last_updated: "2026-12-03"
 
 # MCP Server Discovery - December 3, 2026 (Night)
 
-**The 03:00 MST tick, about six hours after the evening pass closed its capture. The index took on a 297-key batch stamped inside one hour around 00:16Z, two feed cards arrived above the evening set, and three of the wave's servers were worth a guide: a construction estimating engine, a Texas mineral-rights reader, and the first French company-registry server in the tree.**
+**The 03:00 MST tick, about six hours after the evening pass closed its capture. The index took on a 297-key batch stamped inside a 21-minute span around 00:16Z, two feed cards arrived above the evening set, and three of the wave's servers were worth a guide: a construction estimating engine, a Texas mineral-rights reader, and the first French company-registry server in the tree.**
 
 ```
 Window:        04:01Z on 2026-12-03 to 10:01Z on 2026-12-03, about 6 hours
@@ -40,7 +40,7 @@ Shipped:       3 servers with guides
 
 Three numbers move together and they describe one event. The raw count rose **319** (40,381 to 40,700), the keyed union rose **312** (26,234 to 26,546), and `servers/14` filled from **233 to 546 distinct** while its raw count went **288 to 617**. A shard filling with both numbers rising together is an arrival, not a re-shard: 312 of the raw rise is 312 new keys.
 
-The stamp layer dates the batch. Of the **318** keys the diff shows against the stored 11:35Z baseline, **297** carry a `lastmod` inside the hour **00:16Z to 00:24Z** on December 3, and only **69** rows on the whole surface sit at or after this pass's 04:01Z cutoff, which collapse to **15** distinct keys of which **11** are new. The evening pass read this surface at 04:01Z and `servers/14` at 233: the batch was written at 00:16Z and served four hours later. The stamp dates the write, the key set dates the arrival.
+The stamp layer dates the batch. Of the **318** keys the diff shows against the stored 11:35Z baseline, **297** carry a `lastmod` inside a **21-minute span from 00:15:58Z to 00:36:42Z** on December 3, and only **69** rows on the whole surface sit at or after this pass's 04:01Z cutoff, which collapse to **15** distinct keys of which **11** are new. The evening pass read this surface at 04:01Z and `servers/14` at 233: the batch was written at 00:16Z and served four hours later. The stamp dates the write, the key set dates the arrival.
 
 `priority-servers` shed **ten raw entries** (253 to 243) at an unchanged **34 distinct**, and the single removal on the whole surface is `scry-io-docs-connect`, a documentation route.
 
@@ -119,7 +119,7 @@ Raw <loc>:      40,700, block sums to its own total (40,381 at the evening read,
 Per-map:        16 documents, 14 numbered shards, servers/13 at 2,000, servers/14 at 546
 Union:          26,546 against 26,234 at the evening read, +312 keys, 1 removal
 Stamp layer:    37,106 rows with lastmod, 69 at or after 04:01Z, 15 distinct keys, 11 new
-Wave:           297 of the 318 baseline additions stamped 00:16Z to 00:24Z, index lag of 4 hours
+Wave:           297 of the 318 baseline additions stamped 00:15:58Z to 00:36:42Z, index lag of 4 hours
 Feed:           36 anchors, 36 distinct, 30 stamps, 2 above the evening set, 0 shipped
 Queue:          26 filings, 0 already carried, 26 held with the class named
 Listings:       6 surfaces measured, 4 present, 1 unverifiable, 1 edge-blocked
