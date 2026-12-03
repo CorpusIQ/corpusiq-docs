@@ -5,7 +5,7 @@ category: "Research"
 added: 2026-12-01
 source: "mcpservers.org sitemaps (thirteen numbered maps plus priority-servers and remote-mcp-servers, read 2026-12-01 at 17:00Z), the mcp.so feed, the chatmcp/mcpso issue queue, the official MCP registry, and the vendor pages of both catalogued servers"
 tags: [mcp, discovery, sweep, midday]
-last_updated: "2026-12-01"
+last_updated: "2026-12-03"
 ---
 
 # MCP Server Discovery - December 1, 2026 (Midday)
