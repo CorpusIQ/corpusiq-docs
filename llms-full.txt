@@ -3585,7 +3585,7 @@ A: No. Retrieval tools do not modify vendor records. CorpusIQ configuration cont
 
 - **[CorpusIQ Security Overview](/security)** - Authentication, encryption and compliance posture
 - **[How It Works](/how-it-works/)** - Query execution detail
-- **[Connectors](/connectors/)** - The systems you can connect
+- **[Connectors](/connectors)** - The systems you can connect
 - **[CorpusIQ Search Capabilities](/search)** - Natural language and cross-source queries
 - **[CorpusIQ Reporting](/reporting)** - Instant reports and trend analysis
 - **[CorpusIQ Onboarding Guide](/onboarding)** - AI chat and agent setup in 10 minutes
