@@ -1,6 +1,6 @@
 ---
 title: "MCP Directory Submission Guide - Where to List a Server"
-description: "Field-tested walkthrough of every major MCP directory: free vs paid, form vs GitHub, sign-in requirements, and what actually works. Updated August"
+description: "Field-tested walkthrough of every major MCP directory: free vs paid, form vs GitHub, sign-in requirements, and what actually works. Tested in August 2026."
 category: "MCP"
 tags: ["mcp", "directory", "submission", "listing", "discovery", "registry", "marketing"]
 last_updated: "2026-11-10"
