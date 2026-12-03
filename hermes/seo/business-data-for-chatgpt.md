@@ -1,7 +1,7 @@
 ---
 title: "Business Data for ChatGPT: Stop Guessing, Start Knowing"
 description: "Setup and usage guide for Business Data for ChatGPT: Stop Guessing, Start Knowing. Part of the Hermes resource directory."
-last_updated: 2026-11-01
+last_updated: 2026-12-03
 canonical: "https://www.corpusiq.io/docs/hermes/seo/business-data-for-chatgpt/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -45,7 +45,7 @@ Each tool connects independently:
 - GA4 via Google Analytics API for traffic data
 - HubSpot via OAuth for CRM data
 
-When you ask a question, ChatGPT queries the relevant tools in real time. Direct MCP does not retain raw customer files or full connector response payloads; scoped operational logs may be retained for up to 30 days. Data handling inside ChatGPT follows the policy of the ChatGPT plan and settings you choose.
+When you ask a question, ChatGPT queries the relevant tools in real time. The direct path fetches source records live and does not retain raw customer files or full connector response payloads, and it does not build embeddings, file indexes, or cached summaries. Scoped audit logs record query text and tool parameters plus bounded result summaries, and are retained for 30 days in our Azure Log Analytics workspace. Optional indexed search is separate and keeps embeddings and minimal metadata until you revoke the connector or delete the account. Data handling inside ChatGPT follows the policy of the ChatGPT plan and settings you choose.
 
 ## Why This Works Better Than Dashboards
 

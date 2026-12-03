@@ -1,7 +1,7 @@
 ---
 title: "CorpusIQ Affiliate Program: 25% Recurring for 3 Years"
 description: "You recommend tools to your audience. You should get paid for the ones that deliver real value."
-last_updated: 2026-11-07
+last_updated: 2026-12-03
 canonical: "https://www.corpusiq.io/docs/hermes/growth/affiliate-program/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -30,7 +30,7 @@ CorpusIQ flips this. You earn for as long as your referral stays. Three years of
 
 ## What CorpusIQ Does
 
-CorpusIQ connects business tools to AI. Shopify for orders. QuickBooks for financials. Stripe for payments. HubSpot for CRM. GA4 for analytics. Forty plus connectors. Read-only OAuth. Source-cited answers.
+CorpusIQ connects business tools to AI. Shopify for orders. QuickBooks for financials. Stripe for payments. HubSpot for CRM. GA4 for analytics. Forty plus connectors. Read-only access to your tools. Source-cited answers.
 
 Your audience asks ChatGPT about their revenue. Instead of a guess based on training data, they get their actual number. From their actual tools. With every source cited. Same answer in Claude. Same answer in Perplexity.
 
