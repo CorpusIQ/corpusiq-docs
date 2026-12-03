@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 3, 2026 (Midday)"
-description: "Midday sweep: a raw count that fell five while the key set rose five, a 12:41Z restamp cohort, six fresh feed cards and thirty queue filings, with two servers catalogued."
+description: "Midday sweep: a raw count that fell five while the key set rose five, a 12:41Z restamp cohort, six fresh feed cards and two servers catalogued."
 category: "Research"
 added: 2026-12-03
 source: "mcpservers.org /sitemap.xml and its sixteen server-bearing maps read 2026-12-03 at 17:05Z, the mcp.so /feed read the same hour, the chatmcp/mcpso issue queue #8738 to #8767, the official MCP registry, and keyless endpoints of RendReal Print Shop and After All Taxes with ten tools driven across them plus one refused call each"
