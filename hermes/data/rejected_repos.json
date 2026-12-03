@@ -602,5 +602,19 @@
   "score": 47,
   "rejected_at": "2026-12-03T11:37:32.314487+00:00",
   "source": "intake_residual_purge_2026-12-03"
+ },
+ {
+  "name": "YoanWai/agent-manager",
+  "reason": "Duplicate: GitHub redirects to wainmann/agent-manager, which is already published in the directory",
+  "score": 67,
+  "rejected_at": "2026-12-03T11:56:28.925775+00:00",
+  "source": "drain_rename_dedup_2026-12-03"
+ },
+ {
+  "name": "gakonst/nanocode",
+  "reason": "Duplicate: GitHub redirects to nanocodexyz/nanocode, which is already published in the directory",
+  "score": 67,
+  "rejected_at": "2026-12-03T11:56:28.925775+00:00",
+  "source": "drain_rename_dedup_2026-12-03"
  }
 ]
