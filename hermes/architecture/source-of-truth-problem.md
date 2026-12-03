@@ -1,7 +1,7 @@
 ---
 title: "The Source of Truth Problem: Why Your Dashboard Lies"
 description: "Shopify, Stripe, QuickBooks and GA4 report different revenue for the same month. The problem is the definition, not the data, and it is fixable."
-last_updated: "2026-11-01"
+last_updated: "2026-12-02"
 canonical: "https://www.corpusiq.io/docs/hermes/architecture/source-of-truth-problem/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -20,7 +20,7 @@ Ask four different tools for your monthly revenue:
 
 **Shopify** counts gross merchandise value. Every order at full price. Discounts applied later. Refunds processed separately. 
 
-**Stripe** counts processed payments. Net of fees. Net of refunds. Different settlement timing than order date.
+**Stripe** counts processed payment volume. Gross volume is not reduced by fees, refunds, or disputes. Fees come off separately at payout, and settlement timing differs from order date.
 
 **QuickBooks** counts invoiced revenue. Based on accounting rules. Accrual or cash basis. Different recognition dates than transaction dates.
 

@@ -1,7 +1,7 @@
 ---
 title: SEO Pages - AI Business Intelligence Content
 description: "SEO content pages on AI business intelligence: connecting ChatGPT, Claude, and Perplexity to Shopify, QuickBooks, and Stripe."
-last_updated: 2026-11-01
+last_updated: 2026-12-02
 canonical: "https://www.corpusiq.io/docs/hermes/seo/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -23,7 +23,7 @@ Educational pages on connecting AI to business data. Written for operators askin
 | [Why Your AI Gives Different Answers](ai-data-consistency) | The single-source-of-truth problem |
 | [Consistent AI Answers](consistent-ai-answers) | Same answer from every AI, every time |
 | [Manual Reporting Time Waste](manual-reporting-time-waste) | The 8-hour tax nobody talks about |
-| [Google Preferred Sources Badge](google-preferred-sources-badge) | Get a preferred badge in AI Overviews, AI Mode, and Top Stories |
+| [Google Preferred Sources Badge](google-preferred-sources-badge) | The Favorite badge in AI Overviews, AI Mode, and Top Stories |
 
 *← [Hermes Home](/hermes) | [Guides →](/hermes/guides)*
 
