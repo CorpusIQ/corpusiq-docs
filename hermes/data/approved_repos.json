@@ -9208,5 +9208,26 @@
   "score": 72,
   "tier": "AUTO_APPROVED",
   "source": "auto_approve_2026-12-03"
+ },
+ {
+  "name": "akii-technologies/revenue-scout-plugins",
+  "url": "https://github.com/akii-technologies/revenue-scout-plugins",
+  "description": "Revenue Scout: hosted MCP server for reviewing social media leads with their source evidence - saved leads, original posts and prepared replies, limited to the brands an API key can access.",
+  "stars": 0,
+  "forks": 0,
+  "language": "",
+  "topics": [
+   "mcp"
+  ],
+  "updated_at": "2026-12-02",
+  "category": "MCP & Integrations",
+  "score": 29,
+  "tier": "LOW_PRIORITY",
+  "submitter": "akii-technologies",
+  "submission_issue": 670,
+  "status": "approved",
+  "approved_at": "2026-12-03T14:02:54.303327+00:00",
+  "promotion_note": "Community submission #670, listed after manual verification (rubric score 29/100 reflects a packaging-only repo, not the integration). Verified 2026-12-03: POST https://revenuescout.ai/api/mcp answered initialize with HTTP 401 and a JSON-RPC auth error, so the hosted MCP is live and key-gated; server.json carries the MCP registry manifest with a streamable-http remote; repo public, non-fork, pushed 2026-12-01; https://revenuescout.ai/product/agents returns 200. Not verified: the individual tool list and the reply-preparation permission, which need a read-scoped key. No README and no license in the repo (proprietary hosted service).",
+  "promoted_from": "Community submission #670 (manual review)"
  }
 ]
