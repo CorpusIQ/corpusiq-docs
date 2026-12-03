@@ -8,7 +8,7 @@ tags:
   - campaign-analytics
   - content-automation
   - ai-marketing-assistant
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 canonical: "https://www.corpusiq.io/docs/hermes/agents/marketing-agent/"
 robots: "index,follow"
 
