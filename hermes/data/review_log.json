@@ -25962,5 +25962,485 @@
   "action": "approved_from_submission",
   "timestamp": "2026-12-03T14:02:54.303327+00:00",
   "note": "submission #670; hosted MCP verified live at protocol level (401 JSON-RPC auth error on initialize), server.json registry manifest, no README/license"
+ },
+ {
+  "repo": "uthumany/hermes-skillforge",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "ykoh42/async-hermes-agent",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 1 stars"
+ },
+ {
+  "repo": "Nwflower/dsh-chat-import",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 54 stars"
+ },
+ {
+  "repo": "Diabloluo/hermes-hud",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "mcp-tool-shop-org/ollama-intern-mcp",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 1 stars"
+ },
+ {
+  "repo": "sahilrupani/hermes-agent-railway",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "Veloresearch/velocity-local-services",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 28 stars"
+ },
+ {
+  "repo": "liuhu8207/hermes-memory-governed",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "adplug-app/adplug-hermes-plugin",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "RajaRenga/RemediGenius-CE",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "lusor-ai/plugins",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "trainultra/coach",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "studioluftbruecke/hermes-unblockbruecke",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "dingchenjie/hermes-agent",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "saasagelabs/twring",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 16 stars"
+ },
+ {
+  "repo": "jeiel85/caduceus-android",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "RiggdAI/uniqent",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 15 stars"
+ },
+ {
+  "repo": "monah-studio/WeChatHermes",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 1 stars"
+ },
+ {
+  "repo": "Tuxmint-Open-Source/hermes-team-policy-template",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 1 stars"
+ },
+ {
+  "repo": "Lexus2016/hermes-agent-evolution",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 11 stars"
+ },
+ {
+  "repo": "jpalmae/hermeshq",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 20 stars"
+ },
+ {
+  "repo": "DarkArty07/Aether-Agents",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 3 stars"
+ },
+ {
+  "repo": "comedy1024/hermes-agent-desktop",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 12 stars"
+ },
+ {
+  "repo": "danieljustus/symaira-vault",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 25 stars"
+ },
+ {
+  "repo": "Kralpasa81/hermes-agent-ecosystem-watch",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 1 stars"
+ },
+ {
+  "repo": "TheJarv1s/agentdiag",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "tertiarycourses/TGS-2025060473-AI-Security-for-Autonomous-AI-Agents",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 1 stars"
+ },
+ {
+  "repo": "patppham/baymax-agent",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "phamviet86/codex-a2a-gateway",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "Colton-z/AstraBox",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 16 stars"
+ },
+ {
+  "repo": "xraysight/hermes-memory-ui",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 69 stars"
+ },
+ {
+  "repo": "yannabadie/confidant",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "3304711297/workbuddy2api",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 22 stars"
+ },
+ {
+  "repo": "nujovich/hermes-telemetry",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 51 stars"
+ },
+ {
+  "repo": "Santrionlinecom/hermes-memory-tidy",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "rlaope/oh-my-hermes",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 15 stars"
+ },
+ {
+  "repo": "SaravananJaichandar/world-model-mcp",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 19 stars"
+ },
+ {
+  "repo": "memcode-ai/memcode",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 14 stars"
+ },
+ {
+  "repo": "elliottwaves-20/agent-guard",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 2 stars"
+ },
+ {
+  "repo": "nideta231/hermes-mobile-remote",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 2 stars"
+ },
+ {
+  "repo": "luckeyfaraday/Athena",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 33 stars"
+ },
+ {
+  "repo": "alexmi256/rea-agent-docker",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 14 stars"
+ },
+ {
+  "repo": "WolfMark-Ltd/spendsense",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 66 stars"
+ },
+ {
+  "repo": "IVRZ-da/agentiker-code-intel",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 9 stars"
+ },
+ {
+  "repo": "ncz-os/mnemos",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 25 stars"
+ },
+ {
+  "repo": "clowlove/Hermes-House",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 8 stars"
+ },
+ {
+  "repo": "AojdevStudio/hermes-satellite",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "waefrebeorn/slermes",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 9 stars"
+ },
+ {
+  "repo": "shilp26/hermes-go",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 11 stars"
+ },
+ {
+  "repo": "nobodyohm-web/thot",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 0 stars"
+ },
+ {
+  "repo": "atukunare/wiki-knowledge-agent",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 19 stars"
+ },
+ {
+  "repo": "amajorai/ryu",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 38 stars"
+ },
+ {
+  "repo": "aAAaqwq/AGI-Super-Team",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 96 stars"
+ },
+ {
+  "repo": "Giton22/herald",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 73 stars"
+ },
+ {
+  "repo": "tech4biz-yasha/agent-memory-integrity",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "promoted_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "drain batch 20261204-01; live GitHub API verified 3 stars"
+ },
+ {
+  "repo": "sahilrupani/hermes-agent-template",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "duplicate of sahilrupani/hermes-agent-railway (same project and description)"
+ },
+ {
+  "repo": "Aowen-Nowor/hermes-lark-streaming",
+  "score": 65,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "archived/read-only; the maintainer moved it to a successor project (lark-streaming-platform)"
+ },
+ {
+  "repo": "kMitchell3909/hermes-for-web",
+  "score": 64,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "repo page not live (404)"
+ },
+ {
+  "repo": "Torulose-formula909/hermes-browser-extension",
+  "score": 63,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "repo page not live (404)"
+ },
+ {
+  "repo": "Pythoughts-labs/hermes-ui",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "rejected_from_drain",
+  "timestamp": "2026-12-04T02:07:13.410537+00:00",
+  "note": "repo page not live (404)"
  }
 ]
