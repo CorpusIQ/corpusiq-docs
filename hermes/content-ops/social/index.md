@@ -3,7 +3,7 @@ title: "Automated Social Publishing - CorpusIQ Docs"
 description: Multi-platform social media publishing pipeline - strategy, scheduling, content rotation, engagement tracking, and rate limit handling
 canonical: "https://www.corpusiq.io/docs/hermes/content-ops/social/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-03"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -176,27 +176,21 @@ def _best_times(data: dict, **preferences) -> list[str]:
 
 ### Hermes Cron Integration
 
-```yaml
-# hermes/cron/social_publish.yaml
-name: social_publish_hourly
-schedule: "0 * * * *"  # Every hour
-task: social.publish.queued_posts
-params:
-  dry_run: false
-  platforms: [linkedin, twitter, instagram, tiktok]
-timeout: 300
-notify_on: ["failure"]
+Cron jobs live in `~/.hermes/cron/jobs.json`; you create them from the CLI, from a chat, or through the agent's cron tool. Schedule and prompt are positional arguments:
 
-# Weekly content planning
-name: social_content_planning
-schedule: "0 14 * * 5"  # Friday 2pm
-task: social.plan.next_week
-params:
-  analyze_last_week: true
-  generate_briefs: true
-timeout: 1800
-notify_on: ["complete"]
+```bash
+# Publish the queue every hour
+hermes cron create "every 1h" \
+  "Publish the queued social posts to LinkedIn, X, Instagram and TikTok. Respect each platform's rate limits and report any failure." \
+  --name "Social publish"
+
+# Weekly content planning, Friday at 14:00
+hermes cron create "0 14 * * 5" \
+  "Analyze last week's social performance and write next week's content briefs." \
+  --name "Social planning"
 ```
+
+`hermes cron list` shows every job with its schedule and next run. `hermes cron edit <job_id_or_name> --schedule "every 4h"` changes cadence without deleting the job, and `hermes cron pause` / `hermes cron resume` stop and restart scheduling.
 
 ## Rate Limit Handling
 
@@ -458,10 +452,8 @@ Sometimes you need to pause all scheduled content - product issues, PR situation
 def emergency_pause_all(reason: str):
     """Immediately pause all scheduled social media posts."""
 
-    # Cancel all queued posts
-    queued = hermes_tools.cron_list(filter="social_publish")
-    for job in queued:
-        hermes_tools.cron_pause(job["id"])
+    # Pause the publishing job; pause accepts a job id or its name
+    subprocess.run(["hermes", "cron", "pause", "Social publish"], check=False)
 
     # Log the reason
     hermes_tools.send_alert(

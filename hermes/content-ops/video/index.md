@@ -3,7 +3,7 @@ title: "Automated Video Production - CorpusIQ Docs"
 description: End-to-end video production pipeline - script generation, avatar rendering, post-production, and multi-platform distribution with Hermes
 canonical: "https://www.corpusiq.io/docs/hermes/content-ops/video/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-03"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -77,13 +77,11 @@ def research_video_topics(channel_id: str, competitors: list[str]) -> list[dict]
 
 ### Scheduling Research
 
-```yaml
-# hermes/cron/video_topic_research.yaml
-name: video_topic_research
-schedule: "0 9 * * 1,4"  # Monday and Thursday
-task: video.research.topics
-timeout: 600
-notify_on: ["failure"]
+```bash
+# Research topics on Monday and Thursday at 09:00
+hermes cron create "0 9 * * 1,4" \
+  "Research video topic opportunities from channel and competitor analytics, then write five briefs." \
+  --name "Video topic research"
 ```
 
 ## Stage 2: Script Generation
