@@ -293,7 +293,9 @@
    "ahonore42/logios-brain"
   ],
   "discovered_at": "2026-06-17T05:01:31.809057+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "viraatdas/Hermes",
@@ -1455,7 +1457,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-06-18T05:00:41.552981+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "c456-com/skills",
@@ -3552,7 +3556,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-06-19T06:04:12.879991+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "caesaryin2026/hermes-agent-news",
@@ -5462,7 +5468,9 @@
    "Bo1202/Aivy-OS"
   ],
   "discovered_at": "2026-06-23T05:06:23.285888+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "309441738/xxxx-hermes-mcp-catalog",
@@ -6768,7 +6776,9 @@
    "Bo1202/Aivy-OS"
   ],
   "discovered_at": "2026-06-24T05:06:15.129890+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "Anquietas86/hermes-meshcore",
@@ -9107,7 +9117,9 @@
    "aiunlocked1412/hermes-agent-pixel"
   ],
   "discovered_at": "2026-06-28T05:03:02.176709+00:00",
-  "status": "pending"
+  "status": "rejected",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "WOOWTECH/woow_hermes_mcp_server",
@@ -9337,7 +9349,9 @@
    "Bo1202/Aivy-OS"
   ],
   "discovered_at": "2026-06-28T05:03:29.727802+00:00",
-  "status": "pending"
+  "status": "rejected",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "esaradev/daedalus",
@@ -13740,7 +13754,9 @@
    "zakahadi/llm-eval-cli"
   ],
   "discovered_at": "2026-07-03T08:04:48.743505+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "sunilkumar770/hermes-agent-for-seo",
@@ -15259,7 +15275,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-07-13T05:06:40.770256+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "MRafStudio/Hermes-Portable-Scripts",
@@ -16361,7 +16379,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-07-14T08:08:03.550585+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "kdkrkwhr/hermes-agent-area",
@@ -22098,7 +22118,9 @@
    "ruvnet/metaharness"
   ],
   "discovered_at": "2026-07-21T05:03:19.809701+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "nfeuism/markitdown-webui2",
@@ -25343,7 +25365,9 @@
    "Anil-matcha/awesome-hermes-agent"
   ],
   "discovered_at": "2026-07-24T08:04:28.447660+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "Xinlly/hermes-knowledge-curator",
@@ -26302,7 +26326,9 @@
    "zakahadi/llm-eval-cli"
   ],
   "discovered_at": "2026-07-26T05:02:16.543352+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "justin-cyhuang/justin-cyhuang.github.io",
@@ -28685,7 +28711,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-07-29T05:03:55.989370+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "zcxGGmu/awesome-openclaw-hermes-agents",
@@ -29425,7 +29453,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-07-30T05:03:16.439531+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "deglan-rivas/custom-hermes-agent",
@@ -31625,7 +31655,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-08-10T16:51:57.257961+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "aytronnFR/hermes-bridge",
@@ -37067,7 +37099,9 @@
    "ksimback/hermes-atlas-mcp"
   ],
   "discovered_at": "2026-08-15T05:03:07.464272+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "ruiatelsevier/codex-project-manager",
@@ -37571,7 +37605,9 @@
    "Anil-matcha/awesome-hermes-agent"
   ],
   "discovered_at": "2026-08-15T07:02:54.443285+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "DECRUX9812/Hermes-Bot-Mode",
@@ -39097,7 +39133,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-08-17T07:07:44.427357+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "biyihanxxx/fitness-coach-skill",
@@ -39256,7 +39294,9 @@
    "liaohch3/claude-tap"
   ],
   "discovered_at": "2026-08-17T07:08:39.686515+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "negtivspace/ai-thoughts",
@@ -43334,7 +43374,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-08-22T07:03:17.805158+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "cori/hermes-agent",
@@ -45063,7 +45105,9 @@
    "unmodeled-tyler/vessel-browser"
   ],
   "discovered_at": "2026-08-24T09:08:00.422757+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "rollingonchrome/hermes-agent",
@@ -45494,7 +45538,9 @@
    "Anil-matcha/awesome-hermes-agent"
   ],
   "discovered_at": "2026-08-25T05:03:42.320013+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "Kaytm93/website-design-ultra-hermes",
@@ -45695,7 +45741,9 @@
    "kenryu42/cc-safety-net"
   ],
   "discovered_at": "2026-08-25T05:05:39.293060+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "DXFB/hermes-agent-v2026.8.19",
@@ -45933,7 +45981,9 @@
    "kenryu42/cc-safety-net"
   ],
   "discovered_at": "2026-08-25T07:03:17.621323+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "diptamahardhika/hermes-agent-mission-control",
@@ -46947,7 +46997,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-08-26T08:03:20.906609+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "e-eugene/hermes-agent",
@@ -50196,7 +50248,9 @@
    "kenryu42/cc-safety-net"
   ],
   "discovered_at": "2026-08-30T05:02:33.353934+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "dhansxd/hermes-obsidian-curator",
@@ -50925,7 +50979,9 @@
    "kenryu42/cc-safety-net"
   ],
   "discovered_at": "2026-08-30T08:04:20.521635+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "viniburilux/luxverso-hermes-bridge",
@@ -51859,7 +51915,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-09-01T05:02:55.971913+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "tdfydfy/daiworld-voice-single-agent",
@@ -55054,7 +55112,9 @@
    "Infisical/agent-vault"
   ],
   "discovered_at": "2026-09-06T05:02:51.560960+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "SalvucciFacundo/agis",
@@ -56321,7 +56381,9 @@
    "MemTensor/memmy-agent"
   ],
   "discovered_at": "2026-09-08T05:02:48.427120+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "AIowa-LLC/hermes-fleet",
@@ -57353,7 +57415,9 @@
    "MemTensor/memmy-agent"
   ],
   "discovered_at": "2026-09-09T06:04:23.548677+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "wlkerwong-boop/hermes-md-preview",
@@ -57584,7 +57648,9 @@
    "MemTensor/memmy-agent"
   ],
   "discovered_at": "2026-09-09T07:04:17.313711+00:00",
-  "status": "pending"
+  "status": "rejected",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "jerryliu816/hermes-home",
@@ -59756,7 +59822,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-09-13T05:02:17.651925+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "aipmer/codex-grok-task-bridge",
@@ -61979,7 +62047,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-09-16T08:03:48.060692+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "4ntiDandruff/zero-bloat-skills",
@@ -66589,7 +66659,9 @@
    "agentrq/agentrq"
   ],
   "discovered_at": "2026-10-02T04:01:41.393810+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "thanosapollo/hermes-emacs-plugin",
@@ -68705,7 +68777,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-10-05T10:02:25.969689+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "getkimchi/kimchi-hermes",
@@ -72019,7 +72093,9 @@
    "pyrate-llama/hermes-ui"
   ],
   "discovered_at": "2026-10-14T10:03:18.979728+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "Giton22/herald",
@@ -72042,7 +72118,9 @@
    "iamlukethedev/Herald-OS"
   ],
   "discovered_at": "2026-10-14T10:03:18.981238+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "coding-hermes/hermes-rs",
@@ -72215,7 +72293,9 @@
    "agentrq/agentrq"
   ],
   "discovered_at": "2026-10-14T10:03:26.695988+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "fishlikeX/Hermes-Dont-fxxking-change-my-skills",
@@ -72651,7 +72731,9 @@
    "Infisical/agent-vault"
   ],
   "discovered_at": "2026-10-16T04:05:48.096308+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "pradeeptathineni/hermes-agent",
@@ -76272,7 +76354,9 @@
    "Devin-AXIS/iPolloWork"
   ],
   "discovered_at": "2026-10-20T05:00:35.785096+00:00",
-  "status": "pending"
+  "status": "rejected",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "DebraAnastasiou40/cli",
@@ -76771,7 +76855,9 @@
    "cx2002302-lang/zettelkasten-second-memory"
   ],
   "discovered_at": "2026-10-20T10:00:54.986285+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "lyly-RMB/ProjectLens",
@@ -81857,7 +81943,9 @@
    "homarr-labs/dashboard-icons"
   ],
   "discovered_at": "2026-10-27T04:01:47.172069+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "luckeyfaraday/Athena",
@@ -81932,7 +82020,9 @@
    "homarr-labs/dashboard-icons"
   ],
   "discovered_at": "2026-10-27T04:01:47.176350+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "AIEngineerX/Olympus",
@@ -83394,7 +83484,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-10-29T04:00:55.438185+00:00",
-  "status": "pending"
+  "status": "rejected",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "DHRlabs/session-lights",
@@ -84783,7 +84875,9 @@
    "Devin-AXIS/iPolloWork"
   ],
   "discovered_at": "2026-10-31T10:01:07.288528+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "maciej-makowski/mcp-servers",
@@ -86835,7 +86929,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-11-04T10:01:41.576578+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "Xinjikang/bot-group",
@@ -89847,7 +89943,9 @@
    "dfrostar/neuralmind"
   ],
   "discovered_at": "2026-11-09T04:01:33.991453+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "vingov/the-agent-stack-labs",
@@ -92732,7 +92830,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-11-11T11:01:04.791841+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "GillesGaelBERNARD/hermes-agent",
@@ -93783,7 +93883,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-11-13T04:00:49.437425+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "NKocur/hermesdesk-agent",
@@ -93848,7 +93950,9 @@
    "NousResearch/hermes-official-plugins"
   ],
   "discovered_at": "2026-11-13T04:00:49.443201+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "33hodl/hermes-watchdog",
@@ -94339,7 +94443,9 @@
    "EternalNight996/memory-eternal"
   ],
   "discovered_at": "2026-11-14T05:01:09.941050+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "stennyc/env-brief",
@@ -94859,7 +94965,9 @@
    "Romanescu11/hermes-skill-factory"
   ],
   "discovered_at": "2026-11-14T05:03:07.546208+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "GreatBigM/qwork-skill",
@@ -96932,7 +97040,9 @@
    "bablobanov/hermes-agent-telegram-dashboard"
   ],
   "discovered_at": "2026-11-17T05:01:50.925551+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "InterfazeAI/interfaze-agent-plugin",
@@ -100533,7 +100643,9 @@
   ],
   "near_duplicates": [],
   "discovered_at": "2026-11-23T11:31:16.107631+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "Feisty-38/Aesmyra.",
@@ -101736,7 +101848,9 @@
    "ksimback/hermes-ecosystem"
   ],
   "discovered_at": "2026-11-25T11:30:58.563164+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "e30goodman/hermes-async-context",
@@ -101889,7 +102003,9 @@
    "EternalNight996/memory-eternal"
   ],
   "discovered_at": "2026-11-26T11:30:43.326645+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "wallter/a2p2",
@@ -102919,7 +103035,9 @@
    "ateymoori/pomelu"
   ],
   "discovered_at": "2026-11-28T11:30:35.111511+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "yyyyymmmmm/oneday-app",
@@ -105332,7 +105450,9 @@
    "anomaliagent007-hue/hermes-mimo-bridge"
   ],
   "discovered_at": "2026-12-03T11:31:38.068020+00:00",
-  "status": "pending"
+  "status": "approved",
+  "reviewed_at": "2026-12-04T02:07:13.410537+00:00",
+  "review_note": "drain batch 20261204-01"
  },
  {
   "name": "DevHamid/wayne-openwrt",
