@@ -107,8 +107,8 @@
     "description": "End-to-end video production pipeline - script generation, avatar rendering, post-production, and multi-platform distribution with Hermes",
     "url": "https://www.corpusiq.io/docs/hermes/content-ops/video",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-03">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Automated Video Production - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/content-ops/video", "image": "https://www.corpusiq.io/og?title=Automated%20Video%20Production%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/content-ops/video"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "End-to-end video production pipeline - script generation, avatar rendering, post-production, and multi-platform distribution with Hermes", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Automated Video Production - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/content-ops/video", "image": "https://www.corpusiq.io/og?title=Automated%20Video%20Production%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/content-ops/video"}, "datePublished": "2026-11-01", "dateModified": "2026-12-03", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "End-to-end video production pipeline - script generation, avatar rendering, post-production, and multi-platform distribution with Hermes", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Content Ops", "item": "https://www.corpusiq.io/docs/hermes/content-ops"}, {"@type": "ListItem", "position": 4, "name": "Automated Video Production - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/content-ops/video"}]}</script>
 </head>
   
@@ -14796,12 +14796,10 @@
     <span class="k">return</span> <span class="n">recommendations</span>
 </code></pre></div>
 <h3 id="scheduling-research">Scheduling Research<a class="headerlink" href="#scheduling-research" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="c1"># hermes/cron/video_topic_research.yaml</span>
-<span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">video_topic_research</span>
-<span class="nt">schedule</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;0</span><span class="nv"> </span><span class="s">9</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">1,4&quot;</span><span class="w">  </span><span class="c1"># Monday and Thursday</span>
-<span class="nt">task</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">video.research.topics</span>
-<span class="nt">timeout</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">600</span>
-<span class="nt">notify_on</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">&quot;failure&quot;</span><span class="p p-Indicator">]</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Research topics on Monday and Thursday at 09:00</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 9 * * 1,4&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;Research video topic opportunities from channel and competitor analytics, then write five briefs.&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--name<span class="w"> </span><span class="s2">&quot;Video topic research&quot;</span>
 </code></pre></div>
 <h2 id="stage-2-script-generation">Stage 2: Script Generation<a class="headerlink" href="#stage-2-script-generation" title="Anchor link to this section">&para;</a></h2>
 <p>The script is the foundation. A well-structured script makes the rest of the pipeline predictable.</p>

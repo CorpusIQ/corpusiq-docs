@@ -1842,11 +1842,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/content-ops/social</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/content-ops/video</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/contributors</loc>
@@ -2719,6 +2719,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/5dive-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/7maps-mcp</loc>
+         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/a4b-cmms-mcp</loc>
@@ -8307,6 +8311,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december2-2026-night</loc>
          <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december3-2026-midday-supplement</loc>
+         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december3-2026-midday</loc>
