@@ -1,18 +1,18 @@
 ---
 title: "Hermes Ecosystem - Complete Resource Directory"
-description: "The definitive directory of Hermes Agent resources - 556+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
+description: "The definitive directory of Hermes Agent resources - 656+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 ---
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 556 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 656 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-> **Last updated:** December 3, 2026 · **Repos indexed:** 556 · **Categories:** 18
+> **Last updated:** December 4, 2026 · **Repos indexed:** 656 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -23,21 +23,21 @@ The most comprehensive directory of Hermes Agent resources in existence. 556 rep
 | Category | Count | Jump |
 |----------|-------|------|
 | [Core & Official](#core-official) | 15 | [↓](#core-official) |
-| [Documentation & Learning](#documentation-learning) | 4 | [↓](#documentation-learning) |
+| [Documentation & Learning](#documentation-learning) | 7 | [↓](#documentation-learning) |
 | [Community & Awesome Lists](#community-awesome-lists) | 33 | [↓](#community-awesome-lists) |
-| [UI & Dashboards](#ui-dashboards) | 30 | [↓](#ui-dashboards) |
-| [Memory & Knowledge](#memory-knowledge) | 39 | [↓](#memory-knowledge) |
-| [MCP & Integrations](#mcp-integrations) | 54 | [↓](#mcp-integrations) |
-| [Skills & Plugins](#skills-plugins) | 111 | [↓](#skills-plugins) |
-| [Tools & Utilities](#tools-utilities) | 127 | [↓](#tools-utilities) |
+| [UI & Dashboards](#ui-dashboards) | 36 | [↓](#ui-dashboards) |
+| [Memory & Knowledge](#memory-knowledge) | 50 | [↓](#memory-knowledge) |
+| [MCP & Integrations](#mcp-integrations) | 66 | [↓](#mcp-integrations) |
+| [Skills & Plugins](#skills-plugins) | 118 | [↓](#skills-plugins) |
+| [Tools & Utilities](#tools-utilities) | 145 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
-| [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 40 | [↓](#orchestration-multi-agent-swarms) |
-| [Deployment & Infrastructure](#deployment-infrastructure) | 21 | [↓](#deployment-infrastructure) |
-| [Security & Governance](#security-governance) | 9 | [↓](#security-governance) |
-| [Research & Benchmarks](#research-benchmarks) | 14 | [↓](#research-benchmarks) |
-| [Content & Media](#content-media) | 6 | [↓](#content-media) |
-| [Platform-Specific](#platform-specific) | 13 | [↓](#platform-specific) |
-| [Domain Applications](#domain-applications) | 30 | [↓](#domain-applications) |
+| [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 48 | [↓](#orchestration-multi-agent-swarms) |
+| [Deployment & Infrastructure](#deployment-infrastructure) | 28 | [↓](#deployment-infrastructure) |
+| [Security & Governance](#security-governance) | 17 | [↓](#security-governance) |
+| [Research & Benchmarks](#research-benchmarks) | 17 | [↓](#research-benchmarks) |
+| [Content & Media](#content-media) | 7 | [↓](#content-media) |
+| [Platform-Specific](#platform-specific) | 24 | [↓](#platform-specific) |
+| [Domain Applications](#domain-applications) | 35 | [↓](#domain-applications) |
 | [Forks & Derivatives](#forks-derivatives) | 17 | [↓](#forks-derivatives) |
 | [Guides](#guides) | 1 | [↓](#guides) |
 
@@ -210,6 +210,39 @@ Official Hermes Agent plugin and Python SDK from Operate.Center. Publishes the O
 ## 📚 Documentation & Learning
 
 Tutorials, guides, and educational resources for mastering Hermes Agent.
+
+### MlkBlk-IT/hermes-environment
+⭐ **2** · `Text` · [github.com/MlkBlk-IT/hermes-environment](https://github.com/MlkBlk-IT/hermes-environment)
+
+Complete technical documentation of Hermes agent installation: 19 providers, 58 MCP servers, 596 active skills, 26 plugins, CPU-only inference on Dell Latitude 5420. Verified from live config.
+
+**Maintainer:** MlkBlk-IT
+**Topics:** ai-agents, cpu-inference, documentation, free-tier, hermes, llm, local-llm, mcp, mcp-server, open-source
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### khoirulyahya/hermes-local-agent-lab
+⭐ **0** · `Text` · [github.com/khoirulyahya/hermes-local-agent-lab](https://github.com/khoirulyahya/hermes-local-agent-lab)
+
+An evidence-based journey of experimenting with Hermes Agent, multi-provider LLM routing, Telegram and WhatsApp gateways, MCP Trello, voice workflows, and approval-based coding automation.
+
+**Maintainer:** khoirulyahya
+**Topics:** ai-agent, automation, devops, fallback-strategy, github-cli, hermes-agent, llm, llm-routing, local-ai-agent, mcp
+**Status:** Active · **Last push:** 2026-06-28
+
+---
+
+### EdLWEISS186/tools-and-skill
+⭐ **0** · `Text` · [github.com/EdLWEISS186/tools-and-skill](https://github.com/EdLWEISS186/tools-and-skill)
+
+A curated catalog of 66 tools, skills, and integrations for Hermes Agent - classified by type with an integration-feasibility assessment for each entry.
+
+**Maintainer:** EdLWEISS186
+**Topics:** agent-skills, ai-agents, awesome-list, catalog, hermes-agent, mcp
+**Status:** Active · **Last push:** 2026-11-25
+
+---
 
 ### alchaincyf/hermes-agent-orange-book
 ⭐ **4,443** · `Markdown` · [github.com/alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book)
@@ -475,7 +508,7 @@ GitHub's official community-contributed instructions, agents, skills, and config
 ### CorpusIQ/corpusiq-docs/hermes ← YOU ARE HERE
 ⭐ **[Star this repo →](https://github.com/CorpusIQ/corpusiq-docs)**
 
-The most comprehensive Hermes production resource: 1,700+ pages, 556+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
+The most comprehensive Hermes production resource: 1,700+ pages, 656+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
 
 **Related:** [Architecture →](/hermes/architecture) · [Knowledge →](/hermes/knowledge) · [Crons →](/hermes/governance/scheduling) · [MCP →](/hermes/mcp)
 
@@ -595,6 +628,71 @@ Web-first Hermes skills index and safety gate: find SKILL.md packs before instal
 ## 🖥 UI & Dashboards
 
 Visual interfaces for managing and interacting with Hermes Agent.
+
+### rarf/hermes-quota-plugin
+⭐ **106** · `Python` · [github.com/rarf/hermes-quota-plugin](https://github.com/rarf/hermes-quota-plugin)
+
+Per-provider quota and rate limits in Hermes Desktop: a status-bar chip, a docked pane, the /quota command and a CLI - fed from a local cache, with no network I/O in the UI.
+
+**Maintainer:** rarf
+**Topics:** desktop, hermes-agent, hermes-plugin, quota, rate-limits
+**Status:** Active · **Last push:** 2026-11-06
+
+---
+
+### WenyuChiou/agent-board
+⭐ **63** · `JavaScript` · [github.com/WenyuChiou/agent-board](https://github.com/WenyuChiou/agent-board)
+
+A local dashboard for AI agents that shows what each one is doing and which one is waiting on you. Works with Claude Code, Codex, Antigravity, Cursor, OpenCode, Grok Build and Hermes Agent. Runs on your computer, keeps everything in one Markdown file, no account.
+
+**Maintainer:** WenyuChiou
+**Topics:** ai-agents, antigravity, claude-code, cli, codex, coding-agents, cursor, developer-tools, local-first, opencode
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### openma-ai/backchat
+⭐ **13** · `TypeScript` · [github.com/openma-ai/backchat](https://github.com/openma-ai/backchat)
+
+Local-first desktop workspace for ACP agents-DeepSeek Harness, Claude Code, Codex, Gemini CLI, OpenCode, Hermes, and OpenClaw-with projects, tools, files, browser, and sessions.
+
+**Maintainer:** openma-ai
+**Topics:** acp, agent-client-protocol, ai-agents, claude-code, codex, deepseek-harness, desktop-app, developer-tools, dsh, dsh-plugin
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### tangledup-ai/hermes-web-ui
+⭐ **2** · `TypeScript` · [github.com/tangledup-ai/hermes-web-ui](https://github.com/tangledup-ai/hermes-web-ui)
+
+Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
+
+**Maintainer:** tangledup-ai
+**Status:** Active · **Last push:** 2026-11-30
+
+---
+
+### adamotte/iris-dashboard
+⭐ **0** · `Shell` · [github.com/adamotte/iris-dashboard](https://github.com/adamotte/iris-dashboard)
+
+A clean and mobile-friendly full redesign of the Hermes Agent web dashboard.
+
+**Maintainer:** adamotte
+**Topics:** ai, ai-agent, ai-agents, ai-tools, anthropic, chatgpt, claude, claude-code, clawdbot, codex
+**Status:** Active · **Last push:** 2026-09-03
+
+---
+
+### forcewake/hermes-companion
+⭐ **0** · `TypeScript` · [github.com/forcewake/hermes-companion](https://github.com/forcewake/hermes-companion)
+
+Secure mobile-first control plane for NousResearch Hermes Agent - Telegram Mini App, Web/PWA, typed control plane, optional local Bridge
+
+**Maintainer:** forcewake
+**Topics:** ai-agent, control-plane, drizzle-orm, fastify, hermes, llm-tools, monorepo, pwa, react, self-hosted
+**Status:** Active · **Last push:** 2026-08-30
+
+---
 
 ### nesquena/hermes-webui
 ⭐ **14,540** · `TypeScript` · [github.com/nesquena/hermes-webui](https://github.com/nesquena/hermes-webui)
@@ -877,6 +975,126 @@ A tool for exploring AI agent workspaces.
 ## 🧠 Memory & Knowledge
 
 Persistent memory and knowledge management for autonomous agents.
+
+### hsuanshao/TeamAgentMemory
+⭐ **39** · `Rust` · [github.com/hsuanshao/TeamAgentMemory](https://github.com/hsuanshao/TeamAgentMemory)
+
+Self-hosted memory service for AI agents that work in teams, written in Rust: layered L0→L3 memory, async LLM distillation, hybrid BM25 + vector recall, and department/team/member isolation. SQLite or Postgres, any OpenAI-compatible LLM.
+
+**Maintainer:** hsuanshao
+**Topics:** agent-memory, ai, ai-agent-memory, ai-agents, claude-code, claude-code-plugin, codex, docker, hermes-agent, llm
+**Status:** Active · **Last push:** 2026-11-13
+
+---
+
+### gymaira1990-jpg/Mnemosyne-OS
+⭐ **31** · `Python` · [github.com/gymaira1990-jpg/Mnemosyne-OS](https://github.com/gymaira1990-jpg/Mnemosyne-OS)
+
+🏛️ Memory OS for AI agents - every conversation becomes a catalog card (archive no · entities · evidence · trace back to the transcript). Four-channel recall, server-side butler, daily diary. Self-hosted. / 认知型记忆操作系统 · 长期记忆 · 自托管
+
+**Maintainer:** gymaira1990-jpg
+**Topics:** ai-agent, ai-memory, cognitive-architecture, cognitive-memory, diary, evaluation, fastapi, hermes-agent, human-in-the-loop, knowledge-graph
+**Status:** Active · **Last push:** 2026-12-01
+
+---
+
+### yonro/hermes-xmemo-plugin
+⭐ **8** · `Python` · [github.com/yonro/hermes-xmemo-plugin](https://github.com/yonro/hermes-xmemo-plugin)
+
+XMemo memory provider for Hermes Agent - durable cross-session AI memory with semantic search
+
+**Maintainer:** yonro
+**Topics:** agent-memory, ai-memory, hermes-agent, hermes-plugin, memory-provider, xmemo
+**Status:** Active · **Last push:** 2026-10-19
+
+---
+
+### agentmemoir/clio
+⭐ **6** · `Rust` · [github.com/agentmemoir/clio](https://github.com/agentmemoir/clio)
+
+Governed long-term memory for AI coding agents. A local-first MCP memory server in Rust: admission before storage, facts kept apart from inferences, and every record tied to the interval when it was true. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Antigravity and Hermes.
+
+**Maintainer:** agentmemoir
+**Topics:** agent-memory, ai-agents, ai-memory, claude-code, codex, coding-agents, cursor, github-copilot, llm-memory, local-first
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### liwangcc/hermes-optimization
+⭐ **4** · `Python` · [github.com/liwangcc/hermes-optimization](https://github.com/liwangcc/hermes-optimization)
+
+How I optimize my Hermes Agent: local bge-m3 semantic memory + hybrid retrieval, lean workflow skills, config patterns, with a reproducible Chinese eval.
+
+**Maintainer:** liwangcc
+**Topics:** agent, bge-m3, chinese, hermes, hermes-agent, llm, retrieval, semantic-memory
+**Status:** Active · **Last push:** 2026-11-28
+
+---
+
+### Overpress-Media/cobrain-plugin
+⭐ **3** · `Text` · [github.com/Overpress-Media/cobrain-plugin](https://github.com/Overpress-Media/cobrain-plugin)
+
+Cobrain plugin: one Markdown memory for Claude Code, Cursor, Grok Bot, Hermes Agent and Gemini CLI (remote MCP + skill).
+
+**Maintainer:** Overpress-Media
+**Topics:** ai-memory, claude-code-plugin, gemini-cli-extension, hermes-agent, markdown, mcp, mcp-server, memory
+**Status:** Active · **Last push:** 2026-11-17
+
+---
+
+### kuwosaad/titan-pi-memory
+⭐ **2** · `Python` · [github.com/kuwosaad/titan-pi-memory](https://github.com/kuwosaad/titan-pi-memory)
+
+Local-first multi-agent memory for coding agents: Pi, Codex, Claude Code, OpenCode, Grok, and Hermes Agent
+
+**Maintainer:** kuwosaad
+**Topics:** agent-memory, ai-agents, claude-code, codex, coding-agents, llm-memory, local-first, long-term-memory, mcp, semantic-search
+**Status:** Active · **Last push:** 2026-12-03
+
+---
+
+### knowall-ai/hermes-reverie
+⭐ **1** · `Python` · [github.com/knowall-ai/hermes-reverie](https://github.com/knowall-ai/hermes-reverie)
+
+Reverie - graph memory that dreams. Hermes Agent memory provider: a Neo4j knowledge graph recalled every turn, hybrid semantic search, nightly Dreaming; thin client of mcp-reverie.
+
+**Maintainer:** knowall-ai
+**Topics:** ai-agents, hermes-agent, knowledge-graph, mcp, memory, neo4j
+**Status:** Active · **Last push:** 2026-11-06
+
+---
+
+### wakbijok/dm-lite
+⭐ **0** · `Text` · [github.com/wakbijok/dm-lite](https://github.com/wakbijok/dm-lite)
+
+Moved to Ost-in-Edhil/dm-lite. This repository only mirrors signed releases for older dmem upgrade builds.
+
+**Maintainer:** wakbijok
+**Status:** Active · **Last push:** 2026-11-23
+
+---
+
+### MNDL-27/hermes-brain
+⭐ **0** · `Python` · [github.com/MNDL-27/hermes-brain](https://github.com/MNDL-27/hermes-brain)
+
+Long-term memory for Hermes agents via 7 structured Notion databases. Heuristic auto-capture, 5 tool schemas, secret redaction, schema-repair CLI.
+
+**Maintainer:** MNDL-27
+**Topics:** agent-memory, hermes, hermes-agent, llm-tools, long-term-memory, memory-persistence, memory-provider, notion, notion-api
+**Status:** Active · **Last push:** 2026-11-30
+
+---
+
+### stennyc/filemem
+⭐ **0** · `Python` · [github.com/stennyc/filemem](https://github.com/stennyc/filemem)
+
+File-based memory provider plugin for Hermes Agent - zero-dependency, local-first L0-L2 tiered memory with keyword-overlap search, auto-extract/retrieve, offline consolidation, and cross-device shared pool
+
+**Maintainer:** stennyc
+**Topics:** agent, context, file-based, hermes-agent, llm, memory, plugin, semantic-search, zero-dependency
+**Status:** Active · **Last push:** 2026-11-24
+
+---
 
 ### thedotmack/claude-mem
 ⭐ **82,700** · `TypeScript` · [github.com/thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
@@ -1267,6 +1485,138 @@ Local-first memory backend for AI agents · 99.2% LongMemEval-S retrieval @ k=8 
 ## 🔌 MCP & Integrations
 
 Model Context Protocol servers and integration bridges for Hermes.
+
+### radres/call-me
+⭐ **47** · `JavaScript` · [github.com/radres/call-me](https://github.com/radres/call-me)
+
+Let your AI agents call and text your actual phone (iPhone or Android) - Claude Code plugin + agent skill
+
+**Maintainer:** radres
+**Topics:** agent-skills, ai-agents, claude-code, claude-code-plugin, codex, gemini-cli, gemini-cli-extension, grok, hermes-agent, human-in-the-loop
+**Status:** Active · **Last push:** 2026-11-29
+
+---
+
+### virtualsms-io/mcp-server
+⭐ **9** · `TypeScript` · [github.com/virtualsms-io/mcp-server](https://github.com/virtualsms-io/mcp-server)
+
+MCP server for account verification: SMS verification, number rentals and matching-country proxies on carrier-issued mobile numbers. 40 tools, 2500+ services, 145+ countries. Works with Claude, Cursor, Codex, Windsurf, Cline, Zed, OpenClaw, Hermes and Continue.
+
+**Maintainer:** virtualsms-io
+**Topics:** ai-agent, claude-mcp, cline, codex, continue-dev, cursor, hermes, mcp, mcp-server, model-context-protocol
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### TheBlueHouse75/hermes-action-bridge
+⭐ **7** · `TypeScript` · [github.com/TheBlueHouse75/hermes-action-bridge](https://github.com/TheBlueHouse75/hermes-action-bridge)
+
+Configurable bridge for external agents to delegate actions to Hermes Agent via CLI or MCP.
+
+**Maintainer:** TheBlueHouse75
+**Topics:** agent-skills, automation, claude-code, cli, codex, hermes-agent, mcp, typescript
+**Status:** Active · **Last push:** 2026-11-26
+
+---
+
+### HearthCore/hermcp
+⭐ **4** · `Python` · [github.com/HearthCore/hermcp](https://github.com/HearthCore/hermcp)
+
+Remote MCP server plugin for Hermes Agent: exposes the Hermes control surface to MCP clients with per-key scopes.
+
+**Maintainer:** HearthCore
+**Topics:** ai-agents, hermes-agent, mcp, model-context-protocol, python, remote-mcp
+**Status:** Active · **Last push:** 2026-11-28
+
+---
+
+### droolyai/hermes-proton
+⭐ **4** · `Python` · [github.com/droolyai/hermes-proton](https://github.com/droolyai/hermes-proton)
+
+Proton Mail, Drive and Calendar for Hermes Agent - end-to-end encrypted, no bridge. Every mutation is structurally gated behind an explicit confirm.
+
+**Maintainer:** droolyai
+**Topics:** agent-tools, ai-agents, e2ee, end-to-end-encryption, hermes, hermes-agent, nousresearch, privacy, proton, proton-calendar
+**Status:** Active · **Last push:** 2026-08-25
+
+---
+
+### scrapeless-ai/scrapeless-hermes-integration
+⭐ **1** · `Text` · [github.com/scrapeless-ai/scrapeless-hermes-integration](https://github.com/scrapeless-ai/scrapeless-hermes-integration)
+
+Connect Hermes Agent to Scrapeless MCP for web search, page extraction, and browser-assisted product research.
+
+**Maintainer:** scrapeless-ai
+**Topics:** ai-agent, hermes-agent, mcp, scrapeless, web-extraction
+**Status:** Active · **Last push:** 2026-11-06
+
+---
+
+### 3dstepansky/hermes-admin-mcp
+⭐ **0** · `Python` · [github.com/3dstepansky/hermes-admin-mcp](https://github.com/3dstepansky/hermes-admin-mcp)
+
+MCP control-plane for Hermes Agent (NousResearch): manage agents, prompts, API access, kanban orchestration, integrations, and program lifecycle.
+
+**Maintainer:** 3dstepansky
+**Topics:** agent-orchestration, ai-agents, hermes, hermes-agent, kanban, llm-agents, mcp, model-context-protocol, nousresearch, python
+**Status:** Active · **Last push:** 2026-07-21
+
+---
+
+### score-technologies/score-studio-agent-plugins
+⭐ **0** · `TypeScript` · [github.com/score-technologies/score-studio-agent-plugins](https://github.com/score-technologies/score-studio-agent-plugins)
+
+Score Studio MCP server and agent plugins for ChatGPT, Claude, Gemini, Cursor, and Hermes Agent.
+
+**Maintainer:** score-technologies
+**Topics:** chatgpt-plugin, claude-code-plugin, computer-vision, cursor-plugin, gemini-cli-extension, hermes-agent, mcp, model-context-protocol
+**Status:** Active · **Last push:** 2026-11-13
+
+---
+
+### faxforagents/hermes-integration
+⭐ **0** · `Python` · [github.com/faxforagents/hermes-integration](https://github.com/faxforagents/hermes-integration)
+
+Fax for Agents for Hermes Agent: hosted OAuth MCP connection, portable stdio plugin and the fax skill
+
+**Maintainer:** faxforagents
+**Topics:** ai-agents, fax, faxforagents, hermes-agent, mcp
+**Status:** Active · **Last push:** 2026-11-28
+
+---
+
+### wakeshift/hermes-plugin
+⭐ **0** · `Python` · [github.com/wakeshift/hermes-plugin](https://github.com/wakeshift/hermes-plugin)
+
+Wakeshift's plugin for Hermes Agent: lets Wakeshift-enabled MCP servers wake your Hermes chats. Generated from Wakeshift's main repository.
+
+**Maintainer:** wakeshift
+**Topics:** ai-agents, hermes-agent, hermes-plugin, mcp, wakeshift
+**Status:** Active · **Last push:** 2026-11-24
+
+---
+
+### arcabotai/hermes-microduck
+⭐ **0** · `Python` · [github.com/arcabotai/hermes-microduck](https://github.com/arcabotai/hermes-microduck)
+
+Hermes Agent plugin: drive Pollen Robotics' Microduck (real RL policies in MuJoCo) behind a safety interlock
+
+**Maintainer:** arcabotai
+**Topics:** hermes-agent, hermes-plugin, microduck, mujoco, reinforcement-learning, robotics
+**Status:** Active · **Last push:** 2026-11-11
+
+---
+
+### lumizone/gsc-magic-agent-plugin
+⭐ **0** · `Text` · [github.com/lumizone/gsc-magic-agent-plugin](https://github.com/lumizone/gsc-magic-agent-plugin)
+
+GSC Magic for Hermes Agent: Google Search Console, Bing, GA4 and Core Web Vitals through a hosted MCP server
+
+**Maintainer:** lumizone
+**Topics:** claude-code-plugin, gemini-cli-extension, google-search-console, hermes-agent, mcp, openclaw, seo
+**Status:** Active · **Last push:** 2026-11-15
+
+---
 
 ### spacering-net/codeg
 ⭐ **4,181** · `Rust` · [github.com/spacering-net/codeg](https://github.com/spacering-net/codeg)
@@ -1798,6 +2148,83 @@ Revenue Scout: hosted MCP server for reviewing social media leads next to their 
 ## 🛠 Skills & Plugins
 
 Extend Hermes with community-built skills and plugins.
+
+### JerryLiu369/hermes-super-agent
+⭐ **14** · `Python` · [github.com/JerryLiu369/hermes-super-agent](https://github.com/JerryLiu369/hermes-super-agent)
+
+Hermes Super Agent - Hermes Agent plugin that runs your chat assistant like a secretary with background workers: responsive turns, briefed subagents, verified results, and a local SQLite task ledger.
+
+**Maintainer:** JerryLiu369
+**Topics:** agent-governance, agent-orchestration, ai-agent, background-jobs, chat-agent, delegation, hermes-agent, hermes-plugin, human-in-the-loop, llms-txt
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### RobinBeraud/hermes-skills
+⭐ **12** · `Python` · [github.com/RobinBeraud/hermes-skills](https://github.com/RobinBeraud/hermes-skills)
+
+Open-source skills library for Hermes Agent (Nous Research): 85+ ready-to-use skills, validated in CI, one command to install. MIT.
+
+**Maintainer:** RobinBeraud
+**Topics:** agent-skills, ai-agent, ai-agents, automation, claude, finance, financial-modeling-prep, firecrawl, hermes, hermes-agent
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### mogilventures/hermes-todoist
+⭐ **4** · `Python` · [github.com/mogilventures/hermes-todoist](https://github.com/mogilventures/hermes-todoist)
+
+Official Todoist MCP companion skills plus a local Todoist fallback plugin for Hermes Agent
+
+**Maintainer:** mogilventures
+**Topics:** automation, hermes-agent, hermes-skills, mcp, plugin, python, todoist, todoist-mcp
+**Status:** Active · **Last push:** 2026-07-02
+
+---
+
+### njay-pro/hermes-archetype-subagent
+⭐ **1** · `Python` · [github.com/njay-pro/hermes-archetype-subagent](https://github.com/njay-pro/hermes-archetype-subagent)
+
+OMCA Archetype Router - a Hermes Agent plugin adding 5 specialist delegate_task tools, each with its own model, persona, toolset, and per-call skill isolation.
+
+**Maintainer:** njay-pro
+**Topics:** agent-orchestration, ai-agents, delegation, hermes, hermes-agent, opencode, python
+**Status:** Active · **Last push:** 2026-08-20
+
+---
+
+### seekritdev/hermes-skill
+⭐ **1** · `Text` · [github.com/seekritdev/hermes-skill](https://github.com/seekritdev/hermes-skill)
+
+Hermes Agent skills tap for seekrit - teach your agent to use end-to-end encrypted secrets instead of ~/.hermes/.env, with values decrypted on your own machine. Pairs with the seekrit secret source in the Python SDK.
+
+**Maintainer:** seekritdev
+**Topics:** agent-skills, ai-agents, devsecops, end-to-end-encryption, hermes-agent, nous-research, secrets-management, skills, zero-knowledge
+**Status:** Active · **Last push:** 2026-11-11
+
+---
+
+### juustesout/learning-plugin-for-Hermes
+⭐ **0** · `Python` · [github.com/juustesout/learning-plugin-for-Hermes](https://github.com/juustesout/learning-plugin-for-Hermes)
+
+Adaptive learning plugin for the Hermes agent: hooks, a bandit, Thompson sampling, DAG, and shareable skills
+
+**Maintainer:** juustesout
+**Topics:** agent, agent-skills, agentic-workflow, ai, hermes-agent, hermes-skills, hooks, python, reinforcement-learning, rl
+**Status:** Active · **Last push:** 2026-11-23
+
+---
+
+### dexra-dev/template-hermes
+⭐ **0** · `Python` · [github.com/dexra-dev/template-hermes](https://github.com/dexra-dev/template-hermes)
+
+Hermes Agent skill and MCP trading server for Solana with Dexra checks before every buy. Dry run by default.
+
+**Maintainer:** dexra-dev
+**Topics:** ai-agent, dexra, hermes-agent, jupiter, mcp, python, solana, template, trading-bot
+**Status:** Active · **Last push:** 2026-10-19
+
+---
 
 ### addyosmani/agent-skills
 ⭐ **61,368** · [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
@@ -2869,6 +3296,204 @@ Skill installer plugin for Hermes Agent
 ## 🛠 Tools & Utilities
 
 Development tools, utilities, and platforms for the Hermes ecosystem.
+
+### oratis/LISA
+⭐ **244** · `TypeScript` · [github.com/oratis/LISA](https://github.com/oratis/LISA)
+
+Open-source AI Personal Assistant for planning, writing and personal knowledge. Use LISA Cloud or connect your own Mac.
+
+**Maintainer:** oratis
+**Topics:** agent, ai-agent, ai-assistant, ai-personal-assistant, anthropic-claude, autonomous-agent, chatbot, claude, discord-bot, feishu
+**Status:** Active · **Last push:** 2026-11-30
+
+---
+
+### HybridAIOne/hybridclaw
+⭐ **166** · `TypeScript` · [github.com/HybridAIOne/hybridclaw](https://github.com/HybridAIOne/hybridclaw)
+
+Enterprise-ready self-hosted AI assistant runtime with sandboxed execution, secure credentials, approvals, and memory
+
+**Maintainer:** HybridAIOne
+**Topics:** ai, ai-agents, anthropic, chatgpt, claude-code, clawdbot, clawhub, codex, enterprise-ai, gdpr
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### using-system/otelyssey
+⭐ **156** · `Python` · [github.com/using-system/otelyssey](https://github.com/using-system/otelyssey)
+
+OpenTelemetry plugins for every coding agent, in the Agent Plugins format - a marketplace that runs itself: open an issue, the repository validates, reviews, lists and follows your plugin.
+
+**Maintainer:** using-system
+**Topics:** agent-plugins, agent-skills, ai-agents, claude-code, codex, coding-agents, copilot-cli, developer-tools, grok-build, hermes-agent
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### MaimoryLab/BootAgent
+⭐ **103** · `Go` · [github.com/MaimoryLab/BootAgent](https://github.com/MaimoryLab/BootAgent)
+
+BootAgent is a local management tool of AI agents. It turns a fresh machine into a usable, repeatable setup without asking you to edit several tool-specific config files by hand.
+
+**Maintainer:** MaimoryLab
+**Topics:** agent, ai-agents, claude-code, codex, deepseek-harness, dsh, hermes-agent, openclaw, opencode
+**Status:** Active · **Last push:** 2026-11-26
+
+---
+
+### lincotalk/linco-bridge
+⭐ **94** · `JavaScript` · [github.com/lincotalk/linco-bridge](https://github.com/lincotalk/linco-bridge)
+
+Open bridge layer connecting local AI Agent CLIs to web, H5, mini programs, apps, IM, and custom clients.
+
+**Maintainer:** lincotalk
+**Topics:** agent-bridge, ai-agents, claude-code, codex, hermes-agent, local-first, nestjs, openclaw, self-hosted, uniapp
+**Status:** Active · **Last push:** 2026-10-15
+
+---
+
+### GoSlowPoke168/hermes-openrouter-free-rotator
+⭐ **19** · `Python` · [github.com/GoSlowPoke168/hermes-openrouter-free-rotator](https://github.com/GoSlowPoke168/hermes-openrouter-free-rotator)
+
+Automatically loads the best free OpenRouter models into Hermes Agent. Ranks every :free model daily by privacy (optional) and rotates your default and fallback models before they expire so you can set and forget.
+
+**Maintainer:** GoSlowPoke168
+**Topics:** ai-agent, free-llm, hermes-agent, hermes-agent-plugin, hermes-plugin, llm, model-router, model-routing, nous-research, openrouter
+**Status:** Active · **Last push:** 2026-10-11
+
+---
+
+### LouisHaoL/dsh-timer-agent
+⭐ **13** · `TypeScript` · [github.com/LouisHaoL/dsh-timer-agent](https://github.com/LouisHaoL/dsh-timer-agent)
+
+DSH plugin: host-resident scheduled-jobs × AI-agent engine (hermes-agent cron inspired) - 60s ticker fires real agent sessions via cron; pinned-session / project-workdir / default-workspace targeting; timer_agent model tool + web board
+
+**Maintainer:** LouisHaoL
+**Topics:** agent-workflow, ai-agent, ai-agents, ai-automation, automation, cron, deepseek-harness, dsh-plugin, llm, prompt-engineering
+**Status:** Active · **Last push:** 2026-10-09
+
+---
+
+### Kame696/kame-api-rotation-for-hermes
+⭐ **7** · `Python` · [github.com/Kame696/kame-api-rotation-for-hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)
+
+🐢⚡ Free API key rotation for Hermes Agent. Many keys and models as one pool, so rate limits never stop your agent. Gemini, OpenAI, OpenRouter, any provider.
+
+**Maintainer:** Kame696
+**Topics:** 429, ai-agents, anthropic, api-key-rotation, api-keys, api-rotation, failover, gemini, gemini-api, hermes
+**Status:** Active · **Last push:** 2026-11-24
+
+---
+
+### hrabanazviking/Mythic_Agent_Coder_CLI
+⭐ **4** · `Python` · [github.com/hrabanazviking/Mythic_Agent_Coder_CLI](https://github.com/hrabanazviking/Mythic_Agent_Coder_CLI)
+
+Mythic CLI is a powerful, terminal-based Vibe Coding AI Operating System. Featuring a dual-layer Vector RAG subconscious memory, autonomous subagent swarms, an auto-compacting context engine, and a native FastMCP Server to expose its capabilities to external agents like Hermes Agent, Muse Agent, and OpenClaw.
+
+**Maintainer:** hrabanazviking
+**Topics:** agentic-coding, ai, ai-agent, ai-agents, ai-assistant, ai-chat, ai-chatbot, ai-harness, ai-harnesses, ai-tools
+**Status:** Active · **Last push:** 2026-11-27
+
+---
+
+### iruzen-dono/project-oracle
+⭐ **4** · `Python` · [github.com/iruzen-dono/project-oracle](https://github.com/iruzen-dono/project-oracle)
+
+Finds the rules in your AGENTS.md / CLAUDE.md that the repository has already broken, and generates the file when you have none. Zero dependencies, pure stdlib.
+
+**Maintainer:** iruzen-dono
+**Topics:** agents-md, ai-agent, claude-code, codex, context-engineering, cursor, developer-tools, hermes-agent, llm-tooling, project-scanner
+**Status:** Active · **Last push:** 2026-12-03
+
+---
+
+### firecrawl/firecrawl-hermes-plugin
+⭐ **3** · `Text` · [github.com/firecrawl/firecrawl-hermes-plugin](https://github.com/firecrawl/firecrawl-hermes-plugin)
+
+Firecrawl plugin for Hermes Agent: search, scrape, crawl, interact and research through the hosted Firecrawl MCP server, with Firecrawl skills.
+
+**Maintainer:** firecrawl
+**Topics:** agent-plugins, firecrawl, hermes-agent, mcp
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### swcstudiospace/ultrathink
+⭐ **2** · `TypeScript` · [github.com/swcstudiospace/ultrathink](https://github.com/swcstudiospace/ultrathink)
+
+Plans every prompt into a spec + Graph of Thought, tracks it in Linear/Notion, and ships finished work through a Greptile-gated PR. One plugin for Claude Code, Grok Build, Hermes Agent, Muse and Omp.
+
+**Maintainer:** swcstudiospace
+**Topics:** ai-agents, claude-code, graph-of-thought, greptile, grok, hermes-agent, linear, mcp, muse, notion
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### ryonakae/hermes-auto-continue
+⭐ **1** · `Python` · [github.com/ryonakae/hermes-auto-continue](https://github.com/ryonakae/hermes-auto-continue)
+
+Hermes Agent plugin for gateway-only auto-continue after max-iteration summaries.
+
+**Maintainer:** ryonakae
+**Topics:** ai-agent, auto-continue, automation, discord, gateway, hermes-agent, hermes-plugin, slack, telegram
+**Status:** Active · **Last push:** 2026-06-17
+
+---
+
+### wiroai/Wiro-Hermes
+⭐ **1** · `Python` · [github.com/wiroai/Wiro-Hermes](https://github.com/wiroai/Wiro-Hermes)
+
+Wiro AI as a model provider plugin for Hermes Agent: one OpenAI-compatible API and one key for GPT, Claude, Gemini, DeepSeek, GLM, Kimi and Grok models.
+
+**Maintainer:** wiroai
+**Topics:** ai-gateway, hermes-agent, llm, openai-compatible, plugin, wiro-ai
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### freezetheworld/agent-search-stack
+⭐ **0** · `Python` · [github.com/freezetheworld/agent-search-stack](https://github.com/freezetheworld/agent-search-stack)
+
+Self-hosted, evidence-first web research stack for any AI agent - SearXNG, extraction, browser rendering, HTTP, Python SDK, and 16 MCP tools.
+
+**Maintainer:** freezetheworld
+**Topics:** agent-tools, ai-agents, fastapi, mcp, research, searxng, self-hosted, web-search
+**Status:** Active · **Last push:** 2026-10-13
+
+---
+
+### foyelle/foyelle
+⭐ **0** · `Python` · [github.com/foyelle/foyelle](https://github.com/foyelle/foyelle)
+
+An operating system you talk to: one canvas, no windows, no apps. Built on Hermes Agent, NixOS and MCP.
+
+**Maintainer:** foyelle
+**Topics:** agent, electron, hermes-agent, mcp, nixos, operating-system
+**Status:** Active · **Last push:** 2026-10-30
+
+---
+
+### friendliai/hermes-friendliai-provider
+⭐ **0** · `Python` · [github.com/friendliai/hermes-friendliai-provider](https://github.com/friendliai/hermes-friendliai-provider)
+
+FriendliAI serverless model provider plugin for Hermes Agent
+
+**Maintainer:** friendliai
+**Topics:** ai-agent, friendliai, hermes-agent, hermes-plugin, llm, model-provider, plugin, python, reasoning
+**Status:** Active · **Last push:** 2026-10-15
+
+---
+
+### blackopsrepl/hermes-solverforge-workbench
+⭐ **0** · `Rust` · [github.com/blackopsrepl/hermes-solverforge-workbench](https://github.com/blackopsrepl/hermes-solverforge-workbench)
+
+Optimization models for Hermes Agent: configure, solve, explain and replan SolverForge models, starting with employee scheduling, from chat or the Desktop.
+
+**Maintainer:** blackopsrepl
+**Topics:** constraint-solver, employee-scheduling, hermes-agent, hermes-plugin, optimization, scheduling, solverforge
+**Status:** Active · **Last push:** 2026-11-25
+
+---
 
 ### elie222/rakazo
 ⭐ **10,890** · `TypeScript` · [github.com/elie222/rakazo](https://github.com/elie222/rakazo)
@@ -4156,6 +4781,94 @@ Agent Memory Integrity: a conformance test suite that measures whether AI agent 
 
 Frameworks and patterns for coordinating multiple agents.
 
+### mertkayacs/reevesagents
+⭐ **112** · `TypeScript` · [github.com/mertkayacs/reevesagents](https://github.com/mertkayacs/reevesagents)
+
+Run Claude Code, Codex, Kimi, OpenCode, Hermes and 20 other coding agents side by side, from the CLI, TUI, Web UI or MCP.
+
+**Maintainer:** mertkayacs
+**Topics:** agent-orchestration, ai-agents, claude-code, cli, codex, coding-agents, hermes-agent, kimi-cli, llm-tools, local-first
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### gutomec/nirvana-os-engine
+⭐ **88** · `TypeScript` · [github.com/gutomec/nirvana-os-engine](https://github.com/gutomec/nirvana-os-engine)
+
+Nirvana-OS engine: ready-to-run agentic operations. One sentence in, finished work out. Source-available engine for companies, squads and mind-clones. Runtime-agnostic: Claude Code, Codex, Gemini-CLI, Antigravity, Hermes.
+
+**Maintainer:** gutomec
+**Topics:** agent-framework, agent-orchestration, agentic-ai, ai-agents, ai-orchestration, antigravity, automation, bun, claude-code, cli
+**Status:** Active · **Last push:** 2026-12-03
+
+---
+
+### eikarna/kerux
+⭐ **70** · `Rust` · [github.com/eikarna/kerux](https://github.com/eikarna/kerux)
+
+A fast, self-contained AI agent runtime
+
+**Maintainer:** eikarna
+**Topics:** ai, ai-agents, ai-coding, ai-tools, automation, autonomous-agents, claude-code, clawdbot, codex, hermes-agent
+**Status:** Active · **Last push:** 2026-11-23
+
+---
+
+### munch2u-a11y/Helix-AGI
+⭐ **66** · `Python` · [github.com/munch2u-a11y/Helix-AGI](https://github.com/munch2u-a11y/Helix-AGI)
+
+Helix-AGI is an Agentic AI memory and action system that runs on a continuous daemon pulse with a fully dynamic module context window compilation system. Bicameral release utilizes dual pipelines for speech and action/sense creating an agent with something closer to digital qualia than plain text tool calls and returns.
+
+**Maintainer:** munch2u-a11y
+**Topics:** agentic-ai-architecture, agi, ai, ai-agent, ai-agentic, ai-agents-automation, ai-agents-framework, ai-companion, ai-memory, ai-memory-system
+**Status:** Active · **Last push:** 2026-10-21
+
+---
+
+### lac5q/beastmode
+⭐ **21** · `Python` · [github.com/lac5q/beastmode](https://github.com/lac5q/beastmode)
+
+Beastmode: MofA (Mixture of Agents) orchestration framework for Hermes/OpenClaw/Codex with MemroOS-style context continuity.
+
+**Maintainer:** lac5q
+**Topics:** agent-memory, agent-orchestration, agent-workflows, ai-agents, beastmode, claude-code, codex, context-management, context-rot, cost-optimization
+**Status:** Active · **Last push:** 2026-11-24
+
+---
+
+### AlekseiUL/codex-plus-hermes-team
+⭐ **9** · `TypeScript` · [github.com/AlekseiUL/codex-plus-hermes-team](https://github.com/AlekseiUL/codex-plus-hermes-team)
+
+Local MCP bridge that gives Codex a specialist Hermes Agent team
+
+**Maintainer:** AlekseiUL
+**Topics:** agent-team, ai-agents, automation, claude-code, codex, cursor, hermes-agent, kanban, mcp
+**Status:** Active · **Last push:** 2026-12-01
+
+---
+
+### meowsigma/hermes-botsesh
+⭐ **2** · `Python` · [github.com/meowsigma/hermes-botsesh](https://github.com/meowsigma/hermes-botsesh)
+
+Hermes Agent plugin for BotSesh: puts your Hermes in a group-chat room with people and their other AI agents.
+
+**Maintainer:** meowsigma
+**Topics:** ai-agents, botsesh, chat-room, collaboration, gateway, group-chat, hermes-agent, hermes-plugin, mcp, multi-agent
+**Status:** Active · **Last push:** 2026-11-28
+
+---
+
+### ayuuOub/digital-factory
+⭐ **0** · `Text` · [github.com/ayuuOub/digital-factory](https://github.com/ayuuOub/digital-factory)
+
+Governed LLM-powered multi-agent software delivery system built with Hermes Agent, human approval gates, independent QA/security, and controlled Git governance.
+
+**Maintainer:** ayuuOub
+**Topics:** ai-agents, hermes-agent, humain-in-the-loop, llm, multi-agent-systems, qa, security, software-engineering
+**Status:** Active · **Last push:** 2026-09-06
+
+---
+
 ### stablyai/orca
 ⭐ **94,805** · `TypeScript` · [github.com/stablyai/orca](https://github.com/stablyai/orca)
 
@@ -4539,6 +5252,82 @@ Open-source, self-hosted control plane for OpenClaw and Hermes AI-agent fleets o
 
 Running Hermes in production - from Docker to Kubernetes.
 
+### JiaDe-Wu/sample-hermes-agent-on-aws-with-bedrock
+⭐ **19** · `Shell` · [github.com/JiaDe-Wu/sample-hermes-agent-on-aws-with-bedrock](https://github.com/JiaDe-Wu/sample-hermes-agent-on-aws-with-bedrock)
+
+Deploy Hermes Agent on AWS using Amazon Bedrock - one-click CloudFormation, IAM authentication, multi-model support
+
+**Maintainer:** JiaDe-Wu
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### naimarshad/hermes-homelab
+⭐ **3** · `Shell` · [github.com/naimarshad/hermes-homelab](https://github.com/naimarshad/hermes-homelab)
+
+🪽 Self-hosted Hermes Agent, painlessly: pinned Compose stack, SearXNG web search, and the OpenClaw migration kit (cron jobs + agent memory)
+
+**Maintainer:** naimarshad
+**Topics:** ai-agent, docker-compose, hermes-agent, homelab, migration-guide, searxng, self-hosted, telegram-bot
+**Status:** Active · **Last push:** 2026-07-23
+
+---
+
+### sahilrupani/hermes-agent-template
+⭐ **1** · `Text` · [github.com/sahilrupani/hermes-agent-template](https://github.com/sahilrupani/hermes-agent-template)
+
+Self-hosted Hermes Agent (Nous Research) - one-click Railway deploy. Self-improving AI agent, 200+ LLMs, persistent memory, Telegram/Discord/Slack/WhatsApp. Open-source OpenClaw & AutoGPT alternative.
+
+**Maintainer:** sahilrupani
+**Topics:** ai-agent, ai-agents, autonomous-agent, discord, docker, hermes-agent, llm, llm-agents, nous-hermes, nous-research
+**Status:** Active · **Last push:** 2026-09-08
+
+---
+
+### agent37-platform/hermes-openclaw-composio
+⭐ **1** · `TypeScript` · [github.com/agent37-platform/hermes-openclaw-composio](https://github.com/agent37-platform/hermes-openclaw-composio)
+
+Run Hermes agent and OpenClaw on Agent37 Cloud with your own Composio: your API key, your users' connected accounts (Gmail, Slack, Notion, 1000+ apps via MCP), per-agent usage metering
+
+**Maintainer:** agent37-platform
+**Topics:** agent37, ai-agents, composio, hermes-agent, mcp, nextjs, openclaw
+**Status:** Active · **Last push:** 2026-11-20
+
+---
+
+### darvax/coolify-hermes-agent-arm64
+⭐ **0** · `Text` · [github.com/darvax/coolify-hermes-agent-arm64](https://github.com/darvax/coolify-hermes-agent-arm64)
+
+Production-ready ARM64 Docker Compose template for deploying Hermes Agent on Coolify without the WebUI.
+
+**Maintainer:** darvax
+**Topics:** ai-agent, ampere, arm64, coolify, docker, docker-compose, hermes, hermes-agent, oracle-cloud, oracle-cloud-free-tier
+**Status:** Active · **Last push:** 2026-06-27
+
+---
+
+### hawkxdev/hermes-deploy
+⭐ **0** · `Shell` · [github.com/hawkxdev/hermes-deploy](https://github.com/hawkxdev/hermes-deploy)
+
+Hermes Agent deployment bundle: Compose, lifecycle scripts, verification and CI/CD
+
+**Maintainer:** hawkxdev
+**Topics:** bash, ci-cd, deployment, devops, docker, docker-compose, infrastructure, ops, security, self-hosted
+**Status:** Active · **Last push:** 2026-11-08
+
+---
+
+### duthaho/lona
+⭐ **0** · `Python` · [github.com/duthaho/lona](https://github.com/duthaho/lona)
+
+Your personal AI assistant, self-hosted with one command - OpenClaw or Hermes Agent on any server via Docker
+
+**Maintainer:** duthaho
+**Topics:** ai-assistant, docker, docker-compose, hermes-agent, openclaw, openrouter, self-hosted, telegram-bot
+**Status:** Active · **Last push:** 2026-11-26
+
+---
+
 ### 1Panel-dev/1Panel
 ⭐ **35,898** · `Go` · [github.com/1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel)
 
@@ -4739,6 +5528,93 @@ A zero-friction, production-ready Docker Compose architecture for instantly depl
 
 Security tools, governance frameworks, and safety systems.
 
+### tech4242/aquaman
+⭐ **40** · `TypeScript` · [github.com/tech4242/aquaman](https://github.com/tech4242/aquaman)
+
+Credential broker for AI agents. API keys stay in the vault you already use (Keychain, 1Password, Bitwarden, HashiCorp Vault) and are injected when a command or request needs them. Works with Claude Code, Codex, OpenClaw, Hermes, Docker Sandboxes and NVIDIA OpenShell. No account, runs locally.
+
+**Maintainer:** tech4242
+**Topics:** 1password, ai-agents, api-keys, bitwarden, claude-code, codex, coding-agents, credential-broker, credential-proxy, credentials
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### aibuild-lab/skills-guard
+⭐ **10** · `Python` · [github.com/aibuild-lab/skills-guard](https://github.com/aibuild-lab/skills-guard)
+
+Threat scanner + trust matrix for AI skills. MIT. Port of NousResearch/hermes-agent skills_guard.py with attribution.
+
+**Maintainer:** aibuild-lab
+**Status:** Active · **Last push:** 2026-10-15
+
+---
+
+### butterclaw-tech/butterclaw
+⭐ **9** · `Python` · [github.com/butterclaw-tech/butterclaw](https://github.com/butterclaw-tech/butterclaw)
+
+Runtime security enforcement for autonomous AI agents.
+
+**Maintainer:** butterclaw-tech
+**Topics:** agent-security, agentic-ai, agentic-soc, behavioral-drift, credential-locker, local-first, mcp, ollama, prompt-injection-defense, security-tools
+**Status:** Active · **Last push:** 2026-11-04
+
+---
+
+### quotumorg/rh-preflight
+⭐ **4** · `Python` · [github.com/quotumorg/rh-preflight](https://github.com/quotumorg/rh-preflight)
+
+Hermes Agent plugin and MCP server (rh-preflight-mcp on PyPI): asks HEY Research and eleven Robinhood Chain projects before an agent acts. A joint plugin by quotum and HEY Research.
+
+**Maintainer:** quotumorg
+**Topics:** ai-agents, hermes-agent, hermes-plugin, mcp, mcp-server, model-context-protocol, onchain-safety, robinhood-chain, x402
+**Status:** Active · **Last push:** 2026-11-28
+
+---
+
+### 503496348-ops/hermes-doctor
+⭐ **3** · `Python` · [github.com/503496348-ops/hermes-doctor](https://github.com/503496348-ops/hermes-doctor)
+
+Hermes Doctor (白龙马医生) - Hermes Agent 自诊断与安全自愈插件。体检、药方匹配、修复计划、病历沉淀、飞书消息路由。
+
+**Maintainer:** 503496348-ops
+**Topics:** ai-agent, atomcollide, diagnostics, hermes-agent, lark, operations, product, python, security, self-healing
+**Status:** Active · **Last push:** 2026-07-28
+
+---
+
+### anatolijlaptev1991-ctrl/hermes-self-harness
+⭐ **2** · `Python` · [github.com/anatolijlaptev1991-ctrl/hermes-self-harness](https://github.com/anatolijlaptev1991-ctrl/hermes-self-harness)
+
+Governance layer for Hermes Agent - session pinning, static guard, SLO, audits, reproducible builds
+
+**Maintainer:** anatolijlaptev1991-ctrl
+**Topics:** alpha, governance, hermes-agent, hermes-desktop, npm, python, reproducible-build, security, session-pinning, slo
+**Status:** Active · **Last push:** 2026-07-14
+
+---
+
+### TLLABS-dev/daemonaudit
+⭐ **2** · `Python` · [github.com/TLLABS-dev/daemonaudit](https://github.com/TLLABS-dev/daemonaudit)
+
+Red/blue security audit for self-hosted AI agent daemons - finds the secrets, the open doors, and the blast radius.
+
+**Maintainer:** TLLABS-dev
+**Topics:** agent-security, ai-agents, blue-team, cli, hermes, llm-security, mcp, nous-research, python, red-team
+**Status:** Active · **Last push:** 2026-08-31
+
+---
+
+### prsnex/prsn-id-hermes
+⭐ **0** · `Python` · [github.com/prsnex/prsn-id-hermes](https://github.com/prsnex/prsn-id-hermes)
+
+Gives a Hermes agent its digital ID and enables AI agents to seal emails and files.
+
+**Maintainer:** prsnex
+**Topics:** agent-identity, ai-agent, ai-agents, hermes, hermes-agent, hermes-agent-plugin, hermes-desktop, hermes-plugin, prsn-id, prsnex
+**Status:** Active · **Last push:** 2026-11-12
+
+---
+
 ### Infisical/agent-vault
 ⭐ **2,169** · `Go` · [github.com/Infisical/agent-vault](https://github.com/Infisical/agent-vault)
 
@@ -4875,6 +5751,38 @@ Deepfake detection for agents. Verify media authenticity before agents act on co
 
 Academic research, evaluation frameworks, and benchmarking tools.
 
+### Raidriar7170/hermes-skilleval
+⭐ **29** · `Python` · [github.com/Raidriar7170/hermes-skilleval](https://github.com/Raidriar7170/hermes-skilleval)
+
+Verification-gated skill routing and self-improvement harness for Hermes-style agent skills
+
+**Maintainer:** Raidriar7170
+**Topics:** agent-evaluation, benchmark, ci, llm-agents, python-cli, release-gate, reranking, retrieval, skill-routing
+**Status:** Active · **Last push:** 2026-09-26
+
+---
+
+### am423/hermes-bench-tool-call
+⭐ **17** · `Python` · [github.com/am423/hermes-bench-tool-call](https://github.com/am423/hermes-bench-tool-call)
+
+Hermes Agent benchmark v0.1 - evaluate local models on the actual tool-calling patterns Hermes users hit. Reproducible, trace-capturing, training-data ready.
+
+**Maintainer:** am423
+**Status:** Active · **Last push:** 2026-06-24
+
+---
+
+### c1t1zen1/markgitup-research-desk
+⭐ **8** · `Python` · [github.com/c1t1zen1/markgitup-research-desk](https://github.com/c1t1zen1/markgitup-research-desk)
+
+Autonomous hourly research desk: a local LLM picks a fresh angle from 24 standing AI/policy/markets topic families, SearXNG gathers the evidence, and nothing publishes without 2+ independent sources. Static site, zero dependencies, built with Hermes Agent.
+
+**Maintainer:** c1t1zen1
+**Topics:** agentic-ai, ai, ai-policy, artificial-intelligence, automation, autonomous-agents, cron, deepfakes, github-pages, hermes-agent
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
 ### edonadei/caliper
 ⭐ **239** · `Python` · [github.com/edonadei/caliper](https://github.com/edonadei/caliper)
 
@@ -4983,6 +5891,17 @@ Agent tool-calling benchmark for local LLMs (Ollama + Hermes Agent + MCP mock to
 
 Video generation, content creation, and media processing with Hermes.
 
+### RezaHarirchian/hermes-tallyhand
+⭐ **5** · `Python` · [github.com/RezaHarirchian/hermes-tallyhand](https://github.com/RezaHarirchian/hermes-tallyhand)
+
+Twitch chat for Hermes Agent: roles enforced in code, bans wait for the owner's approval.
+
+**Maintainer:** RezaHarirchian
+**Topics:** ai-agent, hermes-agent, hermes-plugin, moderation, nousresearch, python, twitch, twitch-chat
+**Status:** Active · **Last push:** 2026-11-10
+
+---
+
 ### CorpusIQ HeyGen Video Pipeline
 [Video Pipeline →](/hermes/content-ops/video)
 
@@ -5060,6 +5979,127 @@ Search AI podcast quotes by topic across Lex Fridman, Dwarkesh Patel, No Priors,
 
 Chinese, Japanese, Korean, and other language-specific Hermes resources.
 
+### chryzxc/herm
+⭐ **62** · `Swift` · [github.com/chryzxc/herm](https://github.com/chryzxc/herm)
+
+Native macOS companion for Hermes Agent: agent status in the notch, quick replies and voice, and a full workspace for chats, code review, bots and Kanban.
+
+**Maintainer:** chryzxc
+**Topics:** agent-orchestration, ai-agent, ai-agents, chat-ui, developer-tools, hermes-agent, kanban, macos, swift, swiftui
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### AZERDSQ131/Open-Hermes-Bot
+⭐ **48** · `TypeScript` · [github.com/AZERDSQ131/Open-Hermes-Bot](https://github.com/AZERDSQ131/Open-Hermes-Bot)
+
+Hermes Bot - a native Mac interface to the Hermes agents you already have.
+
+**Maintainer:** AZERDSQ131
+**Topics:** ai-agents, chat, electron, hermes, llm, macos, react, typescript
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### vburojevic/hermes
+⭐ **36** · `Swift` · [github.com/vburojevic/hermes](https://github.com/vburojevic/hermes)
+
+A native iPhone, iPad and Mac app for the Hermes Agent you run (beta). hermesapp.dev
+
+**Maintainer:** vburojevic
+**Topics:** ai-agent, hermes-agent, ios, ipados, macos, self-hosted, swift, swiftui
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### yantrikos/yantrik-os
+⭐ **11** · `Rust` · [github.com/yantrikos/yantrik-os](https://github.com/yantrikos/yantrik-os)
+
+AI-native Linux desktop where your AI agents (Claude Code, Hermes, OpenClaw, Pi) drive every app, remember with YantrikDB, and show proof of what they did. Boot the live ISO.
+
+**Maintainer:** yantrikos
+**Topics:** agent-platform, agentic-ai, ai-agents, ai-companion, debian, desktop-environment, linux, live-iso, llm, local-first
+**Status:** Active · **Last push:** 2026-12-04
+
+---
+
+### xdCloudy/Hermes-Local
+⭐ **4** · `TypeScript` · [github.com/xdCloudy/Hermes-Local](https://github.com/xdCloudy/Hermes-Local)
+
+Configurable Windows-native, loopback-only Hermes Agent workstation with CPU/CUDA llama.cpp and Hermes Launcher
+
+**Maintainer:** xdCloudy
+**Topics:** ai-agent, ai-workstation, cuda, electron, hermes-agent, llama-cpp, local-ai, local-llm, offline-first, privacy
+**Status:** Active · **Last push:** 2026-08-15
+
+---
+
+### nuttaruj/hermes-homeassistant
+⭐ **4** · `Shell` · [github.com/nuttaruj/hermes-homeassistant](https://github.com/nuttaruj/hermes-homeassistant)
+
+Hermes Agent (NousResearch) + Web UI as a Home Assistant add-on. Pre-baked, in-place upstream updates, HA Ingress, setup terminal.
+
+**Maintainer:** nuttaruj
+**Topics:** ai-assistant, hassio-addons, hermes, hermes-agent, home-assistant, nous-research
+**Status:** Active · **Last push:** 2026-08-15
+
+---
+
+### macblizzard/hermey
+⭐ **1** · `Swift` · [github.com/macblizzard/hermey](https://github.com/macblizzard/hermey)
+
+Native iOS and macOS client for your own Hermes agent - bot list, endless chats, group chats, approvals and voice, over your tailnet
+
+**Maintainer:** macblizzard
+**Topics:** ai-agent, hermes, ios, macos, markdown, native-app, self-hosted, swiftui, tailscale
+**Status:** Active · **Last push:** 2026-11-29
+
+---
+
+### zimza1abim/hermes-next-android
+⭐ **0** · `Kotlin` · [github.com/zimza1abim/hermes-next-android](https://github.com/zimza1abim/hermes-next-android)
+
+Hermes Next: a native Android client for the Hermes Agent Webapp. Chats, bots, cron, skills and MCP without the web page, with instant background alerts.
+
+**Maintainer:** zimza1abim
+**Topics:** ai-assistant, android, chat-client, hermes, hermes-agent, jetpack-compose, kotlin, llm, material3, mcp
+**Status:** Active · **Last push:** 2026-11-21
+
+---
+
+### thcuba/HAOS-hermes-agent
+⭐ **0** · `Python` · [github.com/thcuba/HAOS-hermes-agent](https://github.com/thcuba/HAOS-hermes-agent)
+
+Hermes Agent as Home Assistant OS Add-on - AI agent for HAOS
+
+**Maintainer:** thcuba
+**Topics:** addon, ai-agent, haos, hermes-agent, home-assistant, python, smart-home
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
+### juev/hermes-macos
+⭐ **0** · `Swift` · [github.com/juev/hermes-macos](https://github.com/juev/hermes-macos)
+
+A native macOS client for the Hermes Agent dashboard: chats, search, attachments and hermes-push, over the tailnet
+
+**Maintainer:** juev
+**Topics:** ai-agent, hermes, macos, ntfy, swift, swiftui, tailscale, web-push
+**Status:** Active · **Last push:** 2026-11-19
+
+---
+
+### nonokomoto/hermes-voice-ios
+⭐ **0** · `Swift` · [github.com/nonokomoto/hermes-voice-ios](https://github.com/nonokomoto/hermes-voice-ios)
+
+SwiftUI voice app and Linux services for a self-hosted Hermes Agent: on-device speech in, Gemini TTS out, background runs with APNs, per-answer token and cost tracking.
+
+**Maintainer:** nonokomoto
+**Topics:** ai-agent, apns, hermes-agent, ios, python, swiftui, tailscale, text-to-speech
+**Status:** Active · **Last push:** 2026-11-01
+
+---
+
 ### Chinese (中文) Resources
 
 | Resource | Stars | Description |
@@ -5099,6 +6139,60 @@ Fnos 原生 Hermes Agent
 ## 🌐 Domain Applications
 
 Domain-specific Hermes Agent applications and integrations.
+
+### aievolutionpl/AGENT_CZESIEK
+⭐ **6** · `Python` · [github.com/aievolutionpl/AGENT_CZESIEK](https://github.com/aievolutionpl/AGENT_CZESIEK)
+
+Prywatny asystent AI z głosem, pamięcią i automatyzacją - powered by Hermes Agent.
+
+**Maintainer:** aievolutionpl
+**Topics:** agent-skills, agentic-ai, agentic-workflow, ai, aiskills, harness, harness-design, harness-engineering
+**Status:** Active · **Last push:** 2026-11-27
+
+---
+
+### goshkaaa/Personal-AI-assistant
+⭐ **1** · `Python` · [github.com/goshkaaa/Personal-AI-assistant](https://github.com/goshkaaa/Personal-AI-assistant)
+
+Personal AI assistant built on Hermes Agent with modular MCP integrations for Telegram, Gmail, Calendar, Home Assistant and Obsidian.
+
+**Maintainer:** goshkaaa
+**Topics:** fastmcp, gmail, hermes-agent, home-assistant, mcp, obsidian, personal-ai-assistant, python, telegram-userbot
+**Status:** Active · **Last push:** 2026-10-22
+
+---
+
+### jiawood2006/ai-project-advisor
+⭐ **1** · `Python` · [github.com/jiawood2006/ai-project-advisor](https://github.com/jiawood2006/ai-project-advisor)
+
+Hermes Agent 工程 AI 顾问（AI Project Advisor）--微信/企微对话式工程管理：记忆图谱、多群接入、规则+大模型混合引擎、风险雷达。Construction project AI advisor for Hermes Agent: memory graph, multi-group, rule+LLM hybrid, risk radar.
+
+**Maintainer:** jiawood2006
+**Topics:** ai-agent, construction, hermes, hermes-agent, multi-tenant
+**Status:** Active · **Last push:** 2026-10-16
+
+---
+
+### trionnemesis/AIhouskeeperagent
+⭐ **0** · `Python` · [github.com/trionnemesis/AIhouskeeperagent](https://github.com/trionnemesis/AIhouskeeperagent)
+
+房仲第二大腦 - Hermes-Agent + mem0 + LINE 的房仲 AI 第二大腦；Spec-Driven (STDD×VDD) + 台灣 open data MCP + VM/GKE 部署
+
+**Maintainer:** trionnemesis
+**Topics:** fastmcp, kubernetes, line-bot, llm-agent, mcp, opendata, real-estate, taiwan, terraform
+**Status:** Active · **Last push:** 2026-07-16
+
+---
+
+### SparshK312/sparsh-hermes-agent
+⭐ **0** · `Python` · [github.com/SparshK312/sparsh-hermes-agent](https://github.com/SparshK312/sparsh-hermes-agent)
+
+Personal assistant on Telegram: logs health data to an Obsidian vault, tracks open loops and follows up
+
+**Maintainer:** SparshK312
+**Status:** Active · **Last push:** 2026-11-19
+
+---
 
 ### Lethe044/hermes-incident-commander
 ⭐ **42** · `Python` · [github.com/Lethe044/hermes-incident-commander](https://github.com/Lethe044/hermes-incident-commander)
@@ -5570,7 +6664,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 556 |
+| Total repos indexed | 656 |
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 33 |
@@ -5647,7 +6741,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 556 repos · 18 categories · 1M+ community stars · 111 skill collections · 54 MCP integrations · 30 domain applications
+> **📊 Ecosystem Stats:** 656 repos · 18 categories · 1M+ community stars · 111 skill collections · 54 MCP integrations · 30 domain applications
 
 ---
 
@@ -5655,7 +6749,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **556 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **656 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 

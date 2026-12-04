@@ -26442,5 +26442,102 @@
   "action": "rejected_from_drain",
   "timestamp": "2026-12-04T02:07:13.410537+00:00",
   "note": "repo page not live (404)"
+ },
+ {
+  "repo": "linuz90/moonstone-plugin",
+  "score": 42,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350804+00:00"
+ },
+ {
+  "repo": "withabdul/hermaxx",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350817+00:00"
+ },
+ {
+  "repo": "solab-tut/web-tmux",
+  "score": 55,
+  "tier": "HIGH_PRIORITY",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350820+00:00"
+ },
+ {
+  "repo": "samuel-1-avson/CipherVault",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350822+00:00"
+ },
+ {
+  "repo": "stennyc/dsh-pet-remote",
+  "score": 45,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350824+00:00"
+ },
+ {
+  "repo": "bulasmam/mcp-xray",
+  "score": 57,
+  "tier": "HIGH_PRIORITY",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350826+00:00"
+ },
+ {
+  "repo": "BBQ95/hermes-foundry-bridge",
+  "score": 40,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350828+00:00"
+ },
+ {
+  "repo": "agentmemoir/clio",
+  "score": 62,
+  "tier": "HIGH_PRIORITY",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350830+00:00"
+ },
+ {
+  "repo": "pewpewgogo/tg-wrapped",
+  "score": 45,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350832+00:00"
+ },
+ {
+  "repo": "ADWilkinson/usdctofiat-hermes-plugin",
+  "score": 40,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350833+00:00"
+ },
+ {
+  "repo": "Y-Seungmin/doppeldesk",
+  "score": 44,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350835+00:00"
+ },
+ {
+  "repo": "duckducktw/hermes-agent",
+  "score": 50,
+  "tier": "HIGH_PRIORITY",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350837+00:00"
+ },
+ {
+  "repo": "pig-zhuzhu/hermes-agent",
+  "score": 40,
+  "tier": "REVIEW",
+  "action": "pending_review",
+  "timestamp": "2026-12-04T11:33:37.350839+00:00"
+ },
+ {
+  "action": "drain_consume",
+  "count": 120,
+  "timestamp": "2026-12-04T11:39:10Z",
+  "details": "batch-20261204-01 consumed: 95 approved/published, 18 rejected, pending now 3183"
  }
 ]
