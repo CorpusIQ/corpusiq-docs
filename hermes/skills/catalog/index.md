@@ -178,6 +178,23 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 3, 2026 Evening Sweep (14 publisher guides)
+
+- [Graphify - Codebase Knowledge Graph Setup](/hermes/skills/catalog/graphify-setup) - graphify-labs/graphify, 16.8K combined, 1 listing, 156,761 stars, Apache-2.0, a tree-sitter knowledge graph skill that answers codebase questions from a persisted graph instead of grep
+- [Code Review Graph - Local Code Intelligence Setup](/hermes/skills/catalog/code-review-graph-setup) - tirth8205/code-review-graph, 8.8K combined, 8 listings, 33,035 stars, MIT, a local Tree-sitter review graph served over MCP with blast-radius review and about 63x token reduction
+- [CocoIndex Code - AST Semantic Search Setup](/hermes/skills/catalog/cocoindex-code-setup) - cocoindex-io/cocoindex-code, 6.7K combined, 1 listing, 3,006 stars, Apache-2.0, AST-based semantic code search through the ccc CLI and skill, with incremental indexing and an MCP server
+- [Laravel Claude Agents - Laravel Skills and Subagents Setup](/hermes/skills/catalog/laravel-claude-agents-setup) - iserter/laravel-claude-agents, 3.3K combined, 18 listings, 48 stars, MIT, ten Laravel subagents plus fifteen skills covering Eloquent, TDD, validation, queues, caching and events
+- [GZH Design - WeChat Article Layout Skill Setup](/hermes/skills/catalog/gzh-design-skill-setup) - isjiamu/gzh-design-skill, 2.5K combined, 1 listing, 4,528 stars, AGPL-3.0, Markdown to paste-ready WeChat Official Account HTML with six themes and a theme generator
+- [faster-whisper - Audio Transcription Skill Setup](/hermes/skills/catalog/faster-whisper-setup) - theplasmak/faster-whisper, 2.5K combined, 1 listing, 10 stars, MIT, local faster-whisper transcription with speaker diarization and word timestamps
+- [MinerU - Document Parsing Skill Setup](/hermes/skills/catalog/mineru-setup) - opendatalab/mineru, 2.3K combined, 1 listing, 84,706 stars, Apache 2.0 with commercial thresholds (GitHub reports NOASSERTION), MinerU document parsing of PDFs and scanned files into LLM-ready Markdown and JSON
+- [LLM Wiki - Local Knowledge API Client Setup](/hermes/skills/catalog/llm-wiki-skill-setup) - nashsu/llm_wiki_skill, 1.9K combined, 1 listing, 156 stars, no LICENSE file, a documentation-only client for the locally running LLM Wiki desktop app and its HTTP API
+- [Frontend Design - Dark-First UI Aesthetic Skill](/hermes/skills/catalog/frontend-design-setup) - mager/frontend-design, 1.7K combined, 2 listings, 4 stars, no LICENSE file (README declares MIT), one skill for dark-first, neon-accented, terminal-inspired interface aesthetics
+- [Kubernetes Skill - KubeShark K8s Best Practices Setup](/hermes/skills/catalog/kubernetes-skill-setup) - lukasniessen/kubernetes-skill, 1.6K combined, 1 listing, 481 stars, MIT, KubeShark-grounded Kubernetes, Helm and Kustomize work organised around six failure modes
+- [Subagent Cortex Code - Snowflake Routing Skill Setup](/hermes/skills/catalog/subagent-cortex-code-setup) - snowflake-labs/subagent-cortex-code, 1.6K combined, 1 listing, 65 stars, NOASSERTION, a Snowflake Labs routing skill that sends Snowflake work to the Cortex Code CLI
+- [Microsoft Graph Skill - MS Graph API Knowledge Setup](/hermes/skills/catalog/msgraph-setup) - merill/msgraph, 1.5K combined, 1 listing, 123 stars, MIT, the full Microsoft Graph API surface as local indexes and call tooling for agents
+- [SeekDB Ecology Plugins - Vector Database Skills Setup](/hermes/skills/catalog/seekdb-ecology-plugins-setup) - oceanbase/seekdb-ecology-plugins, 1.5K combined, 4 listings, 9 stars, Apache-2.0, four skills for OceanBase SeekDB docs, import, query and CLI work
+- [DevOps Claude Skills - CI/CD and Infrastructure Setup](/hermes/skills/catalog/devops-claude-skills-setup) - ahmedasmar/devops-claude-skills, 1.4K combined, 7 listings, 207 stars, no LICENSE file, observability, CI/CD, AWS cost, Kubernetes, GitOps and Terraform skills
+
 ### New - December 3, 2026 Morning Sweep (14 publisher guides)
 
 - [Diode PCB - Zener Hardware Design Skills Setup](/hermes/skills/catalog/diode-pcb-setup) - diodeinc/pcb, 8.7K combined, 12 listings, 537 stars, MIT licence, Zener HDL and PCB design skills for the pcb CLI: datasheet reads, ngspice simulation, component registries and KiCad layout
