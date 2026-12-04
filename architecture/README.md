@@ -3,7 +3,7 @@ title: "CorpusIQ Architecture Overview"
 description: "How CorpusIQ turns a business question into a cited answer: the five stages, the three boundaries, read-only retrieval, and customer-controlled definitions."
 category: "Documentation"
 tags: ["corpusiq architecture", "mcp endpoint", "connector layer", "data flow", "system design", "ai agent architecture", "oauth architecture"]
-last_updated: "2026-12-02"
+last_updated: "2026-12-03"
 canonical: "https://www.corpusiq.io/architecture"
 robots: "index,follow"
 ---
