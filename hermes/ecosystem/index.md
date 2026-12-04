@@ -6668,16 +6668,16 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 33 |
-| UI/Dashboard projects | 30 |
-| Memory systems | 39 |
-| MCP integrations | 54 |
-| Skill collections & plugins | 111 |
-| Tools & utilities | 127 |
-| Research/benchmark projects | 14 |
-| Deployment & infra projects | 21 |
-| Domain applications | 30 |
+| UI/Dashboard projects | 36 |
+| Memory systems | 50 |
+| MCP integrations | 66 |
+| Skill collections & plugins | 118 |
+| Tools & utilities | 145 |
+| Research/benchmark projects | 17 |
+| Deployment & infra projects | 28 |
+| Domain applications | 35 |
 | Forks & derivatives | 17 |
-| Language-specific resources | 13 (10 CN, 1 JP, 1 EN) |
+| Language-specific resources | 24 (10 CN, 1 JP, 1 EN) |
 | Total community stars | 1M+ across all indexed repos |
 
 ---
@@ -6741,7 +6741,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 656 repos · 18 categories · 1M+ community stars · 111 skill collections · 54 MCP integrations · 30 domain applications
+> **📊 Ecosystem Stats:** 656 repos · 18 categories · 1M+ community stars · 118 skill collections · 66 MCP integrations · 35 domain applications
 
 ---
 
