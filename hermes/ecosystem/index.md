@@ -1,6 +1,6 @@
 ---
 title: "Hermes Ecosystem - Complete Resource Directory"
-description: "The definitive directory of Hermes Agent resources - 656+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
+description: "The definitive directory of Hermes Agent resources - 657+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
 last_updated: "2026-12-04"
@@ -10,9 +10,9 @@ tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 656 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 657 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-> **Last updated:** December 4, 2026 · **Repos indexed:** 656 · **Categories:** 18
+> **Last updated:** December 4, 2026 · **Repos indexed:** 657 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -27,7 +27,7 @@ The most comprehensive directory of Hermes Agent resources in existence. 656 rep
 | [Community & Awesome Lists](#community-awesome-lists) | 33 | [↓](#community-awesome-lists) |
 | [UI & Dashboards](#ui-dashboards) | 36 | [↓](#ui-dashboards) |
 | [Memory & Knowledge](#memory-knowledge) | 50 | [↓](#memory-knowledge) |
-| [MCP & Integrations](#mcp-integrations) | 66 | [↓](#mcp-integrations) |
+| [MCP & Integrations](#mcp-integrations) | 67 | [↓](#mcp-integrations) |
 | [Skills & Plugins](#skills-plugins) | 118 | [↓](#skills-plugins) |
 | [Tools & Utilities](#tools-utilities) | 145 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
@@ -508,7 +508,7 @@ GitHub's official community-contributed instructions, agents, skills, and config
 ### CorpusIQ/corpusiq-docs/hermes ← YOU ARE HERE
 ⭐ **[Star this repo →](https://github.com/CorpusIQ/corpusiq-docs)**
 
-The most comprehensive Hermes production resource: 1,700+ pages, 656+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
+The most comprehensive Hermes production resource: 1,700+ pages, 657+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
 
 **Related:** [Architecture →](/hermes/architecture) · [Knowledge →](/hermes/knowledge) · [Crons →](/hermes/governance/scheduling) · [MCP →](/hermes/mcp)
 
@@ -2142,6 +2142,17 @@ Revenue Scout: hosted MCP server for reviewing social media leads next to their 
 **Maintainer:** Akii Technologies
 **Topics:** `mcp`
 **Status:** Hosted service · **Last push:** 2026-12-01
+
+---
+
+### mohamedalani/mimikflow-mcp
+⭐ **0** · [github.com/mohamedalani/mimikflow-mcp](https://github.com/mohamedalani/mimikflow-mcp)
+
+MimikFlow: hosted MCP server for AI sales development - surfaces hot leads with the buying signal behind them (fundraising, hiring, new role, post engagement, profile visits, with dates), works them across LinkedIn, email and WhatsApp, finds phone numbers for a call list and books meetings. Connects over remote HTTP with OAuth and no API key: set the server URL to `https://mimikflow.com/api/mcp` with `auth: oauth` and Hermes handles discovery, PKCE and dynamic client registration. The public package (MIT) ships connector manifests, an Agent Plugins v1 package and two Agent Skills.
+
+**Maintainer:** MimikFlow (DanMind SASU)
+**Topics:** `mcp`
+**Status:** Hosted service · **Last push:** 2026-12-04
 
 ---
 
@@ -6664,13 +6675,13 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 656 |
+| Total repos indexed | 657 |
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 33 |
 | UI/Dashboard projects | 36 |
 | Memory systems | 50 |
-| MCP integrations | 66 |
+| MCP integrations | 67 |
 | Skill collections & plugins | 118 |
 | Tools & utilities | 145 |
 | Research/benchmark projects | 17 |
@@ -6741,7 +6752,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 656 repos · 18 categories · 1M+ community stars · 118 skill collections · 66 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 657 repos · 18 categories · 1M+ community stars · 118 skill collections · 67 MCP integrations · 35 domain applications
 
 ---
 
@@ -6749,7 +6760,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **656 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **657 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 
