@@ -1,6 +1,6 @@
 ---
 title: "Tivrin - India and Gulf Jobs With Stated Pay"
-description: "Five keyless tools over 259,385 open jobs: search openings, read one, and take a salary median for a role worked out only from pay written on the job posts, with the sample size published beside every figure."
+description: "Five keyless tools over 259,385 open jobs, with salary medians built only from pay employers state and the post count beside every figure."
 category: "HR & Hiring"
 stars: "n/a (hosted, keyless for search and salary)"
 added: 2026-12-04

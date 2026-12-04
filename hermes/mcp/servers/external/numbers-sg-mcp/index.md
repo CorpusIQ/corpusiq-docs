@@ -1,6 +1,6 @@
 ---
 title: "Numbers.sg - Singapore Data With Its Source and Date"
-description: "Thirty-eight sourced Singapore datasets behind eight keyless tools: SORA, T-bills, COE, CPF, IRAS stamp duty and CPF take-home pay, each answered with the agency it came from and the day it was read."
+description: "Thirty-eight Singapore datasets behind eight keyless tools: SORA, T-bills, COE, CPF and IRAS stamp duty, each with its source and check date."
 category: "Finance & Analytics"
 stars: "n/a (hosted, keyless, free)"
 added: 2026-12-04

@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 4, 2026 (Night)"
-description: "Night sweep: the canonical surface moved by one key and not one stamp, two feed cards arrived above the cutoff, and three keyless servers were driven to a guide from a twenty-five filing queue window."
+description: "Night sweep: no directory stamp moved, two feed cards arrived above the cutoff, and three keyless servers were driven from 25 queue filings."
 category: "Research"
 added: 2026-12-04
 source: "mcpservers.org /sitemap.xml and its sixteen server-bearing maps read 2026-12-04 at 10:05Z, the mcp.so /feed read the same hour, the chatmcp/mcpso issue queue #8813 to #8837, and keyless probes of numbers.sg/api/mcp, xrechnung-pro.de/mcp, rungoodword.com/api/mcp and tivrin.com/mcp/public"

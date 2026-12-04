@@ -1,6 +1,6 @@
 ---
 title: "XRechnung Pro - A German E-Invoice Created and Checked"
-description: "Six keyless tools that build a valid XRechnung 3.0.2 UBL file and a ZUGFeRD PDF from structured data, run both through the official KoSIT validator, and hand back download links: three invoices a month free, no account."
+description: "Six keyless tools that build and validate German e-invoices: XRechnung 3.0.2 UBL and ZUGFeRD PDF/A-3, both checked with KoSIT. Three a month free."
 category: "Finance & Accounting"
 stars: "n/a (hosted; 3 invoices a month free, EUR 4.90 per 10, EUR 19 a year unlimited)"
 added: 2026-12-04
