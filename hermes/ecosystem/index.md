@@ -5570,7 +5570,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 582 |
+| Total repos indexed | 556 |
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 33 |
@@ -5578,7 +5578,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 | Memory systems | 39 |
 | MCP integrations | 54 |
 | Skill collections & plugins | 111 |
-| Tools & utilities | 72 |
+| Tools & utilities | 127 |
 | Research/benchmark projects | 14 |
 | Deployment & infra projects | 21 |
 | Domain applications | 30 |
@@ -5647,7 +5647,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 582 repos · 18 categories · 1M+ community stars · 111 skill collections · 54 MCP integrations · 30 domain applications
+> **📊 Ecosystem Stats:** 556 repos · 18 categories · 1M+ community stars · 111 skill collections · 54 MCP integrations · 30 domain applications
 
 ---
 
