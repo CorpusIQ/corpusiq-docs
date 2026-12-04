@@ -616,5 +616,40 @@
   "score": 67,
   "rejected_at": "2026-12-03T11:56:28.925775+00:00",
   "source": "drain_rename_dedup_2026-12-03"
+ },
+ {
+  "name": "sahilrupani/hermes-agent-template",
+  "reason": "duplicate of sahilrupani/hermes-agent-railway (same project and description)",
+  "score": 65,
+  "rejected_at": "2026-12-04T02:07:13.410537+00:00",
+  "source": "drain_batch_20261204-01"
+ },
+ {
+  "name": "Aowen-Nowor/hermes-lark-streaming",
+  "reason": "archived/read-only; the maintainer moved it to a successor project (lark-streaming-platform)",
+  "score": 65,
+  "rejected_at": "2026-12-04T02:07:13.410537+00:00",
+  "source": "drain_batch_20261204-01"
+ },
+ {
+  "name": "kMitchell3909/hermes-for-web",
+  "reason": "repo page not live (404)",
+  "score": 64,
+  "rejected_at": "2026-12-04T02:07:13.410537+00:00",
+  "source": "drain_batch_20261204-01"
+ },
+ {
+  "name": "Torulose-formula909/hermes-browser-extension",
+  "reason": "repo page not live (404)",
+  "score": 63,
+  "rejected_at": "2026-12-04T02:07:13.410537+00:00",
+  "source": "drain_batch_20261204-01"
+ },
+ {
+  "name": "Pythoughts-labs/hermes-ui",
+  "reason": "repo page not live (404)",
+  "score": 62,
+  "rejected_at": "2026-12-04T02:07:13.410537+00:00",
+  "source": "drain_batch_20261204-01"
  }
 ]
