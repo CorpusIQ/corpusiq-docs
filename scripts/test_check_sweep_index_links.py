@@ -121,6 +121,34 @@ class SweepIndexGateTest(unittest.TestCase):
         self.assertIn("malformed sweep link", errors[0])
         self.assertIn("new-nov6-2026-morning-skills", errors[0])
 
+    def test_prose_inside_the_href_is_a_dirty_link(self) -> None:
+        """The Dec 3 evening and Dec 4 morning rows shipped their stats inside the URL."""
+        write(self.root, f"{MARKET}/new-nov6-2026-morning-skills/index.md", page("2026-11-06"))
+        write(
+            self.root,
+            f"{MARKET}/index.md",
+            "- [Batch one (a/b, 1 listing)](/hermes/skills/marketplace/"
+            "new-nov6-2026-morning-skills, 223 probe lanes, 14 publisher clusters, "
+            "100,472 combined installs)\n",
+        )
+
+        errors, _ = gate.check(self.root)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("dirty sweep link href", errors[0])
+        self.assertIn("new-nov6-2026-morning-skills", errors[0])
+
+    def test_stats_in_the_prose_after_a_closed_link_pass(self) -> None:
+        write(self.root, f"{MARKET}/new-nov6-2026-morning-skills/index.md", page("2026-11-06"))
+        write(
+            self.root,
+            f"{MARKET}/index.md",
+            "- [Batch one](/hermes/skills/marketplace/new-nov6-2026-morning-skills) - "
+            "223 probe lanes, 14 publisher clusters, 100,472 combined installs\n",
+        )
+
+        errors, _ = gate.check(self.root)
+        self.assertEqual(errors, [])
+
     def test_slug_in_a_code_span_is_not_a_link(self) -> None:
         write(self.root, f"{MARKET}/new-nov6-2026-morning-skills/index.md", page("2026-11-06"))
         write(

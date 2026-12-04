@@ -50,6 +50,14 @@ PROPER_LINK_RE = re.compile(
     r"\[(?:[^\[\]]|\[[^\[\]]*\])*\]\(/hermes/skills/marketplace/(new-[a-z0-9-]+)"
 )
 CODE_SPAN_RE = re.compile(r"`[^`]*`")
+# The whole link target, whatever it points at. A sweep entry is built by
+# concatenating a batch's cluster list and its stats line, and when the closing
+# ``)`` lands at the end of the line instead of right after the slug the summary
+# prose ends up INSIDE the URL: the markdown stays well formed, so the checks
+# above pass, while the rendered href is a 404. A real target never carries a
+# comma or a space.
+HREF_RE = re.compile(r"\]\((/[^)]*)\)")
+DIRTY_HREF_RE = re.compile(r"[,\s]")
 
 SLUG_RE = re.compile(r"^new-([a-z]+)(\d{1,2})?(?:-(\d{1,2}))?-(\d{4})")
 STAMP_RE = re.compile(r"^last_updated:\s*\"?(\d{4}-\d{2}-\d{2})", re.MULTILINE)
@@ -157,6 +165,17 @@ def check(root: str, recent_days: int = RECENT_DAYS) -> tuple[list[str], list[st
             f"malformed sweep link: {INDEX_REL} names /hermes/skills/marketplace/{slug} "
             f"outside a well-formed markdown link, so the entry renders as plain text and the "
             f"page cannot be reached from the index - remove the stray bracket in the link text"
+        )
+
+    for match in HREF_RE.finditer(prose):
+        target = match.group(1)
+        if not target.startswith("/hermes/") or not DIRTY_HREF_RE.search(target):
+            continue
+        errors.append(
+            f"dirty sweep link href: {INDEX_REL} carries {target[:100]!r} - a comma or a space "
+            f"means the entry's prose was written inside the URL, so the markdown parses but the "
+            f"rendered link 404s - close the parenthesis right after the slug and move the stats "
+            f"into the prose"
         )
 
     notes.append(
