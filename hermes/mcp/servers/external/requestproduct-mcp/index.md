@@ -91,4 +91,4 @@ Or in a JSON client:
 
 For the write tools, add `Authorization: Bearer <key>` from Settings > API keys on the site.
 
-**See also:** [Registry MCP - Company Registry Data for AI Agents](/hermes/mcp/servers/external/registry-mcp/), [SaaS & AI Pricing API MCP - Competitive Intelligence](/hermes/mcp/servers/external/saas-pricing-mcp/)
+**See also:** [Registry MCP - Company Registry Data for AI Agents](/hermes/mcp/servers/external/registry-mcp/), [SaaS & AI Pricing API MCP - Competitive Intelligence](/hermes/mcp/servers/external/saas-pricing-mcp)

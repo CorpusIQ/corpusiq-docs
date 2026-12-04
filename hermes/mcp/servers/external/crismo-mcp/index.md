@@ -104,4 +104,4 @@ Local, with a key from Crismo:
 }
 ```
 
-**See also:** [Runbook V1 Governance](/hermes/mcp/runbook-governance/), [Basis MCP](/hermes/mcp/servers/external/basis-mcp/)
+**See also:** [Runbook V1 Governance](/hermes/mcp/runbook-governance), [Basis MCP](/hermes/mcp/servers/external/basis-mcp/)

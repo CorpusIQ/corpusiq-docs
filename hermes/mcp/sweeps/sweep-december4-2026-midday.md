@@ -34,7 +34,7 @@ The feed answered **200** at **159,065 bytes** with **37** anchors, **37** disti
 
 | Card | Stamped (UTC) | What it is | Shelf |
 |---|---|---|---|
-| `rhumb-daf20b` (Rhumb) | 16:43 | 11 tools that pick which AI model to call across providers the user already has | model routing and evaluation - the shelf carried by [LLM Prices CN](/hermes/mcp/servers/external/llm-prices-cn-mcp/) and the GPU price feeds |
+| `rhumb-daf20b` (Rhumb) | 16:43 | 11 tools that pick which AI model to call across providers the user already has | model routing and evaluation - the shelf carried by [LLM Prices CN](/hermes/mcp/servers/external/llm-prices-cn-mcp) and the GPU price feeds |
 | `rectify` | 14:04 | an "AI ops hire" for small SaaS: support replies, feedback triage, roadmap | AI ops and support agents - saturated |
 | `penecho` | 13:35 | a workspace for people working with AI agents | agent workspace and orchestration - saturated |
 | `trackingplan` | 11:32 | a digital-analytics agent with an `Ask Trackingplan` tool | product analytics - carried by the GA4 and analytics connectors already catalogued |

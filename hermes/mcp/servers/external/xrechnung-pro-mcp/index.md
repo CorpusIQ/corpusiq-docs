@@ -69,7 +69,7 @@ The Leitweg-ID check behaves like a check: **04011000-12345-34** and **04011000-
 
 ## How it sits beside the other two German invoicing servers here
 
-[Rechnungslotse](/hermes/mcp/servers/external/rechnungslotse-mcp/) covers the whole lifecycle with **18** tools and creates inside a connected business over OAuth; [Eleata](/hermes/mcp/servers/external/eleata-einvoice/) is validation across Peppol, XRechnung, Factur-X and UBL/CII. XRechnung Pro's distinct claim is narrow and measured: **creation with no account at all**, both artefacts per invoice, KoSIT run server-side, and a price per invoice low enough to justify using it once a quarter. Where an operator needs one invoice a month and has no accounting stack, this is the shortest path from a chat to a file a German public buyer will accept.
+[Rechnungslotse](/hermes/mcp/servers/external/rechnungslotse-mcp/) covers the whole lifecycle with **18** tools and creates inside a connected business over OAuth; [Eleata](/hermes/mcp/servers/external/eleata-einvoice) is validation across Peppol, XRechnung, Factur-X and UBL/CII. XRechnung Pro's distinct claim is narrow and measured: **creation with no account at all**, both artefacts per invoice, KoSIT run server-side, and a price per invoice low enough to justify using it once a quarter. Where an operator needs one invoice a month and has no accounting stack, this is the shortest path from a chat to a file a German public buyer will accept.
 
 ## Limits recorded
 
@@ -98,4 +98,4 @@ Or in a JSON client:
 }
 ```
 
-**See also:** [Rechnungslotse MCP - German E-Invoicing](/hermes/mcp/servers/external/rechnungslotse-mcp/), [Eleata E-Invoice MCP](/hermes/mcp/servers/external/eleata-einvoice/)
+**See also:** [Rechnungslotse MCP - German E-Invoicing](/hermes/mcp/servers/external/rechnungslotse-mcp/), [Eleata E-Invoice MCP](/hermes/mcp/servers/external/eleata-einvoice)
