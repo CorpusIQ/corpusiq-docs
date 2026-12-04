@@ -3,7 +3,7 @@ title: "Index - CorpusIQ Docs"
 description: "Hermes agent scheduling and governance reference. Configure cron jobs, task queues, and automated workflows with guardrails for production AI agent"
 canonical: "https://www.corpusiq.io/docs/hermes/governance/scheduling/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-04"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -66,7 +66,7 @@ Production crons run this agent autonomously 24/7. This is the complete referenc
 ```
 0 6 * * *        video-pipeline          AI agent    local
               └─ Daily 6 AM: UGC video generation
-              └─ HeyGen v2 API → FFmpeg → Email for review → Postiz publish
+              └─ HeyGen v3 API → FFmpeg → Email for review → Postiz publish
               └─ 10 scenario library, 6-avatar rotation, 14-day no-repeat
 
 0 8,11,14,17,20  cross-platform-monitor  AI agent    email      
