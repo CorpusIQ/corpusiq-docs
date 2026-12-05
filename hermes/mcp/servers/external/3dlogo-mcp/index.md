@@ -1,6 +1,6 @@
 ---
 title: 3dlogo MCP Server - 3D Logos and Coins from Your AI
-description: "Design 3D logos and 3D coins from any MCP client. Public tier lists materials, coin looks, style examples and build-studio deep links; OAuth tier adds plans, projects and generation."
+description: "Design 3D logos and 3D coins from any MCP client. Public tier: materials, coin looks, style gallery, studio deep links. OAuth adds plans, projects, generation."
 
 category: Content Creation & Creative
 stars: n/a (new listing)
