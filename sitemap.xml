@@ -2805,6 +2805,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/adto-mcp</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/adviserry-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -3323,6 +3327,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/bizabee-mcp</loc>
          <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/black-flag-alert-mcp</loc>
+         <lastmod>2026-12-04</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/blazingcdn-mcp</loc>
@@ -8363,6 +8371,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december3-2026-night</loc>
          <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december4-2026-evening</loc>
+         <lastmod>2026-12-04</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december4-2026-midday-supplement</loc>
