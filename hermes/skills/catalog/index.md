@@ -3,7 +3,7 @@ title: "Hermes Skills Catalog - Quality-Tiered Directory"
 description: "Curated directory of community-validated Hermes agent skills. Quality tiers (Production/Beta/Community), starter pack, evaluation guide, and installation"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/"
 robots: "index,follow"
-last_updated: "2026-12-04"
+last_updated: "2026-12-05"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -177,6 +177,23 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 
 ## All Skills Catalog Pages
+
+### New - December 5, 2026 Morning Sweep (14 publisher guides)
+
+- [Gog CLI - Google Workspace Terminal Skills Setup](/hermes/skills/catalog/gogcli-setup) - openclaw/gogcli, 6.6K combined, 32 listings, 8,631 stars, MIT, the terminal client for Google Workspace plus 31 agent skills, indexed as 32 listings
+- [Fusengine Claude Plugins - PHP and JS Plugin Suite Setup](/hermes/skills/catalog/fusengine-claude-plugins-setup) - fusengine/claude-plugins, 5.9K combined, 96 listings, 36 stars, MIT, a Claude Code plugin ecosystem of 28 plugins and 240 skills for Laravel, Next.js and PHP work
+- [DarkMatter Claude Mods - Operations Skills Collection Setup](/hermes/skills/catalog/darkmatter-claude-mods-setup) - 0xdarkmatter/claude-mods, 4.6K combined, 96 listings, 86 stars, MIT, a Claude Code plugin of ops modules covering search, auth, SQLite, containers and data processing
+- [Skill Agent - Omni Agent Skill Library Setup](/hermes/skills/catalog/skill-agent-setup) - alleneee/skill-agent, 4.5K combined, 13 listings, 27 stars, no LICENSE file, the Omni Agent FastAPI framework with 13 bundled skills, mostly vendored Anthropic examples
+- [Odyssey4Me Agent Skills - Workspace and Git Suite Setup](/hermes/skills/catalog/odyssey4me-agent-skills-setup) - odyssey4me/agent-skills, 4.3K combined, 13 listings, 13 stars, Apache-2.0, portable integrations for Google Workspace, Jira, Confluence, GitHub, GitLab and Gerrit
+- [RCosteira Android Skills - Android Engineering Suite Setup](/hermes/skills/catalog/rcosteira-android-skills-setup) - rcosteira79/android-skills, 4.1K combined, 23 listings, 185 stars, MIT, 21 Android and Kotlin Multiplatform skills covering Compose, coroutines, data and Gradle
+- [Dobroslav Skills - Frontend and Agent Workflow Setup](/hermes/skills/catalog/dobroslav-skills-setup) - dobroslavradosavljevic/skills, 3.7K combined, 96 listings, 4 stars, MIT, a personal skill collection spanning Tailwind, Base UI, Motion and TanStack plus agent workflow skills
+- [FinanceSkills - Accounting and Audit Skill Suite Setup](/hermes/skills/catalog/financeskills-setup) - gajetoso/financeskills, 3.5K combined, 48 listings, 52 stars, MIT, 48 accounting skills from reconciliation and audit checklists to WACC, IFRS and ASC 606
+- [Scavio Skills - E-Commerce Data API Skills Setup](/hermes/skills/catalog/scavio-skills-setup) - scavio-ai/skills, 3.4K combined, 96 listings, 161 stars, MIT, 235 per-platform e-commerce and search API skills behind one Scavio key
+- [Elias Stravik GTM Skills - Go-to-Market Playbook Setup](/hermes/skills/catalog/eliasstravik-gtm-skills-setup) - eliasstravik/gtm-skills, 3.4K combined, 15 listings, 27 stars, MIT, a git-backed GTM workspace with ICP, persona and prospect qualification skills
+- [AI Toolkit - Full-Stack Engineering Skill Suite Setup](/hermes/skills/catalog/c0x12c-ai-toolkit-setup) - c0x12c/ai-toolkit, 3.3K combined, 35 listings, 113 stars, no LICENSE file, 61 engineering skills across two trees with the /spartan command workflow
+- [Python Skills - Engineering Standards Suite Setup](/hermes/skills/catalog/wdm-python-skills-setup) - wdm0006/python-skills, 2.6K combined, 42 listings, 122 stars, MIT, 42 checklist-driven skills for Python libraries plus Go, Rust, Swift and Scala coverage
+- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup) - kirkchen/cadence, 2.6K combined, 6 listings, 0 stars, MIT, PR lifecycle skills: self-review, pr-review, pr-babysit and scheduled maintenance routines
+- [Dotnet Artisan - .NET Engineering Skill Suite Setup](/hermes/skills/catalog/dotnet-artisan-setup) - novotnyllc/dotnet-artisan, 2.3K combined, 96 listings, 239 stars, MIT, 10 routing and domain .NET skills with 14 specialist agents for C#, ASP.NET, MAUI and Blazor
 
 ### New - December 4, 2026 Evening Sweep (14 publisher guides)
 
