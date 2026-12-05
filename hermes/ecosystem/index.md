@@ -26,17 +26,17 @@ The most comprehensive directory of Hermes Agent resources in existence. 865 rep
 | [Documentation & Learning](#documentation-learning) | 8 | [↓](#documentation-learning) |
 | [Community & Awesome Lists](#community-awesome-lists) | 33 | [↓](#community-awesome-lists) |
 | [UI & Dashboards](#ui-dashboards) | 62 | [↓](#ui-dashboards) |
-| [Memory & Knowledge](#memory-knowledge) | 64 | [↓](#memory-knowledge) |
+| [Memory & Knowledge](#memory-knowledge) | 65 | [↓](#memory-knowledge) |
 | [MCP & Integrations](#mcp-integrations) | 155 | [↓](#mcp-integrations) |
-| [Skills & Plugins](#skills-plugins) | 144 | [↓](#skills-plugins) |
-| [Tools & Utilities](#tools-utilities) | 162 | [↓](#tools-utilities) |
+| [Skills & Plugins](#skills-plugins) | 145 | [↓](#skills-plugins) |
+| [Tools & Utilities](#tools-utilities) | 161 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
 | [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 59 | [↓](#orchestration-multi-agent-swarms) |
 | [Deployment & Infrastructure](#deployment-infrastructure) | 38 | [↓](#deployment-infrastructure) |
-| [Security & Governance](#security-governance) | 21 | [↓](#security-governance) |
+| [Security & Governance](#security-governance) | 26 | [↓](#security-governance) |
 | [Research & Benchmarks](#research-benchmarks) | 17 | [↓](#research-benchmarks) |
-| [Content & Media](#content-media) | 7 | [↓](#content-media) |
-| [Platform-Specific](#platform-specific) | 24 | [↓](#platform-specific) |
+| [Content & Media](#content-media) | 8 | [↓](#content-media) |
+| [Platform-Specific](#platform-specific) | 25 | [↓](#platform-specific) |
 | [Domain Applications](#domain-applications) | 35 | [↓](#domain-applications) |
 | [Forks & Derivatives](#forks-derivatives) | 20 | [↓](#forks-derivatives) |
 | [Guides](#guides) | 1 | [↓](#guides) |
@@ -8639,16 +8639,16 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 33 |
-| UI/Dashboard projects | 43 |
-| Memory systems | 60 |
-| MCP integrations | 118 |
-| Skill collections & plugins | 125 |
-| Tools & utilities | 162 |
+| UI/Dashboard projects | 62 |
+| Memory systems | 65 |
+| MCP integrations | 155 |
+| Skill collections & plugins | 145 |
+| Tools & utilities | 161 |
 | Research/benchmark projects | 17 |
-| Deployment & infra projects | 33 |
+| Deployment & infra projects | 38 |
 | Domain applications | 35 |
 | Forks & derivatives | 20 |
-| Language-specific resources | 24 (10 CN, 1 JP, 1 EN) |
+| Language-specific resources | 25 (10 CN, 1 JP, 1 EN) |
 | Total community stars | 1M+ across all indexed repos |
 
 ---
@@ -8712,7 +8712,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 756 repos · 18 categories · 1M+ community stars · 125 skill collections · 118 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 865 repos · 18 categories · 1M+ community stars · 145 skill collections · 155 MCP integrations · 35 domain applications
 
 ---
 
