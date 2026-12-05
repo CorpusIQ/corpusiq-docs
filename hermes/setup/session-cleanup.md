@@ -32,7 +32,8 @@ hermes sessions optimize                           # reclaim the space
 | `hermes sessions delete <id>` | Deletes one session | Yes |
 | `hermes sessions prune` | Deletes every session matching the filters you pass | Yes |
 | `hermes sessions archive` | Soft-hides matching sessions and keeps the data | Yes |
-| `hermes sessions pin <id>` | Marks sessions as keep, exempt from the stale sweep and from prune | Yes |
+| `hermes sessions pin <id…>` | Marks sessions as keep: exempt from the `sessions.auto_archive` stale sweep and excluded from prune and archive unless you pass `--include-pinned` | Yes |
+| `hermes sessions unpin <id…>` | Removes the keep flag, so the session matches cleanup filters again | Yes |
 | `hermes sessions optimize` | Merges search-index segments and VACUUMs the database | Reclaims space |
 
 ## Delete a single session
@@ -60,6 +61,7 @@ hermes sessions delete local-9b97db23af8d03f7d4150d45a222a82956cdca462efc51a5ba5
 | `--min-messages` / `--max-messages` | Session size in messages |
 | `--min-tokens` / `--max-tokens`, `--min-cost` / `--max-cost` | Spent budget per session |
 | `--min-tool-calls` / `--max-tool-calls` | Tool call count |
+| `--force` | Run while another Hermes process (Desktop, dashboard, cron) holds `state.db`. With the gateway running, prune always goes through it |
 | `--include-archived`, `--include-pinned` | Widen the match to archived or pinned sessions |
 
 The older filters are the ones people use most, but the full set also covers `--end-reason`, `--cwd`, `--model`, `--provider`, `--user`, `--chat-id`, `--chat-type`, `--branch` and `--never-active`. `hermes sessions prune --help` prints the current list.
@@ -70,17 +72,20 @@ Two defaults are worth knowing before you run it. A bare `hermes sessions prune`
 hermes sessions prune --older-than 30 --dry-run
 ```
 
+A third flag exists for gateway installs. `--never-active` selects keyed gateway rows that were opened and never used - no messages, tokens, tool calls or title - older than the age you pass, defaulting to 30 days. Ordinary prune only ever selects ended sessions, so it can never reach these rows.
+
 A dry run prints the cutoff and the match count without writing anything. When the count looks right, run the same command without `--dry-run` and add `--yes` to skip the prompt.
 
 ## Archive instead of delete
 
 `hermes sessions archive` takes the same filters, does the same matching and writes nothing destructive. Archived sessions stay in the database and drop out of the default listing, which is what you want for sessions you may need to read again. They come back into scope with `--include-archived`.
 
-Use `pin` for the opposite intent. A pinned session is exempt from the stale sweep and from prune:
+Use `pin` for the opposite intent. A pinned session carries a durable keep flag: it is exempt from the `sessions.auto_archive` stale sweep, and prune skips it unless you pass `--include-pinned`. It is the same flag the Desktop sidebar's Pinned section reads, so pinning from either surface holds in both:
 
 ```bash
-hermes sessions pin <session-id>
+hermes sessions pin <session-id>      # ids or unique prefixes, one or more
 hermes sessions pinned
+hermes sessions unpin <session-id>    # drop the keep flag before a prune
 ```
 
 ## Reclaim the disk space
