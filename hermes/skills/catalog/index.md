@@ -178,22 +178,23 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
-### New - December 4, 2026 Morning Sweep (14 publisher guides)
+### New - December 4, 2026 Evening Sweep (14 publisher guides)
 
-- [Open Agent Hub - Multi-Assistant Skill Library Setup](/hermes/skills/catalog/open-agent-hub-setup) - guanyang/open-agent-hub, 27.0K combined, 96 listings, 1,015 stars, MIT, a CLI that links skills, agents, and slash commands into an assistant workspace
-- [Pipefy AI Toolkit - Process Automation Skills Setup](/hermes/skills/catalog/pipefy-ai-toolkit-setup) - pipefy/ai-toolkit, 14.6K combined, 20 listings, 54 stars, Apache-2.0, Pipefy's official vendor toolkit for its pipes, cards, and automations
-- [AG Kit - Antigravity Agent Engineering Kit Setup](/hermes/skills/catalog/ag-kit-setup) - vudovn/ag-kit, 10.3K combined, 63 listings, 8,251 stars, MIT, an Antigravity-first workspace of rules, skills, agents, workflows, memory, and a safety hook
-- [AI Skills - Hosted Services and Database Setup](/hermes/skills/catalog/sanjay-ai-skills-setup) - sanjay3290/ai-skills, 10.1K combined, 25 listings, 465 stars, Apache-2.0, skills that drive Manus, ElevenLabs, Google TTS and similar services from a skill
-- [Anthropic - Defending Code Reference Harness Setup](/hermes/skills/catalog/defending-code-reference-harness-setup) - anthropics/defending-code-reference-harness, 7.9K combined, 9 listings, 7,851 stars, NOASSERTION, a reference pipeline for finding and patching vulnerabilities with Claude
-- [Pro Workflow - Developer Workflow Suite Setup](/hermes/skills/catalog/pro-workflow-setup) - rohitg00/pro-workflow, 7.9K combined, 40 listings, 2,975 stars, no LICENSE file, self-correcting memory, smart commits, parallel worktrees and review
-- [Convex Skills - Backend and Agent Skills Setup](/hermes/skills/catalog/convex-skills-setup) - sstobo/convex-skills, 5.5K combined, 21 listings, 24 stars, no LICENSE file, Convex database, agents and TanStack Start guidance for real-time apps
-- [Content Operating System - Research and Cardiology Setup](/hermes/skills/catalog/integrated-content-os-setup) - drshailesh88/integrated_content_os, 4.0K combined, 96 listings, 6 stars, no LICENSE file, a cardiology content and scientific research operating system
-- [Agent Skills Collection - 181 Engineering Skills Setup](/hermes/skills/catalog/emmraan-agent-skills-setup) - emmraan/agent-skills, 3.1K combined, 93 listings, 1 star, MIT, frontend, backend, animation, testing and design agent skills
-- [AWS Agent Skills - Per-Service Cloud Engineering Setup](/hermes/skills/catalog/aws-agent-skills-setup) - itsmostafa/aws-agent-skills, 3.0K combined, 18 listings, 1,176 stars, MIT, per-service AWS skills across 18 core services for coding agents
-- [Opik Skills - LLM Observability and Evaluation Setup](/hermes/skills/catalog/opik-skills-setup) - comet-ml/opik-skills, 1.9K combined, 20 listings, 9 stars, Apache-2.0, instrument, trace, evaluate and ship LLM apps on Opik
-- [Arcjet - Edge Security Skills Setup](/hermes/skills/catalog/arcjet-skills-setup) - arcjet/skills, 1.9K combined, 13 listings, 6 stars, Apache-2.0, rate limits, bot detection, prompt injection and abuse prevention
-- [Hexsis - Repository Hygiene Skills Setup](/hermes/skills/catalog/hexsis-skills-setup) - hexsis-llc/skills, 1.9K combined, 7 listings, 1 star, CC-BY-4.0, seven agent skills that keep git history, docs and PR review tidy
-- [Alethe Orchestrate - Multi-Agent Orchestration Skill Setup](/hermes/skills/catalog/alethe-orchestrate-skill-setup) - kc1t/alethe-orchestrate-skill, 1.4K combined, 2 listings, 192 stars, MIT, runs bounded worker CLIs from playbooks to save lead context and quota
+- [Domo AI Vibe Rules - Domo Custom App Skills Setup](/hermes/skills/catalog/domo-ai-vibe-rules-setup) - stahura/domo-ai-vibe-rules, 9.0K combined, 87 listings, 25 stars, no LICENSE file, Domo Custom App development rules and skills
+- [Angular Ecosystem Skills - Angular Development Setup](/hermes/skills/catalog/angular-ecosystem-skills-setup) - oguzhan18/angular-ecosystem-skills, 8.3K combined, 45 listings, 7 stars, MIT, Angular framework reference skills
+- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup) - owainlewis/blueprint, 8.1K combined, 39 listings, 449 stars, MIT, senior engineering habits for coding agents that ship reviewed pull requests
+- [Bear Craft - Multi-Stack Claude Code Framework Setup](/hermes/skills/catalog/bear-craft-setup) - thebeardedbearsas/bear-craft, 7.9K combined, 52 listings, 109 stars, MIT, a multi-stack framework of rules, agents, and commands for Claude Code
+- [CoWork OS - Local-First AI Desktop Setup](/hermes/skills/catalog/cowork-os-setup) - cowork-os/cowork-os, 7.3K combined, 96 listings, 564 stars, MIT, a local-first AI desktop app with approval-first workflows
+- [Majestic Marketplace - Archived Plugin Collection Setup](/hermes/skills/catalog/majestic-marketplace-setup) - majesticlabs-dev/majestic-marketplace, 7.3K combined, 96 listings, 50 stars, NOASSERTION, an archived multi-plugin Claude Code marketplace
+- [Hono Skills - Official Agent Skills Setup](/hermes/skills/catalog/hono-skills-setup) - honojs/skills, 7.2K combined, 3 listings, 22 stars, MIT, the official Hono agent skills for Hono CLI and hono/jsx
+- [Autoskills - One-Command Skill Stack Installer Setup](/hermes/skills/catalog/autoskills-setup) - midudev/autoskills, 6.5K combined, 96 listings, 7029 stars, NOASSERTION, a one-command installer for a curated skill registry
+- [Open 3D Skills - 3D and Animated Website Skills Setup](/hermes/skills/catalog/open-3d-skills-setup) - moh4696/open-3d-skills, 6.2K combined, 9 listings, 672 stars, MIT, nine skills for building 3D and animated websites in three.js
+- [ClaudeSkillz - Curated Claude Code Skill Collection Setup](/hermes/skills/catalog/claudeskillz-setup) - jackspace/claudeskillz, 6.0K combined, 96 listings, 16 stars, MIT, an archived collection of 260+ Claude Code skills
+- [Claude Codex Settings - Configs, Plugins and Hooks Setup](/hermes/skills/catalog/claude-codex-settings-setup) - fcakyon/claude-codex-settings, 5.8K combined, 96 listings, 1225 stars, Apache-2.0, configs, plugins, hooks and skills for Claude Code, Codex and Cursor
+- [Three.js Awesome Graphics - Procedural Rendering Setup](/hermes/skills/catalog/threejs-awesome-graphics-setup) - scottstts/threejs-awesome-graphics-agent-skills, 5.5K combined, 28 listings, 1077 stars, MIT, three.js graphics skills for scenes and games
+- [Flutter Skills - Complete Flutter and Dart Delivery Setup](/hermes/skills/catalog/thienqo-flutter-skills-setup) - thienqo/flutter-skills, 5.1K combined, 41 listings, 21 stars, BSD-3-Clause, focused Flutter and Dart skills for complete app delivery
+- [AI Research Skills - Research Engineering Library Setup](/hermes/skills/catalog/firecrawl-ai-research-setup) - firecrawl/ai-research-skills, 2.8K combined, 83 listings, 25 stars, MIT, an open-source AI research engineering library for any model
+
 ### New - December 4, 2026 Morning Sweep (14 publisher guides)
 
 - [Open Agent Hub - Multi-Assistant Skill Library Setup](/hermes/skills/catalog/open-agent-hub-setup) - guanyang/open-agent-hub, 27.0K combined, 96 listings, 1,015 stars, MIT, a CLI that links skills, agents, and slash commands into an assistant workspace
@@ -766,7 +767,7 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 - [HumanLayer Skills - Human-in-the-Loop Patterns Setup](/hermes/skills/catalog/humanlayer-skills-setup)
 - [NuShell Pro - Structured Shell Scripting Skill Setup](/hermes/skills/catalog/nushell-pro-setup)
 - [Fetcher Skills - Social Platform API Cluster Setup](/hermes/skills/catalog/fetcher-skills-setup)
-- [Convex Agent Skills - 46-Skill Backend Platform Setup](/hermes/skills/catalog/convex-agent-skills-setup)
+- [Convex Agent Skills - Backend Platform Setup](/hermes/skills/catalog/convex-agent-skills-setup)
 - [Emil Kowalski Skills - Design Engineering Suite Setup](/hermes/skills/catalog/emilkowalski-skills-setup)
 - [UI/UX Pro Max - 19-Skill Design System Pack Setup](/hermes/skills/catalog/ui-ux-pro-max-setup)
 - [Higgsfield Skills - AI Video & Image Generation](/hermes/skills/catalog/higgsfield-skills-setup)
