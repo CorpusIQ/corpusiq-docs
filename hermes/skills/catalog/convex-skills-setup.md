@@ -106,7 +106,7 @@ Across the ten sampled skills, 18 cells are Pass, 2 Warn and 1 Fail, with 9 cell
 
 ## Related
 
-- [Convex Agent Skills - 46-Skill Backend Platform Setup](/hermes/skills/catalog/convex-agent-skills-setup) - the get-convex/agent-skills source this page is distinct from
+- [Convex Agent Skills - Backend Platform Setup](/hermes/skills/catalog/convex-agent-skills-setup) - the convex/agent-skills source (formerly get-convex/agent-skills) this page is distinct from
 - [TanStack Skills - React Server State & Router Suite Setup](/hermes/skills/catalog/tanstack-skills-setup) - the TanStack side of the same stack
 - [Vercel AI SDK Skills - TypeScript AI Development Setup](/hermes/skills/catalog/vercel-ai-skills-setup) - the AI SDK that pairs with vercel-ai-elements
 - [Skills Catalog](/hermes/skills/catalog)
