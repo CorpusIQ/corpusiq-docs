@@ -217,6 +217,9 @@ PUBLISHED_HEADINGS = {
     "Content & Media": "## 🎬 Content & Media",
     "Core Framework": "## 🏛 Core & Official",
     "Deployment": "## 🚀 Deployment & Infrastructure",
+    # Display-name alias: rows carry the display category, so a bucket-only key
+    # silently refused every Deployment entry (6 in the Dec 4 drain batch).
+    "Deployment & Infrastructure": "## 🚀 Deployment & Infrastructure",
     "Documentation & Learning": "## 📚 Documentation & Learning",
     "Forks & Derivatives": "## 🔀 Forks & Derivatives",
     "Guides": "## 📖 Guides",
@@ -229,6 +232,8 @@ PUBLISHED_HEADINGS = {
     "Tools & Utilities": "## 🛠 Tools & Utilities",
     "UI & Dashboards": "## 🖥 UI & Dashboards",
     "Platform-Specific": "## 🌏 Platform-Specific",
+    "Domain Applications": "## 🌐 Domain Applications",
+    "Research & Benchmarks": "## 🔬 Research & Benchmarks",
 }
 
 
