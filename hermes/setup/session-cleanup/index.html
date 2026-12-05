@@ -111,8 +111,8 @@
     "description": "List, delete, archive and prune Hermes Agent sessions, then reclaim state.db disk space with optimize. Dry-run first, pin what you want to keep.",
     "url": "https://www.corpusiq.io/docs/hermes/setup/session-cleanup",
     
-    "datePublished": "2026-11-08",
-    "dateModified": "2026-11-08",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-08">
+  <meta name="last-updated" content="2026-12-04">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Session Cleanup", "url": "https://www.corpusiq.io/docs/hermes/setup/session-cleanup", "image": "https://www.corpusiq.io/og?title=Session%20Cleanup&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/session-cleanup"}, "datePublished": "2026-11-01", "dateModified": "2026-11-08", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "List, delete, archive and prune Hermes Agent sessions, then reclaim state.db disk space with optimize. Dry-run first, pin what you want to keep.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Session Cleanup", "url": "https://www.corpusiq.io/docs/hermes/setup/session-cleanup", "image": "https://www.corpusiq.io/og?title=Session%20Cleanup&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/session-cleanup"}, "datePublished": "2026-11-01", "dateModified": "2026-12-04", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "List, delete, archive and prune Hermes Agent sessions, then reclaim state.db disk space with optimize. Dry-run first, pin what you want to keep.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Setup", "item": "https://www.corpusiq.io/docs/hermes/setup"}, {"@type": "ListItem", "position": 4, "name": "Session Cleanup", "item": "https://www.corpusiq.io/docs/hermes/setup/session-cleanup"}]}</script>
 </head>
   
@@ -14745,8 +14745,13 @@ hermes<span class="w"> </span>sessions<span class="w"> </span>optimize<span clas
 <td>Yes</td>
 </tr>
 <tr>
-<td><code>hermes sessions pin &lt;id&gt;</code></td>
-<td>Marks sessions as keep, exempt from the stale sweep and from prune</td>
+<td><code>hermes sessions pin &lt;id…&gt;</code></td>
+<td>Marks sessions as keep: exempt from the <code>sessions.auto_archive</code> stale sweep and excluded from prune and archive unless you pass <code>--include-pinned</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>hermes sessions unpin &lt;id…&gt;</code></td>
+<td>Removes the keep flag, so the session matches cleanup filters again</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -14805,6 +14810,10 @@ hermes<span class="w"> </span>sessions<span class="w"> </span>delete<span class=
 <td>Tool call count</td>
 </tr>
 <tr>
+<td><code>--force</code></td>
+<td>Run while another Hermes process (Desktop, dashboard, cron) holds <code>state.db</code>. With the gateway running, prune always goes through it</td>
+</tr>
+<tr>
 <td><code>--include-archived</code>, <code>--include-pinned</code></td>
 <td>Widen the match to archived or pinned sessions</td>
 </tr>
@@ -14814,12 +14823,14 @@ hermes<span class="w"> </span>sessions<span class="w"> </span>delete<span class=
 <p>Two defaults are worth knowing before you run it. A bare <code>hermes sessions prune</code> with no filters assumes <code>--older-than 90</code>, and any filter you pass matches sessions of every age. That second rule is the one that surprises people, so use <code>--dry-run</code>:</p>
 <div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>sessions<span class="w"> </span>prune<span class="w"> </span>--older-than<span class="w"> </span><span class="m">30</span><span class="w"> </span>--dry-run
 </code></pre></div>
+<p>A third flag exists for gateway installs. <code>--never-active</code> selects keyed gateway rows that were opened and never used - no messages, tokens, tool calls or title - older than the age you pass, defaulting to 30 days. Ordinary prune only ever selects ended sessions, so it can never reach these rows.</p>
 <p>A dry run prints the cutoff and the match count without writing anything. When the count looks right, run the same command without <code>--dry-run</code> and add <code>--yes</code> to skip the prompt.</p>
 <h2 id="archive-instead-of-delete">Archive instead of delete<a class="headerlink" href="#archive-instead-of-delete" title="Anchor link to this section">&para;</a></h2>
 <p><code>hermes sessions archive</code> takes the same filters, does the same matching and writes nothing destructive. Archived sessions stay in the database and drop out of the default listing, which is what you want for sessions you may need to read again. They come back into scope with <code>--include-archived</code>.</p>
-<p>Use <code>pin</code> for the opposite intent. A pinned session is exempt from the stale sweep and from prune:</p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>sessions<span class="w"> </span>pin<span class="w"> </span>&lt;session-id&gt;
+<p>Use <code>pin</code> for the opposite intent. A pinned session carries a durable keep flag: it is exempt from the <code>sessions.auto_archive</code> stale sweep, and prune skips it unless you pass <code>--include-pinned</code>. It is the same flag the Desktop sidebar's Pinned section reads, so pinning from either surface holds in both:</p>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>sessions<span class="w"> </span>pin<span class="w"> </span>&lt;session-id&gt;<span class="w">      </span><span class="c1"># ids or unique prefixes, one or more</span>
 hermes<span class="w"> </span>sessions<span class="w"> </span>pinned
+hermes<span class="w"> </span>sessions<span class="w"> </span>unpin<span class="w"> </span>&lt;session-id&gt;<span class="w">    </span><span class="c1"># drop the keep flag before a prune</span>
 </code></pre></div>
 <h2 id="reclaim-the-disk-space">Reclaim the disk space<a class="headerlink" href="#reclaim-the-disk-space" title="Anchor link to this section">&para;</a></h2>
 <p>Deleting rows does not shrink a SQLite file. The pages stay allocated and are reused by later writes, so the file only gets smaller after a VACUUM. <code>hermes sessions optimize</code> merges the search-index segments and runs the VACUUM in one step. It changes no data.</p>
