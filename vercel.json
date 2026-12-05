@@ -2565,7 +2565,12 @@
     },
     {
       "source": "/connect-ga4-to-claude",
-      "destination": "/connectors/connect-ga4-to-claude",
+      "destination": "/connect-google-analytics-to-claude",
+      "statusCode": 301
+    },
+    {
+      "source": "/connectors/connect-ga4-to-claude",
+      "destination": "/connect-google-analytics-to-claude",
       "statusCode": 301
     },
     {

@@ -111,4 +111,4 @@ uv tool install bfa-mcp
 }
 ```
 
-**See also:** [FileClerk MCP - UK Company Deadlines and Filed Figures](/hermes/mcp/servers/external/fileclerk-mcp/), [Ares MCP - The Czech Business Register](/hermes/mcp/servers/external/ares-mcp/)
+**See also:** [FileClerk MCP - UK Company Deadlines and Filed Figures](/hermes/mcp/servers/external/fileclerk-mcp/), [Ares MCP - The Czech Business Register](/hermes/mcp/servers/external/#ares-mcp-new) in the external server catalog
