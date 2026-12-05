@@ -26651,5 +26651,68 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-05T04:03:13.207818+00:00"
+  },
+  {
+    "repo": "0gfoundation/0gm-memory",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219392+00:00"
+  },
+  {
+    "repo": "yash-aryaa/NemoClaw",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219407+00:00"
+  },
+  {
+    "repo": "insightflo/peers-bridge",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219410+00:00"
+  },
+  {
+    "repo": "DenisZakharov2/hermes-protocol-team",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219412+00:00"
+  },
+  {
+    "repo": "wednesday-solutions/hermes-chime-scheduler",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219414+00:00"
+  },
+  {
+    "repo": "leulwo/hermes-obsidian-drive-mcp",
+    "score": 30,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219416+00:00"
+  },
+  {
+    "repo": "tallybuy/hermes-plugin",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219418+00:00"
+  },
+  {
+    "repo": "sergiparpal/semantic-diff-weaver",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219420+00:00"
+  },
+  {
+    "repo": "qindj/hermes-desktop-mac",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-05T11:34:58.219422+00:00"
   }
 ]
