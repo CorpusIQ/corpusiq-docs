@@ -15238,7 +15238,7 @@
 </blockquote>
 <h2 id="how-to-use-these-templates">How to Use These Templates<a class="headerlink" href="#how-to-use-these-templates" title="Anchor link to this section">&para;</a></h2>
 <ol>
-<li><strong>Copy the YAML block</strong> into <code>~/.hermes/cron/</code> (or your profile's cron directory)</li>
+<li><strong>Create the job</strong> with <code>hermes cron create "&lt;schedule&gt;" "&lt;prompt&gt;" --skill &lt;skill-name&gt;</code> (or add the record to <code>~/.hermes/cron/jobs.json</code>); the YAML blocks below show the fields each job needs</li>
 <li><strong>Create the corresponding skill file</strong> in <code>~/.hermes/skills/</code></li>
 <li><strong>Adjust the schedule, thresholds, and alert destinations</strong> for your environment</li>
 <li><strong>Test with a single manual run</strong> before enabling the cron</li>
@@ -15388,7 +15388,7 @@
 <h3 id="what-are-hermes-cron-templates">What are Hermes cron templates?<a class="headerlink" href="#what-are-hermes-cron-templates" title="Anchor link to this section">&para;</a></h3>
 <p>Hermes cron templates are <strong>ready-to-deploy YAML configurations</strong> that define scheduled autonomous agent tasks. Each template includes the cron schedule, which skill to execute, what data sources to query, and where to deliver the output. They're designed to be copied, customized with your values, and deployed in minutes.</p>
 <h3 id="how-do-i-install-these-cron-templates">How do I install these cron templates?<a class="headerlink" href="#how-do-i-install-these-cron-templates" title="Anchor link to this section">&para;</a></h3>
-<p>Copy the YAML block into <code>~/.hermes/cron/</code> (or your profile's cron directory), create the corresponding skill file in <code>~/.hermes/skills/</code>, adjust thresholds and alert channels, test with a single manual run, then enable. Full steps in <a href="#how-to-use-these-templates">How to Use These Templates</a>.</p>
+<p>Create each job with <code>hermes cron create "&lt;schedule&gt;" "&lt;prompt&gt;" --skill &lt;skill-name&gt;</code> (or add the record to <code>~/.hermes/cron/jobs.json</code>), create the corresponding skill file in <code>~/.hermes/skills/</code>, adjust thresholds and alert channels, test with a single manual run, then enable. Full steps in <a href="#how-to-use-these-templates">How to Use These Templates</a>.</p>
 <h3 id="which-template-should-i-deploy-first">Which template should I deploy first?<a class="headerlink" href="#which-template-should-i-deploy-first" title="Anchor link to this section">&para;</a></h3>
 <p>Start with the <strong>Daily Executive Summary</strong> (report generation) to replace your morning dashboard check, then <strong>Anomaly Detection</strong> (alerting) to catch issues before customers report them, then <strong>System Health Check</strong> (monitoring) to ensure critical endpoints stay up.</p>
 <h3 id="do-these-templates-work-with-any-mcp-connector">Do these templates work with any MCP connector?<a class="headerlink" href="#do-these-templates-work-with-any-mcp-connector" title="Anchor link to this section">&para;</a></h3>

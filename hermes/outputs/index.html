@@ -14715,6 +14715,26 @@
 <td><a href="https://www.corpusiq.io/docs/hermes/outputs/case-studies/revenue-operations">Revenue Operations</a></td>
 <td>Pipeline hygiene, weighted forecasting, commission calculation, cross-source revenue reconciliation</td>
 </tr>
+<tr>
+<td><a href="https://www.corpusiq.io/docs/hermes/outputs/case-studies/ecommerce">Ecommerce</a></td>
+<td>Multi-channel inventory sync, order processing, abandoned cart recovery across Shopify, Amazon, and eBay</td>
+</tr>
+<tr>
+<td><a href="https://www.corpusiq.io/docs/hermes/outputs/case-studies/education">Education</a></td>
+<td>Course material generation, student progress tracking, grading assistance with instructor-in-the-loop controls</td>
+</tr>
+<tr>
+<td><a href="https://www.corpusiq.io/docs/hermes/outputs/case-studies/government">Government</a></td>
+<td>FOIA request processing, document management, constituent services, compliance reporting</td>
+</tr>
+<tr>
+<td><a href="https://www.corpusiq.io/docs/hermes/outputs/case-studies/legal-firms">Legal Firms</a></td>
+<td>Case research, document review, billing compliance, deadline tracking, attorney-in-the-loop drafting</td>
+</tr>
+<tr>
+<td><a href="https://www.corpusiq.io/docs/hermes/outputs/case-studies/nonprofit">Nonprofit</a></td>
+<td>Donor intelligence, grant tracking, volunteer coordination, impact reporting</td>
+</tr>
 </tbody>
 </table>
 <h2 id="by-company-size">By Company Size<a class="headerlink" href="#by-company-size" title="Anchor link to this section">&para;</a></h2>
@@ -14768,7 +14788,7 @@
 <h3 id="how-do-i-find-the-right-implementation-guide-for-my-industry">How do I find the right implementation guide for my industry?<a class="headerlink" href="#how-do-i-find-the-right-implementation-guide-for-my-industry" title="Anchor link to this section">&para;</a></h3>
 <p>Navigate to <a href="#by-industry-case-studies">By Industry</a> above and find your sector. Each case study includes the specific workflows, compliance requirements, and tool integrations relevant to that domain. If your industry isn't listed, cross-domain patterns (e.g., manufacturing supply chain patterns apply to any logistics operation).</p>
 <h3 id="how-long-does-it-take-to-implement-the-workflow-templates">How long does it take to implement the workflow templates?<a class="headerlink" href="#how-long-does-it-take-to-implement-the-workflow-templates" title="Anchor link to this section">&para;</a></h3>
-<p>The <a href="https://www.corpusiq.io/docs/hermes/outputs/workflows/templates">Copy-Paste Cron Templates</a> are designed for <strong>deployment in under an hour</strong>. Copy the YAML into <code>~/.hermes/cron/</code>, create the corresponding skill file, adjust thresholds, and test with a single manual run before enabling the cron.</p>
+<p>The <a href="https://www.corpusiq.io/docs/hermes/outputs/workflows/templates">Copy-Paste Cron Templates</a> are designed for <strong>deployment in under an hour</strong>. Create each job with <code>hermes cron create "&lt;schedule&gt;" "&lt;prompt&gt;" --skill &lt;skill-name&gt;</code> (or add the record to <code>~/.hermes/cron/jobs.json</code>), create the corresponding skill file, adjust thresholds, and test with a single manual run before enabling the cron.</p>
 <h3 id="whats-the-difference-between-case-studies-and-workflow-templates">What's the difference between case studies and workflow templates?<a class="headerlink" href="#whats-the-difference-between-case-studies-and-workflow-templates" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Case studies</strong> are comprehensive industry guides covering multiple workflows, compliance, and tool integrations specific to a sector. <strong>Workflow templates</strong> are individual, ready-to-deploy cron + skill combinations (e.g., "Daily Executive Summary" or "Stripe Revenue Monitor"). Templates are the building blocks; case studies show how to assemble them.</p>
 <h3 id="how-do-i-contribute-my-own-implementation-patterns">How do I contribute my own implementation patterns?<a class="headerlink" href="#how-do-i-contribute-my-own-implementation-patterns" title="Anchor link to this section">&para;</a></h3>
