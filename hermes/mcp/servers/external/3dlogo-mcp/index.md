@@ -1,6 +1,6 @@
 ---
 title: 3dlogo MCP Server - 3D Logos and Coins from Your AI
-description: "Design 3D logos and 3D coins from any MCP client. Public tier lists materials, coin looks, plans and build-studio deep links; OAuth tier creates projects."
+description: "Design 3D logos and 3D coins from any MCP client. Public tier lists materials, coin looks, style examples and build-studio deep links; OAuth tier adds plans, projects and generation."
 
 category: Content Creation & Creative
 stars: n/a (new listing)
@@ -8,18 +8,18 @@ added: 2026-08-26
 source: "mcp.so GitHub issue #3779"
 relevance: ★★★
 tags: [3d, logos, design, creative, image-generation, remote-mcp, oauth, brand-assets]
-last_updated: "2026-11-19"
+last_updated: "2026-12-05"
 ---
 
 # 3dlogo MCP Server
 
-**Remote MCP server (Streamable HTTP)** - 3dlogo.io turns a wordmark or prompt into a production 3D logo or 3D coin: chrome, gold, glass, holographic, neon, clay, wood and more. The anonymous tier gives agents five read-only tools: material and coin-look catalogues, plan comparison, and deep links that open the 3dlogo.io studio preconfigured with text, material, lighting and motion. The authenticated tier (OAuth 2.1 with PKCE and dynamic client registration) adds project creation and management, share-page publishing, invite links, and AI image-to-3D-model generation with status polling. Registered in the official MCP registry as `io.github.cottom/3dlogo`. Endpoint verified live - anonymous initialize answered by the public tier (serverInfo `3dlogo` v1.0.0); the main endpoint returns HTTP 401 for unauthenticated probes, confirming the OAuth gate is active.
+**Remote MCP server (Streamable HTTP)** - 3dlogo.io turns a wordmark or prompt into a production 3D logo or 3D coin: chrome, gold, glass, holographic, neon, clay, wood and more. The public tier gives agents seven tools: material and coin-look catalogues, a style gallery, deep links that open the 3dlogo.io studio preconfigured with text, material, lighting and motion, and two image-ingest tools that store a supplied logo image or prepare an upload. The authenticated tier (OAuth 2.1 with PKCE and dynamic client registration) adds plan comparison, project creation and management, share-page publishing, invite links, and AI image-to-3D-model generation with status polling. Registered in the official MCP registry as `io.github.cottom/3dlogo`. Both endpoints verified live on 2026-12-05: anonymous `initialize` returns HTTP 200 with serverInfo `3dlogo` v1.4.0 on the main endpoint and the public endpoint, so the main endpoint no longer answers 401 to an initialization that is not signed in.
 
 ```
 Server type: Remote (Streamable HTTP)
 Auth: OAuth 2.1 + PKCE (main); none (public tier)
 Endpoint: https://3dlogo.io/api/mcp (public: /api/mcp/public)
-Tools: 5 public (read-only); project + generation tools behind OAuth
+Tools: 7 public (5 catalogue/link tools plus 2 image-ingest); plans, project and generation tools behind OAuth
 Pricing: Free plan (exports carry a small 3dlogo.io mark); Pro removes it, adds 4K stills and HD MP4
 Category: Content Creation & Creative
 Built by: 3dlogo.io (registry io.github.cottom/3dlogo)
@@ -39,9 +39,11 @@ Brand assets are a constant bottleneck. Every launch, campaign or rebrand needs 
 | `list_coin_looks` | Lists preset coin looks (gold, chrome, silver, bronze) and blank edges (reeded, milled, smooth) for the 3D coin studio |
 | `build_logo_editor_link` | Returns a link that opens the 3D logo editor with a wordmark already typed and styled (text, material, font, environment, background, motion, depth) - works without an account |
 | `build_coin_studio_link` | Returns a link that opens the 3D coin studio with a mark struck into a coin - works without an account |
-| `get_plans` | Compares Free and Pro plan details (exports, watermark, credits, saves) and where to upgrade |
+| `browse_looks` | Style gallery for picking a direction before designing: example logo and coin looks rendered by 3dlogo |
+| `upload_logo_image` | Stores a supplied logo image (PNG, JPEG, GIF, WebP up to 8 MB; SVG up to 1 MB) and returns a styled editor link |
+| `request_logo_image_upload` | For a logo file on the local machine: returns a one-shot PUT URL to upload it outside the tool call |
 
-Authenticated tier (OAuth) adds: create and manage logo/coin projects, publish share pages, create invite links, and run AI image-to-3D-model generation with status polling. All tools carry titles and read-only/destructive annotations.
+Authenticated tier (OAuth) adds: `get_plans` (Free versus Pro detail including exports, watermark, credits and saves), create and manage logo/coin projects, publish share pages, create invite links, and run AI image-to-3D-model generation with status polling. The main endpoint lists 29 tools once signed in. All tools carry titles and read-only/destructive annotations; on the public tier `upload_logo_image` and `request_logo_image_upload` are annotated as not read-only because they store an image or issue an upload URL.
 
 ## Installation
 
@@ -82,7 +84,8 @@ For the authenticated tier, follow the client's OAuth flow (RFC 8414/9728 discov
 ## Limitations
 
 - Brand new - zero track record, just listed.
-- Public tier is read-only by design: no rendering happens inside the MCP session, the tools hand off to the studio web app.
+- Public tier does not expose account project or generation tools: no rendering happens inside the MCP session, the catalogue and studio-link tools hand off to the studio web app, and the two image-ingest tools only store a supplied image or prepare an upload.
+- First-party reference for endpoint selection and account requirements: https://3dlogo.io/integrations
 - Free-plan exports carry the 3dlogo.io watermark; Pro is required for clean 4K stills and HD MP4.
 - Image-to-3D generation and project management require the OAuth tier.
 - Wordmark length caps (40 chars for logos, 24 for coin marks) limit long-form text treatments.
