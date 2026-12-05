@@ -26,7 +26,7 @@ This is a **grab-bag of cron + skill templates** you can copy, adapt, and deploy
 
 ## How to Use These Templates
 
-1. **Copy the YAML block** into `~/.hermes/cron/` (or your profile's cron directory)
+1. **Create the job** with `hermes cron create "<schedule>" "<prompt>" --skill <skill-name>` (or add the record to `~/.hermes/cron/jobs.json`); the YAML blocks below show the fields each job needs
 2. **Create the corresponding skill file** in `~/.hermes/skills/`
 3. **Adjust the schedule, thresholds, and alert destinations** for your environment
 4. **Test with a single manual run** before enabling the cron
@@ -208,7 +208,7 @@ Hermes cron templates are **ready-to-deploy YAML configurations** that define sc
 
 ### How do I install these cron templates?
 
-Copy the YAML block into `~/.hermes/cron/` (or your profile's cron directory), create the corresponding skill file in `~/.hermes/skills/`, adjust thresholds and alert channels, test with a single manual run, then enable. Full steps in [How to Use These Templates](#how-to-use-these-templates).
+Create each job with `hermes cron create "<schedule>" "<prompt>" --skill <skill-name>` (or add the record to `~/.hermes/cron/jobs.json`), create the corresponding skill file in `~/.hermes/skills/`, adjust thresholds and alert channels, test with a single manual run, then enable. Full steps in [How to Use These Templates](#how-to-use-these-templates).
 
 ### Which template should I deploy first?
 
