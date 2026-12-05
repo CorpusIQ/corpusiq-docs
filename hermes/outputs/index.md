@@ -56,6 +56,11 @@ Each case study covers specific workflows, compliance requirements, and tool int
 | [Professional Services](case-studies/professional-services) | Client onboarding, calendar-to-timesheet automation, project budget burn, invoice generation |
 | [Customer Support](case-studies/customer-support) | Multi-channel ticket triage, KB search, SLA monitoring with escalation, customer health signals |
 | [Revenue Operations](case-studies/revenue-operations) | Pipeline hygiene, weighted forecasting, commission calculation, cross-source revenue reconciliation |
+| [Ecommerce](case-studies/ecommerce) | Multi-channel inventory sync, order processing, abandoned cart recovery across Shopify, Amazon, and eBay |
+| [Education](case-studies/education) | Course material generation, student progress tracking, grading assistance with instructor-in-the-loop controls |
+| [Government](case-studies/government) | FOIA request processing, document management, constituent services, compliance reporting |
+| [Legal Firms](case-studies/legal-firms) | Case research, document review, billing compliance, deadline tracking, attorney-in-the-loop drafting |
+| [Nonprofit](case-studies/nonprofit) | Donor intelligence, grant tracking, volunteer coordination, impact reporting |
 
 ## By Company Size
 
@@ -97,7 +102,7 @@ Navigate to [By Industry](#by-industry-case-studies) above and find your sector.
 
 ### How long does it take to implement the workflow templates?
 
-The [Copy-Paste Cron Templates](workflows/templates) are designed for **deployment in under an hour**. Copy the YAML into `~/.hermes/cron/`, create the corresponding skill file, adjust thresholds, and test with a single manual run before enabling the cron.
+The [Copy-Paste Cron Templates](workflows/templates) are designed for **deployment in under an hour**. Create each job with `hermes cron create "<schedule>" "<prompt>" --skill <skill-name>` (or add the record to `~/.hermes/cron/jobs.json`), create the corresponding skill file, adjust thresholds, and test with a single manual run before enabling the cron.
 
 ### What's the difference between case studies and workflow templates?
 
