@@ -7,7 +7,7 @@ added: 2026-12-03
 source: "Official MCP registry record for io.github.crismo-io/crismo-mcp 0.8.2 on 2026-12-03; https://mcp.crismo.io/mcp probed keylessly with its protected-resource document; the repository github.com/crismo-io/crismo-mcp cloned at depth 1 and its tool-annotation table read; https://www.crismo.io/mcp and https://www.crismo.io/pricing read the same evening; chatmcp/mcpso filing #8790"
 relevance: "★★☆"
 tags: [mcp, discovery, sweep, evening, business-operations, process, bpmn, workflow, oauth, destructive-tools]
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 ---
 
 # Crismo
