@@ -5,7 +5,7 @@ canonical: "https://www.corpusiq.io/docs/hermes/setup/session-cleanup/"
 robots: "index,follow"
 category: setup
 tags: [hermes-agent, sessions, state-db, sqlite, maintenance, disk-space]
-last_updated: 2026-11-08
+last_updated: 2026-12-04
 ---
 
 # Delete Hermes Agent Sessions and Prune state.db
