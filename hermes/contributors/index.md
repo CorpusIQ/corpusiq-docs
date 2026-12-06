@@ -63,6 +63,7 @@ Check the [Pending Review Queue](https://github.com/CorpusIQ/corpusiq-docs/issue
 | [@louis030195](https://github.com/louis030195) | 1 | 1 | Contributor |
 | [@royan-agent](https://github.com/royan-agent) | 1 | 1 | Contributor |
 | [@akii-technologies](https://github.com/akii-technologies) | 1 | 1 | Contributor |
+| [@shisan12323](https://github.com/shisan12323) | 1 | 1 | Contributor |
 
 ## Inclusion Criteria
 

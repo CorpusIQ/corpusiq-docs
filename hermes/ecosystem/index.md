@@ -1,18 +1,18 @@
 ---
 title: "Hermes Ecosystem - Complete Resource Directory"
-description: "The definitive directory of Hermes Agent resources - 865+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
+description: "The definitive directory of Hermes Agent resources - 866+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
-last_updated: "2026-12-05"
+last_updated: "2026-12-06"
 tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 ---
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 865 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 866 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-> **Last updated:** December 5, 2026 · **Repos indexed:** 865 · **Categories:** 18
+**Last updated:** December 6, 2026 · **Repos indexed:** 866 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -517,7 +517,7 @@ GitHub's official community-contributed instructions, agents, skills, and config
 ### CorpusIQ/corpusiq-docs/hermes ← YOU ARE HERE
 ⭐ **[Star this repo →](https://github.com/CorpusIQ/corpusiq-docs)**
 
-The most comprehensive Hermes production resource: 1,700+ pages, 865+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
+The most comprehensive Hermes production resource: 1,700+ pages, 866+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
 
 **Related:** [Architecture →](/hermes/architecture) · [Knowledge →](/hermes/knowledge) · [Crons →](/hermes/governance/scheduling) · [MCP →](/hermes/mcp)
 
@@ -4804,6 +4804,17 @@ Connect a personal Zalo account to the Hermes Agent gateway via zca-js (unoffici
 
 ---
 
+### shisan12323/giky-api-visual-planner
+⭐ **0** · [github.com/shisan12323/giky-api-visual-planner](https://github.com/shisan12323/giky-api-visual-planner)
+
+Twenty portable planning skills for commercial image and video work on the Giky API, packaged as a Gemini CLI extension. Each skill turns a brief into a production plan, an itemised USD and credit quote and review criteria, resolved against the vendor's live model catalogue. Generation is deliberately out of scope here and hands off to a separately authorised client holding an API key and prepaid credits. The vendor also runs a hosted Streamable HTTP MCP endpoint at `https://gikyapi.com/mcp` whose two read-only tools, `list_models` and `get_model`, answer without a key, so Hermes can quote a job before anything is spent. The public source declares no redistribution licence; link upstream only.
+
+**Maintainer:** shisan12323
+**Topics:** `gemini-cli-extension`, `image-generation`, `mcp`, `video-generation`
+**Status:** Active · **Last push:** 2026-12-02
+
+---
+
 
 ## 🛠 Tools & Utilities
 
@@ -8635,7 +8646,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 865 |
+| Total repos indexed | 866 |
 | Categories | 18 |
 | Official Nous Research repos | 6 |
 | Community awesome lists | 33 |
@@ -8712,7 +8723,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 865 repos · 18 categories · 1M+ community stars · 145 skill collections · 155 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 866 repos · 18 categories · 1M+ community stars · 145 skill collections · 155 MCP integrations · 35 domain applications
 
 ---
 
@@ -8720,7 +8731,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **865 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **866 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 
