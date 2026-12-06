@@ -8,7 +8,7 @@ tags:
   - automation-templates
   - industry-examples
   - hermes-outputs
-last_updated: 2026-11-07
+last_updated: 2026-12-05
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/"
 robots: "index,follow"
 
