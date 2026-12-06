@@ -3,7 +3,7 @@ title: "Development Skills - CorpusIQ Docs"
 description: Software development workflows for Hermes agents - GitHub PRs, code review, CI/CD, testing, codebase inspection, and project management. 10+ production skills.
 canonical: "https://www.corpusiq.io/docs/hermes/skills/development/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-06"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -32,19 +32,19 @@ Code review is the highest-leverage development activity. These skills enforce r
 
 **`github-code-review`** - Systematic PR review with inline comments. The workflow: fetch PR diff → analyze changed files by risk (config changes > auth changes > business logic > docs) → check for common anti-patterns (missing error handling, hardcoded secrets, untested edge cases) → write inline comments with exact line references → submit review with approve/request-changes decision.
 
-**`code-review-excellence`** (marketplace, 22K installs) - Review standards and anti-pattern detection. Covers: what to look for in each language (Python: type hints, exception handling; TypeScript: null checks, promise handling), how to write actionable review comments (state the problem, show the fix, explain the impact), and when to approve vs. request changes.
+**`code-review-excellence`** (marketplace, 32K installs) - Review standards and anti-pattern detection. Covers: what to look for in each language (Python: type hints, exception handling; TypeScript: null checks, promise handling), how to write actionable review comments (state the problem, show the fix, explain the impact), and when to approve vs. request changes.
 
-**`requesting-code-review`** (marketplace, 121K installs) - How to prepare a PR for review. Break large changes into reviewable commits, write PR descriptions that explain "what" and "why" not just "how", self-review before requesting, and respond to review feedback constructively.
+**`requesting-code-review`** (marketplace, 304K installs) - How to prepare a PR for review. Break large changes into reviewable commits, write PR descriptions that explain "what" and "why" not just "how", self-review before requesting, and respond to review feedback constructively.
 
 ### CI/CD and Testing
 
-**`deployment-pipeline-design`** (marketplace, 9K installs) - CI/CD pipeline architecture. Designs pipelines for monorepos and multi-service architectures. Covers: build matrix strategies, cache optimization for faster CI, environment-specific deployment gates, and rollback automation.
+**`deployment-pipeline-design`** (marketplace, 15K installs) - CI/CD pipeline architecture. Designs pipelines for monorepos and multi-service architectures. Covers: build matrix strategies, cache optimization for faster CI, environment-specific deployment gates, and rollback automation.
 
-**`webapp-testing`** (marketplace, 92K installs) - Browser-based application testing via Playwright. Writes test scenarios, handles authentication in tests, and verifies visual regressions. Integrates with CI for pre-merge testing gates.
+**`webapp-testing`** (marketplace, 225K installs) - Browser-based application testing via Playwright. Writes test scenarios, handles authentication in tests, and verifies visual regressions. Integrates with CI for pre-merge testing gates.
 
-**`python-testing-patterns`** (marketplace, 24K installs) - Python test patterns: fixture factories, parametrized tests, mock discipline (mock at the boundary, not internally), and test organization for large codebases.
+**`python-testing-patterns`** (marketplace, 43K installs) - Python test patterns: fixture factories, parametrized tests, mock discipline (mock at the boundary, not internally), and test organization for large codebases.
 
-**`e2e-testing-patterns`** (marketplace, 18K installs) - End-to-end test design patterns. Page object model, data seeding strategies, test isolation, and flaky test remediation.
+**`e2e-testing-patterns`** (marketplace, 26K installs) - End-to-end test design patterns. Page object model, data seeding strategies, test isolation, and flaky test remediation.
 
 ### Codebase Inspection and Analysis
 
@@ -83,19 +83,20 @@ Run this weekly to catch degradation before it compounds:
 ## Installing Development Skills
 
 ```bash
-# Native skills load automatically with Hermes
-# Marketplace skills install with npx:
+# Native skills load automatically with Hermes.
+# Hub skills install with the Hermes CLI, which reads the skills.sh registry.
+# The identifier is owner/repo/skill.
 
-npx skills add obra/superpowers@requesting-code-review
-npx skills add obra/superpowers@receiving-code-review
-npx skills add wshobson/agents@code-review-excellence
-npx skills add wshobson/agents@python-testing-patterns
-npx skills add wshobson/agents@e2e-testing-patterns
-npx skills add wshobson/agents@deployment-pipeline-design
-npx skills add anthropics/skills@webapp-testing
-npx skills add github/awesome-copilot@git-commit
-npx skills add github/awesome-copilot@gh-cli
-npx skills add xixu-me/skills@github-actions-docs
+hermes skills install obra/superpowers/requesting-code-review
+hermes skills install obra/superpowers/receiving-code-review
+hermes skills install wshobson/agents/code-review-excellence
+hermes skills install wshobson/agents/python-testing-patterns
+hermes skills install wshobson/agents/e2e-testing-patterns
+hermes skills install wshobson/agents/deployment-pipeline-design
+hermes skills install anthropics/skills/webapp-testing
+hermes skills install github/awesome-copilot/git-commit
+hermes skills install github/awesome-copilot/gh-cli
+hermes skills install xixu-me/skills/github-actions-docs
 ```
 
 ## Verifying Skills Work
@@ -104,10 +105,10 @@ After installing development skills, run a verification workflow:
 
 ```bash
 # Clone a test repo and run inspection
-hermes execute "Inspect the codebase at ./my-project and report LOC by language"
+hermes -z "Inspect the codebase at ./my-project and report LOC by language"
 
 # Test PR workflow on a practice repo
-hermes execute "Create a branch, add a README fix, and open a PR"
+hermes -z "Create a branch, add a README fix, and open a PR"
 ```
 
 All development skills include verification steps - they confirm `git push` succeeded, CI is actually running, and the PR is visible on GitHub before reporting success. No "fire and forget" assumptions.

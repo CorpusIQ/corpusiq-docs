@@ -3,7 +3,7 @@ title: "Email Operations - CorpusIQ Docs"
 description: Autonomous email management for dual-account operations. Monitoring, send checklist, HTML templates, response standards.
 canonical: "https://www.corpusiq.io/docs/hermes/governance/email/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-06"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -33,7 +33,7 @@ personal@example.com (personal)
 
 ## Monitoring
 
-A master monitor checks both accounts every 30 minutes:
+A master monitor checks both accounts every 15 minutes:
 
 ```python
 # Dual-account monitor
@@ -50,7 +50,7 @@ Before ANY outbound email, verify:
 1. ✅ Correct from address (team@ for business, personal@ for personal)
 2. ✅ Correct signature and phone number policy
 3. ✅ HTML formatting validates
-4. ✅ No emdashes ( - ) - use hyphens only
+4. ✅ No em dashes - use hyphens only
 5. ✅ No AI buzzwords or detectable patterns
 6. ✅ Links are live and correct
 7. ✅ Recipient domain verified (not a competitor)
@@ -71,8 +71,7 @@ All outbound email uses professional HTML templates:
 - Responsive design (mobile + desktop)
 - CorpusIQ branding
 - Clear CTA buttons
-- Plain-text fallback
-- Tracking pixel for open rates
+- Multipart body with a plain-text part alongside the HTML
 
 ## Forwarding Rules
 
@@ -86,10 +85,10 @@ personal@example.com → NEVER forwarded, confidential
 
 | Operation | Command |
 |-----------|---------|
-| Check inbox | `get_gmail_message` / `search_gmail` |
-| Send email | Via corpusiq-email-send-checklist skill |
-| Search history | `search_gmail` with Gmail search syntax |
-| Read thread | `get_gmail_message` with message_id |
+| Check inbox | `users/me/messages` on the Gmail REST API (scope `gmail.readonly`) |
+| Send email | Via the `corpusiq-email-operating-rules` skill, which gates the send checklist |
+| Search history | `users/me/messages?q=` with Gmail search syntax (`from:`, `subject:`, `newer_than:`) |
+| Read thread | `users/me/threads/{id}` with `format=full` |
 
 ## Security Rules
 
