@@ -14,7 +14,7 @@ last_updated: "2026-12-06"
 
 **An avatar service where the seed is the whole state. Give it a style and any text - a user name, a customer id, an email - and you get the same image every time, as a link or as SVG markup. No account, no key, four read-only tools.**
 
-The catalog carries design surfaces that edit layouts and brand kits ([CoDesign](/hermes/mcp/servers/external/codesign-mcp/)) and design-to-code bridges ([Design Context Bridge](/hermes/mcp/servers/external/design-context-bridge-mcp/)). Nothing here produced a single image asset from a deterministic input, which is the job this one does: stable placeholder and identity images that do not change between sessions or machines.
+The catalog carries design surfaces that edit layouts and brand kits ([CoDesign](/hermes/mcp/servers/external/codesign-mcp/)) and design-to-code bridges ([Design Context Bridge](/hermes/mcp/servers/external/design-context-bridge-mcp)). Nothing here produced a single image asset from a deterministic input, which is the job this one does: stable placeholder and identity images that do not change between sessions or machines.
 
 ```
 Server type:   Remote, Streamable HTTP
