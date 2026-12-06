@@ -3,7 +3,7 @@ title: "SEO and Content Prompts for Hermes Agent"
 description: "SEO and content prompts for Hermes agents: Search Console data, keyword rankings, GA4 traffic, and revenue attribution."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-06"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
@@ -20,8 +20,8 @@ with **GA4** for traffic and **Shopify/QuickBooks** for revenue attribution.
 **What this does:** Search Console diff - pages where clicks or
 impressions dropped most.
 **Connectors used:** Search Console.
-**Behind the scenes:** `get_search_console_performance` with a
-period-over-period framing.
+**Behind the scenes:** `search_console_connector` with
+`action: "get_performance"` over two windows.
 **Sample answer shape:** Pages list with old vs new clicks/impressions
 and delta.
 
@@ -33,7 +33,9 @@ and delta.
 Shopify/QuickBooks revenue. Tells you how much money SEO is actually
 making.
 **Connectors used:** Search Console, GA4, Shopify or QuickBooks.
-**Behind the scenes:** `seo-authority-tracker` skill.
+**Behind the scenes:** `search_console_connector` (`get_performance`)
+joined to `ga4_connector`, then revenue from `shopify_dashboard` or
+`quickbooks_connector`.
 **Sample answer shape:** Organic sessions, organic conversions,
 attributed revenue, and top organic landing pages by revenue.
 
@@ -44,7 +46,9 @@ attributed revenue, and top organic landing pages by revenue.
 **What this does:** Striking-distance keywords - ones ranking on page 2
 with real impression volume - plus competitor keywords you're missing.
 **Connectors used:** Search Console, Semrush (optional).
-**Behind the scenes:** `keyword-opportunity-finder` skill.
+**Behind the scenes:** `search_console_connector` (`get_performance`)
+for striking-distance rows, plus `semrush_connector` (`get_organic_keywords`)
+for competitor gaps.
 **Sample answer shape:** Ranked keyword list with current position,
 impressions, and recommended content angle per keyword.
 
@@ -54,7 +58,8 @@ impressions, and recommended content angle per keyword.
 
 **What this does:** Search Console queries by clicks.
 **Connectors used:** Search Console.
-**Behind the scenes:** `get_search_console_performance` grouped by query.
+**Behind the scenes:** `search_console_connector` with
+`action: "get_performance"` and `dimensions: ["query"]`.
 **Sample answer shape:** Query list with clicks, impressions, CTR,
 average position.
 
@@ -64,8 +69,8 @@ average position.
 
 **What this does:** Position diff across top queries.
 **Connectors used:** Search Console.
-**Behind the scenes:** `get_search_console_performance` over two
-windows.
+**Behind the scenes:** `search_console_connector` with
+`action: "get_performance"` over two date windows.
 **Sample answer shape:** Movers list - biggest gains and biggest losses
 by position.
 
@@ -75,8 +80,8 @@ by position.
 
 **What this does:** Semrush domain comparison.
 **Connectors used:** Semrush.
-**Behind the scenes:** `get_semrush_domain_overview` +
-`get_semrush_competitors`.
+**Behind the scenes:** `semrush_connector` with `get_domain_overview` +
+`get_competitors`.
 **Sample answer shape:** Side-by-side domain metrics - traffic, keyword
 count, authority score.
 
@@ -86,8 +91,8 @@ count, authority score.
 
 **What this does:** Competitor gap analysis.
 **Connectors used:** Semrush.
-**Behind the scenes:** `get_semrush_competitors` +
-`get_semrush_organic_keywords` per competitor.
+**Behind the scenes:** `semrush_connector` with `get_competitors` +
+`get_organic_keywords` per competitor.
 **Sample answer shape:** Keyword gap list with competitor positions.
 
 ---
@@ -116,7 +121,8 @@ subscribers, watch time, top videos.
 
 **What this does:** Runs Google's URL Inspection API on a specific URL.
 **Connectors used:** Search Console.
-**Behind the scenes:** `inspect_search_console_url`.
+**Behind the scenes:** `search_console_connector` with
+`action: "inspect_url"`.
 **Sample answer shape:** Index status, coverage state, mobile usability,
 last-crawl info.
 
