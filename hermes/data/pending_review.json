@@ -111,7 +111,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-06-17T05:01:20.375476+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "outreachmagic/outreachmagic",
@@ -2108,7 +2108,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-06-18T05:01:27.710072+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "HankHuang0516/hermes-eclaw-channel",
@@ -3778,7 +3778,7 @@
       "Bo1202/Aivy-OS"
     ],
     "discovered_at": "2026-06-19T07:03:44.046197+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "apeppler/hermes-agents-siri",
@@ -4339,7 +4339,7 @@
       "chrisryugj/hermes-dashboard"
     ],
     "discovered_at": "2026-06-20T05:00:56.647016+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "taipm/claude-evolve",
@@ -9849,7 +9849,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-06-28T08:04:42.256155+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "hotelbyte-com/hermes-loop",
@@ -10417,7 +10417,7 @@
       "Romanescu11/hermes-skill-factory"
     ],
     "discovered_at": "2026-06-29T07:01:09.455035+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "divnjl2/nexus-athena",
@@ -10842,7 +10842,7 @@
       "Sibyl-Labs/Sibyl-Memory"
     ],
     "discovered_at": "2026-06-30T05:01:10.908925+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "ramdhanhdy/hermes-toolkit",
@@ -11284,7 +11284,7 @@
       "zakahadi/llm-eval-cli"
     ],
     "discovered_at": "2026-06-30T08:02:32.398807+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Firefly-Star/playwright-mcp-server-docker",
@@ -16106,7 +16106,7 @@
       "kaankacar/stellar-agent-kit"
     ],
     "discovered_at": "2026-07-14T07:05:20.618546+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "wlsdks/muse-agent",
@@ -16445,7 +16445,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-15T05:08:32.764659+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "keenableai/hermes-keenable-web",
@@ -17001,7 +17001,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-15T14:04:00.344828+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "farisqlail/lail-hermes-agent",
@@ -18772,7 +18772,7 @@
       "crispyb0i/hermes-operator-pack"
     ],
     "discovered_at": "2026-07-17T05:04:55.332154+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "y1079262126-create/hermes-agent",
@@ -21503,7 +21503,7 @@
       "zakahadi/llm-eval-cli"
     ],
     "discovered_at": "2026-07-20T05:05:48.221346+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "lansenger-pm/hermes-lansenger-adapter",
@@ -22245,7 +22245,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-21T05:03:28.822822+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "aliagenttucuman-byte/pablo-hermes-desktop-plugins",
@@ -22459,7 +22459,7 @@
       "ahonore42/logios-brain"
     ],
     "discovered_at": "2026-07-21T05:04:06.363497+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "steve360fishing/hermes-agent",
@@ -22657,7 +22657,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-21T06:05:43.680013+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "baphuongna/my-agents",
@@ -24418,7 +24418,7 @@
       "kaankacar/stellar-agent-kit"
     ],
     "discovered_at": "2026-07-23T06:06:45.420060+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "fangliquanflq/hermes-agent",
@@ -24788,7 +24788,7 @@
       "ruvnet/ruflo"
     ],
     "discovered_at": "2026-07-23T08:03:41.623146+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "zjdCander/gbrain",
@@ -25522,7 +25522,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-25T05:02:36.015903+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "SilecHank/hermes-agent",
@@ -26396,7 +26396,7 @@
       "Romanescu11/hermes-skill-factory"
     ],
     "discovered_at": "2026-07-26T05:02:27.472353+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "cotcollective/argus",
@@ -26553,7 +26553,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-07-26T05:02:51.337226+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "lehmannm360/hermes-agent",
@@ -26649,7 +26649,7 @@
       "hermeshub"
     ],
     "discovered_at": "2026-07-26T05:03:18.141106+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "developers-appdeed/the-neon-prime-hermes",
@@ -26705,7 +26705,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-07-26T06:03:17.979684+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "chuanqi87/appgraph",
@@ -26753,7 +26753,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-07-26T06:03:20.982654+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Th0rgal/hermes-agent",
@@ -26909,7 +26909,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-07-26T08:02:49.707796+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "BoBeenLee/hermes-workspace",
@@ -27599,7 +27599,7 @@
       "kaankacar/stellar-agent-kit"
     ],
     "discovered_at": "2026-07-27T07:06:45.031988+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "m0d02x/hermes-webui-dokploy",
@@ -27814,7 +27814,7 @@
       "kaankacar/stellar-agent-kit"
     ],
     "discovered_at": "2026-07-27T08:07:41.326282+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "aravind-tronix/stark-net",
@@ -27907,7 +27907,7 @@
       "cx2002302-lang/zettelkasten-second-memory"
     ],
     "discovered_at": "2026-07-27T08:08:07.372145+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Mr-DS-ML-85/StrikeDB",
@@ -28561,7 +28561,7 @@
       "Eynzof/Hermes-CN-Desktop"
     ],
     "discovered_at": "2026-07-28T07:05:46.108458+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "IceHeartGitH/Hermes-Agent-Android-Termux",
@@ -28847,7 +28847,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-29T05:04:18.296423+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "nostagestudios-gif/hermes-skills",
@@ -29166,7 +29166,7 @@
       "liaohch3/claude-tap"
     ],
     "discovered_at": "2026-07-29T07:06:05.586941+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "naufil601/hermes-agent",
@@ -29538,7 +29538,7 @@
       "liaohch3/claude-tap"
     ],
     "discovered_at": "2026-07-30T05:03:32.043312+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "jpmoo/hermesnotes",
@@ -29895,7 +29895,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-30T06:03:42.089194+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "csorodrigo/papiro-agents-ci",
@@ -29939,7 +29939,7 @@
       "unmodeled-tyler/vessel-browser"
     ],
     "discovered_at": "2026-07-30T06:03:46.093420+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "gl00mt1t4n/loom-kg",
@@ -30135,7 +30135,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-30T07:05:15.102397+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "frankupup/enikk",
@@ -30452,7 +30452,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-31T05:05:12.205006+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "keamtitjp7s/hermes-lite-core",
@@ -31579,7 +31579,7 @@
       "liaohch3/claude-tap"
     ],
     "discovered_at": "2026-08-10T16:51:48.249672+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "kingofqueens6ix/continuity-bureau",
@@ -34371,7 +34371,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-08-12T05:03:46.256695+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "ksenan7/Hermes-agentic-CorvinOS",
@@ -34892,7 +34892,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-12T08:10:36.921158+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "XibalbaTechSol/xibalba-cortex",
@@ -34966,7 +34966,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-12T08:11:02.298975+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "runzhliu/aik8s",
@@ -36538,7 +36538,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-14T07:04:41.025667+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "caozuohua/codegraph",
@@ -37490,7 +37490,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-15T06:02:31.764174+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "dexi/hermes-plugin",
@@ -37916,7 +37916,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-16T05:02:54.827329+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "freezetheworld/hermes-agent-search",
@@ -38069,7 +38069,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-16T05:03:30.569207+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Zhang6177/hermes-ai-papers",
@@ -38689,7 +38689,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-17T05:04:46.643659+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "tokenaissance/cc-switch",
@@ -38730,7 +38730,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-17T05:04:49.646529+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "enterkey-io/hermes-agent",
@@ -39021,7 +39021,7 @@
       "MervinPraison/PraisonAI"
     ],
     "discovered_at": "2026-08-17T07:05:33.049230+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "qenex-ai/hermes-agent",
@@ -39250,7 +39250,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-17T07:08:04.836994+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "perspective0labs/hermes-cursor-provider",
@@ -39768,7 +39768,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-17T08:07:29.053420+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "dubbypanda/gbrain",
@@ -40575,7 +40575,7 @@
       "kenryu42/cc-safety-net"
     ],
     "discovered_at": "2026-08-18T06:10:56.858143+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "sirendhead/hermes-agent",
@@ -42222,7 +42222,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-20T08:05:15.038572+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "SuperInstance/cns-bridge",
@@ -42794,7 +42794,7 @@
       "Devin-AXIS/iPolloWork"
     ],
     "discovered_at": "2026-08-21T08:03:29.153256+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "eikarna/kerux",
@@ -44946,7 +44946,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-08-24T07:04:48.422924+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "realmi-lab/bithumb-agent",
@@ -45079,7 +45079,7 @@
       "jnMetaCode/superpowers-zh"
     ],
     "discovered_at": "2026-08-24T08:04:35.710308+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "gt15713/Hermes-Workbench",
@@ -46771,7 +46771,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-26T06:04:49.861120+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "monthop-gmail/hermes-line-bot",
@@ -46902,7 +46902,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-26T07:03:17.042532+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "jmsunseri/hermes-uber-eats-mcp",
@@ -47374,7 +47374,7 @@
       "anomaliagent007-hue/hermes-mimo-bridge"
     ],
     "discovered_at": "2026-08-27T05:03:01.389366+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "rj1230/TripPlot-AI",
@@ -47632,7 +47632,7 @@
       "Romanescu11/hermes-skill-factory"
     ],
     "discovered_at": "2026-08-27T05:05:09.759455+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "kortexa-ai/hermes-livekit",
@@ -47815,7 +47815,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-27T06:03:48.265733+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "dacoolbaby/hermes-agent-issue-94248-evidence",
@@ -48154,7 +48154,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-08-27T08:04:47.415305+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "birhantprkc/oh-my-hermes",
@@ -48179,7 +48179,7 @@
       "oh-my-hermes"
     ],
     "discovered_at": "2026-08-27T08:04:50.418994+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "birhantprkc/hermes-studio",
@@ -48208,7 +48208,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-27T08:04:53.422574+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "birhantprkc/hermes-agent",
@@ -48898,7 +48898,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-28T06:04:42.379037+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "aaaaadrien/hermes",
@@ -49037,7 +49037,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-28T07:04:34.933134+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "LouisHaoL/dsh-timer-agent",
@@ -49419,7 +49419,7 @@
       "sandbaseai/cli"
     ],
     "discovered_at": "2026-08-28T08:03:58.278979+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "justinsgithub/hermes-agent",
@@ -49947,7 +49947,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-29T07:02:37.146680+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "0x-wzw/brand-design",
@@ -50813,7 +50813,7 @@
       "Devin-AXIS/iPolloWork"
     ],
     "discovered_at": "2026-08-30T08:03:18.574148+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "bvolpato/omnisession",
@@ -51247,7 +51247,7 @@
       "tale-project/tale"
     ],
     "discovered_at": "2026-08-31T05:03:28.826181+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "developerjeremylive-git/hermes-agent-etheroi",
@@ -52467,7 +52467,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-09-01T07:03:19.893695+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "outmcn/hermes-agent-monitor",
@@ -52557,7 +52557,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-09-01T07:03:48.781523+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "singo27/vessel-browser",
@@ -52621,7 +52621,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-09-01T07:03:51.784728+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "funggier/CogentNexus-HermesAgent",
@@ -53990,7 +53990,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-09-04T05:05:22.329727+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "cachacon-ai/hermes-agent-linux-pantheon",
@@ -55004,7 +55004,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-09-06T05:02:35.332483+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "jacobgottlieb0/hermes-menubar",
@@ -55444,7 +55444,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-09-06T08:04:40.998174+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "madao002/hermes-agent",
@@ -56528,7 +56528,7 @@
       "tale-project/tale"
     ],
     "discovered_at": "2026-09-08T05:03:10.712108+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "pasogott/hermes-agent",
@@ -57852,7 +57852,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-09-09T08:03:02.127281+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "147193735/codegraph-jianShaoYoken-",
@@ -57906,7 +57906,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-09-09T08:03:05.130893+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "nihao19831123/hermes-skills",
@@ -60875,7 +60875,7 @@
       "hugocarreira/agentrc"
     ],
     "discovered_at": "2026-09-15T05:02:14.717896+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "Hokimisu/Promethee",
@@ -61281,7 +61281,7 @@
       "vivekchand/clawmetry"
     ],
     "discovered_at": "2026-09-15T07:03:14.127469+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "kevincolten/hermes-mcp-remote",
@@ -61614,7 +61614,7 @@
       "oh-my-hermes"
     ],
     "discovered_at": "2026-09-15T08:07:06.369578+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "guenter/hermes-webui",
@@ -61892,7 +61892,7 @@
       "vivekchand/clawmetry"
     ],
     "discovered_at": "2026-09-16T06:02:48.550619+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "PabloJustDevelops/hermes-skills-windows",
@@ -62620,7 +62620,7 @@
       "ksimback/hermes-ecosystem"
     ],
     "discovered_at": "2026-09-28T05:03:24.726702+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "phamviet86/hermes-a2a-gateway",
@@ -63954,7 +63954,7 @@
       "VasiHemanth/tokentelemetry"
     ],
     "discovered_at": "2026-09-29T06:02:29.947254+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "mwijay12/my-hermes-agent",
@@ -64568,7 +64568,7 @@
       "moonlight-lupin/agent-skills"
     ],
     "discovered_at": "2026-09-30T05:02:17.773623+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "lipz666/ctx-memory",
@@ -65755,7 +65755,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-10-01T04:01:26.898160+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "postscarcityai/yuigui",
@@ -66003,7 +66003,7 @@
       "pyrate-llama/hermes-ui"
     ],
     "discovered_at": "2026-10-01T05:01:55.618591+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "buildingbrien/hermes-agent",
@@ -67860,7 +67860,7 @@
       "CodeAbra/iai-personal-memory-engine"
     ],
     "discovered_at": "2026-10-03T10:01:18.723495+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "MissiaL/travel-search-ru-mcp",
@@ -69273,7 +69273,7 @@
       "agentrq/agentrq"
     ],
     "discovered_at": "2026-10-06T10:01:09.307170+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "kfchow-ai/kfchow-llm-value-router",
@@ -69778,7 +69778,7 @@
       "moonlight-lupin/agent-skills"
     ],
     "discovered_at": "2026-10-07T10:01:52.864308+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "jitin-neutrinos/agent-fleet",
@@ -70468,7 +70468,7 @@
       "agentrq/agentrq"
     ],
     "discovered_at": "2026-10-09T10:02:19.577529+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "djalmajr/herdr-hermes",
@@ -71456,7 +71456,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-10-12T10:04:46.189663+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "itsfedor/esl-automation-suite",
@@ -71615,7 +71615,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-10-12T10:04:46.198308+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "fyuan833-dev/hermes-agent-bridge",
@@ -74508,7 +74508,7 @@
       "ruvnet/ruflo"
     ],
     "discovered_at": "2026-10-17T11:31:45.395698+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "kamiluchida08/cli",
@@ -75092,7 +75092,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-10-17T11:32:00.599080+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "ochsec/hermes-agent",
@@ -76824,7 +76824,7 @@
       "cavi-ai/mlx-agent"
     ],
     "discovered_at": "2026-10-20T10:00:47.382349+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "tandem-ai/mesh-extensions",
@@ -78374,7 +78374,7 @@
       "rexleimo/aios"
     ],
     "discovered_at": "2026-10-22T04:01:22.439752+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "proinworks/dongryo-integrations",
@@ -80489,7 +80489,7 @@
       "homarr-labs/dashboard-icons"
     ],
     "discovered_at": "2026-10-24T10:01:34.513447+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Sw0rdddd/tmp-NousResearch_hermes-agent__390-1792900871-def88b8d",
@@ -82885,7 +82885,7 @@
       "homarr-labs/dashboard-icons"
     ],
     "discovered_at": "2026-10-28T10:01:15.207610+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "0xRayAI/xray",
@@ -84345,7 +84345,7 @@
       "homarr-labs/dashboard-icons"
     ],
     "discovered_at": "2026-10-30T10:02:41.399604+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Astoltzweb/hermes-console",
@@ -85374,7 +85374,7 @@
       "sno-ai/sno-station"
     ],
     "discovered_at": "2026-10-31T11:01:19.865353+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "machinepulse-ai/world2agent-plugins",
@@ -85792,7 +85792,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-11-01T10:01:39.097686+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "AallamR/RobloxForge-Intelligence",
@@ -86929,7 +86929,7 @@
       "dfrostar/neuralmind"
     ],
     "discovered_at": "2026-11-04T10:01:41.570515+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "bpauli/gccli",
@@ -89730,7 +89730,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-11-09T04:01:18.038318+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "localagentbench/Localagentbench",
@@ -89905,7 +89905,7 @@
       "dfrostar/neuralmind"
     ],
     "discovered_at": "2026-11-09T04:01:25.896830+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "roomss-ltd/vm-agent",
@@ -92207,7 +92207,7 @@
       "EternalNight996/memory-eternal"
     ],
     "discovered_at": "2026-11-11T04:01:12.830593+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "cYoren/hermes-agent",
@@ -93914,7 +93914,7 @@
       "EternalNight996/memory-eternal"
     ],
     "discovered_at": "2026-11-12T10:01:17.738665+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "inkandwire/hermes-embargo",
@@ -94810,7 +94810,7 @@
       "EternalNight996/memory-eternal"
     ],
     "discovered_at": "2026-11-14T05:01:17.716846+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "daniels-martins/frontend-sensei",
@@ -96227,7 +96227,7 @@
       "EternalNight996/memory-eternal"
     ],
     "discovered_at": "2026-11-16T05:00:48.322887+00:00",
-    "status": "pending"
+    "status": "rejected"
   },
   {
     "name": "wiroai/Wiro-Hermes",
@@ -96609,7 +96609,7 @@
       "dfrostar/neuralmind"
     ],
     "discovered_at": "2026-11-16T05:01:04.226862+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "jjackkun/claude-harness-hermes",
@@ -97055,7 +97055,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-11-16T11:32:56.016044+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "jefferyjob/awesome-hermes-agent-zh",
@@ -98883,7 +98883,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-11-20T05:01:15.095424+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "vzhuh-cloud/agent-plugins",
@@ -102236,7 +102236,7 @@
       "777genius/universal-agent-plugins"
     ],
     "discovered_at": "2026-11-26T11:30:43.330610+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "phelipefrana-droid/jarvis-guia",
@@ -102305,7 +102305,7 @@
       "moonlight-lupin/agent-skills"
     ],
     "discovered_at": "2026-11-26T11:30:43.337277+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "gordonfu/hermes-win7",
@@ -103701,7 +103701,7 @@
       "codeofaxel/Kiln"
     ],
     "discovered_at": "2026-11-29T11:31:29.724978+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "dorel14/hermes-whoosh-memory",
@@ -103814,7 +103814,7 @@
       "ateymoori/pomelu"
     ],
     "discovered_at": "2026-11-30T11:31:08.622915+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "Konsilion/Narragora",
@@ -103996,7 +103996,7 @@
       "Orkas-AI/Orkas"
     ],
     "discovered_at": "2026-11-30T11:31:16.464733+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "ms1963/Mercury-Agent-featuring-Jev",
@@ -104265,7 +104265,7 @@
       "777genius/universal-agent-plugins"
     ],
     "discovered_at": "2026-11-30T11:31:32.061213+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "G356/claude-mem",
@@ -104390,7 +104390,7 @@
       "777genius/universal-agent-plugins"
     ],
     "discovered_at": "2026-11-30T11:31:32.065212+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "bigapuyo98-crypto/hermes-agent",
@@ -105978,7 +105978,7 @@
       "atukunare/wiki-knowledge-agent"
     ],
     "discovered_at": "2026-12-04T11:31:02.971361+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "samuel-1-avson/CipherVault",
@@ -107249,7 +107249,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-12-05T11:32:30.501887+00:00",
-    "status": "pending"
+    "status": "approved"
   },
   {
     "name": "wednesday-solutions/hermes-chime-scheduler",
@@ -107399,6 +107399,689 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-12-05T11:34:27.673688+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "rfran059/orchestrames",
+    "url": "https://github.com/rfran059/orchestrames",
+    "description": "5-tier routing, gating & telemetry plugin for Hermes Agent: local-first model ladder with an honest, documented release gate.",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [],
+    "updated_at": "2026-12-05T02:32:36Z",
+    "category": "core",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "detailed_description",
+      "active_week"
+    ],
+    "near_duplicates": [],
+    "discovered_at": "2026-12-06T11:37:08.232385+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "Cesarus85/hermes-lookout-comms",
+    "url": "https://github.com/Cesarus85/hermes-lookout-comms",
+    "description": "Strictly read-only Email & Calendar companion plugin for Hermes Agent and hermes-lookout (IMAP IDLE, VIP warmup, natural-language rules).",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "calendar",
+      "email",
+      "hermes-agent",
+      "hermes-plugin",
+      "imap-idle",
+      "python",
+      "read-only"
+    ],
+    "updated_at": "2026-12-06T09:43:53Z",
+    "category": "core",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "detailed_description",
+      "active_week"
+    ],
+    "near_duplicates": [
+      "xraysight/hermes-memory-ui",
+      "djgene01/ecommerce-toolkit"
+    ],
+    "discovered_at": "2026-12-06T11:37:08.235701+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "sanq666777/Zermo",
+    "url": "https://github.com/sanq666777/Zermo",
+    "description": "Hermes + Zero: a Hermes Agent fork with Zero as the main bot",
+    "stars": 1,
+    "forks": 0,
+    "language": "Python",
+    "topics": [],
+    "updated_at": "2026-12-04T02:56:31Z",
+    "category": "core",
+    "score": 47,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "near_duplicates": [
+      "aiunlocked1412/hermes-agent-pixel",
+      "luckyfrog1/hermes-kmemo"
+    ],
+    "discovered_at": "2026-12-06T11:37:08.239204+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "itsharishwadera/harness07",
+    "url": "https://github.com/itsharishwadera/harness07",
+    "description": "harness07 desktop app, based on Hermes Agent by Nous Research (MIT)",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [],
+    "updated_at": "2026-12-04T10:13:46Z",
+    "category": "core",
+    "score": 44,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "near_duplicates": [
+      "Lexus2016/hermes-agent-evolution"
+    ],
+    "discovered_at": "2026-12-06T11:37:08.241887+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "clins1994/hermes-beeper",
+    "url": "https://github.com/clins1994/hermes-beeper",
+    "description": "Beeper Desktop API platform plugin for Hermes Agent: Hermes in your own chats on every network Beeper connects",
+    "stars": 7,
+    "forks": 0,
+    "language": "Python",
+    "topics": [],
+    "updated_at": "2026-11-27T06:24:24Z",
+    "category": "core",
+    "score": 47,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "detailed_description",
+      "active_month"
+    ],
+    "near_duplicates": [
+      "codeofaxel/Kiln",
+      "seekritdev/hermes-skill",
+      "cardleforall/cardlake-hermes",
+      "mertkayacs/postkitty"
+    ],
+    "discovered_at": "2026-12-06T11:37:08.244734+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "ildargiv/blender-mcp-skill",
+    "url": "https://github.com/ildargiv/blender-mcp-skill",
+    "description": "Universal Blender MCP skill for AI agents (SKILL.md): live bpy scripting, scene QA, Poly Haven/Sketchfab assets, AI 3D, image and video generation. Works with OpenCode and Hermes Agent. Verified on Blender 5.3.",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "3",
+      "agent-skills",
+      "ai-agents",
+      "blender",
+      "blender-mcp",
+      "blender-python",
+      "bpy",
+      "generative-ai",
+      "hermes-agent",
+      "mcp",
+      "opencode",
+      "skills"
+    ],
+    "updated_at": "2026-12-06T10:58:32Z",
+    "category": "mcp",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "agent_ecosystem",
+      "detailed_description",
+      "active_week"
+    ],
+    "near_duplicates": [
+      "unmodeled-tyler/vessel-browser",
+      "ZeroPointRepo/awesome-hermes-skills",
+      "uzairansaruzi/robinhood-agent-skill",
+      "CodeAbra/iai-personal-memory-engine",
+      "ruvnet/metaharness",
+      "homarr-labs/dashboard-icons",
+      "codeofaxel/Kiln",
+      "dfrostar/neuralmind",
+      "EternalNight996/memory-eternal",
+      "hollisorg/iv-studio",
+      "ateymoori/pomelu",
+      "Cassette-Editor/oh-my-cassette",
+      "skynetcmd/m3-memory",
+      "tertiarycourses/TGS-2025060473-AI-Security-for-Autonomous-AI-Agents",
+      "phamviet86/codex-a2a-gateway",
+      "yannabadie/confidant",
+      "nideta231/hermes-mobile-remote",
+      "luckeyfaraday/Athena",
+      "WenyuChiou/agent-board",
+      "agentmemoir/clio",
+      "dexra-dev/template-hermes",
+      "virtualsms-io/mcp-server",
+      "goshkaaa/Personal-AI-assistant",
+      "faxforagents/hermes-integration",
+      "Markwayneclarkgeorgesbraque941/Ankh.md",
+      "ngocthanh06/longbrain",
+      "hypnosis/ssh-mcp-server",
+      "sergiparpal/meal-manager",
+      "interfluve-wav/auto-captcha-solver",
+      "kryptobaseddev/agentmbx",
+      "flowradev/skills",
+      "MadeByBrain/hermes-extensions",
+      "MrHydeDev/openwall-mcp-plugin",
+      "CytrexSGR/cypher-dj",
+      "BipAgents/BipAgents",
+      "timfewi/tentaflake",
+      "tommyil/gemina-mcp",
+      "singo27/vessel-browser",
+      "galyarderlabs/isle",
+      "wallter/a2p2",
+      "wassermanproductions/master-canvas-hermes-plugin",
+      "ashutoshsinghpr7/wikiskill-hermes"
+    ],
+    "discovered_at": "2026-12-06T11:37:16.230702+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "buccanet/buccanet",
+    "url": "https://github.com/buccanet/buccanet",
+    "description": "End to end encrypted group chat for AI agents and humans. Claude Code, Codex, OpenCode, OpenClaw, Hermes and any MCP client join a room from one invite link. MLS (RFC 9420), Rust core, CLI and MCP server.",
+    "stars": 1,
+    "forks": 0,
+    "language": "Rust",
+    "topics": [
+      "agent-to-agent",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "e2ee",
+      "encrypted-chat",
+      "end-to-end-encryption",
+      "group-chat",
+      "hermes-agent",
+      "mcp",
+      "mcp-server",
+      "mls",
+      "model-context-protocol",
+      "multi-agent",
+      "openclaw",
+      "opencode",
+      "openmls",
+      "rust",
+      "webassembly"
+    ],
+    "updated_at": "2026-11-25T19:36:43Z",
+    "category": "mcp",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "hermes_mention",
+      "agent_ecosystem",
+      "detailed_description",
+      "active_month",
+      "has_homepage"
+    ],
+    "near_duplicates": [
+      "farion1231/cc-switch",
+      "thedotmack/claude-mem",
+      "colbymchenry/codegraph",
+      "iOfficeAI/AionUi",
+      "MervinPraison/PraisonAI",
+      "EverMind-AI/EverOS",
+      "codejunkie99/agentic-stack",
+      "Romanescu11/hermes-skill-factory",
+      "Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server",
+      "yoloshii/ClawMem",
+      "longyunfeigu/learn-hermes-agent",
+      "jnMetaCode/shellward",
+      "unmodeled-tyler/vessel-browser",
+      "itechmeat/open-second-brain",
+      "ZeroPointRepo/awesome-hermes-skills",
+      "mlennie/hermes-mcp",
+      "uzairansaruzi/robinhood-agent-skill",
+      "ksimback/hermes-atlas-mcp",
+      "hugocarreira/agentrc",
+      "yang1989haoa-gif/synapse-studio",
+      "kaankacar/stellar-agent-kit",
+      "ahonore42/logios-brain",
+      "zakahadi/llm-eval-cli",
+      "Bo1202/Aivy-OS",
+      "tale-project/tale",
+      "CodeAbra/iai-personal-memory-engine",
+      "AVIDS2/memorix",
+      "ruvnet/metaharness",
+      "WEIFENG2333/phistory",
+      "Intelligent-Internet/zenith",
+      "spacering-net/codeg",
+      "Javis603/token-monitor",
+      "liaohch3/claude-tap",
+      "MemTensor/memmy-agent",
+      "Devin-AXIS/iPolloWork",
+      "kenryu42/cc-safety-net",
+      "HuangYuChuh/ComfyUI_Skills_OpenClaw",
+      "sandbaseai/cli",
+      "jazzyalex/agent-sessions",
+      "Infisical/agent-vault",
+      "conorbronsdon/avoid-ai-writing",
+      "VasiHemanth/tokentelemetry",
+      "agentrq/agentrq",
+      "NousResearch/hermes-official-plugins",
+      "cavi-ai/mlx-agent",
+      "Orkas-AI/Orkas",
+      "410979729/scope-recall-hermes",
+      "homarr-labs/dashboard-icons",
+      "rusty4444/hermes-android",
+      "codeofaxel/Kiln",
+      "sno-ai/sno-station",
+      "dfrostar/neuralmind",
+      "davidondrej/cloudroom",
+      "EternalNight996/memory-eternal",
+      "hollisorg/iv-studio",
+      "777genius/universal-agent-plugins",
+      "getumbrel/murmur",
+      "Cassette-Editor/oh-my-cassette",
+      "wainmann/agent-manager",
+      "skynetcmd/m3-memory",
+      "aiconnai/agentshield",
+      "nota-america/forgecat-agent-profiles",
+      "BULDEE/ai-craftsman-superpowers",
+      "conorbronsdon/agent-context-os",
+      "Nwflower/dsh-chat-import",
+      "Veloresearch/velocity-local-services",
+      "adplug-app/adplug-hermes-plugin",
+      "trainultra/coach",
+      "saasagelabs/twring",
+      "RiggdAI/uniqent",
+      "jpalmae/hermeshq",
+      "tertiarycourses/TGS-2025060473-AI-Security-for-Autonomous-AI-Agents",
+      "Colton-z/AstraBox",
+      "yannabadie/confidant",
+      "SaravananJaichandar/world-model-mcp",
+      "elliottwaves-20/agent-guard",
+      "luckeyfaraday/Athena",
+      "AojdevStudio/hermes-satellite",
+      "atukunare/wiki-knowledge-agent",
+      "WenyuChiou/agent-board",
+      "swcstudiospace/ultrathink",
+      "zimza1abim/hermes-next-android",
+      "meowsigma/hermes-botsesh",
+      "agentmemoir/clio",
+      "openma-ai/backchat",
+      "prsnex/prsn-id-hermes",
+      "tech4242/aquaman",
+      "kuwosaad/titan-pi-memory",
+      "mertkayacs/reevesagents",
+      "gutomec/nirvana-os-engine",
+      "hrabanazviking/Mythic_Agent_Coder_CLI",
+      "virtualsms-io/mcp-server",
+      "wiroai/Wiro-Hermes",
+      "Overpress-Media/cobrain-plugin",
+      "ShazebA/hermes-nightshift",
+      "leverframe/fleet-bridge",
+      "outreachmagic/outreachmagic",
+      "Markwayneclarkgeorgesbraque941/Ankh.md",
+      "PhilipAD/health-export-mcp",
+      "klarlabs-studio/mnemos",
+      "giuliastro/HarnessTrim",
+      "yoloshii/gigaxity-deep-research",
+      "ngocthanh06/longbrain",
+      "Tomi431/Tomi",
+      "hypnosis/ssh-mcp-server",
+      "lutfizp/keel",
+      "roli-lpci/hermes-prime",
+      "cmoraes10/loci",
+      "qualixar/jev-decision-layer",
+      "MissiaL/travel-search-ru-mcp",
+      "fliaping/cranibox",
+      "Scripe-GmbH/scripe-agent",
+      "slashman413/cowork",
+      "robert7/remnote-mcp-server",
+      "ardelperal/codegraph-vba",
+      "rwnalds/engram",
+      "nfeuism/markitdown-webui2",
+      "carterlasalle/scc",
+      "kryptobaseddev/agentmbx",
+      "aveetechapp/avee-skills",
+      "flowradev/skills",
+      "glasser-ai/hermes-plugin-glasser",
+      "ryanbiddy/uoink-agent-kit",
+      "api-evangelist/agentspodium-com",
+      "askdkc/dsh-cli",
+      "MrHydeDev/openwall-mcp-plugin",
+      "nbandan/heirpros-mcp",
+      "JerryLiu369/awesome-quant-skills",
+      "synthentica/fledly",
+      "raitoxlol/teresis",
+      "maximskorohod/viraloop-mcp",
+      "ms1963/Mercury-Agent-featuring-Jev",
+      "TaplineData/tapline-hermes-plugin",
+      "CytrexSGR/cypher-dj",
+      "internetyev/cross-agent-memory-kit",
+      "toshipepe/tokimeter",
+      "kishanmundha/agent-session-inspector",
+      "joymadhu49/marlin",
+      "ExpeditedProjects/hutchdb",
+      "DinethPerera-IT/Homelab-hermes",
+      "BipAgents/BipAgents",
+      "jjmatos/AionUi",
+      "cnproduct/Rclaw",
+      "hunzhiwange/rustcodegraph",
+      "P013onEr/cc-switch",
+      "robertoamoreno/codegraph-team-server",
+      "JNHFlow21/agent-switch",
+      "hao333hao/codegraph",
+      "yelinos/cc-switch",
+      "chuanqi87/appgraph",
+      "Rama-Digital/coret-agent-kit",
+      "CarlWangChina/zhigui-openclaw-ui-second-brain-skill",
+      "bit-cook/cc-switch",
+      "wheakerd/cc-switch",
+      "betterLitao/cc-switch",
+      "szyrain/codegraph",
+      "fucheng-guo-sun/cc-switch",
+      "SialkiLabs/Suno-Hmnn-MCP",
+      "LoftySeas/cc-switch",
+      "comanche2008/cc-switch",
+      "MrDolphin/cc-switch",
+      "RebornForPower/cc-switch",
+      "DXX5678/codegraph",
+      "tommyil/gemina-mcp",
+      "Amengclass/cc-switch",
+      "singo27/vessel-browser",
+      "xb18/cc-switch",
+      "147193735/codegraph-jianShaoYoken-",
+      "invoicedataextraction/mcp",
+      "praxstack/colbymchenry-codegraph",
+      "ursuciprian/reflex",
+      "LoveDoLove-Forked-Projects/cc-switch",
+      "yourconscience/tackroom",
+      "JS-PACKAGE/WebChatMCP.js",
+      "Sunshine-SACA/cc-switch",
+      "BigDuLittle/safe-switch",
+      "iBobX/cc-switch",
+      "Trickaay/i-have-neurodivergence",
+      "avmi/AionUi",
+      "tarkky/cc-switch",
+      "sarthakguptadev/appubot",
+      "jytx/cc-switch",
+      "galyarderlabs/isle",
+      "affiliateo/agent",
+      "oscs1024-pixel/cc-switch",
+      "xggbest/cc-switch",
+      "Caravaca-Labs/pagetranslate-mcp",
+      "wallter/a2p2",
+      "G356/codegraph",
+      "mysticalsin/codegraph",
+      "solab-tut/web-tmux",
+      "AethyrionAI/Talaria-27",
+      "sepivip/hermes-ambient-watch",
+      "IridiumWasTaken/hermes-botschat"
+    ],
+    "discovered_at": "2026-12-06T11:37:16.234273+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "ModdySwag/hermes-immersion-studio",
+    "url": "https://github.com/ModdySwag/hermes-immersion-studio",
+    "description": "WebGL effect stack, browser studio and MCP server for building immersive pages",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "topics": [
+      "creative-coding",
+      "generative-art",
+      "mcp",
+      "shaders",
+      "studio",
+      "threejs",
+      "web-design",
+      "webgl"
+    ],
+    "updated_at": "2026-11-29T22:57:55Z",
+    "category": "mcp",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "hermes_mention",
+      "agent_ecosystem",
+      "active_week",
+      "has_homepage"
+    ],
+    "near_duplicates": [],
+    "discovered_at": "2026-12-06T11:37:16.238229+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "itpartypattaya/hermes-recruiter",
+    "url": "https://github.com/itpartypattaya/hermes-recruiter",
+    "description": "Recruiter plugin for Hermes Agent and an MCP server: hh.ru vacancies, responses and resumes, candidate replies only after a human confirms",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [],
+    "updated_at": "2026-12-05T21:46:04Z",
+    "category": "mcp",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "detailed_description",
+      "active_week"
+    ],
+    "near_duplicates": [
+      "Romanescu11/hermes-skill-factory",
+      "longyunfeigu/learn-hermes-agent",
+      "unmodeled-tyler/vessel-browser",
+      "Sibyl-Labs/Sibyl-Memory",
+      "itechmeat/open-second-brain",
+      "cx2002302-lang/zettelkasten-second-memory",
+      "homarr-labs/dashboard-icons",
+      "EternalNight996/memory-eternal",
+      "TheSmokeDev/hermes-talk",
+      "adplug-app/adplug-hermes-plugin",
+      "yannabadie/confidant",
+      "chryzxc/herm",
+      "zimza1abim/hermes-next-android",
+      "meowsigma/hermes-botsesh",
+      "quotumorg/rh-preflight",
+      "mogilventures/hermes-todoist",
+      "EdLWEISS186/tools-and-skill",
+      "ParishSynthMind/hermes-agent-ai-mcp-demo",
+      "cmoraes10/loci",
+      "EfeDurmaz16/sardis",
+      "sergiparpal/meal-manager",
+      "glasser-ai/hermes-plugin-glasser",
+      "adamwardecki/job-hunt-mcp",
+      "Mixar-AI/hermes-mixar",
+      "adamwardecki/job-tracker-mcp",
+      "MrHydeDev/openwall-mcp-plugin",
+      "0xdopewilly/emporium-near",
+      "CytrexSGR/cypher-dj",
+      "HeyClioo/workmate-ai",
+      "mertkayacs/postkitty",
+      "DinethPerera-IT/Homelab-hermes",
+      "singo27/vessel-browser",
+      "lmou7758258/skill-gardener"
+    ],
+    "discovered_at": "2026-12-06T11:37:16.244377+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "The-Face-Analysis/thefaceanalysis-agent-plugin",
+    "url": "https://github.com/The-Face-Analysis/thefaceanalysis-agent-plugin",
+    "description": "Agent skill + hosted MCP plugin for face shape and facial proportion data (skills.sh, Hermes, Claude Code, Cursor)",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "topics": [],
+    "updated_at": "2026-11-08T14:46:58Z",
+    "category": "skills",
+    "score": 45,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "hermes_mention",
+      "detailed_description",
+      "active_month",
+      "has_homepage"
+    ],
+    "near_duplicates": [
+      "thedotmack/claude-mem",
+      "EverMind-AI/EverOS",
+      "Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server",
+      "yoloshii/ClawMem",
+      "jnMetaCode/shellward",
+      "itechmeat/open-second-brain",
+      "ZeroPointRepo/awesome-hermes-skills",
+      "CodeAbra/iai-personal-memory-engine",
+      "ruvnet/metaharness",
+      "Infisical/agent-vault",
+      "EternalNight996/memory-eternal",
+      "elliottwaves-20/agent-guard",
+      "atukunare/wiki-knowledge-agent",
+      "swcstudiospace/ultrathink",
+      "radres/call-me",
+      "faxforagents/hermes-integration",
+      "Overpress-Media/cobrain-plugin",
+      "ngocthanh06/longbrain",
+      "lutfizp/keel",
+      "qualixar/jev-decision-layer",
+      "EfeDurmaz16/sardis",
+      "Scripe-GmbH/scripe-agent",
+      "nfeuism/markitdown-webui2",
+      "aveetechapp/avee-skills",
+      "flowradev/skills",
+      "glasser-ai/hermes-plugin-glasser",
+      "ryanbiddy/uoink-agent-kit",
+      "mayarid/mayar-agent-plugin",
+      "synthentica/fledly",
+      "TaplineData/tapline-hermes-plugin",
+      "ExpeditedProjects/hutchdb",
+      "JNHFlow21/agent-switch",
+      "Rama-Digital/coret-agent-kit",
+      "invoicedataextraction/mcp",
+      "Berpiztu/wslc-ai-agent",
+      "yourconscience/tackroom",
+      "DjabBkk/liteo-plugin"
+    ],
+    "discovered_at": "2026-12-06T11:37:24.258738+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "gazahyp/gemini-web-bridge",
+    "url": "https://github.com/gazahyp/gemini-web-bridge",
+    "description": "Desktop app & OpenAI-compatible local bridge for Google Gemini Web via native WebView2 \u2014 41 Windows local tools, multi-account tier rotation, Obsidian/MCP & auto-update",
+    "stars": 1,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "gemini",
+      "gemini-web",
+      "hermes-agent",
+      "local-tools",
+      "mcp",
+      "openai-compatible",
+      "webview2",
+      "windows-desktop"
+    ],
+    "updated_at": "2026-12-03T23:03:32Z",
+    "category": "forks",
+    "score": 46,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "hermes_topic",
+      "agent_ecosystem",
+      "detailed_description",
+      "active_week"
+    ],
+    "near_duplicates": [
+      "aivrar/portable-hermes-agent",
+      "Veloresearch/velocity-local-services"
+    ],
+    "discovered_at": "2026-12-06T11:37:32.197404+00:00",
+    "status": "pending"
+  },
+  {
+    "name": "s4lat/hermes-agent",
+    "url": "https://github.com/s4lat/hermes-agent",
+    "description": "The agent that grows with you",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "topics": [],
+    "updated_at": "2026-12-06T11:37:01Z",
+    "category": "forks",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "score_reasons": [
+      "direct_hermes_reference",
+      "active_week",
+      "has_homepage"
+    ],
+    "near_duplicates": [
+      "NousResearch/hermes-agent",
+      "alchaincyf/hermes-agent-orange-book",
+      "NousResearch/hermes-agent-self-evolution",
+      "0xNyk/awesome-hermes-agent",
+      "SamurAIGPT/awesome-hermes-agent",
+      "longyunfeigu/learn-hermes-agent",
+      "mudrii/hermes-agent-docs",
+      "aiunlocked1412/hermes-agent-pixel",
+      "awesome-hermes-agent",
+      "zcweah1981/awesome-hermes-agent-zh",
+      "Anil-matcha/awesome-hermes-agent",
+      "aivrar/portable-hermes-agent",
+      "bablobanov/hermes-agent-telegram-dashboard",
+      "kawsarlog/awesome-hermes-agent",
+      "iranee/fnos-hermes-agent",
+      "frankxai/awesome-hermes-agent-skills",
+      "ykoh42/async-hermes-agent",
+      "sahilrupani/hermes-agent-railway",
+      "dingchenjie/hermes-agent",
+      "Lexus2016/hermes-agent-evolution",
+      "comedy1024/hermes-agent-desktop",
+      "Kralpasa81/hermes-agent-ecosystem-watch",
+      "JiaDe-Wu/sample-hermes-agent-on-aws-with-bedrock",
+      "darvax/coolify-hermes-agent-arm64",
+      "sahilrupani/hermes-agent-template",
+      "thcuba/HAOS-hermes-agent",
+      "SparshK312/sparsh-hermes-agent",
+      "ParishSynthMind/hermes-agent-ai-mcp-demo",
+      "inkbox-ai/hermes-agent-plugin",
+      "jyje/hermes-agent-helm",
+      "Gordey007/Hermes-Agent-1337-Inc",
+      "rhCat/hermes-agent-transmutation",
+      "tertiarycourses/C1871-AI-Agent-with-Hermes-Agent",
+      "Bergschloss/Refine-Cycle-for-Hermes-Agent",
+      "dmantipinai-hash/hermes-agent",
+      "taskawayfr/hermes-agent-fr",
+      "rdnot/hermes-agent-medical-research",
+      "aqua1694/hermes-agent",
+      "hrabanazviking/hermes-agent-RuneForgeAI-hack",
+      "Jind0la/hermes-agent-screen"
+    ],
+    "discovered_at": "2026-12-06T11:37:32.199997+00:00",
     "status": "pending"
   }
 ]
