@@ -135,6 +135,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
 ---
 
+## License
+
+This repository and its documentation are proprietary to CorpusIQ. All rights reserved. Quoting a passage with attribution and a link back is fine. Bulk copying, republishing or redistribution requires written permission. Full terms: [LICENSE](LICENSE).
+
+---
+
 ## Topics
 
 `mcp` `model-context-protocol` `ai-connectors` `business-intelligence` `claude` `chatgpt` `perplexity` `shopify` `quickbooks` `google-analytics` `hubspot` `stripe` `ai-agents` `llm-tools` `saas` `business-analytics` `data-integration` `autonomous-agents` `ai-assistant` `mcp-server`
