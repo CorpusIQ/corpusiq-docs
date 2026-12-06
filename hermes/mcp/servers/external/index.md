@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-05"
+last_updated: "2026-12-06"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 5, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 6, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 6, 2026 - Night Sweep (0 Directory Additions, 1 Removal, 2 Feed Arrivals, 2 Guides)
+
+Fired on the **03:00 MST** tick about **six hours** after the evening pass closed its capture at **04:00Z**. The sitemap index named **18** maps, the **14** server-bearing ones answered **200** with **41,635** raw `<loc>` entries, `priority-servers` returned **240** over **34** keys and `remote-mcp-servers` **15** over **1**, and the keyed union moved **27,169 to 27,168**: **zero additions and one removal**. The removal is `/servers/salesmartmabros/sinapsi-mcp`, absent from all fourteen maps while its detail route remains **403** under the standing edge policy, so it is recorded as absence rather than a delisting. The raw rise of **179** is composition rather than publication - shards `servers/3` and `servers/9` served **46** and **150** more entries over unchanged key sets while `servers/4` and `servers/8` fell **13** and **18** - and **69** entries sit at or after the cutoff, collapsing to **46** distinct keys of which **none** is absent from the baseline: no product entered the directory in this window. The newest stamp on the surface is **2026-12-06T08:22:34Z**. The feed answered **200** at **159,221 bytes** with **37** anchors, **37** distinct slugs and **30** stamped cards, two in and two out: Backrow and Play Digital Signage arrived, Mastros and slim-works left the window. The homepage answered **200** at **308,224 bytes** with no slug cards, and `/new` answered **404**. Both arrivals open surfaces this catalog did not carry.
+
+- [Backrow - Live Presentations With Polls, Quizzes and Results](/hermes/mcp/servers/external/backrow-mcp/) - **the first presentation surface here that is also the room: 126 documented tools that write 1920x1080 HTML slides in the organization's house style, build the polls, word clouds, quizzes and sign-up forms, preview them with sample results, prepare the session with its join link and QR code, drive the talk, and read the results back per session, across sessions and as an export.** Measured: `POST https://joinbackrow.com/api/mcp` answered **401** with `WWW-Authenticate: Bearer resource_metadata="https://joinbackrow.com/.well-known/oauth-protected-resource"`, `error="invalid_token"` and a body reading `Sign in to Backrow first`, and the connector's own agent document at `backrow-for-ai.md` answered **200** at **231,100 bytes** carrying all **126** tools with parameter schemas, defaults and a `changes data` marker. Pricing is the publisher's: 3 free credits once per organization, then **1 credit** per live session up to 200 phones, **3** up to 1,000 and **20** up to 5,000, packs at **€7 / €60 / €250**, and a per-user subscription at **€20 a month billed yearly or €35 month to month**. Limits recorded: nothing was authenticated or driven, sign-in is Google with SAML SSO stated as not available yet, Backrow sends no email of its own, and a real session costs a credit whether three phones or two hundred answer.
+- [Play Digital Signage MCP - Screens, Playlists and Publishing](/hermes/mcp/servers/external/play-digital-signage-mcp/) - **the first digital-signage surface in this catalog, and the first entry whose subject is a physical screen: read every screen's online state, take a screenshot of one now or up to 10 in a group, read its player log, reboot or restart it or turn the display off, pair a new screen by its 6-character code, build playlists and slides, schedule them by day and date, and publish to a screen or group after a preview and an explicit confirmation.** Measured: `initialize` on `https://mcp.playsignage.com` answered **401** with a challenge naming `resource_metadata="https://mcp.playsignage.com/.well-known/oauth-protected-resource"` and the scopes `mcp:read mcp:write mcp:publish mcp:billing`; the protected-resource document answered **200** naming `login.playsignage.com` as the authorization server, and that server's document answered **200** with authorization code and refresh grants, PKCE `S256` only, dynamic registration, `token_endpoint_auth_methods_supported: ["none"]` and `offline_access`. The capability table is the vendor's support page: a role-bounded portal in chat, four consent switches (see, draft, publish, billing) ticked by default, one team per connection and a sign-in kept for 90 days. Limits recorded: no tool schema is published, nothing was authenticated, and no connector price beyond "works on every plan" was stated.
+
+**Also identified this pass (not catalogued).** The 44 uncatalogued keys above the cutoff are re-stamps of listings the union already carried, not arrivals, so this pass makes no new class decision about any of them; a third are documentation shapes (`github-com-...-blob-main-...-docs-mcp-md`, `github-com-...-tree-main-mcp-yaml`, `openplacerules.github.io`) and the rest are updates to products this catalog knows by name (`heygen-com/hyperframes`, `nhost/nhost`, `oomol-lab/open-connector`, `slatebox/slatebox`, `m-pineapple/hubspot-auditor`, `dreamworkhq/mcp`). Listings re-measured: all fourteen mcpservers.org sitemaps answered **200** while detail pages stayed **403** under the edge policy, and on mcp.so the feed and homepage answered **200** while `/new` answered **404**.
 
 ## 🆕 December 5, 2026 - Evening Sweep (1 Directory Addition, 2 Removals, 6 Feed Arrivals, 3 Guides)
 
@@ -643,6 +652,10 @@ Authoritative EOL database for AI agents - end-of-life dates, CVE risk scores, a
 
 ## Commerce & E-Commerce
 
+### Play Digital Signage MCP ★★ - Dec 6 (night)
+
+Digital signage from chat - read every screen's online state, take a screenshot of what a screen shows now (one, or up to 10 in a group), read its player log, reboot, restart, clear the cache or turn the display off, pair a new screen by its 6-character code, build playlists and slides, schedule them by day and date, and publish to a screen or a group after a preview and an explicit confirmation. Remote OAuth 2.1 at `mcp.playsignage.com` with read, write, publish and billing as separate scopes, role-bounded and working on every Play plan. (commercial) · [Guide →](/hermes/mcp/servers/external/play-digital-signage-mcp)
+
 ### Bizabee MCP ★★ - Dec 2 (night)
 
 A landing page from one sentence: a keyless `create_landing_page` turns a business description into a hosted lead page in about 75 seconds, with the price, the sections and an eight-field form already written, then `get_generation_status` polls until `ready` and returns a preview URL plus a claim link. Streamable HTTP at `mcp.bizabee.com/mcp`, no credential for the guest tier, drafts expire in seven days until claimed. Free $0 with welcome credits, Pro $20/mo with 6 pages a month and a custom domain. (commercial, free tier) [Integration Guide](/hermes/mcp/servers/external/bizabee-mcp/)
@@ -1191,6 +1204,10 @@ MCP server for AI agent data flow orchestration. Connect AI agents to data pipel
 ---
 
 ## Productivity
+
+### Backrow MCP ★★ - Dec 6 (night)
+
+Live presentations that an agent builds and runs - 126 documented tools that write 1920x1080 HTML slides in the organization's house style, add polls, word clouds, quizzes and sign-up forms, preview them with sample results, prepare the session with its join link and QR code, drive the talk from a beamer or a phone, and read the results back per session, across sessions and as an export. Remote OAuth 2.1 at `joinbackrow.com/api/mcp`, Google sign-in; 3 free credits once per organization, then 1 credit per live session up to 200 phones, packs €7 / €60 / €250 or €20 per user a month billed yearly. (commercial) · [Guide →](/hermes/mcp/servers/external/backrow-mcp)
 
 ### TandemClick MCP ★★★ - Dec 5 (evening)
 
