@@ -26714,5 +26714,17 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-05T11:34:58.219422+00:00"
+  },
+  {
+    "repo": "shisan12323/giky-api-visual-planner",
+    "action": "approved_manual_promotion",
+    "score": 32,
+    "tier": [
+      "REVIEW",
+      "yellow"
+    ],
+    "reason": "Score 32 reflects the rubric reading GitHub name/topics only; the repo advertises Giky, not Hermes. Manual review verified two Hermes touch points: (1) skills CLI install with --agent hermes-agent into a project .hermes/skills directory, exit 0, SKILL.md present; (2) the vendor hosted MCP endpoint https://gikyapi.com/mcp answers initialize with HTTP 200 (protocol 2025-06-18) and lists read-only list_models/get_model with no key. Repo declares no licence and the submission asks for link-only, so the entry links upstream and copies nothing.",
+    "issue": 718,
+    "timestamp": "2026-12-06T10:02:58.860991+00:00"
   }
 ]

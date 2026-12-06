@@ -22051,5 +22051,32 @@
     "status": "approved",
     "approved_at": "2026-12-05",
     "approved_by": "drain-batch:batch-20261205-02.json"
+  },
+  {
+    "name": "shisan12323/giky-api-visual-planner",
+    "url": "https://github.com/shisan12323/giky-api-visual-planner",
+    "description": "Read-only Giky API image and video planning extension for Gemini CLI",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "topics": [
+      "gemini-cli-extension",
+      "image-generation",
+      "mcp",
+      "video-generation"
+    ],
+    "updated_at": "2026-12-02",
+    "category": "Skills & Plugins",
+    "score": 32,
+    "tier": [
+      "REVIEW",
+      "yellow"
+    ],
+    "submitter": "shisan12323",
+    "submission_issue": 718,
+    "status": "approved",
+    "approved_at": "2026-12-06T10:02:58.794966+00:00",
+    "promotion_note": "Score 32 reflects the rubric reading GitHub name/topics only; the repo advertises Giky, not Hermes. Manual review verified two Hermes touch points: (1) skills CLI install with --agent hermes-agent into a project .hermes/skills directory, exit 0, SKILL.md present; (2) the vendor hosted MCP endpoint https://gikyapi.com/mcp answers initialize with HTTP 200 (protocol 2025-06-18) and lists read-only list_models/get_model with no key. Repo declares no licence and the submission asks for link-only, so the entry links upstream and copies nothing.",
+    "promoted_from": "['REVIEW', 'yellow'] score 32"
   }
 ]
