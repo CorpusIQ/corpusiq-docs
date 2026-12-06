@@ -178,6 +178,22 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 5, 2026 Evening Sweep (13 publisher guides)
+
+- [Webconsulting Skills - 140 Skill TYPO3 and PHP Setup](/hermes/skills/catalog/webconsulting-skills-setup) - dirnbauer/webconsulting-skills, 5.4K combined, 96 listings, 33 stars, NOASSERTION, a 140-skill TYPO3 and PHP library archived at its final state, with the successor repo named
+- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup) - b-mendoza/agent-skills, 4.8K combined, 45 listings, 3 stars, None, a 28-skill work-item pipeline from ticket intake to scoped commits and PR review
+- [Design Project Skills - Design Systems and A11y Setup](/hermes/skills/catalog/thedesignproject-agent-skills-setup) - thedesignproject/agent-skills, 4.6K combined, 25 listings, 111 stars, MIT, design-system extraction, Figma generation, WCAG 2.2 audits and a frontend-design brief that rejects the AI aesthetic
+- [Unreal Engine Skills - UE 5.9 Agent Knowledge Library Setup](/hermes/skills/catalog/kevinpbuckley-unreal-engine-skills-setup) - kevinpbuckley/unreal-engine-skills, 4.2K combined, 96 listings, 125 stars, None, UE 5.9 knowledge with engine-source citations, three install paths and golden-task evals
+- [SE Ranking SEO Skills - 32 SEO Workflow Skills Setup](/hermes/skills/catalog/seo-skills-setup) - seranking/seo-skills, 3.2K combined, 32 listings, 224 stars, MIT, 32 SEO deliverables driven by the SE Ranking MCP server, from technical audits to AI search share of voice
+- [Bug Bounty Agent Skills - Offensive Security Suite Setup](/hermes/skills/catalog/bug-bounty-agent-skills-setup) - murrtada/bug-bounty-agent-skills, 2.9K combined, 88 listings, 7 stars, NOASSERTION, 93 authorized-testing skills with per-class validation gates and a seven-question triage check
+- [Skills for OpenCode - Engineering Workflow Suite Setup](/hermes/skills/catalog/skills-for-open-code-setup) - tusharkrbarman/skills-for-open-code, 2.9K combined, 96 listings, 31 stars, MIT, an OpenCode workspace with skill-compliance measurement and an agent-configuration security scan
+- [Outbound Engine - 36 Skill B2B Outbound System Setup](/hermes/skills/catalog/outbound-engine-skills-setup) - victor-shulga/outbound-engine-skills, 2.3K combined, 36 listings, 2 stars, MIT, a 36-skill B2B outbound engine built on public signals, with a master router that diagnoses stalled campaigns
+- [Swift Architecture Skill - Eight Pattern Playbook Setup](/hermes/skills/catalog/swift-architecture-skill-setup) - efremidze/swift-architecture-skill, 2.2K combined, 1 listings, 89 stars, MIT, one router that picks among eight Swift architectures and applies that pattern s playbook and PR checklist
+- [Data Engineering Agent Skills - 73 Pipeline Workflows Setup](/hermes/skills/catalog/data-engineering-agent-skills-setup) - vaquarkhan/data-engineering-agent-skills, 1.7K combined, 74 listings, 72 stars, MIT, 73 data engineering workflows plus platform presets, CDC and safe backfill orchestration
+- [Elixir Phoenix Skills - BEAM Engineering Skill Suite Setup](/hermes/skills/catalog/elixir-phoenix-skills-setup) - igmarin/elixir-phoenix-skills, 1.3K combined, 51 listings, 6 stars, MIT, 47 project-scoped Elixir, OTP, Ecto and LiveView skills with a published rename migration table
+- [Apideck API Skills - 146 Connector Unified API Setup](/hermes/skills/catalog/api-skills-setup) - apideck-libraries/api-skills, 1.1K combined, 96 listings, 5 stars, Apache-2.0, agent skills for the Apideck Unified API, where swapping Salesforce for HubSpot is one string
+- [Altimate Data Engineering Skills - dbt and Snowflake Setup](/hermes/skills/catalog/altimateai-data-engineering-skills-setup) - altimateai/data-engineering-skills, 0.4K combined, 17 listings, 137 stars, MIT, dbt model authoring, testing and refactoring plus warehouse query optimization
+
 ### New - December 5, 2026 Morning Sweep (14 publisher guides)
 
 - [Gog CLI - Google Workspace Terminal Skills Setup](/hermes/skills/catalog/gogcli-setup) - openclaw/gogcli, 6.6K combined, 32 listings, 8,631 stars, MIT, the terminal client for Google Workspace plus 31 agent skills, indexed as 32 listings
