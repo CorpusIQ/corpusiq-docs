@@ -107,8 +107,8 @@
     "description": "SEO and content prompts for Hermes agents: Search Console data, keyword rankings, GA4 traffic, and revenue attribution.",
     "url": "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-06">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "SEO and Content Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content", "image": "https://www.corpusiq.io/og?title=SEO%20and%20Content%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "SEO and content prompts for Hermes agents: Search Console data, keyword rankings, GA4 traffic, and revenue attribution.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "SEO and Content Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content", "image": "https://www.corpusiq.io/og?title=SEO%20and%20Content%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content"}, "datePublished": "2026-11-01", "dateModified": "2026-12-06", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "SEO and content prompts for Hermes agents: Search Console data, keyword rankings, GA4 traffic, and revenue attribution.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Prompts", "item": "https://www.corpusiq.io/docs/hermes/prompts"}, {"@type": "ListItem", "position": 4, "name": "SEO and Content Prompts for Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/prompts/seo-and-content"}]}</script>
 </head>
   
@@ -14564,8 +14564,8 @@ with <strong>GA4</strong> for traffic and <strong>Shopify/QuickBooks</strong> fo
 <p><strong>What this does:</strong> Search Console diff - pages where clicks or
 impressions dropped most.
 <strong>Connectors used:</strong> Search Console.
-<strong>Behind the scenes:</strong> <code>get_search_console_performance</code> with a
-period-over-period framing.
+<strong>Behind the scenes:</strong> <code>search_console_connector</code> with
+<code>action: "get_performance"</code> over two windows.
 <strong>Sample answer shape:</strong> Pages list with old vs new clicks/impressions
 and delta.</p>
 <hr />
@@ -14574,7 +14574,9 @@ and delta.</p>
 Shopify/QuickBooks revenue. Tells you how much money SEO is actually
 making.
 <strong>Connectors used:</strong> Search Console, GA4, Shopify or QuickBooks.
-<strong>Behind the scenes:</strong> <code>seo-authority-tracker</code> skill.
+<strong>Behind the scenes:</strong> <code>search_console_connector</code> (<code>get_performance</code>)
+joined to <code>ga4_connector</code>, then revenue from <code>shopify_dashboard</code> or
+<code>quickbooks_connector</code>.
 <strong>Sample answer shape:</strong> Organic sessions, organic conversions,
 attributed revenue, and top organic landing pages by revenue.</p>
 <hr />
@@ -14582,38 +14584,41 @@ attributed revenue, and top organic landing pages by revenue.</p>
 <p><strong>What this does:</strong> Striking-distance keywords - ones ranking on page 2
 with real impression volume - plus competitor keywords you're missing.
 <strong>Connectors used:</strong> Search Console, Semrush (optional).
-<strong>Behind the scenes:</strong> <code>keyword-opportunity-finder</code> skill.
+<strong>Behind the scenes:</strong> <code>search_console_connector</code> (<code>get_performance</code>)
+for striking-distance rows, plus <code>semrush_connector</code> (<code>get_organic_keywords</code>)
+for competitor gaps.
 <strong>Sample answer shape:</strong> Ranked keyword list with current position,
 impressions, and recommended content angle per keyword.</p>
 <hr />
 <h3 id="what-are-my-top-search-queries">"What are my top search queries?"<a class="headerlink" href="#what-are-my-top-search-queries" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Search Console queries by clicks.
 <strong>Connectors used:</strong> Search Console.
-<strong>Behind the scenes:</strong> <code>get_search_console_performance</code> grouped by query.
+<strong>Behind the scenes:</strong> <code>search_console_connector</code> with
+<code>action: "get_performance"</code> and <code>dimensions: ["query"]</code>.
 <strong>Sample answer shape:</strong> Query list with clicks, impressions, CTR,
 average position.</p>
 <hr />
 <h3 id="did-my-google-rankings-change-this-week">"Did my Google rankings change this week?"<a class="headerlink" href="#did-my-google-rankings-change-this-week" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Position diff across top queries.
 <strong>Connectors used:</strong> Search Console.
-<strong>Behind the scenes:</strong> <code>get_search_console_performance</code> over two
-windows.
+<strong>Behind the scenes:</strong> <code>search_console_connector</code> with
+<code>action: "get_performance"</code> over two date windows.
 <strong>Sample answer shape:</strong> Movers list - biggest gains and biggest losses
 by position.</p>
 <hr />
 <h3 id="how-does-my-domain-compare-to-my-competitors-organically">"How does my domain compare to my competitors organically?"<a class="headerlink" href="#how-does-my-domain-compare-to-my-competitors-organically" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Semrush domain comparison.
 <strong>Connectors used:</strong> Semrush.
-<strong>Behind the scenes:</strong> <code>get_semrush_domain_overview</code> +
-<code>get_semrush_competitors</code>.
+<strong>Behind the scenes:</strong> <code>semrush_connector</code> with <code>get_domain_overview</code> +
+<code>get_competitors</code>.
 <strong>Sample answer shape:</strong> Side-by-side domain metrics - traffic, keyword
 count, authority score.</p>
 <hr />
 <h3 id="what-keywords-are-competitors-ranking-for-that-im-not">"What keywords are competitors ranking for that I'm not?"<a class="headerlink" href="#what-keywords-are-competitors-ranking-for-that-im-not" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Competitor gap analysis.
 <strong>Connectors used:</strong> Semrush.
-<strong>Behind the scenes:</strong> <code>get_semrush_competitors</code> +
-<code>get_semrush_organic_keywords</code> per competitor.
+<strong>Behind the scenes:</strong> <code>semrush_connector</code> with <code>get_competitors</code> +
+<code>get_organic_keywords</code> per competitor.
 <strong>Sample answer shape:</strong> Keyword gap list with competitor positions.</p>
 <hr />
 <h3 id="hows-my-youtube-channel-performing">"How's my YouTube channel performing?"<a class="headerlink" href="#hows-my-youtube-channel-performing" title="Anchor link to this section">&para;</a></h3>
@@ -14633,7 +14638,8 @@ subscribers, watch time, top videos.
 <h3 id="inspect-this-url-is-it-indexed-properly">"Inspect this URL - is it indexed properly?"<a class="headerlink" href="#inspect-this-url-is-it-indexed-properly" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Runs Google's URL Inspection API on a specific URL.
 <strong>Connectors used:</strong> Search Console.
-<strong>Behind the scenes:</strong> <code>inspect_search_console_url</code>.
+<strong>Behind the scenes:</strong> <code>search_console_connector</code> with
+<code>action: "inspect_url"</code>.
 <strong>Sample answer shape:</strong> Index status, coverage state, mobile usability,
 last-crawl info.</p>
 <p><em>From the <a href="https://github.com/CorpusIQ/corpusiq-docs/tree/main/hermes/prompts">Hermes Prompt Collection</a> - production prompts for AI agents. Powered by <a href="https://www.corpusiq.io">CorpusIQ</a>.</em></p>
