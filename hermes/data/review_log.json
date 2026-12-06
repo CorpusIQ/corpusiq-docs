@@ -26726,5 +26726,107 @@
     "reason": "Score 32 reflects the rubric reading GitHub name/topics only; the repo advertises Giky, not Hermes. Manual review verified two Hermes touch points: (1) skills CLI install with --agent hermes-agent into a project .hermes/skills directory, exit 0, SKILL.md present; (2) the vendor hosted MCP endpoint https://gikyapi.com/mcp answers initialize with HTTP 200 (protocol 2025-06-18) and lists read-only list_models/get_model with no key. Repo declares no licence and the submission asks for link-only, so the entry links upstream and copies nothing.",
     "issue": 718,
     "timestamp": "2026-12-06T10:02:58.860991+00:00"
+  },
+  {
+    "repo": "agentik-os/t3tui",
+    "score": 27,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "detailed_description",
+      "active_week"
+    ],
+    "timestamp": "2026-12-06T11:37:08.232829+00:00"
+  },
+  {
+    "repo": "rfran059/orchestrames",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338751+00:00"
+  },
+  {
+    "repo": "Cesarus85/hermes-lookout-comms",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338755+00:00"
+  },
+  {
+    "repo": "sanq666777/Zermo",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338757+00:00"
+  },
+  {
+    "repo": "itsharishwadera/harness07",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338759+00:00"
+  },
+  {
+    "repo": "clins1994/hermes-beeper",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338761+00:00"
+  },
+  {
+    "repo": "ildargiv/blender-mcp-skill",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338763+00:00"
+  },
+  {
+    "repo": "buccanet/buccanet",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338765+00:00"
+  },
+  {
+    "repo": "ModdySwag/hermes-immersion-studio",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338767+00:00"
+  },
+  {
+    "repo": "itpartypattaya/hermes-recruiter",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338769+00:00"
+  },
+  {
+    "repo": "GarethManning/education-agent-skills",
+    "score": 81,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-06T11:39:39.338771+00:00"
+  },
+  {
+    "repo": "The-Face-Analysis/thefaceanalysis-agent-plugin",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338773+00:00"
+  },
+  {
+    "repo": "gazahyp/gemini-web-bridge",
+    "score": 46,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338775+00:00"
+  },
+  {
+    "repo": "s4lat/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-06T11:39:39.338777+00:00"
   }
 ]
