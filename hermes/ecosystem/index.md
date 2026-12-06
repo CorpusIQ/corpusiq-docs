@@ -800,7 +800,7 @@ Hermes Agent plugin: read-only Git review pane for Hermes Desktop - review the l
 ### solab-tut/web-tmux
 ⭐ **3** · `Python` · [github.com/solab-tut/web-tmux](https://github.com/solab-tut/web-tmux)
 
-Your tmux sessions in any browser, desk or phone, over Tailscale — with at-a-glance status for Claude Code, Codex and Hermes agents.
+Your tmux sessions in any browser, desk or phone, over Tailscale - with at-a-glance status for Claude Code, Codex and Hermes agents.
 
 **Key capabilities:** ai-agents, claude-code, codex, coding-agents, mobile, python, self-hosted, tailscale
 
@@ -891,9 +891,9 @@ Web dashboard for Hermes Agent - multi-platform AI chat, session management, sch
 ### stevenwang288/hermes-studio
 ⭐ **1** · `TypeScript` · [github.com/stevenwang288/hermes-studio](https://github.com/stevenwang288/hermes-studio)
 
-Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
-**Key capabilities:** Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+**Key capabilities:** Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
 ---
 
@@ -1316,27 +1316,27 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ### Therainclouds/hermes-web-ui
 ⭐ **0** · `TypeScript` · [github.com/Therainclouds/hermes-web-ui](https://github.com/Therainclouds/hermes-web-ui)
 
-Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
-**Key capabilities:** Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+**Key capabilities:** Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
 ---
 
 ### CloudEngineHub/hermes-web-ui
 ⭐ **0** · `TypeScript` · [github.com/CloudEngineHub/hermes-web-ui](https://github.com/CloudEngineHub/hermes-web-ui)
 
-Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
-**Key capabilities:** Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+**Key capabilities:** Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
 ---
 
 ### EasongChung/hermes-studio-mobile
 ⭐ **0** · `TypeScript` · [github.com/EasongChung/hermes-studio-mobile](https://github.com/EasongChung/hermes-studio-mobile)
 
-Hermes Studio Android .Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usage analytics
+Hermes Studio Android .Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usage analytics
 
-**Key capabilities:** Hermes Studio Android .Web dashboard for Hermes Agent — multi-platform AI chat, session management, scheduled jobs, usag
+**Key capabilities:** Hermes Studio Android .Web dashboard for Hermes Agent - multi-platform AI chat, session management, scheduled jobs, usag
 
 ---
 
@@ -1406,7 +1406,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, 
 ### IridiumWasTaken/hermes-botschat
 ⭐ **0** · `Python` · [github.com/IridiumWasTaken/hermes-botschat](https://github.com/IridiumWasTaken/hermes-botschat)
 
-BotsChat gateway channel adapter for Hermes Agent — chat with your Hermes agents from the BotsChat web UI, mobile apps, and CLI (E2E encryption included).
+BotsChat gateway channel adapter for Hermes Agent - chat with your Hermes agents from the BotsChat web UI, mobile apps, and CLI (E2E encryption included).
 
 **Key capabilities:** botschat, chat, e2e-encryption, gateway, hermes, hermes-plugin
 
@@ -1420,7 +1420,7 @@ Persistent memory and knowledge management for autonomous agents.
 ### ashutoshsinghpr7/wikiskill
 ⭐ **295** · `Python` · [github.com/ashutoshsinghpr7/wikiskill](https://github.com/ashutoshsinghpr7/wikiskill)
 
-WikiSkill (arXiv:2608.27454) for Hermes Agent — self-evolving agent skills via a persistent knowledge wiki. Faithful Algorithm 1 implementation with real agent runs, isolated skill gating, and a documented live run log.
+WikiSkill (arXiv:2608.27454) for Hermes Agent - self-evolving agent skills via a persistent knowledge wiki. Faithful Algorithm 1 implementation with real agent runs, isolated skill gating, and a documented live run log.
 
 **Key capabilities:** agent-skills, agents, ai-agents, arxiv, hermes-agent, llm, llm-agents, persistent-knowledge
 
@@ -1625,18 +1625,16 @@ Bidirectional plugin bridging Hermes Agent sessions with BDH Graph Harness - rea
 ### 147193735/codegraph-jianShaoYoken-
 ⭐ **1** · `C` · [github.com/147193735/codegraph-jianShaoYoken-](https://github.com/147193735/codegraph-jianShaoYoken-)
 
-Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
-**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent —
-
----
+**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - ---
 
 ### DXX5678/codegraph
 ⭐ **1** · `C` · [github.com/DXX5678/codegraph](https://github.com/DXX5678/codegraph)
 
-Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
-**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool c
+**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent - fewer tokens, fewer tool c
 
 ---
 
@@ -2105,7 +2103,7 @@ YC (S26) | AI that knows what you've seen, said, or heard. Records everything yo
 ### bardphilosopher/codegraph
 ⭐ **0** · `C` · [github.com/bardphilosopher/codegraph](https://github.com/bardphilosopher/codegraph)
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
 **Key capabilities:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav
 
@@ -2114,7 +2112,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 ### chuanqi87/appgraph
 ⭐ **0** · `TypeScript` · [github.com/chuanqi87/appgraph](https://github.com/chuanqi87/appgraph)
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
 **Key capabilities:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav
 
@@ -2123,7 +2121,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 ### szyrain/codegraph
 ⭐ **0** · `C` · [github.com/szyrain/codegraph](https://github.com/szyrain/codegraph)
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
 **Key capabilities:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav
 
@@ -2141,16 +2139,16 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 ### dmore/oh-my-hermes-memory-system-advanced
 ⭐ **0** · `Python` · [github.com/dmore/oh-my-hermes-memory-system-advanced](https://github.com/dmore/oh-my-hermes-memory-system-advanced)
 
-Just install once. Anyone can use hermes-agent professionally. the powerful intelligence for your agent — OMH (Oh-My-Hermes) ⚚
+Just install once. Anyone can use hermes-agent professionally. the powerful intelligence for your agent - OMH (Oh-My-Hermes) ⚚
 
-**Key capabilities:** Just install once. Anyone can use hermes-agent professionally. the powerful intelligence for your agent — OMH (Oh-My-Her
+**Key capabilities:** Just install once. Anyone can use hermes-agent professionally. the powerful intelligence for your agent - OMH (Oh-My-Her
 
 ---
 
 ### praxstack/colbymchenry-codegraph
 ⭐ **0** · `C` · [github.com/praxstack/colbymchenry-codegraph](https://github.com/praxstack/colbymchenry-codegraph)
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
 **Key capabilities:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav
 
@@ -2159,16 +2157,16 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 ### gittyforthehub/hermes-bot-forge
 ⭐ **0** · `Python` · [github.com/gittyforthehub/hermes-bot-forge](https://github.com/gittyforthehub/hermes-bot-forge)
 
-Hermes Agent plugin: say 'make me a <role>' and your agent builds a complete, working Bot — name, face, SOUL.md, memory, tools, skills, routines, gateway.
+Hermes Agent plugin: say 'make me a <role>' and your agent builds a complete, working Bot - name, face, SOUL.md, memory, tools, skills, routines, gateway.
 
-**Key capabilities:** Hermes Agent plugin: say 'make me a <role>' and your agent builds a complete, working Bot — name, face, SOUL.md, memory,
+**Key capabilities:** Hermes Agent plugin: say 'make me a <role>' and your agent builds a complete, working Bot - name, face, SOUL.md, memory,
 
 ---
 
 ### G356/codegraph
 ⭐ **0** · `TypeScript` · [github.com/G356/codegraph](https://github.com/G356/codegraph)
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
 **Key capabilities:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav
 
@@ -2177,7 +2175,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 ### mysticalsin/codegraph
 ⭐ **0** · [github.com/mysticalsin/codegraph](https://github.com/mysticalsin/codegraph)
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
 **Key capabilities:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav
 
@@ -2186,7 +2184,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 ### luckyfrog1/hermes-kmemo
 ⭐ **0** · `Python` · [github.com/luckyfrog1/hermes-kmemo](https://github.com/luckyfrog1/hermes-kmemo)
 
-A four-layer, proposal-gated memory harness for Hermes Agent — the agent proposes, you approve. Layered SQLite memory (meta/user/agent + routes), web review panel, zero source-code changes.
+A four-layer, proposal-gated memory harness for Hermes Agent - the agent proposes, you approve. Layered SQLite memory (meta/user/agent + routes), web review panel, zero source-code changes.
 
 **Key capabilities:** ai-memory, hermes-agent, llm-agent, memory, plugin, sqlite
 
@@ -2195,7 +2193,7 @@ A four-layer, proposal-gated memory harness for Hermes Agent — the agent propo
 ### rubyrayjuntos/hermes-memory
 ⭐ **0** · `Python` · [github.com/rubyrayjuntos/hermes-memory](https://github.com/rubyrayjuntos/hermes-memory)
 
-📜The Hermes Librarian📜 Hybrid memory provider for Hermes Agent — Postgres + pgvector + Apache AGE knowledge graph with prompt context injection
+📜The Hermes Librarian📜 Hybrid memory provider for Hermes Agent - Postgres + pgvector + Apache AGE knowledge graph with prompt context injection
 
 **Key capabilities:** apache-age, hermes, hermes-agent, knowledge-graph, memory, pgvector, rag
 
@@ -2421,7 +2419,7 @@ MCP server for account verification: SMS verification, number rentals and matchi
 ### yourconscience/tackroom
 ⭐ **9** · `Go` · [github.com/yourconscience/tackroom](https://github.com/yourconscience/tackroom)
 
-Dotfiles for your AI agents: one ~/.agents repo for skills, MCP servers, hooks, agent roles, and memory — synced natively to Claude Code, Codex, OMP/Pi, OpenCode, Droid, and Hermes. Commit-pinned and audited externals.
+Dotfiles for your AI agents: one ~/.agents repo for skills, MCP servers, hooks, agent roles, and memory - synced natively to Claude Code, Codex, OMP/Pi, OpenCode, Droid, and Hermes. Commit-pinned and audited externals.
 
 **Key capabilities:** agent-plugins, agent-skills, ai-agents, claude-code, cli, codex, developer-tools, dotfiles
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -2441,9 +2439,9 @@ Graft writes the API integration your agent is missing, on demand, and serves it
 ### Interstellar-code/hermes-switchui
 ⭐ **8** · `JavaScript` · [github.com/Interstellar-code/hermes-switchui](https://github.com/Interstellar-code/hermes-switchui)
 
-Hermes Switch UI — Interstellar Code's opinionated web frontend for Hermes Agent (chat, terminal, memory, skills, MCP, workflows).
+Hermes Switch UI - Interstellar Code's opinionated web frontend for Hermes Agent (chat, terminal, memory, skills, MCP, workflows).
 
-**Key capabilities:** Hermes Switch UI — Interstellar Code's opinionated web frontend for Hermes Agent (chat, terminal, memory, skills, MCP, w
+**Key capabilities:** Hermes Switch UI - Interstellar Code's opinionated web frontend for Hermes Agent (chat, terminal, memory, skills, MCP, w
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
 
 ---
@@ -2634,7 +2632,7 @@ Local-first AI modding workbench for RimWorld 1.6: Def indexing (game + installe
 ### hermes-hq/hodios
 ⭐ **4** · `TypeScript` · [github.com/hermes-hq/hodios](https://github.com/hermes-hq/hodios)
 
-Hodios — open prompts by Hermes IDE. Expert prompts, personas and workflows for work, learning, creativity and everyday life. Ready for ChatGPT, Claude, Gemini, Copilot, Cursor, Codex and any MCP client.
+Hodios - open prompts by Hermes IDE. Expert prompts, personas and workflows for work, learning, creativity and everyday life. Ready for ChatGPT, Claude, Gemini, Copilot, Cursor, Codex and any MCP client.
 
 **Key capabilities:** agent-skills, ai-agents, ai-coding, chatgpt, claude-code, codex, copilot, cursor
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -2734,7 +2732,7 @@ Estándar QA 11X para Agentes de IA (Hermes, Claude, Antigravity, etc.) y humano
 ### JS-PACKAGE/WebChatMCP.js
 ⭐ **3** · `JavaScript` · [github.com/JS-PACKAGE/WebChatMCP.js](https://github.com/JS-PACKAGE/WebChatMCP.js)
 
-MCP server with a built-in browser: send prompts through the private/temporary chat of ChatGPT, Claude, Grok & Gemini — no chat history, guest use supported. Plugins for OMP, Pi, Codex, Claude Code, Grok Build & Hermes with local tool round trips.
+MCP server with a built-in browser: send prompts through the private/temporary chat of ChatGPT, Claude, Grok & Gemini - no chat history, guest use supported. Plugins for OMP, Pi, Codex, Claude Code, Grok Build & Hermes with local tool round trips.
 
 **Key capabilities:** ai-agent, browser-automation, chatgpt, claude, claude-code, codex, gemini, grok
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -2814,7 +2812,7 @@ The ultimate production-grade Suno AI MCP server (v5.5 Pro/v5/v4) v2.0 for Herme
 ### pgen0x/hermes-oci-free-tier-report
 ⭐ **2** · `Python` · [github.com/pgen0x/hermes-oci-free-tier-report](https://github.com/pgen0x/hermes-oci-free-tier-report)
 
-Oracle Cloud Free Tier monitor for Hermes Agent: daily OCI Always Free usage & cost alerts to Telegram, Discord, WhatsApp, Slack — no LLM, no API keys
+Oracle Cloud Free Tier monitor for Hermes Agent: daily OCI Always Free usage & cost alerts to Telegram, Discord, WhatsApp, Slack - no LLM, no API keys
 
 **Key capabilities:** always-free, ampere-a1, cost-monitoring, cron, finops, free-tier, hermes, hermes-agent
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -4041,7 +4039,7 @@ One Feishu bot, N users, N profiles. A hermes-agent plugin for multi-tenant rout
 ### Komagon/hermes-production-patterns
 ⭐ **17** · `Python` · [github.com/Komagon/hermes-production-patterns](https://github.com/Komagon/hermes-production-patterns)
 
-Hermes Production Patterns是一套面向 Hermes Agent(https://github.com/NousResearch/hermes-agent) 的生产级工程模式集。 如果你已经装好了 Hermes，但发现： - 不知道怎么写一个「靠谱」的技能（Skill）？ - Cron 任务跑着跑着就跑偏了，没人发现？ - Agent 输出质量不稳定，全靠肉眼审查？ - 多个任务的状态全靠脑子记，一重启就断片？ - 错误一出来就把上下文炸了，Agent 直接失焦？ 这个项目就是为你准备的。 它不是什么「最佳实践」大合集——每一条模式都在真实的 7×24 运行环境中验证过，踩过坑，打过补丁，最终沉淀为可复用的工程公约。
+Hermes Production Patterns是一套面向 Hermes Agent(https://github.com/NousResearch/hermes-agent) 的生产级工程模式集。 如果你已经装好了 Hermes，但发现： - 不知道怎么写一个「靠谱」的技能（Skill）？ - Cron 任务跑着跑着就跑偏了，没人发现？ - Agent 输出质量不稳定，全靠肉眼审查？ - 多个任务的状态全靠脑子记，一重启就断片？ - 错误一出来就把上下文炸了，Agent 直接失焦？ 这个项目就是为你准备的。 它不是什么「最佳实践」大合集 - - 每一条模式都在真实的 7×24 运行环境中验证过，踩过坑，打过补丁，最终沉淀为可复用的工程公约。
 
 **Key capabilities:** 12-factor-agents, agent-skills, ai-agents, engineering-patterns, harness-engineering, hermes-agent, loop-engineering, production-patterns
 
@@ -4108,7 +4106,7 @@ Tripo 3D for Hermes Agent: text or photos to 3D models, then rig, animate and co
 ### Tianbuyu-wwx/dsh-hermes-link
 ⭐ **10** · `JavaScript` · [github.com/Tianbuyu-wwx/dsh-hermes-link](https://github.com/Tianbuyu-wwx/dsh-hermes-link)
 
-Bidirectional bridge between Hermes Agent and DeepSeek Harness (DSH). v0.2.4 — single-bundle Cordis plugin replacing the archived hermes-foundation/-oneshot-arbitrate/-dispatch-bridge triad.
+Bidirectional bridge between Hermes Agent and DeepSeek Harness (DSH). v0.2.4 - single-bundle Cordis plugin replacing the archived hermes-foundation/-oneshot-arbitrate/-dispatch-bridge triad.
 
 **Key capabilities:** cordis, deepseek-harness, dsh, dsh-bundle, dsh-plugin, hermes, hermes-link, session-sync
 
@@ -5483,9 +5481,9 @@ Twenty portable planning skills for commercial image and video work on the Giky 
 ### TKaxv-7S/superpowers-zh
 ⭐ **0** · `JavaScript` · [github.com/TKaxv-7S/superpowers-zh](https://github.com/TKaxv-7S/superpowers-zh)
 
-🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活
+🦸 AI 编程超能力 · 中文增强版 - superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活
 
-**Key capabilities:** 🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Win
+**Key capabilities:** 🦸 AI 编程超能力 · 中文增强版 - superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Win
 
 ---
 
@@ -5528,7 +5526,7 @@ Standalone Hermes plugin: macOS virtual display (DeskPad fork). Not part of herm
 ### lmou7758258/skill-gardener
 ⭐ **0** · `Python` · [github.com/lmou7758258/skill-gardener](https://github.com/lmou7758258/skill-gardener)
 
-Automated health audits for Hermes Agent skills: deduplication, staleness detection, and candidate mining — with a cron + plugin delivery pipeline.
+Automated health audits for Hermes Agent skills: deduplication, staleness detection, and candidate mining - with a cron + plugin delivery pipeline.
 
 **Key capabilities:** automation, cron, deduplication, hermes, hermes-agent, python, skill-management, skills
 
@@ -5655,7 +5653,7 @@ Revocable trust for your Hermes agent: given by default, taken back on a mistake
 ### DrGekoz/Hermes-IdleViber
 ⭐ **9** · `JavaScript` · [github.com/DrGekoz/Hermes-IdleViber](https://github.com/DrGekoz/Hermes-IdleViber)
 
-Hermes IdleViber is an ambient idle/incremental game that lives in your browser — a cozy pixel-art universe where you click, earn, upgrade, and unlock themed rooms while chiptune music plays and particle effects drift across the screen.  The twist? The game is hard-locked to your local Hermes Agent gateway.
+Hermes IdleViber is an ambient idle/incremental game that lives in your browser - a cozy pixel-art universe where you click, earn, upgrade, and unlock themed rooms while chiptune music plays and particle effects drift across the screen. The twist? The game is hard-locked to your local Hermes Agent gateway.
 
 **Key capabilities:** game, games, idle-clicker-game, idle-game
 
@@ -5777,7 +5775,7 @@ Wiro AI as a model provider plugin for Hermes Agent: one OpenAI-compatible API a
 ### sepivip/hermes-ambient-watch
 ⭐ **1** · `Python` · [github.com/sepivip/hermes-ambient-watch](https://github.com/sepivip/hermes-ambient-watch)
 
-Ambient mode for Hermes Agent — a self-hosted Claude Tag alternative. Watches a Slack channel, uses a model (not a regex) to judge whether it can help, and answers in-thread untagged. USD spend caps, once-per-thread, reaction-gated handoff to a full-toolset session.
+Ambient mode for Hermes Agent - a self-hosted Claude Tag alternative. Watches a Slack channel, uses a model (not a regex) to judge whether it can help, and answers in-thread untagged. USD spend caps, once-per-thread, reaction-gated handoff to a full-toolset session.
 
 **Key capabilities:** ai-agent, ambient-agent, claude-tag, hermes-agent, slack
 
@@ -7798,7 +7796,7 @@ Self-hosted AI chat and agent platform: models, agents, knowledge bases, skills,
 ### DenisZakharov2/hermes-protocol-team
 ⭐ **0** · `JavaScript` · [github.com/DenisZakharov2/hermes-protocol-team](https://github.com/DenisZakharov2/hermes-protocol-team)
 
-Hermes Protocol — команда ИИ-агентов под управлением Hermes Agent. Скиллы, контракты, схемы и примеры. Версия 5.2.1. Новая фишка: предварительная проверка актуальности правового контура (legal_contour) перед началом задачи с блокировкой перехода к PLAN_APPROVAL.
+Hermes Protocol - команда ИИ-агентов под управлением Hermes Agent. Скиллы, контракты, схемы и примеры. Версия 5.2.1. Новая фишка: предварительная проверка актуальности правового контура (legal_contour) перед началом задачи с блокировкой перехода к PLAN_APPROVAL.
 
 **Key capabilities:** agent-orchestration, ai-agents, banking, compliance, documentation, fintech, hermes-protocol, json-schema
 
@@ -7876,7 +7874,7 @@ Per-turn model AND reasoning-effort routing for Hermes Agent on Ollama:Cloud, de
 ### alfredang/hermes-video-pipeline
 ⭐ **5** · `HTML` · [github.com/alfredang/hermes-video-pipeline](https://github.com/alfredang/hermes-video-pipeline)
 
-Automated YouTube video production pipeline for Tertiary Courses — topic requests from a web form trigger a Hermes Agent webhook that researches, scripts, renders (Manim/HyperFrames), verifies, and publishes videos autonomously.
+Automated YouTube video production pipeline for Tertiary Courses - topic requests from a web form trigger a Hermes Agent webhook that researches, scripts, renders (Manim/HyperFrames), verifies, and publishes videos autonomously.
 
 **Key capabilities:** ai-agents, hermes-agent, manim, nodejs, video-pipeline, webhook, youtube-automation
 
@@ -8694,9 +8692,9 @@ Video generation, content creation, and media processing with Hermes.
 ### TechFlipsi/FlipsiBridge
 ⭐ **18** · `Kotlin` · [github.com/TechFlipsi/FlipsiBridge](https://github.com/TechFlipsi/FlipsiBridge)
 
-FlipsiBridge — Android device node for J.A.R.V.I.S. (forked from raulvidis/hermes-android, MIT). Voice, camera, screen & device control for the Hermes Agent.
+FlipsiBridge - Android device node for J.A.R.V.I.S. (forked from raulvidis/hermes-android, MIT). Voice, camera, screen & device control for the Hermes Agent.
 
-**Key capabilities:** FlipsiBridge — Android device node for J.A.R.V.I.S. (forked from raulvidis/hermes-android, MIT). Voice, camera, screen &
+**Key capabilities:** FlipsiBridge - Android device node for J.A.R.V.I.S. (forked from raulvidis/hermes-android, MIT). Voice, camera, screen &
 
 ---
 
