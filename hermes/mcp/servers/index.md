@@ -10,7 +10,7 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 # MCP Server Integration Guides
 
-CorpusIQ connects to 40+ MCP servers providing data access across analytics, payments, CRM, marketing, and operations. Each server has a dedicated integration guide covering setup, tools, common queries, and best practices.
+CorpusIQ connects to 50+ MCP connectors providing data access across analytics, payments, CRM, marketing, and operations. The complete, current list - what each connector provides and its status - is the [MCP Connector Catalog](/hermes/mcp/connectors/), and `get_connector_status` in an agent shows which are connected for your account.
 
 ## Analytics and SEO
 
@@ -105,7 +105,7 @@ Beyond CorpusIQ's built-in connectors, the MCP ecosystem has 22,000+ third-party
 
 *↑ [MCP Documentation](/hermes/mcp)*
 
-*Powered by CorpusIQ - 40+ MCP connectors, unified business intelligence*
+*Powered by CorpusIQ - 50+ MCP connectors, unified business intelligence*
 
 ---
 

@@ -7,7 +7,7 @@ added: 2026-12-04
 source: "https://blackflagalert.com/api/mcp probed on 2026-12-04 at 21:35 MST with initialize and tools/list keyless and tools/call twice without a key; https://blackflagalert.com/.well-known/mcp/server-card.json read the same hour; registry com.blackflagalert/mcp 1.1.0; repository README at raw.githubusercontent.com/lorquaid/black-flag-alert-mcp; chatmcp/mcpso filing #8880"
 relevance: "★★★"
 tags: [mcp, discovery, sweep, evening, credit-risk, insolvency, ccj, companies-house, uk, kyb, remote-mcp]
-last_updated: "2026-12-04"
+last_updated: "2026-12-05"
 ---
 
 # Black Flag Alert
