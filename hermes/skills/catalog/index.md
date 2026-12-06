@@ -3,7 +3,7 @@ title: "Hermes Skills Catalog - Quality-Tiered Directory"
 description: "Curated directory of community-validated Hermes agent skills. Quality tiers (Production/Beta/Community), starter pack, evaluation guide, and installation"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/"
 robots: "index,follow"
-last_updated: "2026-12-05"
+last_updated: "2026-12-06"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -177,6 +177,17 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 
 ## All Skills Catalog Pages
+
+### New - December 6, 2026 Morning Sweep (8 publisher guides)
+
+- [Super UX Skills - Product Behavior and UX Setup](/hermes/skills/catalog/super-ux-setup) - ssheleg/super-ux, 4.3K combined, 7 listings, 8 stars, MIT, a seven-skill product-behavior suite that writes vision, personas, scenarios, flows, audits and copy for a coding agent
+- [Jam Skills - Record, Prove and Test Coding Changes](/hermes/skills/catalog/jamdotdev-skills-setup) - jamdotdev/skills, 3.4K combined, 13 listings, 14 stars, MIT, proof and review skills that tie each agent change to a jam.dev recording, test, ticket or task list
+- [Motion Design Skills - Web Animation and Remotion Setup](/hermes/skills/catalog/awesome-motion-design-agent-skills-setup) - frankxai/awesome-motion-design-agent-skills, 2.6K combined, 5 listings, 339 stars, CC0-1.0, motion direction, web-motion audits, Remotion video and generative media for AI coding agents
+- [Agently Skills - Framework Agent Development Setup](/hermes/skills/catalog/agently-skills-setup) - agentera/agently-skills, 2.4K combined, 42 listings, 37 stars, None, the official skill set for the Agently framework, with a bilingual installer and TriggerFlow orchestration coverage
+- [nao Skills - Agentic BI Context Setup](/hermes/skills/catalog/nao-setup) - getnao/nao, 1.9K combined, 9 listings, 2,053 stars, NOASSERTION, context setup, rules, tests, audits and dashboard-migration skills for the open-source agentic BI tool
+- [AgentSeek Skills - LangChain and LangSmith Dev Setup](/hermes/skills/catalog/agentseek-setup) - ob-labs/agentseek, 1.8K combined, 6 listings, 210 stars, Apache-2.0, LangChain pitfalls, LangSmith tracing, Diataxis docs and repo-card skills from the OceanBase OSS team
+- [MariaDB Skills - Database Engineering for Agents](/hermes/skills/catalog/mariadb-skills-setup) - mariadb/skills, 1.8K combined, 8 listings, 21 stars, MIT, vendor briefings on query tuning, vectors, replication, temporal tables, MCP and MySQL and Oracle migration
+- [Agent Sprite Forge - 2D Game Art Generation Setup](/hermes/skills/catalog/agent-sprite-forge-setup) - 0x0funky/agent-sprite-forge, 1.7K combined, 5 listings, 6,542 stars, MIT, skills that generate game-ready 2D sprites, maps and animated frames through an image-route layer
 
 ### New - December 5, 2026 Evening Sweep (13 publisher guides)
 
