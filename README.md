@@ -19,7 +19,7 @@ Pick a question from the Prompt Library, paste it into ChatGPT or Claude, and th
 [![Connectors](https://img.shields.io/badge/Connectors-40+-c9a961?style=flat-square)](https://www.corpusiq.io/connectors)
 [![Stars](https://img.shields.io/github/stars/CorpusIQ/corpusiq-docs?style=flat-square&color=c9a961)](https://github.com/CorpusIQ/corpusiq-docs)
 [![Contributors](https://img.shields.io/badge/Contributors-welcome-0a2540?style=flat-square)](https://github.com/CorpusIQ/corpusiq-docs/blob/main/CONTRIBUTING.md)
-[![License](https://img.shields.io/badge/License-MIT-627d98?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-Proprietary-c9a961?style=flat-square)](LICENSE)
 
 **CorpusIQ is the live-data brain you plug into ChatGPT, Claude, or any AI assistant.** Connect the tools you already use - QuickBooks, Shopify, Stripe, HubSpot, GA4, Klaviyo, Slack, and 40+ more - then ask plain-English questions and get answers grounded in your actual business data. No dashboards. No reports. No waiting on someone to pull the numbers.
 
