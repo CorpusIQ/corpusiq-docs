@@ -61,7 +61,7 @@ a credit card. Nothing is charged when it ends. Access simply stops.
 
 1. Sign in at [corpusiq.io](https://www.corpusiq.io) if you can, and
    open the billing page: [corpusiq.io/dashboard/payment](https://www.corpusiq.io/dashboard/payment).
-2. Choose a plan. Compare them at [corpusiq.io/pricing](https://www.corpusiq.io/pricing).
+2. Choose a plan. Compare them at [corpusiq.io/pricing](https://www.corpusiq.io/pricing?utm_source=docs&utm_medium=referral&utm_campaign=troubleshooting-trial-expired).
 3. After the subscription is active, reload the dashboard and retry the
    question in your assistant. Connected MCP clients recover on their
    next token refresh, and you can usually force this by reconnecting
