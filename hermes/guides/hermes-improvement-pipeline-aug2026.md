@@ -1,7 +1,7 @@
 ---
 title: Hermes Improvement Pipeline - August 2026
 description: "Tools and methodologies that can make Hermes agents faster, smarter, and more reliable. Discovered through proactive GitHub research."
-last_updated: 2026-11-08
+last_updated: 2026-12-06
 canonical: "https://www.corpusiq.io/docs/hermes/guides/hermes-improvement-pipeline-aug2026/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -10,9 +10,9 @@ tags: ["hermes agent", "ai agent", "nous research"]
 
 # Hermes Improvement Pipeline - August 2026
 
-Tools and methodologies that can make Hermes agents faster, smarter, and more reliable. Discovered through proactive GitHub research.
+Tools and methodologies that can make Hermes agents faster, smarter, and more reliable. Discovered through proactive GitHub research. Star counts checked against the GitHub API on 2026-12-06.
 
-## Microsoft Skill Recorder ⭐5,713
+## Microsoft Skill Recorder ⭐5,983
 
 [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) - desktop app that records on-screen work sessions and converts them into reusable agent skills. Currently built for GitHub Copilot CLI but the pattern is universal.
 
@@ -22,7 +22,7 @@ Tools and methodologies that can make Hermes agents faster, smarter, and more re
 
 **Integration path**: Adapt the recording format to output Hermes SKILL.md files with frontmatter. The recording format (action sequences with selectors and delays) maps directly to Hermes skill steps.
 
-## Fable Method ⭐2,314
+## Fable Method ⭐2,331
 
 [Sahir619/fable-method](https://github.com/Sahir619/fable-method) - the workflow that Claude Fable 5 used, distilled into model-agnostic skills. Key principles:
 
@@ -33,7 +33,7 @@ Tools and methodologies that can make Hermes agents faster, smarter, and more re
 
 **Application to Hermes**: The Fable method aligns with every content rule established for CorpusIQ. It should be integrated into the corpusiq-content-writing-system skill as a foundational framework.
 
-## Human Writing ⭐4,474
+## Human Writing ⭐4,878
 
 [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) - AI writing skill that makes Chinese text read like a real person. The pattern is universal: strip AI-isms, add voice quirks, vary sentence length, use concrete examples.
 
