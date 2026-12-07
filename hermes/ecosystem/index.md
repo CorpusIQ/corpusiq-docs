@@ -26,14 +26,14 @@ The most comprehensive directory of Hermes Agent resources in existence. 1085 re
 | [Documentation & Learning](#documentation-learning) | 8 | [↓](#documentation-learning) |
 | [Community & Awesome Lists](#community-awesome-lists) | 34 | [↓](#community-awesome-lists) |
 | [UI & Dashboards](#ui-dashboards) | 98 | [↓](#ui-dashboards) |
-| [Memory & Knowledge](#memory-knowledge) | 92 | [↓](#memory-knowledge) |
+| [Memory & Knowledge](#memory-knowledge) | 93 | [↓](#memory-knowledge) |
 | [MCP & Integrations](#mcp-integrations) | 221 | [↓](#mcp-integrations) |
-| [Skills & Plugins](#skills-plugins) | 180 | [↓](#skills-plugins) |
-| [Tools & Utilities](#tools-utilities) | 178 | [↓](#tools-utilities) |
+| [Skills & Plugins](#skills-plugins) | 181 | [↓](#skills-plugins) |
+| [Tools & Utilities](#tools-utilities) | 177 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
 | [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 73 | [↓](#orchestration-multi-agent-swarms) |
 | [Deployment & Infrastructure](#deployment-infrastructure) | 45 | [↓](#deployment-infrastructure) |
-| [Security & Governance](#security-governance) | 28 | [↓](#security-governance) |
+| [Security & Governance](#security-governance) | 29 | [↓](#security-governance) |
 | [Research & Benchmarks](#research-benchmarks) | 17 | [↓](#research-benchmarks) |
 | [Content & Media](#content-media) | 9 | [↓](#content-media) |
 | [Platform-Specific](#platform-specific) | 35 | [↓](#platform-specific) |
@@ -10683,15 +10683,15 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 |--------|-------|
 | Total repos indexed | 1085 |
 | Categories | 18 |
-| Official Nous Research repos | 6 |
-| Community awesome lists | 33 |
-| UI/Dashboard projects | 84 |
-| Memory systems | 81 |
-| MCP integrations | 181 |
-| Skill collections & plugins | 159 |
-| Tools & utilities | 178 |
+| Official Nous Research repos | 7 |
+| Community awesome lists | 34 |
+| UI/Dashboard projects | 98 |
+| Memory systems | 93 |
+| MCP integrations | 221 |
+| Skill collections & plugins | 181 |
+| Tools & utilities | 177 |
 | Research/benchmark projects | 17 |
-| Deployment & infra projects | 42 |
+| Deployment & infra projects | 45 |
 | Domain applications | 35 |
 | Forks & derivatives | 21 |
 | Language-specific resources | 35 (10 CN, 1 JP, 1 EN) |
@@ -10758,7 +10758,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 1085 repos · 18 categories · 1M+ community stars · 159 skill collections · 181 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 1085 repos · 18 categories · 1M+ community stars · 181 skill collections · 221 MCP integrations · 35 domain applications
 
 ---
 
