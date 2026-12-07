@@ -3,7 +3,7 @@ title: "Hermes Skills Catalog - Quality-Tiered Directory"
 description: "Curated directory of community-validated Hermes agent skills. Quality tiers (Production/Beta/Community), starter pack, evaluation guide, and installation"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/"
 robots: "index,follow"
-last_updated: "2026-12-06"
+last_updated: "2026-12-07"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -177,6 +177,22 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 
 ## All Skills Catalog Pages
+
+### New - December 7, 2026 Morning Sweep (13 publisher guides)
+
+- [Reverse Engineering Skills - 122 RE Agent Skills](/hermes/skills/catalog/dslsdzc-rev-skills-setup) - dslsdzc/rev-skills, 8.6K combined, 96 listings, 297 stars, Apache-2.0, 122 reverse-engineering skills for malware, firmware, protocol, mobile, unpacking, cracking and CTF work
+- [SigNoz Agent Skills - Dashboards, Queries, Alerts](/hermes/skills/catalog/signoz-agent-skills-setup) - signoz/agent-skills, 6.0K combined, 15 listings, 22 stars, MIT, official SigNoz skills for dashboards, queries, alerts, ClickHouse SQL and MCP setup
+- [Android Testing Skills - Compose, ADB and JUnit](/hermes/skills/catalog/skydoves-android-testing-skills-setup) - skydoves/android-testing-skills, 5.7K combined, 54 listings, 357 stars, Apache-2.0, Compose UI tests, JUnit, Robolectric, MockK and ADB device workflows for Android
+- [Java Skills - MyBatis, Jackson and JUnit Patterns](/hermes/skills/catalog/full-stack-skills-java-skills-setup) - full-stack-skills/java-skills, 4.0K combined, 45 listings, 11 stars, Apache-2.0, MyBatis, Jackson, JUnit, Lombok, Redis and Java convention skills
+- [WeChat Article Extractor - Article Extraction Setup](/hermes/skills/catalog/wechat-article-extractor-skill-setup) - freestylefly/wechat-article-extractor-skill, 3.9K combined, 1 listings, 146 stars, no LICENSE file, one skill that extracts WeChat public-account articles to clean Markdown and images
+- [Rust Skills - Idiomatic Rust and Language Porting](/hermes/skills/catalog/rewrite-rs-skills-setup) - rewrite-rs/skills, 3.7K combined, 28 listings, 44 stars, BSD-3-Clause, idiomatic Rust, async, testing, FFI, macros and ports from Python, C, C++, TypeScript, Java and Go
+- [Academic Skills - Research and Paper Workflow](/hermes/skills/catalog/crazymsn-academic-skills-setup) - crazymsn/academic-skills, 3.7K combined, 96 listings, 22 stars, MIT, research, statistical analysis, paper lookup, citation and scientific visualization skills
+- [Color Expert - Color Science for Design Agents](/hermes/skills/catalog/meodai-color-expert-setup) - meodai/skill.color-expert, 3.4K combined, 1 listings, 688 stars, CC-BY-4.0, a color science reference skill covering color spaces, APCA and WCAG, palettes and pigment mixing
+- [Mark Pitt Skills - Blazor, .NET and Azure Setup](/hermes/skills/catalog/markpitt-claude-skills-setup) - markpitt/claude-skills, 3.4K combined, 31 listings, 26 stars, Apache-2.0, Blazor, Avalonia, Microsoft Graph, Azure DevOps and .NET engineering skills
+- [Noartem Skills - shadcn-vue and Laravel Setup](/hermes/skills/catalog/noartem-skills-setup) - noartem/skills, 2.7K combined, 31 listings, 13 stars, no LICENSE file, shadcn-vue and Laravel performance, API, testing and architecture skills
+- [Terma - Shadertoy, Bevy and Creative Coding Skills](/hermes/skills/catalog/bfollington-terma-setup) - bfollington/terma, 2.6K combined, 30 listings, 53 stars, CC-BY-SA-4.0, Shadertoy, Strudel, Bevy and Godot creative-coding skills
+- [Pashov Audit Skills - Solidity Security Auditing](/hermes/skills/catalog/pashov-skills-setup) - pashov/skills, 1.7K combined, 5 listings, 1,342 stars, MIT, Solidity security skills from Pashov Audit Group: auditor, x-ray and fizz
+- [Laravel Agent Skills - Official Laravel Collection](/hermes/skills/catalog/laravel-agent-skills-setup) - laravel/agent-skills, 1.4K combined, 3 listings, 750 stars, no LICENSE file, the official Laravel collection: starter-kit upgrade, Nightwatch setup and Laravel Cloud deploys
 
 ### New - December 6, 2026 Evening Sweep (10 publisher guides)
 
