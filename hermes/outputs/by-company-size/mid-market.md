@@ -10,7 +10,7 @@ tags:
   - approval workflows
   - AI agent
   - operations
-last_updated: "2026-11-07"
+last_updated: "2026-12-07"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market/"
 robots: "index,follow"
 
@@ -33,7 +33,8 @@ Each department gets its own Hermes profile with dedicated skills, cron schedule
 **Marketing Operations**
 
 ```yaml
-# Marketing profile: ~/.hermes/profiles/marketing/cron/campaign-monitor.yaml
+# Marketing crons - one job per entry, created with:
+# hermes cron create "<schedule>" --name <name> --skill <skill>
 - name: campaign-performance-daily
   schedule: "0 8 * * *"
   skill: marketing-daily-pulse
@@ -60,7 +61,8 @@ The marketing profile connects to Google Ads, Meta Ads, LinkedIn Ads, Klaviyo/Ma
 **Sales Operations**
 
 ```yaml
-# Sales profile: ~/.hermes/profiles/sales/cron/pipeline-monitor.yaml
+# Sales crons - one job per entry, created with:
+# hermes cron create "<schedule>" --name <name> --skill <skill>
 - name: pipeline-hygiene-daily
   schedule: "0 7 * * 1-5"
   skill: pipeline-cleanup
@@ -87,7 +89,8 @@ The sales profile connects to the CRM (HubSpot, Close, LeadConnector), calendar 
 **Finance Operations**
 
 ```yaml
-# Finance profile: ~/.hermes/profiles/finance/cron/reconciliation.yaml
+# Finance crons - one job per entry, created with:
+# hermes cron create "<schedule>" --name <name> --skill <skill>
 - name: daily-revenue-reconciliation
   schedule: "0 7 * * *"
   skill: revenue-reconcile
@@ -107,7 +110,8 @@ The sales profile connects to the CRM (HubSpot, Close, LeadConnector), calendar 
 **Customer Success Operations**
 
 ```yaml
-# CS profile: ~/.hermes/profiles/cs/cron/health-monitor.yaml
+# CS crons - one job per entry, created with:
+# hermes cron create "<schedule>" --name <name> --skill <skill>
 - name: customer-health-daily
   schedule: "0 7 * * *"
   skill: health-score-update
