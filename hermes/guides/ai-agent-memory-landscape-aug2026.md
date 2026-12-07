@@ -1,7 +1,7 @@
 ---
 title: AI Agent Memory Systems - August 2026 Landscape
 description: "TencentDB Agent Memory is a local-first team memory hub for AI agents: four memory assets, a layered recall pyramid, and a Hermes plugin path."
-last_updated: 2026-11-08
+last_updated: 2026-12-06
 canonical: "https://www.corpusiq.io/docs/hermes/guides/ai-agent-memory-landscape-aug2026/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -12,7 +12,7 @@ tags: ["hermes agent", "ai agent", "nous research"]
 
 ## TencentDB Agent Memory
 
-Tencent Cloud open-sourced [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (repository created April 2026, v2.0.3 released October 2026, roughly 30,600 stars). It is a team-level memory hub that turns conversations, documents and code into four reusable assets: Chat Memory, Skills, LLM-Wiki and a Code-Graph.
+Tencent Cloud open-sourced [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (repository created April 2026, v2.0.4 released November 2026, roughly 31,400 stars; figures checked 2026-12-06). It is a team-level memory hub that turns conversations, documents and code into four reusable assets: Chat Memory, Skills, LLM-Wiki and a Code-Graph.
 
 Numbers from the repository's own benchmark table, measured with OpenClaw:
 
