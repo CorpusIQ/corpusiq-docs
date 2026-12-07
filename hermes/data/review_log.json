@@ -26828,5 +26828,114 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-06T11:39:39.338777+00:00"
+  },
+  {
+    "repo": "shijistar/hermes-skillkeeper-plugin",
+    "score": 40,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "hermes_mention",
+      "active_week"
+    ],
+    "timestamp": "2026-12-07T11:33:00.321420+00:00"
+  },
+  {
+    "repo": "AaryanSinghChauhan09/SigmaOS-hermes-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247102+00:00"
+  },
+  {
+    "repo": "synick/hermes-agent-vm",
+    "score": 39,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247114+00:00"
+  },
+  {
+    "repo": "gm4leejun-stack/AionUi",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247117+00:00"
+  },
+  {
+    "repo": "dpoe2016/hermes-lcars-ui",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247120+00:00"
+  },
+  {
+    "repo": "jimm-uk/Amphora",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247122+00:00"
+  },
+  {
+    "repo": "ichikuruma22-star/agent-hub",
+    "score": 58,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247124+00:00"
+  },
+  {
+    "repo": "heyhongbro/hermes-flux",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247126+00:00"
+  },
+  {
+    "repo": "suiducrossing/ekko-studio-plugin-skill-router",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247128+00:00"
+  },
+  {
+    "repo": "birtadev/plugins",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247130+00:00"
+  },
+  {
+    "repo": "ClintMoody/skill-router",
+    "score": 38,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247131+00:00"
+  },
+  {
+    "repo": "muhammadshess-10xe/hermes-agent",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247133+00:00"
+  },
+  {
+    "repo": "wujitsana/emporia",
+    "score": 38,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247135+00:00"
+  },
+  {
+    "repo": "icebearresearch/hermes-research-library",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247136+00:00"
+  },
+  {
+    "repo": "vibedevlab-vdl/hermes-agent-mac-intel",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-07T11:35:14.247138+00:00"
   }
 ]

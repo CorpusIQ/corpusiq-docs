@@ -1,61 +1,15 @@
 {
-  "run_time": "2026-12-06T11:39:39.440780+00:00",
-  "new_approved": [
-    {
-      "name": "GarethManning/education-agent-skills",
-      "url": "https://github.com/GarethManning/education-agent-skills",
-      "description": "Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigravity, OpenAI Codex & Hermes.",
-      "stars": 1100,
-      "forks": 152,
-      "language": "Python",
-      "topics": [
-        "adaptive-learning",
-        "agentic-workflow",
-        "ai-education",
-        "ai-literacy",
-        "competency-based-education",
-        "curriculum-design",
-        "edtech",
-        "education",
-        "evidence-based-education",
-        "historical-thinking",
-        "inclusive-design",
-        "intelligent-tutoring-system",
-        "learning-science",
-        "open-educational-resources",
-        "pedagogy",
-        "project-based-learning",
-        "prompt-engineering",
-        "regenerative-education",
-        "retrieval-practice",
-        "systems-thinking"
-      ],
-      "updated_at": "2026-12-06T10:03:34Z",
-      "category": "skills",
-      "score": 81,
-      "tier": "AUTO_APPROVE",
-      "score_reasons": [
-        "hermes_mention",
-        "high_stars_1000+",
-        "detailed_description",
-        "active_week",
-        "has_homepage"
-      ],
-      "near_duplicates": [],
-      "discovered_at": "2026-12-06T11:37:24.254662+00:00",
-      "status": "approved",
-      "approved_at": "2026-12-06T11:39:39.338735+00:00"
-    }
-  ],
+  "run_time": "2026-12-07T11:35:14.373102+00:00",
+  "new_approved": [],
   "integration": {
     "published_file": "hermes/ecosystem/index.md",
     "note": "Add every approved repo to hermes/ecosystem/index.md - it is the page users see at /hermes/ecosystem/. The old ecosystem.md twin is gone (collision closed Nov 3 2026); there is no mirror to keep."
   },
   "stats": {
-    "total_found": 13,
-    "auto_approved": 1,
-    "pending_review": 12,
-    "total_approved": 732,
-    "total_pending": 3516
+    "total_found": 14,
+    "auto_approved": 0,
+    "pending_review": 14,
+    "total_approved": 848,
+    "total_pending": 3530
   }
 }
