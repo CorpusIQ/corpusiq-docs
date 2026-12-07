@@ -111,8 +111,8 @@
     "description": "Automate evidence collection and control monitoring for customer-managed SOC 2, HIPAA, and GDPR programs using cron-driven Hermes Agent workflows.",
     "url": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-07">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Compliance", "url": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit", "image": "https://www.corpusiq.io/og?title=Compliance&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Automate evidence collection and control monitoring for customer-managed SOC 2, HIPAA, and GDPR programs using cron-driven Hermes Agent workflows.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Compliance", "url": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit", "image": "https://www.corpusiq.io/og?title=Compliance&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit"}, "datePublished": "2026-11-01", "dateModified": "2026-12-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Automate evidence collection and control monitoring for customer-managed SOC 2, HIPAA, and GDPR programs using cron-driven Hermes Agent workflows.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Outputs", "item": "https://www.corpusiq.io/docs/hermes/outputs"}, {"@type": "ListItem", "position": 4, "name": "Case Studies", "item": "https://www.corpusiq.io/docs/hermes/outputs/case-studies"}, {"@type": "ListItem", "position": 5, "name": "Compliance", "item": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit"}]}</script>
 </head>
   
@@ -14883,7 +14883,8 @@
 <h3 id="automated-evidence-collection">Automated Evidence Collection<a class="headerlink" href="#automated-evidence-collection" title="Anchor link to this section">&para;</a></h3>
 <p>The core pattern: cron-driven skills that query your infrastructure, compare against policy, and produce timestamped evidence artifacts.</p>
 <p><strong>SOC 2 Evidence Collection Skill</strong></p>
-<div class="highlight"><pre><span></span><code><span class="c1"># ~/.hermes/cron/compliance-soc2.yaml</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Created with hermes cron create &quot;&lt;schedule&gt;&quot; --name soc2-daily-evidence --skill compliance-soc2-evidence</span>
+<span class="c1"># Store: ~/.hermes/cron/jobs.json</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">soc2-daily-evidence</span>
 <span class="w">  </span><span class="nt">schedule</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;0</span><span class="nv"> </span><span class="s">6</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*&quot;</span><span class="w">  </span><span class="c1"># Daily at 6 AM</span>
 <span class="w">  </span><span class="nt">skill</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">compliance-soc2-evidence</span>

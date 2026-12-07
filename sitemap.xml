@@ -1846,7 +1846,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/contributors</loc>
-         <lastmod>2026-12-06</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/data</loc>
@@ -1858,7 +1858,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/ecosystem</loc>
-         <lastmod>2026-12-06</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/ecosystem/august-2026</loc>
@@ -9654,7 +9654,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/by-company-size/startup</loc>
@@ -9666,7 +9666,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/customer-support</loc>
@@ -9914,7 +9914,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog</loc>
-         <lastmod>2026-12-06</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/01coder-agent-skills-setup</loc>
@@ -10853,6 +10853,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/bfollington-terma-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/binance-skills-hub-setup</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -11629,6 +11633,10 @@
          <lastmod>2026-11-28</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/crazymsn-academic-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/creative-strategy-skills-setup</loc>
          <lastmod>2026-11-18</lastmod>
     </url>
@@ -12005,6 +12013,10 @@
          <lastmod>2026-11-26</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/dslsdzc-rev-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/duckdb-skills-setup</loc>
          <lastmod>2026-11-04</lastmod>
     </url>
@@ -12359,6 +12371,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/fudesign-open-skills-setup</loc>
          <lastmod>2026-11-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/full-stack-skills-java-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/full-stack-skills-rust-skills-setup</loc>
@@ -12886,7 +12902,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/honeycomb-agent-skill-setup</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/hono-skill-setup</loc>
@@ -13361,6 +13377,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/laravel-agent-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/laravel-boost-setup</loc>
          <lastmod>2026-11-15</lastmod>
     </url>
@@ -13673,6 +13693,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/markpitt-claude-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/marswaveai-skills-setup</loc>
          <lastmod>2026-11-04</lastmod>
     </url>
@@ -13795,6 +13819,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/mengto-skills-setup</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/meodai-color-expert-setup</loc>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/meshy-3d-agent-setup</loc>
@@ -14083,6 +14111,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/nidhinjs-prompt-master-setup</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/noartem-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/nocobase-skills-setup</loc>
@@ -14507,6 +14539,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/paseo-orchestration-skills-setup</loc>
          <lastmod>2026-11-06</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/pashov-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/patent-disclosure-skill-setup</loc>
@@ -15009,6 +15045,10 @@
          <lastmod>2026-11-21</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/rewrite-rs-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/rheinmir-skills-setup</loc>
          <lastmod>2026-11-24</lastmod>
     </url>
@@ -15401,6 +15441,10 @@
          <lastmod>2026-11-28</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/signoz-agent-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/simota-agent-skills-setup</loc>
          <lastmod>2026-11-20</lastmod>
     </url>
@@ -15499,6 +15543,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/skills-sweep-aug-12-2026</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/skydoves-android-testing-skills-setup</loc>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/skydoves-compose-performance-skills-setup</loc>
@@ -16385,6 +16433,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/wechat-article-extractor-skill-setup</loc>
+         <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/wechat-skyline-skills-setup</loc>
          <lastmod>2026-11-24</lastmod>
     </url>
@@ -17082,7 +17134,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace</loc>
-         <lastmod>2026-12-06</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-aug10-2026</loc>
@@ -17231,6 +17283,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-dec6-2026-morning-skills</loc>
          <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-dec7-2026-morning-skills</loc>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-july1-2026</loc>

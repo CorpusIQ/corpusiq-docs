@@ -111,8 +111,8 @@
     "description": "Deploy cross-department AI automation for mid-market companies (50-500 employees).",
     "url": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-07">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Mid-Market", "url": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market", "image": "https://www.corpusiq.io/og?title=Mid-Market&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Deploy cross-department AI automation for mid-market companies (50-500 employees).", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Mid-Market", "url": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market", "image": "https://www.corpusiq.io/og?title=Mid-Market&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market"}, "datePublished": "2026-11-01", "dateModified": "2026-12-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Deploy cross-department AI automation for mid-market companies (50-500 employees).", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Outputs", "item": "https://www.corpusiq.io/docs/hermes/outputs"}, {"@type": "ListItem", "position": 4, "name": "By Company Size", "item": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size"}, {"@type": "ListItem", "position": 5, "name": "Mid-Market", "item": "https://www.corpusiq.io/docs/hermes/outputs/by-company-size/mid-market"}]}</script>
 </head>
   
@@ -14859,7 +14859,8 @@
 <h3 id="departmental-agent-patterns">Departmental Agent Patterns<a class="headerlink" href="#departmental-agent-patterns" title="Anchor link to this section">&para;</a></h3>
 <p>Each department gets its own Hermes profile with dedicated skills, cron schedules, and alerting channels. Operations or IT can manage the profiles centrally while department leads configure their own skills.</p>
 <p><strong>Marketing Operations</strong></p>
-<div class="highlight"><pre><span></span><code><span class="c1"># Marketing profile: ~/.hermes/profiles/marketing/cron/campaign-monitor.yaml</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Marketing crons - one job per entry, created with:</span>
+<span class="c1"># hermes cron create &quot;&lt;schedule&gt;&quot; --name &lt;name&gt; --skill &lt;skill&gt;</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">campaign-performance-daily</span>
 <span class="w">  </span><span class="nt">schedule</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;0</span><span class="nv"> </span><span class="s">8</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*&quot;</span>
 <span class="w">  </span><span class="nt">skill</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">marketing-daily-pulse</span>
@@ -14882,7 +14883,8 @@
 </code></pre></div>
 <p>The marketing profile connects to Google Ads, Meta Ads, LinkedIn Ads, Klaviyo/Mailchimp, GA4, and the CRM. It monitors spend against budget, flags anomaly patterns, and tracks the lead-to-opportunity handoff.</p>
 <p><strong>Sales Operations</strong></p>
-<div class="highlight"><pre><span></span><code><span class="c1"># Sales profile: ~/.hermes/profiles/sales/cron/pipeline-monitor.yaml</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Sales crons - one job per entry, created with:</span>
+<span class="c1"># hermes cron create &quot;&lt;schedule&gt;&quot; --name &lt;name&gt; --skill &lt;skill&gt;</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline-hygiene-daily</span>
 <span class="w">  </span><span class="nt">schedule</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;0</span><span class="nv"> </span><span class="s">7</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">1-5&quot;</span>
 <span class="w">  </span><span class="nt">skill</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pipeline-cleanup</span>
@@ -14905,7 +14907,8 @@
 </code></pre></div>
 <p>The sales profile connects to the CRM (HubSpot, Close, LeadConnector), calendar systems for activity tracking, and email for communication monitoring. Deal risk detection looks at multiple signals: no logged activity, deal aging past average cycle time, contact going dark, or decision-maker changes.</p>
 <p><strong>Finance Operations</strong></p>
-<div class="highlight"><pre><span></span><code><span class="c1"># Finance profile: ~/.hermes/profiles/finance/cron/reconciliation.yaml</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Finance crons - one job per entry, created with:</span>
+<span class="c1"># hermes cron create &quot;&lt;schedule&gt;&quot; --name &lt;name&gt; --skill &lt;skill&gt;</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">daily-revenue-reconciliation</span>
 <span class="w">  </span><span class="nt">schedule</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;0</span><span class="nv"> </span><span class="s">7</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*&quot;</span>
 <span class="w">  </span><span class="nt">skill</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">revenue-reconcile</span>
@@ -14922,7 +14925,8 @@
 <span class="w">  </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Verifies all revenue entries, accruals, and reconciliations for month-end</span>
 </code></pre></div>
 <p><strong>Customer Success Operations</strong></p>
-<div class="highlight"><pre><span></span><code><span class="c1"># CS profile: ~/.hermes/profiles/cs/cron/health-monitor.yaml</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># CS crons - one job per entry, created with:</span>
+<span class="c1"># hermes cron create &quot;&lt;schedule&gt;&quot; --name &lt;name&gt; --skill &lt;skill&gt;</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">customer-health-daily</span>
 <span class="w">  </span><span class="nt">schedule</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;0</span><span class="nv"> </span><span class="s">7</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*&quot;</span>
 <span class="w">  </span><span class="nt">skill</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">health-score-update</span>
