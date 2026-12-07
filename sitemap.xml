@@ -1906,7 +1906,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/guides/ai-agent-memory-landscape-aug2026</loc>
-         <lastmod>2026-11-08</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/guides/business-intelligence-era-of-ai</loc>
@@ -1930,7 +1930,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/guides/hermes-improvement-pipeline-aug2026</loc>
-         <lastmod>2026-11-08</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/guides/hermes-webapp</loc>
@@ -4417,6 +4417,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/firmable-mcp</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/firmy-ai-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -5667,6 +5671,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/mighty-accounting-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/mihenk</loc>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/milemarker-mcp</loc>
@@ -7449,6 +7457,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/tenderkit</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/tensorust-ontology-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -7759,6 +7771,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/vanthal-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/vape-laws-tax-tools</loc>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/varynforge-mcp</loc>
@@ -8459,6 +8475,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december5-2026-night</loc>
          <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december6-2026-evening</loc>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december6-2026-midday-supplement</loc>
@@ -9590,7 +9610,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/orchestration/paseo</loc>
-         <lastmod>2026-11-09</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/orchestration/crewai</loc>
