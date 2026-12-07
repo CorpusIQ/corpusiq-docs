@@ -178,6 +178,19 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 6, 2026 Evening Sweep (10 publisher guides)
+
+- [pstack Skills - CLI-Agnostic Community Port Setup](/hermes/skills/catalog/mdsmithaustin-pstack-setup) - mdsmithaustin/pstack, 15.6K combined, 68 listings, 9 stars, MIT, a CLI-agnostic community port of poteto's pstack workflows that runs in Claude Code, Codex, Hermes and Grok Build
+- [Branded Dropshipping Skills - Ecommerce Operator Setup](/hermes/skills/catalog/branded-dropshipping-skills-setup) - branded-dropshipping/skills, 7.3K combined, 15 listings, 75 stars, NOASSERTION, product research, store reverse engineering, ad creative and sourcing skills for dropshipping operators
+- [Compose Performance Skills - Jetpack Compose Perf Setup](/hermes/skills/catalog/skydoves-compose-performance-skills-setup) - skydoves/compose-performance-skills, 4.8K combined, 26 listings, 537 stars, Apache-2.0, baseline profiles, recomposition tracing, stability and lazy-layout skills for Android Compose work
+- [SuperClaude Skills - Claude Code Persona Suite Setup](/hermes/skills/catalog/tony363-superclaude-setup) - tony363/superclaude, 4.5K combined, 43 listings, 21 stars, MIT, specialist subagent personas for performance, security, fullstack, Kubernetes and technical writing work
+- [Solo Founder Skills - Bootstrapped SaaS Setup](/hermes/skills/catalog/whawkinsiv-solo-founder-skills-setup) - whawkinsiv/solo-founder-skills, 3.1K combined, 71 listings, 275 stars, MIT, accounting, security, build, monitoring and market-research skills aimed at bootstrapped solo founders
+- [dev-agent-skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup) - fvadicamo/dev-agent-skills, 1.7K combined, 7 listings, 72 stars, MIT, pull request lifecycle and skill-authoring plugin skills for Claude Code
+- [Credyt AI Tools - Usage-Based Billing Setup](/hermes/skills/catalog/credyt-ai-tools-setup) - credyt/ai-tools, 1.6K combined, 8 listings, 52 stars, None, pricing strategy, billing setup, integration and verification skills for usage-based billing on Credyt
+- [CircleCI Public Skills - CI/CD Plugin Setup](/hermes/skills/catalog/circleci-public-skills-setup) - circleci-public/skills, 1.5K combined, 16 listings, 9 stars, None, CircleCI's own managed plugin skills for CLI use, config authoring, build triage and CI failure debugging
+- [PixVerse Skills - Image and Video Generation Setup](/hermes/skills/catalog/pixverseai-skills-setup) - pixverseai/skills, 1.2K combined, 2 listings, 68 stars, MIT, an agent skill for driving the PixVerse CLI to generate images and videos
+- [Bug Hunter - Adversarial Code-Audit Setup](/hermes/skills/catalog/codexstar69-bug-hunter-setup) - codexstar69/bug-hunter, 921 combined, 11 listings, 619 stars, MIT, an adversarial bug-hunting skill with auto-fix, security review and vulnerability validation sub-skills
+
 ### New - December 6, 2026 Morning Sweep (8 publisher guides)
 
 - [Super UX Skills - Product Behavior and UX Setup](/hermes/skills/catalog/super-ux-setup) - ssheleg/super-ux, 4.3K combined, 7 listings, 8 stars, MIT, a seven-skill product-behavior suite that writes vision, personas, scenarios, flows, audits and copy for a coding agent
