@@ -14,7 +14,7 @@ last_updated: "2026-12-06"
 
 **Most tender tools answer "what is open". This one answers the harder question: who won, for how much, and against how many competing bids. One shared read-only database of Polish public procurement from BZP and TED, four tools, no key.**
 
-The catalog already carries opportunity monitors: [qlows](/hermes/mcp/servers/external/qlows-mcp-tender-search/) spanning 35 WTO-GPA countries, TED and UK tender surfaces. Those are discovery. tenderkit is the other half of procurement intelligence, the settled record, and it is the first entry here that returns a formal per-lot award with the contractor's tax number and the number of offers received.
+The catalog already carries opportunity monitors: [qlows](/hermes/mcp/servers/external/qlows-mcp-tender-search) spanning 35 WTO-GPA countries, TED and UK tender surfaces. Those are discovery. tenderkit is the other half of procurement intelligence, the settled record, and it is the first entry here that returns a formal per-lot award with the contractor's tax number and the number of offers received.
 
 ```
 Server type:   Remote, Streamable HTTP
