@@ -167,7 +167,7 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 
 ---
 
-**Next steps:** [Start a free 30-day trial and connect Calendly](https://www.corpusiq.io/pricing)
+**Next steps:** [Start a free 30-day trial and connect Calendly](https://www.corpusiq.io/pricing?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-calendly-to-claude)
 
 *Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
 
