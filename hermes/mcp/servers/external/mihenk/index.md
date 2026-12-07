@@ -14,7 +14,7 @@ last_updated: "2026-12-06"
 
 **A measurement layer for crypto influencers rather than a leaderboard. It returns a score, the reach a post typically gets as against the follower count, the share of attention that looks organic, and what the price did in the 24 hours after a call. Five tools, keyless, with a hard daily limit.**
 
-Creator analytics in the catalog is broad but built for brand campaigns: [Influee](/hermes/mcp/servers/external/influee-mcp/) for campaigns and matching, HypeAuditor on audience quality, Adology on competitor creative. None of them measures a promoter against what the market did afterwards, and none keeps deleted posts. That is the specific job here, and it is the first token-level attention forensics surface in this catalog.
+Creator analytics in the catalog is broad but built for brand campaigns: [Influee](/hermes/mcp/servers/external/#influee-mcp-new) for campaigns and matching, HypeAuditor on audience quality, Adology on competitor creative. None of them measures a promoter against what the market did afterwards, and none keeps deleted posts. That is the specific job here, and it is the first token-level attention forensics surface in this catalog.
 
 ```
 Server type:   Remote, Streamable HTTP

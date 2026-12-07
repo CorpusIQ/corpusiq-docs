@@ -14,7 +14,7 @@ last_updated: "2026-12-07"
 
 **The ERP of record, opened to an agent as six typed tools: a trial balance, purchase orders, a customer ledger, a regional tax-invoice checker and a write path that cannot run without a human. It starts in a zero-credential sandbox, so the whole surface can be driven before a single Azure secret exists.**
 
-The catalog carries ERP from [SAP Business One](/hermes/mcp/servers/external/sap-b1-mcp/), [Odoo](/hermes/mcp/servers/external/odoo-mcp/) and [QuickBooks](/hermes/mcp/servers/external/quickbooks-mcp/). This is the first **Microsoft Dynamics 365 Business Central** surface here, and the first that ships a governed middleware pattern around the ledger rather than a thin API passthrough: read-only by default, deterministic PII redaction before payloads enter model context, and a write path that a language model cannot approve for itself.
+The catalog carries ERP from [SAP Business One](/hermes/mcp/servers/external/sap-b1-mcp/), [Odoo](/hermes/mcp/servers/external/odoo-mcp) and [QuickBooks](/hermes/mcp/servers/external/quickbooks-mcp/). This is the first **Microsoft Dynamics 365 Business Central** surface here, and the first that ships a governed middleware pattern around the ledger rather than a thin API passthrough: read-only by default, deterministic PII redaction before payloads enter model context, and a write path that a language model cannot approve for itself.
 
 ```
 Server type:   Local, stdio (Python)

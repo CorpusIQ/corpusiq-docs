@@ -14,7 +14,7 @@ last_updated: "2026-12-07"
 
 **Financial research where every figure carries the page it came from. Search US SEC filings and Nordic listed-company reports, pull statements, screen and compare companies, trace 13F holders and insider trades, and get a citation back to the rendered report page or the EDGAR link instead of a number with no provenance.**
 
-This is the shape CorpusIQ exists to argue for - a business answer you can audit - applied to equity research. The catalog already carries SEC and filing surfaces ([Edgrapi](/hermes/mcp/servers/external/edgrapi-mcp/), [SEC EDGAR](/hermes/mcp/servers/external/sec-edgar-mcp/), [SEC Filing Deadlines](/hermes/mcp/servers/external/sec-filing-deadlines-mcp/)) and financial news ([Financial News](/hermes/mcp/servers/external/financial-news-mcp/)). Clarifo's distinct job is the citation discipline plus the Nordic market and the derived tools (peer comparison, screening, DCF and valuation history, 13F and insider) in one source-cited surface.
+This is the shape CorpusIQ exists to argue for - a business answer you can audit - applied to equity research. The catalog already carries SEC and filing surfaces ([Edgrapi](/hermes/mcp/servers/external/edgrapi-mcp/), [SEC EDGAR](/hermes/mcp/servers/external/sec-edgar-mcp/), [SEC Filing Deadlines](/hermes/mcp/servers/external/sec-filing-deadlines-mcp/)) and financial news ([Financial News](/hermes/mcp/servers/external/financial-news-mcp)). Clarifo's distinct job is the citation discipline plus the Nordic market and the derived tools (peer comparison, screening, DCF and valuation history, 13F and insider) in one source-cited surface.
 
 ```
 Server type:   Remote, Streamable HTTP

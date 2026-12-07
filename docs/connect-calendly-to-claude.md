@@ -3,7 +3,7 @@ title: "Connect Calendly to Claude via MCP - Booked Meetings"
 description: "Connect Calendly to Claude through CorpusIQ MCP. Ask which prospects booked, who showed up, and which event types fill the week, read from live Calendly."
 category: Claude Integrations
 tags: ["connect Calendly to Claude", "Calendly Claude integration", "MCP Calendly connector", "Calendly data to Claude", "meeting booking analysis", "CorpusIQ MCP"]
-last_updated: "2026-11-30"
+last_updated: "2026-12-07"
 canonical: "https://www.corpusiq.io/docs/connect-calendly-to-claude"
 robots: "index,follow"
 ---
