@@ -10,7 +10,7 @@ tags:
   - GDPR
   - automation
   - AI agent
-last_updated: "2026-11-07"
+last_updated: "2026-12-07"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/compliance-audit/"
 robots: "index,follow"
 
@@ -37,7 +37,8 @@ The core pattern: cron-driven skills that query your infrastructure, compare aga
 **SOC 2 Evidence Collection Skill**
 
 ```yaml
-# ~/.hermes/cron/compliance-soc2.yaml
+# Created with hermes cron create "<schedule>" --name soc2-daily-evidence --skill compliance-soc2-evidence
+# Store: ~/.hermes/cron/jobs.json
 - name: soc2-daily-evidence
   schedule: "0 6 * * *"  # Daily at 6 AM
   skill: compliance-soc2-evidence
