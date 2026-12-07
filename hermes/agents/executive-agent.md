@@ -8,7 +8,7 @@ tags:
   - inbox-triage
   - ai-chief-of-staff
   - daily-briefing
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 canonical: "https://www.corpusiq.io/docs/hermes/agents/executive-agent/"
 robots: "index,follow"
 
