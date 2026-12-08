@@ -3,7 +3,7 @@ title: "Batch Tool Execution: Cutting MCP Round-Trip Latency"
 description: "Why multi-source AI answers are slow, and a read-only batch_execute design that collapses sequential MCP tool round trips into one call."
 category: "MCP"
 tags: ["mcp", "batch tool execution", "agent latency", "read-only tools", "mcp tool design", "multi-source answers"]
-last_updated: "2026-11-04"
+last_updated: "2026-12-07"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency/"
 robots: "index,follow"
 ---
@@ -15,6 +15,8 @@ A question that spans several business systems is not one retrieval. It is a cha
 Search Console, then analytics, then orders, then payments. The model calls one tool, reads the result, reasons, then calls the next. Five sources means five sequential round trips and five separate reasoning passes. The wall clock is dominated by the waiting between decisions, not by the retrieval itself.
 
 This page is the design note for a read-only batch tool that collapses that chain into a single call.
+
+**Status:** proposed, not shipped. The live tool list exposes no `batch_execute` today, so every connector call is still one call per step.
 
 ## The cost is in the gaps, not the queries
 
