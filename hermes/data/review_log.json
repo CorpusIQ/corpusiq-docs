@@ -26937,5 +26937,100 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-07T11:35:14.247138+00:00"
+  },
+  {
+    "repo": "goldnwine0118-lang/hermes-agent",
+    "score": 44,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "timestamp": "2026-12-08T11:31:12.052644+00:00"
+  },
+  {
+    "repo": "hugobatista/hermes-kleys",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833529+00:00"
+  },
+  {
+    "repo": "percyhendrux123-prog/hermes-expect",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833541+00:00"
+  },
+  {
+    "repo": "neon9809/hermes-minitoo",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833544+00:00"
+  },
+  {
+    "repo": "IVRZ-da/agentiker-scout",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833547+00:00"
+  },
+  {
+    "repo": "incus-skills/hermes-incus",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833549+00:00"
+  },
+  {
+    "repo": "vngnc3/hermes-bridge",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833551+00:00"
+  },
+  {
+    "repo": "VishAlgoDev/praman-openclaw-hermes-trace",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833552+00:00"
+  },
+  {
+    "repo": "SiaoZeng/concile",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833554+00:00"
+  },
+  {
+    "repo": "fernandoduro/Myelin",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833556+00:00"
+  },
+  {
+    "repo": "devsart95/hermes-agent",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833557+00:00"
+  },
+  {
+    "repo": "nhule9279/unslop-channel",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833559+00:00"
+  },
+  {
+    "repo": "Tx13758627780/hermes-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-08T11:33:41.833561+00:00"
   }
 ]
