@@ -107,8 +107,8 @@
     "description": "Why multi-source AI answers are slow, and a read-only batch_execute design that collapses sequential MCP tool round trips into one call.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency",
     
-    "datePublished": "2026-11-04",
-    "dateModified": "2026-11-04",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-04">
+  <meta name="last-updated" content="2026-12-07">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Batch Tool Execution: Cutting MCP Round-Trip Latency", "url": "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency", "image": "https://www.corpusiq.io/og?title=Batch%20Tool%20Execution%3A%20Cutting%20MCP%20Round-Trip%20Latency&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency"}, "datePublished": "2026-11-04", "dateModified": "2026-11-04", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Why multi-source AI answers are slow, and a read-only batch_execute design that collapses sequential MCP tool round trips into one call.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Batch Tool Execution: Cutting MCP Round-Trip Latency", "url": "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency", "image": "https://www.corpusiq.io/og?title=Batch%20Tool%20Execution%3A%20Cutting%20MCP%20Round-Trip%20Latency&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency"}, "datePublished": "2026-11-04", "dateModified": "2026-12-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Why multi-source AI answers are slow, and a read-only batch_execute design that collapses sequential MCP tool round trips into one call.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Spec", "item": "https://www.corpusiq.io/docs/hermes/mcp/spec"}, {"@type": "ListItem", "position": 5, "name": "Batch Tool Execution: Cutting MCP Round-Trip Latency", "item": "https://www.corpusiq.io/docs/hermes/mcp/spec/batch-tool-execution-latency"}]}</script>
 </head>
   
@@ -14588,6 +14588,7 @@
 <p>A question that spans several business systems is not one retrieval. It is a chain.</p>
 <p>Search Console, then analytics, then orders, then payments. The model calls one tool, reads the result, reasons, then calls the next. Five sources means five sequential round trips and five separate reasoning passes. The wall clock is dominated by the waiting between decisions, not by the retrieval itself.</p>
 <p>This page is the design note for a read-only batch tool that collapses that chain into a single call.</p>
+<p><strong>Status:</strong> proposed, not shipped. The live tool list exposes no <code>batch_execute</code> today, so every connector call is still one call per step.</p>
 <h2 id="the-cost-is-in-the-gaps-not-the-queries">The cost is in the gaps, not the queries<a class="headerlink" href="#the-cost-is-in-the-gaps-not-the-queries" title="Anchor link to this section">&para;</a></h2>
 <p>Each individual connector call is fast. The delay comes from what sits between them: the model has to finish one turn, parse the response, decide the next call, and start again. Multiply that by the number of sources in the question and the seconds add up in the part of the loop no connector can optimize.</p>
 <p>Users do not experience this as "the database was slow." They experience it as the assistant hesitating before it answers.</p>

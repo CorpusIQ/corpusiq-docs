@@ -107,8 +107,8 @@
     "description": "MCP developer prompts for building and debugging MCP servers: test queries, schema discovery, and performance diagnostics.",
     "url": "https://www.corpusiq.io/docs/hermes/prompts/mcp-developer-queries",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-07">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "MCP Developer Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/mcp-developer-queries", "image": "https://www.corpusiq.io/og?title=MCP%20Developer%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/mcp-developer-queries"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "MCP developer prompts for building and debugging MCP servers: test queries, schema discovery, and performance diagnostics.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "MCP Developer Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/mcp-developer-queries", "image": "https://www.corpusiq.io/og?title=MCP%20Developer%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/mcp-developer-queries"}, "datePublished": "2026-11-01", "dateModified": "2026-12-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "MCP developer prompts for building and debugging MCP servers: test queries, schema discovery, and performance diagnostics.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Prompts", "item": "https://www.corpusiq.io/docs/hermes/prompts"}, {"@type": "ListItem", "position": 4, "name": "MCP Developer Prompts for Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/prompts/mcp-developer-queries"}]}</script>
 </head>
   
@@ -14450,10 +14450,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fetch-all-orders-from-the-last-30-days-and-return-them-as-structured-json" class="md-nav__link">
+  <a href="#fetch-all-orders-from-the-last-30-days-with-booked-order-value-and-aov" class="md-nav__link">
     <span class="md-ellipsis">
       
-        "Fetch all orders from the last 30 days and return them as structured JSON."
+        "Fetch all orders from the last 30 days with booked order value and AOV."
       
     </span>
   </a>
@@ -14763,6 +14763,10 @@ They go beyond operator-level queries and focus on programmatic access,
 cross-connector joins, debugging, and building CorpusIQ into larger
 workflows.</p>
 <p>If you're new to MCP, see <a href="https://www.corpusiq.io/docs/architecture">MCP architecture</a>.</p>
+<p>Connector calls go through one tool per connector: <code>&lt;connector&gt;_connector</code>
+with an <code>action</code> parameter, for example <code>quickbooks_connector</code> with
+<code>action: "get_profit_loss"</code>. Call <code>resolve_connector</code> first to see which
+actions your account exposes.</p>
 <hr />
 <h2 id="querying-business-data-programmatically">Querying business data programmatically<a class="headerlink" href="#querying-business-data-programmatically" title="Anchor link to this section">&para;</a></h2>
 <h3 id="list-all-tools-available-for-the-shopify-connector">"List all tools available for the Shopify connector."<a class="headerlink" href="#list-all-tools-available-for-the-shopify-connector" title="Anchor link to this section">&para;</a></h3>
@@ -14773,25 +14777,29 @@ needs specific Shopify fields.
 <strong>Developer use case:</strong> Enumerate available actions before generating
 tool-call code in your agent.</p>
 <hr />
-<h3 id="fetch-all-orders-from-the-last-30-days-and-return-them-as-structured-json">"Fetch all orders from the last 30 days and return them as structured JSON."<a class="headerlink" href="#fetch-all-orders-from-the-last-30-days-and-return-them-as-structured-json" title="Anchor link to this section">&para;</a></h3>
+<h3 id="fetch-all-orders-from-the-last-30-days-with-booked-order-value-and-aov">"Fetch all orders from the last 30 days with booked order value and AOV."<a class="headerlink" href="#fetch-all-orders-from-the-last-30-days-with-booked-order-value-and-aov" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Shopify or Amazon Seller.
-<strong>MCP tool:</strong> <code>get_orders</code> with <code>created_after</code> date param.
-<strong>What this does:</strong> Returns raw order objects with line items, amounts,
-statuses. The MCP layer returns typed JSON - no parsing of prose needed.
-<strong>Developer use case:</strong> Feed order data into a downstream analytics
-pipeline or a fine-tuning dataset.</p>
+<strong>MCP tools:</strong> <code>shopify_dashboard</code> with <code>start_date</code> and <code>end_date</code> (defaults
+<code>30daysAgo</code> to <code>today</code>); or <code>amazon_seller_connector</code> with
+<code>action: "list_amazon_orders"</code> for per-order rows.
+<strong>What this does:</strong> Shopify returns a verified dashboard for booked order value,
+order count, AOV, trend, and status breakdown, with reconciliation and receipts.
+Amazon returns the order rows themselves.
+<strong>Developer use case:</strong> Take period totals from Shopify, or per-order rows from
+Amazon, into a downstream analytics pipeline or a fine-tuning dataset.</p>
 <hr />
 <h3 id="pull-ga4-sessions-by-channel-for-the-last-90-days-grouped-by-date">"Pull GA4 sessions by channel for the last 90 days, grouped by date."<a class="headerlink" href="#pull-ga4-sessions-by-channel-for-the-last-90-days-grouped-by-date" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> GA4.
-<strong>MCP tool:</strong> <code>run_report</code> with dimensions <code>["date", "sessionDefaultChannelGroup"]</code>
-and metric <code>["sessions"]</code>.
+<strong>MCP tool:</strong> <code>ga4_connector</code> with <code>action: "run_report"</code>, dimensions
+<code>["date", "sessionDefaultChannelGroup"]</code> and metric <code>["sessions"]</code> in <code>params</code>.
 <strong>What this does:</strong> Returns a per-day, per-channel session matrix.
 <strong>Developer use case:</strong> Build a channel attribution table without a
 separate BI tool.</p>
 <hr />
 <h3 id="return-quickbooks-pl-for-q1-as-structured-data">"Return QuickBooks P&amp;L for Q1 as structured data."<a class="headerlink" href="#return-quickbooks-pl-for-q1-as-structured-data" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> QuickBooks.
-<strong>MCP tool:</strong> <code>get_profit_loss</code> with <code>start_date</code> and <code>end_date</code>.
+<strong>MCP tool:</strong> <code>quickbooks_connector</code> with <code>action: "get_profit_loss"</code>,
+<code>params</code> carrying <code>start_date</code> and <code>end_date</code>.
 <strong>What this does:</strong> Returns income, cost of goods, expenses, and net
 profit as a structured report object.
 <strong>Developer use case:</strong> Ingest into a spreadsheet, dashboard, or
@@ -14799,7 +14807,8 @@ financial model automatically.</p>
 <hr />
 <h3 id="get-all-active-hubspot-deals-with-their-amounts-and-pipeline-stage">"Get all active HubSpot deals with their amounts and pipeline stage."<a class="headerlink" href="#get-all-active-hubspot-deals-with-their-amounts-and-pipeline-stage" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> HubSpot.
-<strong>MCP tool:</strong> <code>list_hubspot_deals</code> with pagination.
+<strong>MCP tool:</strong> <code>crm_connector</code> with <code>action: "list_hubspot_deals"</code> and
+pagination in <code>params</code>.
 <strong>What this does:</strong> Returns deal ID, name, amount, stage, and owner
 for every open deal.
 <strong>Developer use case:</strong> Build a pipeline forecast tool that refreshes
@@ -14807,7 +14816,8 @@ from live CRM data.</p>
 <hr />
 <h3 id="list-every-klaviyo-campaign-sent-in-the-last-60-days-with-open-and-click-rates">"List every Klaviyo campaign sent in the last 60 days with open and click rates."<a class="headerlink" href="#list-every-klaviyo-campaign-sent-in-the-last-60-days-with-open-and-click-rates" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Klaviyo.
-<strong>MCP tool:</strong> <code>get_campaigns</code> with <code>start_date</code> and <code>end_date</code>.
+<strong>MCP tool:</strong> <code>klaviyo_connector</code> with <code>action: "get_campaigns"</code>, <code>params</code>
+carrying <code>start_date</code> and <code>end_date</code>.
 <strong>What this does:</strong> Returns campaign objects with recipient count, open
 rate, click rate, and revenue attribution.
 <strong>Developer use case:</strong> Automate an email performance report that runs
@@ -14816,8 +14826,8 @@ on a schedule.</p>
 <h2 id="cross-connector-joins">Cross-connector joins<a class="headerlink" href="#cross-connector-joins" title="Anchor link to this section">&para;</a></h2>
 <h3 id="join-shopify-order-revenue-to-meta-ads-spend-by-date-and-compute-roas">"Join Shopify order revenue to Meta Ads spend by date and compute ROAS."<a class="headerlink" href="#join-shopify-order-revenue-to-meta-ads-spend-by-date-and-compute-roas" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Shopify, Meta Ads.
-<strong>MCP tools:</strong> <code>get_orders</code> (Shopify) + <code>get_account_insights</code> (Meta Ads)
-with matching date ranges.
+<strong>MCP tools:</strong> <code>shopify_dashboard</code> (Shopify) + <code>meta_ads_connector</code> with
+<code>action: "get_facebook_account_insights"</code> (Meta Ads), with matching date ranges.
 <strong>What this does:</strong> Two separate MCP calls return parallel date-keyed
 datasets. Your agent joins on date and computes ROAS = revenue / spend.
 <strong>Developer use case:</strong> Build a custom attribution model that doesn't
@@ -14825,7 +14835,8 @@ rely on Meta's self-reported ROAS.</p>
 <hr />
 <h3 id="compare-ga4-sessions-on-email-send-days-to-non-send-days">"Compare GA4 sessions on email send days to non-send days."<a class="headerlink" href="#compare-ga4-sessions-on-email-send-days-to-non-send-days" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Klaviyo, GA4.
-<strong>MCP tool (built-in cross-source):</strong> <code>correlate_email_vs_web_traffic</code>.
+<strong>MCP tool (built-in cross-source):</strong> <code>cross_source_email_connector</code> with
+<code>action: "correlate_email_vs_web_traffic"</code>.
 <strong>What this does:</strong> Returns a day-level table: email sent (bool), GA4
 sessions, delta from baseline.
 <strong>Developer use case:</strong> Validate email's halo effect on organic traffic
@@ -14833,8 +14844,8 @@ before attributing it as a channel.</p>
 <hr />
 <h3 id="join-quickbooks-invoices-to-hubspot-deals-to-find-deals-that-closed-but-were-never-invoiced">"Join QuickBooks invoices to HubSpot deals to find deals that closed but were never invoiced."<a class="headerlink" href="#join-quickbooks-invoices-to-hubspot-deals-to-find-deals-that-closed-but-were-never-invoiced" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> HubSpot, QuickBooks.
-<strong>MCP tools:</strong> <code>list_hubspot_deals</code> (filter: stage=closed-won) +
-<code>list_invoices</code> (QuickBooks).
+<strong>MCP tools:</strong> <code>crm_connector</code> with <code>action: "list_hubspot_deals"</code> (filter:
+stage=closed-won) + <code>quickbooks_connector</code> with <code>action: "list_invoices"</code>.
 <strong>What this does:</strong> Two lists, joined on company name or amount. Gaps
 are deals with no matching invoice.
 <strong>Developer use case:</strong> Revenue leakage audit - catch won deals that
@@ -14842,8 +14853,8 @@ slipped through billing.</p>
 <hr />
 <h3 id="pull-every-stripe-charge-and-match-to-quickbooks-income-lines">"Pull every Stripe charge and match to QuickBooks income lines."<a class="headerlink" href="#pull-every-stripe-charge-and-match-to-quickbooks-income-lines" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Stripe, QuickBooks.
-<strong>MCP tools:</strong> <code>list_charges</code> (Stripe) + <code>get_profit_loss</code> or
-<code>list_invoices</code> (QuickBooks).
+<strong>MCP tools:</strong> <code>stripe_connector</code> with <code>action: "list_charges"</code> +
+<code>quickbooks_connector</code> with <code>action: "get_profit_loss"</code> or <code>"list_invoices"</code>.
 <strong>What this does:</strong> Stripe returns raw charges; QuickBooks returns
 booked income. Mismatches surface timing gaps or missing entries.
 <strong>Developer use case:</strong> Automated reconciliation check - run daily in
@@ -14851,37 +14862,38 @@ a CI pipeline.</p>
 <hr />
 <h3 id="show-me-klaviyo-list-growth-alongside-facebook-ad-spend-to-see-if-paid-ads-are-growing-my-list">"Show me Klaviyo list growth alongside Facebook ad spend to see if paid ads are growing my list."<a class="headerlink" href="#show-me-klaviyo-list-growth-alongside-facebook-ad-spend-to-see-if-paid-ads-are-growing-my-list" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Klaviyo, Meta Ads.
-<strong>MCP tool (built-in cross-source):</strong> <code>correlate_form_signups_vs_ad_traffic</code>.
+<strong>MCP tool (built-in cross-source):</strong> <code>cross_source_email_connector</code> with
+<code>action: "correlate_form_signups_vs_ad_traffic"</code>.
 <strong>What this does:</strong> Returns form submit counts and Meta spend per day.
 <strong>Developer use case:</strong> Validate paid-to-list growth attribution.</p>
 <hr />
 <h2 id="debugging-connector-issues">Debugging connector issues<a class="headerlink" href="#debugging-connector-issues" title="Anchor link to this section">&para;</a></h2>
 <h3 id="why-is-my-shopify-connector-returning-zero-orders">"Why is my Shopify connector returning zero orders?"<a class="headerlink" href="#why-is-my-shopify-connector-returning-zero-orders" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Shopify.
-<strong>Debug approach:</strong> Call <code>get_orders</code> with an explicit wide date range
-(<code>created_after</code> = 90 days ago). If still zero, call
-<code>get_connector_status</code> and check for token expiry or scope issues.
+<strong>Debug approach:</strong> Call <code>shopify_dashboard</code> with an explicit wide date range
+(<code>start_date: "90daysAgo"</code>). If still zero, call <code>get_connector_status</code> and check
+for token expiry or scope issues.
 <strong>Common causes:</strong> Token revoked in Shopify admin, wrong store domain
 configured, date filter is too narrow by default.</p>
 <hr />
 <h3 id="my-ga4-report-is-returning-empty-rows-how-do-i-debug-it">"My GA4 report is returning empty rows - how do I debug it?"<a class="headerlink" href="#my-ga4-report-is-returning-empty-rows-how-do-i-debug-it" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> GA4.
-<strong>Debug approach:</strong> First call <code>list_accounts</code> to verify the property
-is visible. Then call <code>list_properties</code> with the account ID. Then run a
-minimal report: single dimension <code>date</code>, single metric <code>sessions</code>, last
+<strong>Debug approach:</strong> First call <code>ga4_connector</code> with <code>action: "list_accounts"</code> to
+verify the property is visible. Then <code>action: "list_properties"</code> with the account
+ID. Then <code>action: "run_report"</code> with a minimal report: single dimension <code>date</code>, single metric <code>sessions</code>, last
 7 days. If that works, add dimensions one at a time until the empty
 response reappears.
 <strong>Common cause:</strong> <code>property_id</code> has the format <code>properties/XXXXXXX</code> - 
 make sure you're passing just the numeric ID, not the full path.</p>
 <hr />
 <h3 id="check-whether-my-quickbooks-token-is-still-valid">"Check whether my QuickBooks token is still valid."<a class="headerlink" href="#check-whether-my-quickbooks-token-is-still-valid" title="Anchor link to this section">&para;</a></h3>
-<p><strong>MCP tool:</strong> <code>get_company_info</code> - this is the lightest QuickBooks
-call. A valid token returns company name and fiscal year. An expired
+<p><strong>MCP tool:</strong> <code>quickbooks_connector</code> with <code>action: "get_company_info"</code> - this is
+the lightest QuickBooks call. A valid token returns company name and fiscal year. An expired
 token returns a 401 error, which tells you to re-authenticate via
 <code>get_connector_status</code>.</p>
 <hr />
 <h3 id="list-all-connectors-and-their-current-auth-status">"List all connectors and their current auth status."<a class="headerlink" href="#list-all-connectors-and-their-current-auth-status" title="Anchor link to this section">&para;</a></h3>
-<p><strong>MCP tool:</strong> <code>get_connector_status</code> (no parameters).
+<p><strong>MCP tool:</strong> <code>get_connector_status</code> (optional <code>connector_id</code> to filter).
 <strong>What this does:</strong> Returns a table of every configured connector,
 its auth state (connected / expired / not authenticated), and a
 re-auth link where applicable.
@@ -14890,19 +14902,21 @@ at session start to gate which connectors are usable.</p>
 <hr />
 <h3 id="why-are-my-meta-ads-impressions-different-between-the-account-summary-and-the-campaign-level-report">"Why are my Meta Ads impressions different between the account summary and the campaign-level report?"<a class="headerlink" href="#why-are-my-meta-ads-impressions-different-between-the-account-summary-and-the-campaign-level-report" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Meta Ads.
-<strong>Debug approach:</strong> <code>get_account_insights</code> aggregates across all
-campaigns including deleted/archived. <code>list_campaigns</code> with <code>status_filter=ALL</code>
-then <code>get_campaign_insights</code> per campaign will surface whether deleted
-campaigns are inflating the account total.
-<strong>Fix:</strong> Filter campaigns by <code>status_filter=ACTIVE</code> for apples-to-apples.</p>
+<strong>Debug approach:</strong> <code>meta_ads_connector</code> with
+<code>action: "get_facebook_account_insights"</code> aggregates across all campaigns
+including deleted and archived. <code>action: "list_facebook_campaigns"</code> across every
+status, then <code>action: "get_facebook_campaign_insights"</code> per campaign, surfaces
+whether archived campaigns inflate the account total.
+<strong>Fix:</strong> Compare only campaigns whose status is <code>ACTIVE</code> for apples-to-apples.</p>
 <hr />
 <h2 id="building-agent-workflows-with-corpusiq-as-the-knowledge-layer">Building agent workflows with CorpusIQ as the knowledge layer<a class="headerlink" href="#building-agent-workflows-with-corpusiq-as-the-knowledge-layer" title="Anchor link to this section">&para;</a></h2>
 <h3 id="build-an-agent-that-answers-cfo-questions-using-live-quickbooks-stripe-data">"Build an agent that answers CFO questions using live QuickBooks + Stripe data."<a class="headerlink" href="#build-an-agent-that-answers-cfo-questions-using-live-quickbooks-stripe-data" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Architecture:</strong>
 1. Connect Claude (or your LLM) to CorpusIQ MCP at <code>https://mcp2.corpusiq.io/mcp</code>.
 2. Authenticate QuickBooks and Stripe connectors.
-3. The agent calls <code>get_profit_loss</code>, <code>get_balance_sheet</code>, <code>list_charges</code>,
-   and <code>get_balance</code> as needed, grounded in live data.
+3. The agent calls <code>quickbooks_connector</code> with <code>action: "get_profit_loss"</code> or
+   <code>"get_balance_sheet"</code>, and <code>stripe_connector</code> with <code>action: "list_charges"</code> or
+   <code>"get_balance"</code>, as needed, grounded in live data.
 <strong>No ETL required.</strong> CorpusIQ handles the OAuth tokens, rate limiting,
 and data normalization.</p>
 <hr />
@@ -14910,9 +14924,10 @@ and data normalization.</p>
 <p><strong>Architecture:</strong>
 1. Cron job (or scheduler) sends a prompt to your MCP-connected LLM at 8am.
 2. Prompt: "Run the executive snapshot skill."
-3. CorpusIQ's <code>executive-snapshot</code> skill pulls QuickBooks, Shopify,
-   HubSpot, ad accounts, and GA4 automatically.
-4. The LLM returns a formatted digest. Push to Slack, email, or Notion.
+3. CorpusIQ's <code>executive-snapshot</code> skill returns a step-by-step runbook that
+   names the QuickBooks, Shopify, CRM, ads and GA4 calls to make.
+4. The LLM executes those steps through the connector tools and returns a
+   formatted digest. Push to Slack, email, or Notion.
 <strong>MCP skill trigger:</strong> <code>invoke_skill</code> with <code>skill_name="executive-snapshot"</code>.</p>
 <hr />
 <h3 id="build-a-slack-bot-that-answers-revenue-questions">"Build a Slack bot that answers revenue questions."<a class="headerlink" href="#build-a-slack-bot-that-answers-revenue-questions" title="Anchor link to this section">&para;</a></h3>
@@ -14921,7 +14936,8 @@ and data normalization.</p>
 2. Bot forwards the message to an LLM with CorpusIQ MCP attached.
 3. CorpusIQ calls Shopify + QuickBooks, returns structured revenue data.
 4. LLM composes a Slack-formatted reply. Bot posts it.
-<strong>Key connector:</strong> <code>get_profit_loss</code> + <code>get_orders</code> for revenue.
+<strong>Key connector:</strong> <code>quickbooks_connector</code> (<code>get_profit_loss</code>) + <code>shopify_dashboard</code>
+for revenue.
 <strong>Read-only guarantee:</strong> CorpusIQ cannot post to Slack, only read.</p>
 <hr />
 <h3 id="use-corpusiq-as-the-memory-layer-for-a-sales-agent-give-it-access-to-all-open-deals-and-customer-history">"Use CorpusIQ as the memory layer for a sales agent - give it access to all open deals and customer history."<a class="headerlink" href="#use-corpusiq-as-the-memory-layer-for-a-sales-agent-give-it-access-to-all-open-deals-and-customer-history" title="Anchor link to this section">&para;</a></h3>
@@ -14929,16 +14945,16 @@ and data normalization.</p>
 1. Attach CorpusIQ MCP to your sales agent's LLM context.
 2. On each call, the agent resolves which connectors to query via
    <code>resolve_connector</code>.
-3. <code>list_hubspot_deals</code>, <code>get_hubspot_contact</code>, <code>list_invoices</code>
-   (QuickBooks), and <code>list_gmail_messages</code> give the agent a 360-degree
-   view of each account.
+3. <code>crm_connector</code> (<code>list_hubspot_deals</code>, <code>get_hubspot_contact</code>),
+   <code>quickbooks_connector</code> (<code>list_invoices</code>), and <code>email_connector</code>
+   (<code>list_gmail_messages</code>) give the agent a 360-degree view of each account.
 <strong>Why MCP beats RAG here:</strong> Data is live, not stale embeddings. The
 agent always sees the current deal stage, latest invoice status, and
 most recent email thread.</p>
 <hr />
 <h3 id="expose-corpusiq-data-to-a-custom-dashboard-without-a-backend">"Expose CorpusIQ data to a custom dashboard without a backend."<a class="headerlink" href="#expose-corpusiq-data-to-a-custom-dashboard-without-a-backend" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Architecture:</strong>
-1. Use any MCP client library (e.g. <code>@modelcontextprotocol/client-typescript</code>).
+1. Use any MCP client library (e.g. <code>@modelcontextprotocol/client</code> for TypeScript).
 2. Connect to <code>https://mcp2.corpusiq.io/mcp</code> with your CorpusIQ JWT.
 3. Call tools directly from your frontend or edge function.
 4. Render the returned JSON in your dashboard components.
@@ -14946,7 +14962,8 @@ most recent email thread.</p>
 <hr />
 <h3 id="run-a-competitive-seo-audit-on-demand-from-a-ci-pipeline">"Run a competitive SEO audit on demand from a CI pipeline."<a class="headerlink" href="#run-a-competitive-seo-audit-on-demand-from-a-ci-pipeline" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Connectors used:</strong> Semrush, Search Console, GA4.
-<strong>MCP tools:</strong> <code>get_domain_overview</code>, <code>get_competitors</code>, <code>get_performance</code>.
+<strong>MCP tools:</strong> <code>semrush_connector</code> (<code>get_domain_overview</code>, <code>get_competitors</code>),
+<code>search_console_connector</code> (<code>get_performance</code>), <code>ga4_connector</code> (<code>run_report</code>).
 <strong>Architecture:</strong>
 1. CI job calls your MCP-connected LLM with: "Run an SEO health check
    and flag any position drops &gt; 5 places since last week."
