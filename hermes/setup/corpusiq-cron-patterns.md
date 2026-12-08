@@ -3,7 +3,7 @@ title: "Running CorpusIQ Cron Jobs - Autonomous Business"
 description: "Patterns for running CorpusIQ cron jobs with Hermes Agent - daily KPI reports, AR aging alerts, anomaly detection, and multi-client agency reporting."
 canonical: "https://www.corpusiq.io/docs/hermes/setup/corpusiq-cron-patterns/"
 robots: "index,follow"
-last_updated: 2026-11-08
+last_updated: 2026-12-08
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
