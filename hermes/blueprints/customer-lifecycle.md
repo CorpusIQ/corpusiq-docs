@@ -3,7 +3,7 @@ title: "Customer Lifecycle Automation Blueprint"
 description: "Multi-stage Hermes Agent customer lifecycle blueprint. Automate onboarding, engagement monitoring, churn detection, retention campaigns, and win-back"
 category: blueprints
 tags: [hermes-agent, blueprint, customer-lifecycle, onboarding, retention, churn-prevention, crm-automation]
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 canonical: "https://www.corpusiq.io/docs/hermes/blueprints/customer-lifecycle/"
 robots: "index,follow"
 
