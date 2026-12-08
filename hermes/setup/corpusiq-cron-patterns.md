@@ -83,7 +83,7 @@ A wrapper script is the right place for that: refresh, patch `headers.Authorizat
 
 - Stripe: 100 req/sec per account in live mode (25 req/sec in sandbox). Individual endpoints cap at 25 req/sec, and read calls average no more than 500 per transaction over a rolling 30 days.
 - QuickBooks Online: 500 req/min per realm (company file), 10 req/sec per realm and app, 40 batch requests per minute with up to 30 operations per batch
-- HubSpot: 100 req/10sec (burst OK, sustained <10/sec)
+- HubSpot: 100 requests per 10 seconds per private app on Free and Starter accounts, 190 on Professional and Enterprise; the daily cap is shared across the account (250,000 on Free and Starter, 625,000 on Professional, 1,000,000 on Enterprise)
 
 ---
 

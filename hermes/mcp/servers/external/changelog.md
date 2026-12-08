@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - Sweep Log"
 description: "Discovery pass history for the external MCP server catalog: directory movement, measured candidates, and every hold decision"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/changelog/"
 robots: "noindex,follow"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 tags: ["mcp server", "model context protocol", "sweep log"]
 ---
 

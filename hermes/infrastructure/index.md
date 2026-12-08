@@ -26,7 +26,7 @@ Production agents need dedicated hardware. Here's the architecture pattern.
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                    PRIMARY COMPUTE NODE                          │
-│  OS: Linux · GPU: NVIDIA                                         │
+│  OS: Linux · GPU: NVIDIA GB10                                    │
 │                                                                  │
 │  Services:                                                       │
 │  ├── Hermes Gateway (production instance)                        │
@@ -35,6 +35,7 @@ Production agents need dedicated hardware. Here's the architecture pattern.
 │  ├── Business tool connectors (MCP)                              │
 │  ├── Knowledge graph (vector search)                             │
 │  ├── Cross-session context store                                 │
+│  ├── patchright (stealth Chromium fetch)                         │
 │  ├── Local vLLM server (Qwen3-8B, :8100, 8K context)             │
 │  └── LLM provider (primary inference via API)                    │
 │                                                                  │
@@ -55,7 +56,7 @@ Production agents need dedicated hardware. Here's the architecture pattern.
 │  ├── Postiz CLI (social publishing - X, LinkedIn, TikTok, IG)    │
 │  ├── Playwright (browser automation, stealth)                    │
 │  ├── FFmpeg (video post-production)                              │
-│  ├── patchright (Cloudflare bypass)                              │
+│  ├── Ollama (local models, :11434)                               │
 │  └── Content pipelines (video, docs, media)                      │
 │                                                                  │
 └──────────────────────────────────────────────────────────────────┘
@@ -76,6 +77,6 @@ Production agents need dedicated hardware. Here's the architecture pattern.
 ## Key Decisions
 
 1. **Two machines beat one big one.** Isolation between inference and browser/video workloads prevents cascade failures.
-2. **Primary node never runs browsers.** Browsers leak memory and crash; keep them off the inference box.
-3. **Worker node handles all external publishing.** Social APIs, browser automation, and media processing live on the worker.
+2. **Batch fetches run headless, signed-in sessions don't move.** Playwright and patchright handle scripted page fetches on the primary; browsers holding signed-in profiles stay on the worker.
+3. **Publishing follows the schedule.** The Postiz CLI and the recurring jobs run on the primary; the worker carries the same CLI plus FFmpeg for signed-in surfaces and render jobs.
 4. **SSH key auth between nodes.** Agent-to-agent automation needs key-based SSH, never passwords.
