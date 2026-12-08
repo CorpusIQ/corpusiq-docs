@@ -23,7 +23,7 @@ Connect any MCP-compatible client or build custom integrations using CorpusIQ's 
 ```
 mcpServers:
  corpusiq:
- url: https://mcp.corpusiq.io
+ url: https://mcp2.corpusiq.io/mcp
 ```
 
 **One account. Three access paths. All your business data.**
