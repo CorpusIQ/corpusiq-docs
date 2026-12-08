@@ -4,7 +4,7 @@ description: "Install and configure the native-mcp skill from nousresearch/herme
 
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/native-mcp-setup/"
 robots: "index,follow"
-last_updated: "2026-11-19"
+last_updated: "2026-12-08"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -80,7 +80,7 @@ mcp_servers:
 mcp_servers:
   - name: "corpusiq-mcp"
     transport: "http"
-    url: "https://mcp.corpusiq.io"
+    url: "https://mcp2.corpusiq.io/mcp"
     headers:
       Authorization: "Bearer ${CORPUSIQ_MCP_TOKEN}"
     timeout: 30
