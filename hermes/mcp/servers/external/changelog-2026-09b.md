@@ -3,7 +3,7 @@ title: "Catalog Sweep Log Archive - September 16-31, 2026"
 description: "External MCP server catalog sweep log, September 16-31, 2026 archive: directory movement, measured candidates, hold decisions"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/changelog-2026-09b/"
 robots: "noindex,follow"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 tags: ["mcp server", "model context protocol", "sweep log"]
 ---
 
