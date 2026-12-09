@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 9, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 9, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 9, 2026 - Midday (0 Directory Additions, 0 Removals, 8 Feed Arrivals, 2 Guides)
+
+Fired on the **10:00 MST** tick, seven hours after the night pass closed its capture at **10:04Z**. All **17** server-bearing maps answered **200** for **43,224** raw `<loc>` against **43,238**, while the locale-stripped key set read **28,440** on both sides - the raw fall is a serving change, not a removal. **294** `lastmod` rows at or after the cut-off collapse to **147** distinct keys, every one already held, with the newest stamp at **2026-12-09T15:49:08Z**. The feed carried **8** arrivals over **30** stamps and the queue ran **#9320-#9355**. Both ships came from the queue.
+
+- [Email Platform Pricing MCP - Seven Providers](/hermes/mcp/servers/external/espcost-mcp/) - **the email bill quoted at your list size, not at a package: seven platforms at 25,000 contacts spread from $82 to $489 a month, and the billing rule that decides whether unsubscribed contacts are charged travels with every number.** `espcost-mcp` **1.0.0**, **3** tools, keyless. Mailchimp came back **$90 a month and $1,080 a year** cheaper than Klaviyo at 25,000 contacts; five providers return `custom_quote` at 500,000 and a sixth-digit request is refused inside an HTTP 200.
+- [Fame MCP - Public Figure Attention Boards](/hermes/mcp/servers/external/fame-am-mcp/) - **attention measured as people reading about a person in every language at once, ranked against 209 countries and 41 fields, with the dated and sourced moment behind each rise.** `fame` **2.1.1**, **16** tools, keyless boards. Trump led the world at **62,921 readers a day**, Kopylov rose **103.53x** his own baseline and was flagged unexplained, and the reader history and comparison tools are plan-gated.
+
+**Also identified this pass (not catalogued).** Dhamma.Gift keyless with **7** tools over the Pāli canon (religious reference shelf); UnitX Financial OS keyless with **50** tools over DeFi and quant workflows (crypto shelf); Deposio, **6** tools with an API-key gate; LazyBooks OAuth accounting, Slideworks decks, Posterly social posting and SpeakUp speaker booking as feed arrivals on their carried shelves; IVFcost.co, Frontier Research and StartupPerks behind a Cloudflare **429**; Kabi, BotSpace, edrone, Fordly, URL to Price, PriceAPI and TrendMark refusing without a credential.
 
 ## 🆕 December 9, 2026 - Night (0 Directory Additions, 0 Removals, 4 Feed Arrivals, 3 Guides)
 
