@@ -3,7 +3,7 @@ title: "Run the Hermes Desktop Workspace in a Browser Tab"
 description: "The Hermes Webapp serves the Desktop workspace from your own gateway: how to turn it on, what a signed-in tab can do, and how to expose it safely."
 category: guides
 tags: ["hermes agent", "webapp", "desktop", "remote access", "gateway"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-08"
 canonical: "https://www.corpusiq.io/docs/hermes/guides/hermes-webapp/"
 robots: "index,follow"
 ---
@@ -20,7 +20,9 @@ This guide covers turning it on, what a signed-in tab can actually do, and the e
 
 The Webapp is the Desktop workspace rendered by your gateway and served over HTTP. It is not a hosted product, not a second agent, and not a sync service. The bundle is shipped by the Docker image and the Nix package as of v0.23.0, and the workspace it serves is the same one native Desktop uses: the same session list, the same Group Chats, the same installed plugins, the same settings.
 
-It is **off by default**. Nothing is served to a browser until you turn it on, either by setting `webapp.enabled: true` in the gateway configuration or by enabling Web Access in Desktop's settings. Once enabled, `hermes webapp` opens it, and the same screen offers serving it on your local network or behind a public URL with sign-in.
+As of v1.0.0 that workspace is the redesigned layout by default, in the Webapp and in native Desktop: one navigation rail for Chats, Agents, Connections, Capabilities, Library, Routines and Settings. The classic shell stays available - one switch under Settings → Appearance in the app, or the `?shell=classic` parameter on a Webapp URL when the shell fails to load.
+
+It is **off by default**. Nothing is served to a browser until you turn it on, either by setting `webapp.enabled: true` in the gateway configuration or by enabling Web Access in Desktop's settings. The `hermes webapp` command does that for you: it turns the setting on if it is still off, builds the bundle when it is out of date, starts or restarts the gateway, and opens a one-use sign-in link at `http://127.0.0.1:9120` (valid for 60 seconds and a single use). The same screen offers serving it on your local network or behind a public URL with sign-in.
 
 The distinction matters for how you reason about it. A hosted chat product terminates your session on infrastructure you do not control. The Webapp terminates it on the gateway you already run, which means the security question is not "do I trust the vendor" but "who can reach this port".
 

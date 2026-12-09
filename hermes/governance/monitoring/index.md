@@ -3,7 +3,7 @@ title: "System Monitoring - CorpusIQ Docs"
 description: "Health monitoring for autonomous agent deployments. Drift detection, alerting, performance audits, system governance"
 canonical: "https://www.corpusiq.io/docs/hermes/governance/monitoring/"
 robots: "index,follow"
-last_updated: "2026-11-10"
+last_updated: "2026-12-08"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -66,7 +66,7 @@ metric_spec_resolve("leads_this_week")
 
 ## System Audit
 
-Run `corpusiq-system-audit` skill to run a full six-category audit:
+Run `corpusiq-system-auditor` skill to run a full six-category audit:
 1. Configuration integrity
 2. Connection health
 3. Cron execution

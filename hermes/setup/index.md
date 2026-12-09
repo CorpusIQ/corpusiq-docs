@@ -4,7 +4,7 @@ description: "Complete Hermes Agent setup guide for any hardware platform. Quick
 
 category: setup
 tags: [hermes-agent, installation, setup-guide, getting-started, hardware, ollama, openrouter]
-last_updated: 2026-11-27
+last_updated: 2026-12-08
 canonical: "https://www.corpusiq.io/docs/hermes/setup/"
 robots: "index,follow"
 
@@ -88,14 +88,16 @@ That's it. You can now use Hermes Agent interactively. For persistent operation 
 
 ### Option: Hermes Desktop App (macOS / Windows / Linux)
 
-Prefer a graphical interface over the terminal? The official **Hermes Desktop** app ships as a first-party download alongside the current release line (v0.23.1, released November 9, 2026) - a native Electron application, not a terminal wrapper:
+Prefer a graphical interface over the terminal? The official **Hermes Desktop** app ships as a first-party download alongside the current release line (v1.0.0, released December 8, 2026) - a native Electron application, not a terminal wrapper:
 
-- One-click install from [hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com/) with in-app self-update
+- One-click install from [hermesagent.com/desktop](https://hermesagent.com/desktop) with in-app self-update
 - Proper chat window with streaming, drag-and-drop files, clipboard image paste
 - Cmd+K command palette, inline model picker, session archive/search
 - Remote gateway support - point at a Hermes running on a VPS or workstation over OAuth
 - Concurrent multi-profile sessions with cross-profile `@session` links
 - Full Simplified Chinese UI (switchable in Appearance settings)
+
+v1.0.0 makes the redesigned workspace the default for new and existing installations: one navigation rail for Chats, Agents, Connections, Capabilities, Library, Routines and Settings, with the classic layout one switch away under Settings → Appearance.
 
 The Desktop app wraps the same Hermes Agent core, so everything below (crons, MCP, skills, memory) works identically. After a command-line only install, `hermes desktop` builds and launches it. Note: the official desktop app is distinct from third-party companion projects like `fathah/hermes-desktop`; install the official build from the Nous Research site.
 
@@ -150,7 +152,7 @@ The [Mac Mini M4](mac-mini-standalone) is the recommended all-in-one platform. F
 Use the [MCP Integration Guide](/hermes/mcp) to connect 40+ business platforms - CRM, email, analytics, databases, advertising, and more - through a single OAuth flow with CorpusIQ MCP.
 
 ### What's the difference between Ollama and OpenRouter?
-Ollama runs models locally on your hardware (free, private, limited to smaller models). OpenRouter provides API access to 200+ models including frontier models like Claude and GPT-4o (pay-per-use, no hardware requirements).
+Ollama runs models locally on your hardware (free, private, limited to smaller models). OpenRouter provides API access to 200+ models including frontier models like Claude and GPT-5 (pay-per-use, no hardware requirements).
 
 ### How do I keep Hermes Agent running 24/7?
 Use a [cloud VPS](cloud-vps), [Raspberry Pi](raspberry-pi), or an always-on desktop with `caffeinate` (macOS) or power settings adjusted. Configure the Hermes gateway as a systemd or launchd service for automatic restart.
