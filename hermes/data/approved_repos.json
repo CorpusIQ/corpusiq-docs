@@ -9188,28 +9188,6 @@
   "source": "backlog_drain_2026-12-03"
  },
  {
-  "name": "elie222/rakazo",
-  "url": "https://github.com/elie222/rakazo",
-  "description": "Open-source Grok Bot alternative: pick your own model and sandbox for a self-hosted autonomous assistant.",
-  "stars": 10890,
-  "forks": 0,
-  "language": "TypeScript",
-  "topics": [
-   "ai-agents",
-   "ai-assistant",
-   "autonomous-agents",
-   "hermes-agent",
-   "llm",
-   "mcp",
-   "self-hosted"
-  ],
-  "updated_at": "2026-12-03",
-  "category": "Tools & Utilities",
-  "score": 72,
-  "tier": "AUTO_APPROVED",
-  "source": "auto_approve_2026-12-03"
- },
- {
   "name": "akii-technologies/revenue-scout-plugins",
   "url": "https://github.com/akii-technologies/revenue-scout-plugins",
   "description": "Revenue Scout: hosted MCP server for reviewing social media leads with their source evidence - saved leads, original posts and prepared replies, limited to the brands an API key can access.",
@@ -14183,51 +14161,6 @@
   "approved_by": "drain-batch:batch-20261205-01.json"
  },
  {
-  "name": "SenjuWoo/Ultimate-AI-Starter-Bundle",
-  "url": "https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle",
-  "description": "Ultimate AI Starter Bundle v6 - multi-provider skills/MCP/plugins (Claude, Codex, Grok, Kimi, Hermes) + optional full Skyrim SE/AE modding stack. Not Skyrim-only.",
-  "stars": 1,
-  "forks": 0,
-  "language": "Python",
-  "topics": [
-   "ai-agents",
-   "claude-code",
-   "cursor",
-   "grok",
-   "housecarl",
-   "mcp",
-   "mcp-server",
-   "modding-tools",
-   "multi-provider",
-   "portable",
-   "python",
-   "skse",
-   "skyrim",
-   "skyrim-ae",
-   "skyrim-modding",
-   "skyrim-se",
-   "skyrim-special-edition",
-   "toolkit"
-  ],
-  "updated_at": "2026-08-15T02:49:04Z",
-  "category": "MCP & Integrations",
-  "score": 58,
-  "tier": "HIGH_PRIORITY",
-  "score_reasons": [
-   "hermes_mention",
-   "agent_ecosystem",
-   "detailed_description",
-   "active_week",
-   "has_homepage"
-  ],
-  "near_duplicates": [],
-  "discovered_at": "2026-08-15T05:03:04.461114+00:00",
-  "status": "approved",
-  "approved_at": "2026-12-05",
-  "approved_by": "drain-batch:batch-20261205-01.json",
-  "note": "renamed canonical"
- },
- {
   "name": "pedroiff0/awesome-skills",
   "url": "https://github.com/pedroiff0/awesome-skills",
   "description": "Enterprise-grade library of reusable Skills, Agents & Plugins for AI agents \u2014 multi-tool (Hermes, Claude, Cursor, Windsurf, OpenClaw, Roo, Cline, AGY). Starter templates, governance & review standard.",
@@ -18099,40 +18032,6 @@
   "approved_by": "drain-batch:batch-20261205-02.json"
  },
  {
-  "name": "adamwardecki/job-hunt-mcp",
-  "url": "https://github.com/adamwardecki/job-hunt-mcp",
-  "description": "A disciplined, low-volume job search plugin for Claude Code and Hermes Agent",
-  "stars": 0,
-  "forks": 0,
-  "language": "TypeScript",
-  "topics": [
-   "claude-code",
-   "claude-plugin",
-   "hermes-agent",
-   "job-search",
-   "mcp"
-  ],
-  "updated_at": "2026-10-19T09:29:58Z",
-  "category": "MCP & Integrations",
-  "score": 57,
-  "tier": "HIGH_PRIORITY",
-  "score_reasons": [
-   "direct_hermes_reference",
-   "agent_ecosystem",
-   "active_week",
-   "has_homepage"
-  ],
-  "near_duplicates": [
-   "colbymchenry/codegraph",
-   "Romanescu11/hermes-skill-factory",
-   "MemTensor/memmy-agent"
-  ],
-  "discovered_at": "2026-10-19T10:01:34.944116+00:00",
-  "status": "approved",
-  "approved_at": "2026-12-05",
-  "approved_by": "drain-batch:batch-20261205-02.json"
- },
- {
   "name": "ryanbiddy/uoink-agent-kit",
   "url": "https://github.com/ryanbiddy/uoink-agent-kit",
   "description": "Uoink for AI agents: Claude Code plugin marketplace and the portable Uoink skill (Claude Code, Codex, pi, Hermes Agent, OpenClaw)",
@@ -20263,8 +20162,8 @@
   "approved_by": "drain-batch:batch-20261205-02.json"
  },
  {
-  "name": "slamdunktiger/hermes-free-web-stack",
-  "url": "https://github.com/slamdunktiger/hermes-free-web-stack",
+  "name": "slamdunktiger/zero-cost-hermes-augmentation",
+  "url": "https://github.com/slamdunktiger/zero-cost-hermes-augmentation",
   "description": "Free, API-key-free web search + extraction for Hermes Agent, plus cost hardening: rotating multi-engine search, local extraction, billing-leak watchdog. $0 ongoing cost.",
   "stars": 0,
   "forks": 0,
@@ -21527,37 +21426,6 @@
   "approved_by": "drain-batch:batch-20261205-02.json"
  },
  {
-  "name": "onaries/hermes-web-ui",
-  "url": "https://github.com/onaries/hermes-web-ui",
-  "description": "Web dashboard for Hermes Agent \u2014 multi-platform AI chat, session management, scheduled jobs, usage analytics ",
-  "stars": 1,
-  "forks": 0,
-  "language": "TypeScript",
-  "topics": [],
-  "updated_at": "2026-06-18T08:00:30Z",
-  "category": "UI & Dashboards",
-  "score": 55,
-  "tier": "HIGH_PRIORITY",
-  "score_reasons": [
-   "direct_hermes_reference",
-   "detailed_description",
-   "active_week",
-   "has_homepage"
-  ],
-  "near_duplicates": [
-   "EKKOLearnAI/hermes-studio",
-   "outsourc-e/hermes-workspace",
-   "awizemann/scarf",
-   "longyunfeigu/learn-hermes-agent",
-   "chrisryugj/hermes-dashboard",
-   "kkllxy/hermes-web-ui"
-  ],
-  "discovered_at": "2026-06-18T08:01:13.598925+00:00",
-  "status": "approved",
-  "approved_at": "2026-12-05",
-  "approved_by": "drain-batch:batch-20261205-02.json"
- },
- {
   "name": "cnproduct/Rclaw",
   "url": "https://github.com/cnproduct/Rclaw",
   "description": "Free, local, open-source 24/7 Cowork app for OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI and 20+ more CLI | Customize your assistants | Star if you like it!",
@@ -22003,8 +21871,8 @@
   "approved_by": "drain-batch:batch-20261205-02.json"
  },
  {
-  "name": "JNHFlow21/agent-switch",
-  "url": "https://github.com/JNHFlow21/agent-switch",
+  "name": "risingjerry/fusebox",
+  "url": "https://github.com/risingjerry/fusebox",
   "description": "Local control plane for Codex, Claude Code, Hermes, MCP servers, Skills, CLI tools, and secrets on macOS.",
   "stars": 0,
   "forks": 0,
@@ -22225,8 +22093,8 @@
   "approved_by": "drain-batch:batch-20261206-01.json"
  },
  {
-  "name": "hao333hao/codegraph",
-  "url": "https://github.com/hao333hao/codegraph",
+  "name": "bardphilosopher/codegraph",
+  "url": "https://github.com/bardphilosopher/codegraph",
   "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
   "stars": 0,
   "forks": 0,
@@ -24795,8 +24663,8 @@
   "approved_by": "drain-batch:batch-20261206-01.json"
  },
  {
-  "name": "galyarderlabs/isle",
-  "url": "https://github.com/galyarderlabs/isle",
+  "name": "galyarderlabs/notchfolk",
+  "url": "https://github.com/galyarderlabs/notchfolk",
   "description": "A living dynamic notch & AI companion like Hermes Agent, Claude Code, Codex, OpenCode, OMP, and any openai-compatible for GNOME with Grok-Bot Style, local voice, synced lyrics, productivity tools, life tools, usage quota, router tracking with analytics and MCP server.",
   "stars": 0,
   "forks": 0,
@@ -24883,8 +24751,8 @@
   "approved_by": "drain-batch:batch-20261206-01.json"
  },
  {
-  "name": "tecno-consultores/qa-testing-blueprints",
-  "url": "https://github.com/tecno-consultores/qa-testing-blueprints",
+  "name": "tecno-consultores/qa-11x",
+  "url": "https://github.com/tecno-consultores/qa-11x",
   "description": "Est\u00e1ndar QA 11X para Agentes de IA (Hermes, Claude, Antigravity, etc.) y humanos. Blueprints de infraestructura ef\u00edmera en Docker con barreras innegociables de calidad: Cobertura >95%, Mutaci\u00f3n, SAST/DAST, Ingenier\u00eda del Caos y Observabilidad para ecosistemas Python, Node.js, Vue y Bash.",
   "stars": 2,
   "forks": 1,
@@ -26640,8 +26508,8 @@
   "approved_by": "drain-batch:batch-20261206-01.json"
  },
  {
-  "name": "ashutoshsinghpr7/wikiskill-hermes",
-  "url": "https://github.com/ashutoshsinghpr7/wikiskill-hermes",
+  "name": "ashutoshsinghpr7/wikiskill",
+  "url": "https://github.com/ashutoshsinghpr7/wikiskill",
   "description": "WikiSkill (arXiv:2608.27454) for Hermes Agent \u2014 self-evolving agent skills via a persistent knowledge wiki. Faithful Algorithm 1 implementation with real agent runs, isolated skill gating, and a documented live run log.",
   "stars": 1,
   "forks": 0,
@@ -26749,8 +26617,8 @@
   "approved_by": "drain-batch:batch-20261206-01.json"
  },
  {
-  "name": "samirsawarkar/antigravity-bridge",
-  "url": "https://github.com/samirsawarkar/antigravity-bridge",
+  "name": "samirsawarkar/llm-bridge",
+  "url": "https://github.com/samirsawarkar/llm-bridge",
   "description": "Connect OpenClaw and Hermes agents to Google Antigravity OAuth session via local OpenAI-compatible proxy",
   "stars": 0,
   "forks": 0,
@@ -27071,8 +26939,8 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "godzillacode0000/tradersagent-plugin",
-  "url": "https://github.com/godzillacode0000/tradersagent-plugin",
+  "name": "GodzillaFx/tradersagent-plugin",
+  "url": "https://github.com/GodzillaFx/tradersagent-plugin",
   "description": "Unofficial Hermes Desktop plugin \u2014 a chart-first Vela console with the LuxAlgo Library (LuxAlgo MCP) behind it",
   "stars": 0,
   "forks": 0,
@@ -27516,8 +27384,8 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "Xia-Ataraxia/obsidian-hermes",
-  "url": "https://github.com/Xia-Ataraxia/obsidian-hermes",
+  "name": "GoBeromsu/obsidian-hermes",
+  "url": "https://github.com/GoBeromsu/obsidian-hermes",
   "description": "Monitor and manage remote Hermes Agent profiles over SSH: kanban boards, a profile canvas, skills, cron jobs and chat.",
   "stars": 1,
   "forks": 0,
@@ -27724,8 +27592,8 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "kfairy9999/hermes-phone-agent",
-  "url": "https://github.com/kfairy9999/hermes-phone-agent",
+  "name": "kfairley9999/hermes-phone-agent",
+  "url": "https://github.com/kfairley9999/hermes-phone-agent",
   "description": "Guarded phone and SMS skills for Nous Research's Hermes Agent: allowlist, confirmation, spend caps, audit log, and a no-cost mock mode \u00b7 Python",
   "stars": 0,
   "forks": 0,
@@ -28816,8 +28684,8 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "Neo-Isshin/open-nova",
-  "url": "https://github.com/Neo-Isshin/open-nova",
+  "name": "Neo-Isshin/actanara",
+  "url": "https://github.com/Neo-Isshin/actanara",
   "description": "Local-first memory and work graph for AI agents \u2014 turn Codex, Claude Code, Gemini CLI, OpenClaw, and Hermes sessions into reports, tasks, and searchable knowledge.",
   "stars": 4,
   "forks": 0,
@@ -30423,50 +30291,6 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "Kame696/kame-api-rotation",
-  "url": "https://github.com/Kame696/kame-api-rotation",
-  "description": "\ud83d\udc22\u26a1 KAME: free API key rotation for AI agents (Hermes and Agent Zero). Many keys and models as one pool, so rate limits never stop your agent.",
-  "stars": 0,
-  "forks": 0,
-  "language": null,
-  "topics": [
-   "429",
-   "agent-zero",
-   "ai-agents",
-   "api-key-rotation",
-   "api-rotation",
-   "failover",
-   "free-tier",
-   "gemini",
-   "hermes",
-   "hermes-agent",
-   "llm",
-   "llm-tools",
-   "model-fallback",
-   "rate-limiting"
-  ],
-  "updated_at": "2026-11-22T23:48:43Z",
-  "category": "Tools & Utilities",
-  "score": 53,
-  "tier": "HIGH_PRIORITY",
-  "score_reasons": [
-   "hermes_mention",
-   "detailed_description",
-   "active_week",
-   "has_homepage"
-  ],
-  "near_duplicates": [
-   "ruvnet/metaharness",
-   "Devin-AXIS/iPolloWork",
-   "Orkas-AI/Orkas",
-   "EternalNight996/memory-eternal"
-  ],
-  "discovered_at": "2026-11-23T11:30:50.511896+00:00",
-  "status": "approved",
-  "approved_at": "2026-12-07",
-  "approved_by": "drain-batch:batch-20261207-01.json"
- },
- {
   "name": "yyyyymmmmm/oneday-app",
   "url": "https://github.com/yyyyymmmmm/oneday-app",
   "description": "OneDay \u2014 a native iOS client for your self-hosted Hermes AI agent: streaming chat, tool calls, in-chat approvals, files, work ledger and model management on your own server. SwiftUI \u00b7 iOS 26 \u00b7 MIT \u00b7 open for community maintenance",
@@ -31148,8 +30972,8 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "thekoma/hermes-iris",
-  "url": "https://github.com/thekoma/hermes-iris",
+  "name": "thekoma/hermes-koma",
+  "url": "https://github.com/thekoma/hermes-koma",
   "description": "Hermes Agent image with k8s + MCP toolbelt \u2014 baked on top of nousresearch/hermes-agent",
   "stars": 1,
   "forks": 0,
@@ -31544,8 +31368,8 @@
   "approved_by": "drain-batch:batch-20261207-01.json"
  },
  {
-  "name": "Vishalcj3/Vortexa",
-  "url": "https://github.com/Vishalcj3/Vortexa",
+  "name": "Vishalcj3/Sentra",
+  "url": "https://github.com/Vishalcj3/Sentra",
   "description": "VORTEXA: Patient-owned prescription vault with consent-gated access. AI safety agent reasons live through drug interactions, allergies & duplicates before flagging. Token-based appointments + automated reminders (Hermes agent). React, Firebase, Gemini RAG. Built solo for HackHere 24hr hackathon.",
   "stars": 0,
   "forks": 0,
@@ -32029,33 +31853,6 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "siongsheng/hermes-panel",
-  "url": "https://github.com/siongsheng/hermes-panel",
-  "description": "Multi-agent orchestration engine for Hermes Agent \u2014 Strategist\u2192Coder\u2192Verification\u2192Tech Lead pipeline with TDD enforcement and adversarial review.",
-  "stars": 1,
-  "forks": 0,
-  "language": "Python",
-  "topics": [],
-  "updated_at": "2026-06-24T05:05:30Z",
-  "category": "Orchestration & Multi-Agent",
-  "score": 52,
-  "tier": "HIGH_PRIORITY",
-  "score_reasons": [
-   "direct_hermes_reference",
-   "detailed_description",
-   "active_week"
-  ],
-  "near_duplicates": [
-   "Romanescu11/hermes-skill-factory",
-   "yang1989haoa-gif/synapse-studio",
-   "kaankacar/stellar-agent-kit"
-  ],
-  "discovered_at": "2026-06-24T05:05:32.971567+00:00",
-  "status": "approved",
-  "approved_at": "2026-12-08",
-  "approved_by": "drain-batch:batch-20261208-01.json"
- },
- {
   "name": "kusuriya/pentest-pipeline",
   "url": "https://github.com/kusuriya/pentest-pipeline",
   "description": "Kanban-driven pentest pipeline for Hermes Agent \u2014 CLI + dashboard plugin + SOUL.md patches. T0-T8 with adversarial loops, PoC development, and host-side validation.",
@@ -32280,8 +32077,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "Edgar-s-Tool/linear-orchestrator",
-  "url": "https://github.com/Edgar-s-Tool/linear-orchestrator",
+  "name": "edgarstool/linear-orchestrator",
+  "url": "https://github.com/edgarstool/linear-orchestrator",
   "description": "Linear webhook \u2192 Hermes agent middleware: signature verify + payload parse + session map + hermes run + Linear write-back",
   "stars": 0,
   "forks": 0,
@@ -32303,8 +32100,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "SouthpawIN/sirvir",
-  "url": "https://github.com/SouthpawIN/sirvir",
+  "name": "SouthpawIN/turbosouth",
+  "url": "https://github.com/SouthpawIN/turbosouth",
   "description": "Sirvir \u2014 model fleet manager & intelligence engine for Hermes Agent. Autonomous model lifecycle manager: local serving, benchmarking, auto-scaling, API fallback, HuggingFace scanning, creator tracking, backend optimization, budget monitoring.",
   "stars": 0,
   "forks": 0,
@@ -32710,8 +32507,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "80x24/nuanua",
-  "url": "https://github.com/80x24/nuanua",
+  "name": "hakgeumkim/nuanua",
+  "url": "https://github.com/hakgeumkim/nuanua",
   "description": "\uba54\uc2e0\uc800\ub85c \ub300\ud654\ud558\ub294 \ub098\ub9cc\uc758 AI \uc5d0\uc774\uc804\ud2b8 \u2014 claude -p\ub97c \uad6c\ub3c5 \uc778\uc99d\uc73c\ub85c \uac10\uc2f8 \ucd94\uac00 \ube44\uc6a9 \uc5c6\uc774 \ub3cc\ub9ac\ub294 personal agent harness (Hermes 5\uae30\ub465 + \uc2b9\uc778 \uac8c\uc774\ud2b8 drift \ubc29\uc9c0)",
   "stars": 0,
   "forks": 0,
@@ -32840,8 +32637,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "issac-new/SwarmStudio",
-  "url": "https://github.com/issac-new/SwarmStudio",
+  "name": "issac-new/AIStudio",
+  "url": "https://github.com/issac-new/AIStudio",
   "description": "AI Agent<->Human\u7684\u5206\u5e03\u5f0f\u8702\u7fa4\u534f\u4f5c\u7cfb\u7edf\uff0c\u5f15\u7528\u8bf4\u660e\uff1a\u4f7f\u7528Matrix\u7684\u70b9\u5bf9\u70b9\u52a0\u5bc6\u6d88\u606f\u670d\u52a1\u3001\u7ed3\u5408Hermes Studio\u3001Hermes Agent Plugins\uff08kanban\uff09\u3001Element Web\u5f00\u6e90\u9879\u76ee,\u5e76\u5438\u6536AgentScope\u53caOpenRath\u7684\u53ef\u89c2\u6d4b\u6027\u7406\u5ff5\u8fdb\u884c\u4e8c\u6b21\u6784\u5efa\u5f00\u53d1\u540e\u5c01\u88c5",
   "stars": 1,
   "forks": 0,
@@ -33017,8 +32814,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "ashah360/ghost_cursor",
-  "url": "https://github.com/ashah360/ghost_cursor",
+  "name": "ashah360/hermes-cursor",
+  "url": "https://github.com/ashah360/hermes-cursor",
   "description": "Hermes Agent plugin: delegate coding to the Cursor agent over ACP \u2014 a live-streaming, durable cursor_edit tool",
   "stars": 0,
   "forks": 1,
@@ -33380,8 +33177,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "HYYYY0C/hermes-session-rotator",
-  "url": "https://github.com/HYYYY0C/hermes-session-rotator",
+  "name": "HYYYY0C/infinity-context",
+  "url": "https://github.com/HYYYY0C/infinity-context",
   "description": "Smart context management for Hermes Agent - Auto-summarize & seamless session rotation",
   "stars": 0,
   "forks": 0,
@@ -33673,47 +33470,6 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "IT-Help-San-Diego/archetype-mesh-benchmark",
-  "url": "https://github.com/IT-Help-San-Diego/archetype-mesh-benchmark",
-  "description": "Test local AI models like a scientist: ground-truth benchmarks for LM Studio + cloud LLMs. Vision/tools/reasoning/security, N=3 trials, SHA3-sealed evidence, live Rust+SSE dashboard. No marketing numbers \u2014 your hardware, your proof.",
-  "stars": 0,
-  "forks": 0,
-  "language": "Rust",
-  "topics": [
-   "ai-agent",
-   "ai-evaluation",
-   "axum",
-   "benchmark",
-   "hermes-agent",
-   "llm",
-   "lm-studio",
-   "local-llm",
-   "model-evaluation",
-   "postgresql",
-   "prompt-injection",
-   "reproducible-research",
-   "rust",
-   "sse",
-   "vision-language-model"
-  ],
-  "updated_at": "2026-07-15T05:08:54Z",
-  "category": "Security & Governance",
-  "score": 52,
-  "tier": "HIGH_PRIORITY",
-  "score_reasons": [
-   "hermes_topic",
-   "agent_ecosystem",
-   "detailed_description",
-   "active_week",
-   "niche_specialized"
-  ],
-  "near_duplicates": [],
-  "discovered_at": "2026-07-15T05:09:13.800452+00:00",
-  "status": "approved",
-  "approved_at": "2026-12-08",
-  "approved_by": "drain-batch:batch-20261208-01.json"
- },
- {
   "name": "whisper-sec/whisper-hermes",
   "url": "https://github.com/whisper-sec/whisper-hermes",
   "description": "Whisper MCP adapter for Hermes agents: a routable IPv6 /128 identity + keyless verify, two-tier (no key needed for verify/RDAP).",
@@ -33760,8 +33516,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "codenote-net/oh-my-hermes",
-  "url": "https://github.com/codenote-net/oh-my-hermes",
+  "name": "codenote-net/hermes-talaria",
+  "url": "https://github.com/codenote-net/hermes-talaria",
   "description": "Personal customizations for Hermes Agent: skills, plugins, hooks, and config templates \u2014 no core modifications",
   "stars": 0,
   "forks": 0,
@@ -34212,8 +33968,8 @@
   "approved_by": "drain-batch:batch-20261208-01.json"
  },
  {
-  "name": "dev-hann/hermes-opencode-bridge",
-  "url": "https://github.com/dev-hann/hermes-opencode-bridge",
+  "name": "dev-hann/opencode-bridge",
+  "url": "https://github.com/dev-hann/opencode-bridge",
   "description": "Hermes Agent plugin: delegate ALL code work to OpenCode. Auto-approve permissions, forward questions to Hermes.",
   "stars": 0,
   "forks": 0,
