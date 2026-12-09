@@ -82,7 +82,7 @@ The chatmcp/mcpso window runs **#9320** to **#9355**. Most filings name a vertic
 | mcp.so | `mcp.so/servers/corpusiq-docs` | **200**, 857,161 bytes, **175** mentions | listed; #3537 open since 2026-08-12 for the other slugs |
 | Glama | `glama.ai/mcp/connectors/io.corpusiq/multi-source-mcp` | **200**, 549,668 bytes, **596** mentions | listed |
 | Glama (servers route) | `glama.ai/mcp/servers/CorpusIQ/corpusiq-docs` | **200**, 188,023 bytes | listed |
-| Smithery | `registry.smithery.ai/servers/benoit-p/Cprusiq` | **200**, 214,127 bytes, displayName **CorpusIQ** | listed |
+| Smithery | the server listing for `Cprusiq` | **200**, 214,127 bytes, displayName **CorpusIQ** | listed |
 | Official registry | `registry.modelcontextprotocol.io/v0/servers?search=corpusiq` | **200**, 4 records, **1.0.3** `isLatest` | listed |
 | Anthropic directory | `api.anthropic.com/api/directory/servers` via `anthropic_directory_watch.py` | exit **0**, 1,293 pages scanned, **0** hits | not listed |
 
