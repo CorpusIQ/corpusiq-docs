@@ -1,6 +1,6 @@
 ---
 title: "Hermes Ecosystem Map - CorpusIQ Docs"
-description: "Visual map of the entire Hermes Agent ecosystem - 1183+ repos, 18 categories, all connections visualized"
+description: "Visual map of the entire Hermes Agent ecosystem - 1280+ repos, 18 categories, all connections visualized"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem-map/"
 robots: "index,follow"
 last_updated: "2026-12-08"
@@ -88,7 +88,7 @@ graph TB
     end
 
     subgraph CORPUSIQ_HUB[CorpusIQ Hermes Hub]
-        ECOSYSTEM[Ecosystem Directory<br/>1183+ repos]
+        ECOSYSTEM[Ecosystem Directory<br/>1280+ repos]
         ARCHITECTURE[Architecture Guide]
         KNOWLEDGE[Memory Guide]
         CRONS[Cron Reference]
@@ -161,7 +161,7 @@ xychart-beta
 | 9 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 28,359 | Orchestration |
 | 10 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | 22,991 | Memory |
 
-[Full 1183+ repo directory →](/hermes/ecosystem)
+[Full 1280+ repo directory →](/hermes/ecosystem)
 
 ## Data Flow
 
