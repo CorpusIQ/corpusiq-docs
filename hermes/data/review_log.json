@@ -27032,5 +27032,103 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-08T11:33:41.833561+00:00"
+  },
+  {
+    "repo": "x-cmd-install/hermes-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622034+00:00"
+  },
+  {
+    "repo": "sesori-ai/sesori_apps_monorepo",
+    "score": 75,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-09T11:35:46.622037+00:00"
+  },
+  {
+    "repo": "glowienko/skills",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622040+00:00"
+  },
+  {
+    "repo": "mixaildev/hermes-posting-agent",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622042+00:00"
+  },
+  {
+    "repo": "iasi777/agent-skills",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622044+00:00"
+  },
+  {
+    "repo": "itsflownium/mercury-hermes-rust-rewrite",
+    "score": 70,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-09T11:35:46.622046+00:00"
+  },
+  {
+    "repo": "wingtip-bot/wingtip-agent",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622048+00:00"
+  },
+  {
+    "repo": "DFKHelper/token-goat",
+    "score": 70,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-09T11:35:46.622050+00:00"
+  },
+  {
+    "repo": "Griffden/botphone-agent-plugin",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622052+00:00"
+  },
+  {
+    "repo": "vijaychaudhari88/allrounder-workflow-plugins",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622054+00:00"
+  },
+  {
+    "repo": "skyzer/self-improvement-memory",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622055+00:00"
+  },
+  {
+    "repo": "wernerhp/hermes-agent",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622057+00:00"
+  },
+  {
+    "repo": "SA-SUJON/Claude-Mem",
+    "score": 43,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622059+00:00"
+  },
+  {
+    "repo": "Ecancan/recall",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-09T11:35:46.622061+00:00"
   }
 ]
