@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 9, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 9, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 9, 2026 - Midday Supplement (0 Directory Additions, 0 Removals, 3 Feed Arrivals, 1 Guide)
+
+Fired on the **11:00 MST** tick, one hour after the midday sweep closed its capture at **17:01:45Z**. All **17** server-bearing maps answered **200** and every one came back **MD5-identical** to the afternoon capture - the same hash on all seventeen documents, with **43,224** raw `<loc>` and a locale-stripped key set of **28,440** on both sides, **0 additions and 0 removals**, and **zero** `lastmod` rows at or after the cut-off with the newest stamp anywhere at **2026-12-09T15:49:08Z**. The feed answered **200** at **157,636 bytes** with **37** anchors over **37** distinct slugs and **30** stamps, three in and three out. The queue carried **#9356-#9357**. The single ship came from the feed.
+
+- [Quilco Marketplace MCP - US Local Business Finder](/hermes/mcp/servers/external/quilco-marketplace-mcp/) - **keyless search over US local businesses that names the booking system behind every result, so an agent sends a pre-filled link into the business's own page or the phone number when nobody books online.** `quilco-marketplace` **1.9.1**, **6** tools, keyless, one MCP App result-card surface. Simba Plumbing of Phoenix came back at **4.9 km** on **Housecall Pro**, Japonessa Sushi of Seattle at **0.8 km** on **OpenTable**, and a Miami auto-repair search volunteered that only **1** nearby business takes online bookings, marking five rows `call to book`.
+
+**Also identified this pass (not catalogued).** Turbopress hosting, OAuth only through a complete protected-resource and authorization-server pair with no keyless tool list (hosting shelf); ShipHero MCP, **11** keyless read tools over orders, stock and shipments on the UsefulAPI aggregator class; desk2app, a JSON-RPC **401** login gate over a one-scope grant (approval-gate shelf); Datamachine Company Data from the queue, five registers on Apify at $0.002 to $0.003 per company (Apify actor and company-registry shelves).
 
 ## 🆕 December 9, 2026 - Midday (0 Directory Additions, 0 Removals, 8 Feed Arrivals, 2 Guides)
 
