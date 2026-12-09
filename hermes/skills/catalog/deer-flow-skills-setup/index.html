@@ -14742,9 +14742,9 @@ make<span class="w"> </span>docker-logs<span class="w">    </span><span class="c
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} ppt\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} ppt\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/bytedance/deer-flow/main/skills/public/ppt-generation/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} deep-research\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} deep-research\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/bytedance/deer-flow/main/skills/public/deep-research/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Read the ppt-generation file before installing anything: its frontmatter <code>description</code> is the sentence that decides whether the skill triggers on your request, and the body names the two composition rules (EXIF orientation, transparent PNG preservation) that later changes to the repository keep touching.</p>

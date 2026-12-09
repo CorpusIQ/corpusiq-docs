@@ -14568,8 +14568,8 @@
 </code></pre></div>
 <p>The skill also ships a command-line path. Requirements are Python 3.7+, the requests package (Pillow is optional, for comparison and image-to-image) and an AI Gateway API key exported as AI_GATEWAY_API_KEY:</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
-python3<span class="w"> </span>~/.claude/skills/qiaomu-mondo-poster-design/scripts/generate_mondo_enhanced.py<span class="w"> </span><span class="s2">"Blade Runner"</span><span class="w"> </span>movie<span class="w"> </span>--ai-enhance
-python3<span class="w"> </span>~/.claude/skills/qiaomu-mondo-poster-design/scripts/generate_mondo_enhanced.py<span class="w"> </span><span class="s2">"Akira"</span><span class="w"> </span>movie<span class="w"> </span>--compare<span class="w"> </span>kilian-eng,saul-bass,jock
+python3<span class="w"> </span>~/.claude/skills/qiaomu-mondo-poster-design/scripts/generate_mondo_enhanced.py<span class="w"> </span><span class="s2">&quot;Blade Runner&quot;</span><span class="w"> </span>movie<span class="w"> </span>--ai-enhance
+python3<span class="w"> </span>~/.claude/skills/qiaomu-mondo-poster-design/scripts/generate_mondo_enhanced.py<span class="w"> </span><span class="s2">&quot;Akira&quot;</span><span class="w"> </span>movie<span class="w"> </span>--compare<span class="w"> </span>kilian-eng,saul-bass,jock
 python3<span class="w"> </span>~/.claude/skills/qiaomu-mondo-poster-design/scripts/generate_mondo_enhanced.py<span class="w"> </span>--list-styles
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14630,7 +14630,7 @@ python3<span class="w"> </span>~/.claude/skills/qiaomu-mondo-poster-design/scrip
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/joeseesun/qiaomu-mondo-poster-design/master/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/joeseesun/qiaomu-mondo-poster-design/master/README.en.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}"</span><span class="w"> </span>https://skills.sh/joeseesun/qiaomu-mondo-poster-design
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}&quot;</span><span class="w"> </span>https://skills.sh/joeseesun/qiaomu-mondo-poster-design
 </code></pre></div>
 <p>The SKILL.md, the README.en.md and the skills.sh source page all resolve (all three paths return 200). The raw URLs use the master branch, not main.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

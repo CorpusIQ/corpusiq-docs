@@ -14662,7 +14662,7 @@ gh<span class="w"> </span>skill<span class="w"> </span>preview<span class="w"> <
 </code></pre></div>
 <p>The same shape applies to the other two, both of which also returned HTTP 200: <code>skills/grammar-checker/SKILL.md</code> and <code>skills/style-guide/SKILL.md</code>. Expect Korean-language frontmatter and bodies; that is the intended form, not a broken download.</p>
 <p>After install, confirm all three directories landed, adjusting the path to the directory your agent scans:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'humanizer|grammar-checker|style-guide'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;humanizer|grammar-checker|style-guide&#39;</span>
 </code></pre></div>
 <p>If you installed a single skill, only that name should appear. If you used the plugin route, check the plugin list in Claude Code instead, since the plugin bundle places the skills under its own namespace.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

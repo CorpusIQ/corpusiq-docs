@@ -14573,7 +14573,7 @@
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/StanleyChanH/Tushare-Finance-Skill-for-Claude-Code.git
 <span class="nb">cd</span><span class="w"> </span>Tushare-Finance-Skill-for-Claude-Code
 pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
-<span class="nb">export</span><span class="w"> </span><span class="nv">TUSHARE_TOKEN</span><span class="o">=</span><span class="s2">"your_token_here"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">TUSHARE_TOKEN</span><span class="o">=</span><span class="s2">&quot;your_token_here&quot;</span>
 </code></pre></div>
 <p>The token comes from tushare.pro after registering an account; it is shown in the account centre and is the only credential the skill needs. Nothing else in the repository is configured at install time.</p>
 <p>For Hermes, copy the skill into the profile and keep the tree intact, because <code>SKILL.md</code> resolves the reference and script paths relatively:</p>
@@ -14586,7 +14586,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>reference<span class="w"> </
 <span class="w">  </span>~/.hermes/profiles/corpusiq/skills/tushare-finance/
 </code></pre></div>
 <p>Either way the token belongs in the environment the agent runs in, not in the skill directory. Export it in the profile's shell environment or the unit file that starts Hermes, so a repository copy never carries a live credential.</p>
-<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import tushare, pandas; print('OK')"</span>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;import tushare, pandas; print(&#39;OK&#39;)&quot;</span>
 </code></pre></div>
 <p>That import check is the one the <code>SKILL.md</code> asks for first, and it separates a missing dependency from a missing token before you spend a call on the API.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14654,8 +14654,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>reference<span class="w"> </
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Four paths in the repository returned 200 on the <code>master</code> branch when this guide was written. The branch matters: a raw URL with <code>main</code> in it will fail here.</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>SKILL.md<span class="w"> </span>QUICK_REFERENCE.md<span class="w"> </span>reference/README.md<span class="w"> </span>scripts/api_client.py<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/StanleyChanH/Tushare-Finance-Skill-for-Claude-Code/master/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/StanleyChanH/Tushare-Finance-Skill-for-Claude-Code/master/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>The two files to read first are the skill definition and the fast reference, because one sets the data-fetch procedure and the other is the shortcut list for the most common interfaces.</p>
@@ -14664,12 +14664,12 @@ cp<span class="w"> </span>-R<span class="w"> </span>reference<span class="w"> </
 <li>https://raw.githubusercontent.com/StanleyChanH/Tushare-Finance-Skill-for-Claude-Code/master/QUICK_REFERENCE.md</li>
 </ul>
 <p>After the copy, confirm the tree is complete. The per-interface directory should hold 220 pages, and <code>find</code> should count 221 Markdown files once <code>reference/README.md</code> is included:</p>
-<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/tushare-finance/reference<span class="w"> </span>-name<span class="w"> </span><span class="s1">'*.md'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/tushare-finance/reference<span class="w"> </span>-name<span class="w"> </span><span class="s1">&#39;*.md&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/tushare-finance/scripts
 </code></pre></div>
 <p>Then check the token without printing it, and make one small call that proves the credential works:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-n<span class="w"> </span><span class="s2">"</span><span class="nv">$TUSHARE_TOKEN</span><span class="s2">"</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">"token set"</span>
-python<span class="w"> </span>-c<span class="w"> </span><span class="s2">"from scripts.api_client import TushareAPI; print(TushareAPI().get_stock_info('000001.SZ'))"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$TUSHARE_TOKEN</span><span class="s2">&quot;</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;token set&quot;</span>
+python<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;from scripts.api_client import TushareAPI; print(TushareAPI().get_stock_info(&#39;000001.SZ&#39;))&quot;</span>
 </code></pre></div>
 <p>That second command has to run from the skill directory, since <code>scripts</code> is imported as a local package. A <code>ValueError</code> mentioning <code>TUSHARE_TOKEN</code> means the environment did not reach the process; an authentication error from the API means the token is present but not accepted.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

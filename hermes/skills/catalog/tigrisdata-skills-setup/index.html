@@ -14571,7 +14571,7 @@
 </code></pre></div>
 <p>For this profile the durable install is a clone plus a directory-by-directory copy. Copy the directories rather than the whole <code>skills/</code> tree, because each skill also has a <code>.zip</code> beside it and the glob below matches directories only:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/tigrisdata/skills.git<span class="w"> </span>/tmp/tigris-skills
-<span class="k">for</span><span class="w"> </span>d<span class="w"> </span><span class="k">in</span><span class="w"> </span>/tmp/tigris-skills/skills/*/<span class="p">;</span><span class="w"> </span><span class="k">do</span><span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">"</span><span class="nv">$d</span><span class="s2">"</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="p">;</span><span class="w"> </span><span class="k">done</span>
+<span class="k">for</span><span class="w"> </span>d<span class="w"> </span><span class="k">in</span><span class="w"> </span>/tmp/tigris-skills/skills/*/<span class="p">;</span><span class="w"> </span><span class="k">do</span><span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$d</span><span class="s2">&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="p">;</span><span class="w"> </span><span class="k">done</span>
 </code></pre></div>
 <p>That installs 18 skills. If the profile only needs storage in one framework, take <code>file-storage</code> plus the workload skill that matches the task (<code>tigris-object-operations</code> for raw reads and writes, <code>tigris-static-assets</code> for a build pipeline, <code>tigris-python-sdk</code> when the codebase is Python and boto3), and skip the six skills below the 500 install line, which are narrower operational runbooks.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14727,7 +14727,7 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the most-installed skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} tigris-object-operations\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} tigris-object-operations\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/tigrisdata/skills/main/skills/tigris-object-operations/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the count and that no <code>.zip</code> packages came along:</p>

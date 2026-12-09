@@ -14600,9 +14600,9 @@ Docs:        https://docs.tuqui.com
 <p>The pitch is the absence of a build. Nothing is installed inside Odoo, no module is deployed, and the vendor states there is no development work on the customer side. You create a Tuqui account, connect an Odoo user, and add one URL to the assistant.</p>
 <p>That one URL is the whole configuration:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"tuqui"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://tuqui.com/mcp"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;tuqui&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://tuqui.com/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
@@ -14616,7 +14616,7 @@ Docs:        https://docs.tuqui.com
 <div class="highlight"><pre><span></span><code>How much did we sell this month compared to the same month last year?
 Which customers have invoices more than 30 days overdue?
 Which products are below their minimum stock?
-Give me this week's collections by salesperson.
+Give me this week&#39;s collections by salesperson.
 </code></pre></div>
 <p>Each of those is a join across Odoo modules that would otherwise be a custom report or an Excel export: sales against prior period, receivables against aging, stock against reorder points, and payments grouped by the commercial owner.</p>
 <p>The vendor describes the layer above the raw tables as skills for sales, stock and collections, carrying both company context and per-user context. That framing matters for answer quality. A raw table dump hands the model a <code>product_template</code> id and lets it guess; a skill tells it that this company measures stock in pallets and that a collection is recognised on payment date rather than invoice date. The claim to verify in your own instance is whether the answers come back with the company's conventions already applied.</p>

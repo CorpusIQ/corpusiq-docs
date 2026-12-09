@@ -14732,7 +14732,7 @@ python3<span class="w"> </span>.claude/skills/loop-kit/scripts/loopkit.py<span c
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe one skill on the <code>main</code> branch before installing. It returns 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/oldwinter/skills/main/skills-doctor/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/oldwinter/skills/main/skills-doctor/SKILL.md
 </code></pre></div>
 <p>Then confirm the target skills directory contains the installed skill, and run the repo's own gate:</p>
 <div class="highlight"><pre><span></span><code>just<span class="w"> </span>check-all

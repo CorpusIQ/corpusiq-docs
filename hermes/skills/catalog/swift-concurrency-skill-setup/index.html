@@ -14640,11 +14640,11 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>All three raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} nested\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} nested\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/twostraws/swift-concurrency-agent-skill/main/swift-concurrency-pro/skills/swift-concurrency-pro/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} root\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} root\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/twostraws/swift-concurrency-agent-skill/main/swift-concurrency-pro/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} hotspots\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} hotspots\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/twostraws/swift-concurrency-agent-skill/main/swift-concurrency-pro/references/hotspots.md
 </code></pre></div>
 <p>Expect <code>200</code> three times. Read one <code>SKILL.md</code> before installing, because the frontmatter description is the whole routing contract: it names the trigger, reviewing Swift concurrency code, and the review scope the model should expect.</p>

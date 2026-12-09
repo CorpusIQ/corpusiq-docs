@@ -14588,7 +14588,7 @@ npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>install<span c
 <p>To create a library rather than install one skill:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>init-library<span class="w"> </span>my-library
 <span class="nb">cd</span><span class="w"> </span>my-library
-npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>add<span class="w"> </span>frontend-design<span class="w"> </span>--area<span class="w"> </span>frontend<span class="w"> </span>--branch<span class="w"> </span>Implementation<span class="w"> </span>--why<span class="w"> </span><span class="s2">"I want this on my shelf."</span>
+npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>add<span class="w"> </span>frontend-design<span class="w"> </span>--area<span class="w"> </span>frontend<span class="w"> </span>--branch<span class="w"> </span>Implementation<span class="w"> </span>--why<span class="w"> </span><span class="s2">&quot;I want this on my shelf.&quot;</span>
 npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>install<span class="w"> </span>frontend-design<span class="w"> </span>-p
 npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>sync<span class="w"> </span>frontend-design<span class="w"> </span>-p
 npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>build-docs
@@ -14763,7 +14763,7 @@ npx<span class="w"> </span>ai-agent-skills<span class="w"> </span>build-docs
 </code></pre></div>
 <p>That also returns 200, and its body names the commands the skill runs: doctor, validate, stale-skill checks and a docs-in-sync comparison.</p>
 <p>The drift check is the third fetch, and a 404 is the expected result:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/moizibnyousaf/ai-agent-skills/main/skills/code-review/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/moizibnyousaf/ai-agent-skills/main/skills/code-review/SKILL.md
 </code></pre></div>
 <p>On 2026-11-09 this printed <code>404</code>. If it starts printing <code>200</code>, the listing has acquired a tree counterpart and the drift note in Limitations is stale.</p>
 <p>After an install, confirm the file landed where the client reads it rather than one directory above:</p>

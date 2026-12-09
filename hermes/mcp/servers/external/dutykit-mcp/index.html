@@ -14619,7 +14619,7 @@ License:     MIT (code), obligation catalogue CC BY 4.0
 </code></pre></div>
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> on <code>https://dutykit.dev/mcp</code> answers <strong>200</strong> with no credential of any kind:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"name"</span><span class="p">:</span><span class="s2">"dutykit"</span><span class="p">,</span><span class="nt">"title"</span><span class="p">:</span><span class="s2">"DutyKit"</span><span class="p">,</span><span class="nt">"version"</span><span class="p">:</span><span class="s2">"0.1.0"</span><span class="p">,</span><span class="nt">"websiteUrl"</span><span class="p">:</span><span class="s2">"https://dutykit.dev"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="s2">&quot;dutykit&quot;</span><span class="p">,</span><span class="nt">&quot;title&quot;</span><span class="p">:</span><span class="s2">&quot;DutyKit&quot;</span><span class="p">,</span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="s2">&quot;0.1.0&quot;</span><span class="p">,</span><span class="nt">&quot;websiteUrl&quot;</span><span class="p">:</span><span class="s2">&quot;https://dutykit.dev&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p><code>tools/list</code> then returns <strong>five</strong> tools with their full input schemas, also keyless. There is no account to create to read the surface, which is unusual on this catalog and matters for the integration question: an operator can attach it and test it in one minute.</p>
 <h2 id="the-five-tools">The five tools<a class="headerlink" href="#the-five-tools" title="Anchor link to this section">&para;</a></h2>
@@ -14662,15 +14662,15 @@ License:     MIT (code), obligation catalogue CC BY 4.0
 <p>Three of the five are pre-checks on an action, one is a lookup of what applies, and one is boilerplate text. The pre-checks are the reason this page exists.</p>
 <h2 id="two-checks-driven-live">Two checks, driven live<a class="headerlink" href="#two-checks-driven-live" title="Anchor link to this section">&para;</a></h2>
 <p><strong>A VAT ID, checked against VIES.</strong> <code>vat_pruefen</code> on <code>LU26375245</code> returned <code>gueltig: true</code> with the registered name and address as the Commission holds them:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"gueltig"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"AMAZON EUROPE CORE S.A R.L."</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"anschrift"</span><span class="p">:</span><span class="w"> </span><span class="s2">"38, AVENUE JOHN F. KENNEDY\nL-1855  LUXEMBOURG"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"abfragezeit"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-08T10:02:56.221Z"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"quelle"</span><span class="p">:</span><span class="w"> </span><span class="s2">"VIES (EU-Kommission)"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"nachweis"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"zeit"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-08T10:02:56.237968+00:00"</span><span class="p">,</span>
-<span class="w">              </span><span class="nt">"werkzeug"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vat_pruefen"</span><span class="p">,</span>
-<span class="w">              </span><span class="nt">"verantwortlich"</span><span class="p">:</span><span class="w"> </span><span class="s2">"unbekannt"</span><span class="p">,</span>
-<span class="w">              </span><span class="nt">"pruefsumme_sha256"</span><span class="p">:</span><span class="w"> </span><span class="s2">"b1f6558606a84cb2a3bd0bb740655f21b839eb4c801634e59def95f0abfcdf67"</span><span class="p">}}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;gueltig&quot;</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;AMAZON EUROPE CORE S.A R.L.&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;anschrift&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;38, AVENUE JOHN F. KENNEDY\nL-1855  LUXEMBOURG&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;abfragezeit&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2026-11-08T10:02:56.221Z&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;quelle&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;VIES (EU-Kommission)&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;nachweis&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;zeit&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2026-11-08T10:02:56.237968+00:00&quot;</span><span class="p">,</span>
+<span class="w">              </span><span class="nt">&quot;werkzeug&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;vat_pruefen&quot;</span><span class="p">,</span>
+<span class="w">              </span><span class="nt">&quot;verantwortlich&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;unbekannt&quot;</span><span class="p">,</span>
+<span class="w">              </span><span class="nt">&quot;pruefsumme_sha256&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;b1f6558606a84cb2a3bd0bb740655f21b839eb4c801634e59def95f0abfcdf67&quot;</span><span class="p">}}</span>
 </code></pre></div>
 <p><strong>An email, cleared or blocked before it goes.</strong> <code>werbung_vorpruefen</code> answers a three-valued verdict, and the third value is the interesting one.</p>
 <table>
@@ -14694,12 +14694,12 @@ License:     MIT (code), obligation catalogue CC BY 4.0
 <p><code>false</code> stops the send. <code>null</code> does not clear it: it hands the decision back to a person and says why. A boolean would have collapsed the second case into the first or into a pass, and an agent reading a pass would have sent it.</p>
 <h2 id="the-catalogue-behind-the-checker">The catalogue behind the checker<a class="headerlink" href="#the-catalogue-behind-the-checker" title="Anchor link to this section">&para;</a></h2>
 <p><code>pflichten</code> for <code>DE</code> and <code>online_handel</code> returned three obligations, and each one carries what an operator needs to act without trusting the model:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"de-impressum"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"pflicht"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Impressum mit Name, ladungsfähiger Anschrift, schneller elektronischer Kontaktmöglichkeit, ggf. Register und USt-IdNr."</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"grundlage"</span><span class="p">:</span><span class="w"> </span><span class="s2">"§ 5 DDG"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"quelle"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://www.gesetze-im-internet.de/ddg/__5.html"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"pruefstand"</span><span class="p">:</span><span class="w"> </span><span class="s2">"belegt"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"geprueft"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-11-07"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;de-impressum&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;pflicht&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Impressum mit Name, ladungsfähiger Anschrift, schneller elektronischer Kontaktmöglichkeit, ggf. Register und USt-IdNr.&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;grundlage&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;§ 5 DDG&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;quelle&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://www.gesetze-im-internet.de/ddg/__5.html&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;pruefstand&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;belegt&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;geprueft&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2026-11-07&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>The other two in that answer were the EU provider-information duty (Directive 2000/31/EC Art. 5) and the small-business rule with its live thresholds: previous-year turnover at or below <strong>EUR 25,000</strong> and current-year at or below <strong>EUR 100,000</strong> (§ 19 Abs. 1 UStG, § 34a UStDV). A date on the check and a status word beside it is the difference between a checklist and a claim.</p>
 <h2 id="the-proof-record">The proof record<a class="headerlink" href="#the-proof-record" title="Anchor link to this section">&para;</a></h2>

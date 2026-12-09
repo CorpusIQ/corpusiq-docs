@@ -14667,7 +14667,7 @@ cp<span class="w"> </span>agents/*<span class="w"> </span>~/.config/opencode/age
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the two highest-install skills exist on the <code>main</code> branch before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/osmontero/opencode-skills/main/skills/designing-frontend-interfaces/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/osmontero/opencode-skills/main/skills/reviewing-interface-quality/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/osmontero/opencode-skills/main/skills/reviewing-interface-quality/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>skills/&lt;name&gt;/SKILL.md</code>; agents live at <code>agents/&lt;name&gt;.md</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

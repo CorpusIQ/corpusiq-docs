@@ -14575,7 +14575,7 @@
 sh<span class="w"> </span>install.sh<span class="w"> </span>--dry-run
 </code></pre></div>
 <p>Hermes Agent is one of the sixteen agents the installer knows through the Skills CLI, under the id <code>hermes-agent</code>, and for it the skills land in <code>$HERMES_HOME/skills</code>, which for this profile is the profile's own <code>skills</code> directory. The install command treats it as an agent without a plugin, so it copies the skills and there is no CAD server: models open in the CAD Viewer in a browser instead of an in-conversation card. The equivalent manual call names the branch and the agent explicitly:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills@latest<span class="w"> </span>add<span class="w"> </span>earthtojake/text-to-cad#latest<span class="w"> </span>-g<span class="w"> </span>-a<span class="w"> </span>hermes-agent<span class="w"> </span>-s<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-y<span class="w"> </span>--copy
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills@latest<span class="w"> </span>add<span class="w"> </span>earthtojake/text-to-cad#latest<span class="w"> </span>-g<span class="w"> </span>-a<span class="w"> </span>hermes-agent<span class="w"> </span>-s<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-y<span class="w"> </span>--copy
 </code></pre></div>
 <p>Pin <code>#latest</code>, not <code>main</code>. The docs state that <code>latest</code> carries the released plugin while <code>main</code> is where development happens and can hold unreleased changes. Twelve <code>SKILL.md</code> files exist in the current checkout, and <code>npx skills add</code> again is the documented update path because it re-fetches and overwrites, whereas <code>npx skills update</code> only touches skills already in the lockfile and silently misses newly added ones.</p>
 <p>Two of the eighteen listings are retired upstream and worth skipping. <code>cad-viewer</code> is covered now by the CAD, DXF and robot-description skills, and <code>cad-mcp-setup</code> by the install command and the install page, so the docs tell you to clear old standalone copies with <code>npx skills remove cad-viewer cad-mcp-setup</code>.</p>
@@ -14729,11 +14729,11 @@ sh<span class="w"> </span>install.sh<span class="w"> </span>--dry-run
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} cad\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} cad\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/cad/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. Then confirm what actually landed in the profile, since the install writes into <code>$HERMES_HOME/skills</code> rather than a fixed global path:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(cad|dxf|urdf|srdf|sdf|step-parts|gcode|dfm)$'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(cad|dxf|urdf|srdf|sdf|step-parts|gcode|dfm)$&#39;</span>
 head<span class="w"> </span>-4<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/cad/SKILL.md
 cadgen<span class="w"> </span>doctor
 </code></pre></div>

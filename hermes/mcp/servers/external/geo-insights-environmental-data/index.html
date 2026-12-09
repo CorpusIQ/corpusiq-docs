@@ -14612,7 +14612,7 @@
 <p>The honest finding of this pass is a split: the <strong>catalog half answers and the policy half does not</strong>, and the sensor half was unreachable for the whole session.</p>
 <div class="highlight"><pre><span></span><code>Server type:   remote Streamable HTTP, JSON-RPC 2.0, session header issued
 Endpoint:      https://mcp.geo-insights.nl/mcp
-Server:        "Geo-Insights Environmental Data", protocol 2025-06-18,
+Server:        &quot;Geo-Insights Environmental Data&quot;, protocol 2025-06-18,
                capabilities: tools, resources, prompts, version field empty
 Registry:      io.github.mathisvfr/environmental-data 1.2.0, streamable-http,
                same URL, status active, published 2026-11-14
@@ -14737,12 +14737,12 @@ Scope:         Dutch sensor networks plus a 44-measure blue-green catalog
 <p>The reason to reach for this server is not the temperature at a station, which a national weather API gives you anyway. It is <code>get_policy_requirements</code>, which claims to extract a municipality's blue-green obligations from its own official publications, and <code>rank_measures</code>, which is supposed to weight the 44-measure catalog by a municipality's policy profile.</p>
 <p>Both of them, and the municipality lookup they depend on, answered <code>catalog_unavailable</code> with <strong><code>http_406</code></strong> on every attempt across two separate sessions, spaced minutes apart, while <code>search_bgi_measures</code> and <code>get_measure_detail</code> answered normally before, between and after them. One catalog tool working while another reports the catalog unreachable is a partial backend, not a credential problem: there is no key to add and no scope to grant.</p>
 <p><code>rank_measures</code> also cannot be reached by argument alone: it needs a numeric <code>gemeente_code</code>, the only source of which is <code>lookup_municipality</code>, the tool that is down. So the recommendation layer is unreachable end to end today, even though the measure table underneath it is intact and readable.</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"catalog_unavailable"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"BGI catalog data source is temporarily unreachable"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"side_effects"</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"cause"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http_406"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"fix"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Retry after 30 seconds"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"retry_after_seconds"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;catalog_unavailable&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;BGI catalog data source is temporarily unreachable&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;side_effects&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;none&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;cause&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http_406&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;fix&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Retry after 30 seconds&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;retry_after_seconds&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span><span class="p">}</span>
 </code></pre></div>
 <p>The <code>retry_after_seconds: 30</code> was not honoured by the service on retry. Recorded as a defect rather than as a temporary blip, because the same envelope came back on every call.</p>
 <h2 id="what-the-sensor-half-claims-and-what-it-returns">What the sensor half claims and what it returns<a class="headerlink" href="#what-the-sensor-half-claims-and-what-it-returns" title="Anchor link to this section">&para;</a></h2>

@@ -14585,7 +14585,7 @@ Trial:       14 days, started from the consent screen
 </code></pre></div>
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> answers <strong>401</strong> with a resource pointer rather than a login wall:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata="https://awardlanes.com/.well-known/oauth-protected-resource/mcp", scope="awardlanes"
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=&quot;https://awardlanes.com/.well-known/oauth-protected-resource/mcp&quot;, scope=&quot;awardlanes&quot;
 </code></pre></div>
 <p>The JSON-RPC body is a <code>-32001</code> with the same message a person sees: sign in to awardlanes to use this connector. That is the tier this entry rests on: <strong>live, gated, documented by the vendor, not driven.</strong></p>
 <h2 id="the-five-tools-and-what-each-is-for">The five tools, and what each is for<a class="headerlink" href="#the-five-tools-and-what-each-is-for" title="Anchor link to this section">&para;</a></h2>

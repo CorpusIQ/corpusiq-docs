@@ -2082,7 +2082,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external</loc>
-         <lastmod>2026-12-08</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/1clickreport-mcp</loc>
@@ -3805,6 +3805,10 @@
          <lastmod>2026-11-22</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/corpdex-mcp</loc>
+         <lastmod>2026-12-09</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/corply</loc>
          <lastmod>2026-11-20</lastmod>
     </url>
@@ -3823,6 +3827,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cost-seg-smart-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/costofsoc2-mcp</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cotlet-mcp</loc>
@@ -4119,6 +4127,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/dos-ai-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/dotslug-mcp</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/dottide-mcp</loc>
@@ -8595,6 +8607,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december8-2026-night</loc>
          <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december9-2026-night</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-july19-2026</loc>

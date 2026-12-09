@@ -14756,7 +14756,7 @@ npx<span class="w"> </span>ux-ui-agent-skills<span class="w"> </span>demo<span c
 </code></pre></div>
 <p>It should open with YAML frontmatter holding <code>name: image-to-code</code> and a <code>description</code> that names the three token tiers and the gate check, then <code># Skill: Image to Code</code> below the closing delimiter.</p>
 <p>The a11y-audit file is worth fetching separately, because it shows the kit dependency that the per-skill install route breaks:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/plugin87/ux-ui-agent-skills/main/.claude/skills/a11y-audit/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">'1,12p'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/plugin87/ux-ui-agent-skills/main/.claude/skills/a11y-audit/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;1,12p&#39;</span>
 </code></pre></div>
 <p>The first lines after the frontmatter are the Step 0 kit check and the paths it reads: <code>accessibility/wcag-checklist.md</code>, <code>accessibility/aria-patterns.md</code> and three scripts under <code>scripts/</code>. If those relative paths change, every skill in the kit breaks at once rather than one at a time.</p>
 <p>After a plugin install, confirm the inventory and the version rather than trusting the session:</p>

@@ -14575,10 +14575,10 @@ cp<span class="w"> </span>-r<span class="w"> </span>drawio-skills/skills/drawio<
 <p>If you need the publication overlay, copy <code>skills/drawio-academic-skills</code> next to <code>drawio</code> in the same directory, because the overlay resolves its sibling <code>../drawio</code> for execution. The README lists the common locations as <code>~/Library/Application Support/Claude/skills/</code> and <code>~/.config/Claude/skills/</code> for Claude, and <code>~/.codex/skills/</code> for Codex.</p>
 <p>Live browser refinement is optional and off by default. Only add <code>@next-ai-drawio/mcp-server</code> when you want the base skill to iterate in a browser:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"drawio"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"npx"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"--yes"</span><span class="p">,</span><span class="w"> </span><span class="s2">"@next-ai-drawio/mcp-server@latest"</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;drawio&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;--yes&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@next-ai-drawio/mcp-server@latest&quot;</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

@@ -14569,9 +14569,9 @@
 specsfy<span class="w"> </span>--version
 </code></pre></div>
 <p>On first run, npm downloads and verifies the platform binary. To install without npm, fetch the Node.js launcher from <code>get.specsfy.dev</code>, which does the same download on first run:</p>
-<div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.local/bin"</span>
-curl<span class="w"> </span>-fL<span class="w"> </span>get.specsfy.dev<span class="w"> </span>-o<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.local/bin/specsfy"</span>
-chmod<span class="w"> </span>+x<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.local/bin/specsfy"</span>
+<div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.local/bin&quot;</span>
+curl<span class="w"> </span>-fL<span class="w"> </span>get.specsfy.dev<span class="w"> </span>-o<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.local/bin/specsfy&quot;</span>
+chmod<span class="w"> </span>+x<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.local/bin/specsfy&quot;</span>
 </code></pre></div>
 <p>Then install the skills into a project:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>path/to/project
@@ -14671,7 +14671,7 @@ specsfy<span class="w"> </span>progress<span class="w"> </span>--project<span cl
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe two skills on the <code>main</code> branch before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/promovaweb/specsfy/main/skills/specsfy-setup/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/promovaweb/specsfy/main/skills/specsfy-aux-stack/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/promovaweb/specsfy/main/skills/specsfy-aux-stack/SKILL.md
 </code></pre></div>
 <p>Then confirm the CLI installed and see the base skills:</p>
 <div class="highlight"><pre><span></span><code>specsfy<span class="w"> </span>--version

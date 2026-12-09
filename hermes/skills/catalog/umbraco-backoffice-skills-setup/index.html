@@ -14571,7 +14571,7 @@
 </code></pre></div>
 <p>For an older Umbraco major, point the marketplace add at the matching branch, for example <code>https://github.com/umbraco/Umbraco-CMS-Backoffice-Skills.git#v17/main</code>.</p>
 <p>Install all skills into another editor with the Vercel Skills CLI:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>umbraco/Umbraco-CMS-Backoffice-Skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-a<span class="w"> </span>cursor
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>umbraco/Umbraco-CMS-Backoffice-Skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-a<span class="w"> </span>cursor
 </code></pre></div>
 <p>The README also documents <code>-a github-copilot</code> and <code>-a windsurf</code>, and per-skill installs such as <code>npx skills add umbraco/Umbraco-CMS-Backoffice-Skills --skill umbraco-dashboard --skill umbraco-tree -a cursor</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14712,9 +14712,9 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the skills on the <code>main</code> branch before installing. All return 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/umbraco/umbraco-cms-backoffice-skills/main/plugins/umbraco-backoffice-skills/skills/umbraco-backoffice/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/umbraco/umbraco-cms-backoffice-skills/main/plugins/umbraco-backoffice-skills/skills/umbraco-dashboard/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/umbraco/umbraco-cms-backoffice-skills/main/plugins/umbraco-backoffice-skills/skills/umbraco-quickstart/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/umbraco/umbraco-cms-backoffice-skills/main/plugins/umbraco-backoffice-skills/skills/umbraco-backoffice/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/umbraco/umbraco-cms-backoffice-skills/main/plugins/umbraco-backoffice-skills/skills/umbraco-dashboard/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/umbraco/umbraco-cms-backoffice-skills/main/plugins/umbraco-backoffice-skills/skills/umbraco-quickstart/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>plugins/umbraco-backoffice-skills/skills/&lt;name&gt;/SKILL.md</code> and <code>plugins/umbraco-testing-skills/skills/&lt;name&gt;/SKILL.md</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

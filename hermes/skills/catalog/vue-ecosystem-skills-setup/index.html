@@ -14656,7 +14656,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>vue-ecosystem-skills/skills/
 <tr>
 <td>vueuse-components-skilld</td>
 <td>168</td>
-<td>Renderless <code>@vueuse/components</code>: 46 Use* and On* components plus 14 directives, with props, slot shapes, emits and directive binding syntax.</td>
+<td>Renderless <code>@vueuse/components</code>: 46 Use<em> and On</em> components plus 14 directives, with props, slot shapes, emits and directive binding syntax.</td>
 </tr>
 <tr>
 <td>vue-test-utils-skilld</td>
@@ -14743,12 +14743,12 @@ cp<span class="w"> </span>-R<span class="w"> </span>vue-ecosystem-skills/skills/
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the paths on the branch before installing anything. All three returned 200 when this guide was written:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/vue-skilld/SKILL.md<span class="w"> </span>skills/pinia-skilld/SKILL.md<span class="w"> </span>skills/quasar-skilld/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/skilld-dev/vue-ecosystem-skills/main/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/skilld-dev/vue-ecosystem-skills/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>After an install, check that the directory names carry the <code>-skilld</code> suffix even though the filter names do not, and read the baseline version in the first heading:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'skilld$'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;skilld$&#39;</span>
 head<span class="w"> </span>-6<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/pinia-skilld/SKILL.md
 </code></pre></div>
 <p>The count should match the number of skills you asked for, and the heading should read <code>pinia@4.0.3</code> rather than the version in the README comment. If the two disagree, the copy is stale.</p>

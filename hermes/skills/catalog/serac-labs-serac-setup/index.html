@@ -14569,13 +14569,13 @@
 </code></pre></div>
 <p>Point an MCP client at the servicenow-mcp-stdio binary with three environment variables: SNOW_INSTANCE (your instance URL), SNOW_CLIENT_ID, and SNOW_CLIENT_SECRET. Credentials come from an OAuth application registry entry on the instance (System OAuth &gt; Application Registry); a free developer instance from developer.servicenow.com is enough to try everything.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"servicenow"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"servicenow-mcp-stdio"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">"SNOW_INSTANCE"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://dev12345.service-now.com"</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">"SNOW_CLIENT_ID"</span><span class="p">:</span><span class="w"> </span><span class="s2">"your-client-id"</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">"SNOW_CLIENT_SECRET"</span><span class="p">:</span><span class="w"> </span><span class="s2">"your-client-secret"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;servicenow&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;servicenow-mcp-stdio&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;SNOW_INSTANCE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://dev12345.service-now.com&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;SNOW_CLIENT_ID&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-client-id&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;SNOW_CLIENT_SECRET&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-client-secret&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>

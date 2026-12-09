@@ -14597,17 +14597,17 @@ design-component    design-motion      design-layout
 <p><strong>Clean copy scores zero, and it is not a lenient zero.</strong> A four-sentence factual paragraph with numbers in it came back <code>score 0</code>, <code>verdict clean</code>, <code>totalPoints 0</code>, <code>matches []</code>.</p>
 <p><strong>Slop scores immediately, and the same text scores the same twice.</strong> A 165-character paragraph of marketing filler returned <strong>37 / 100, moderate, 13 points, 6 matches</strong> on two consecutive calls, which is the determinism claim verified rather than repeated. A longer five-sentence version (518 characters) returned <strong>59 / 100, moderate, 25 points, 13 matches</strong> spread across five categories (8 word-ban, 2 filler-phrase, 1 business-jargon, 1 adverb-overuse, 1 summary-recap); a different 130-character paragraph of filler under <code>profile strict</code> returned <strong>47 / 100, 18 points</strong>.</p>
 <p>Every match carries a fix written for a human, not a linter code:</p>
-<div class="highlight"><pre><span></span><code>w-cutting-edge  severity 3  "State what is new about it, concretely."
-w-leverage      severity 2  "Use 'use', 'build on', or 'take advantage of' with a concrete subject."
-w-unlock        severity 2  "State what becomes possible."
-w-delve         severity 2  "Use 'explore', 'examine', or simply 'look into' - or state what you actually did."
-f-lets-dive     severity 2  "Start the next section; you don't need the handshake."
+<div class="highlight"><pre><span></span><code>w-cutting-edge  severity 3  &quot;State what is new about it, concretely.&quot;
+w-leverage      severity 2  &quot;Use &#39;use&#39;, &#39;build on&#39;, or &#39;take advantage of&#39; with a concrete subject.&quot;
+w-unlock        severity 2  &quot;State what becomes possible.&quot;
+w-delve         severity 2  &quot;Use &#39;explore&#39;, &#39;examine&#39;, or simply &#39;look into&#39; - or state what you actually did.&quot;
+f-lets-dive     severity 2  &quot;Start the next section; you don&#39;t need the handshake.&quot;
 </code></pre></div>
 <p><strong>The rewrite is deliberately timid.</strong> <code>rewrite_text</code> on a 300-character slice made <strong>four</strong> swaps (<code>leverage</code> to <code>use</code>, <code>unlock</code> to <code>enable</code>, <code>seamless</code> to <code>smooth</code>, <code>navigate</code> to <code>handle</code>) and left <code>cutting-edge</code>, <code>paradigm shift</code> and the <code>It's not X; it's Y</code> construction in place. It is a synonym pass, not an editor, so a team that ships the rewritten output unchanged still ships most of the tells.</p>
 <p><strong>The design tier reads markup, not screenshots.</strong> A 206-byte section with a kicker label, a gradient-text headline and a stat row returned <strong>13 / 100, light, 4 points</strong> and flagged two things: the word <code>Unlock</code>, and the CSS tell itself, <code>-webkit-background-clip:text</code>, with the fix "Solid color; build hierarchy with size and weight."</p>
 <p><strong>The judgement layer separates machine facts from human steps.</strong> <code>judge</code> on the 112-character filler paragraph returned:</p>
 <div class="highlight"><pre><span></span><code>summary.verdict          REVIEW
-summary.reasons          ["copy objections: 6 AI-dialect tell(s) in the copy"]
+summary.reasons          [&quot;copy objections: 6 AI-dialect tell(s) in the copy&quot;]
 machineChecked           floorItemsTotal 6, floorFlagged 0, floorOk 0, floorUnchecked 6,
                          objections 6, copyTells 6, designTells 0
 humanStepsRequired       true

@@ -14719,7 +14719,7 @@
 <p>Confirm the install landed where the skills expect it:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills
 </code></pre></div>
-<p>You should see geo plus the geo-* sub-skills, and ~/.claude/agents/ should hold the five geo-* subagent files. Then fetch one raw skill file to confirm the tree matches what skills.sh indexed. This URL is the geo/SKILL.md orchestrator path on branch main:</p>
+<p>You should see geo plus the geo-<em> sub-skills, and ~/.claude/agents/ should hold the five geo-</em> subagent files. Then fetch one raw skill file to confirm the tree matches what skills.sh indexed. This URL is the geo/SKILL.md orchestrator path on branch main:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/geo/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-30
 </code></pre></div>
 <p>A response with YAML frontmatter, a name field and a command routing table confirms the content is live. Finally, run a snapshot against a domain you own:</p>

@@ -14666,7 +14666,7 @@ python<span class="w"> </span>-m<span class="w"> </span>SuperClaude<span class="
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Confirm the skills landed in the Claude Code skills directory</span>
-ls<span class="w"> </span>~/.claude/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'sc-mcp|agent-performance-engineer'</span>
+ls<span class="w"> </span>~/.claude/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;sc-mcp|agent-performance-engineer&#39;</span>
 
 <span class="c1"># Read one skill contract before relying on it</span>
 curl<span class="w"> </span>-s<span class="w"> </span>https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/agent-performance-engineer/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">12</span>
@@ -14836,7 +14836,7 @@ this one can be combined with a company's own business data in a single answer.<
 <li>Run python -m SuperClaude install --list-components first to see exactly what will be linked into ~/.claude before the real install.</li>
 <li>Keep the checkout where it is; the command-skill links point into it, so moving it breaks them until you re-run the installer.</li>
 <li>Use sc-estimate and sc-design before writing code; they compress planning and give sc-implement a specification to work against.</li>
-<li>Pair an agent-* persona with a sc-* command to run a specialist through a structured, quality-gated workflow.</li>
+<li>Pair an agent-<em> persona with a sc-</em> command to run a specialist through a structured, quality-gated workflow.</li>
 </ul>
 <hr />
 <p><em>← <a href="https://www.corpusiq.io/docs/hermes/skills/catalog">Skills Catalog</a> | <a href="https://www.corpusiq.io/docs/hermes/skills/marketplace">Skills Marketplace</a> →</em>

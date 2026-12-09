@@ -14651,12 +14651,12 @@
 </code></pre></div>
 <p>It opens with YAML frontmatter holding <code>name: postgres-best-practices</code> and a description starting "Best practices and guidelines for working with Postgres", then the heading <code># Postgres Best Practices</code> and a short statement of scope. The reference files sit beside it under <code>references/</code>, so the same path with <code>/references/indexing.md</code> appended should also return 200. A 404 on either means the layout moved.</p>
 <p>After an install, confirm the skill landed in the directory your agent reads:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(postgres-best-practices|skill-creator)$'</span>
-ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(postgres-best-practices|skill-creator)$'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(postgres-best-practices|skill-creator)$&#39;</span>
+ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(postgres-best-practices|skill-creator)$&#39;</span>
 </code></pre></div>
 <p>One line means you installed the Postgres skill only; two means the default command took both. If neither line returns anything, the CLI targeted a different agent than the one you are running.</p>
 <p>The depth check is worth one command, because the reference folder is most of the value:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">"https://api.github.com/repos/neondatabase/postgres-skills/git/trees/main?recursive=1"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'"path": "skills/postgres-best-practices/references/'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">&quot;https://api.github.com/repos/neondatabase/postgres-skills/git/trees/main?recursive=1&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;&quot;path&quot;: &quot;skills/postgres-best-practices/references/&#39;</span>
 </code></pre></div>
 <p>That returns 13. Fewer means the checkout is partial or the references were reorganised.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14661,18 +14661,18 @@ cp<span class="w"> </span>-R<span class="w"> </span>/tmp/tiktok-video-skills/ski
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-02:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/iart-ai/tiktok-video-skills/main/skills/short-form-video/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm that all four skills and their references arrived, because a partial copy is the common failure:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/iart-ai/tiktok-video-skills.git<span class="w"> </span>/tmp/tiktok-video-skills
 find<span class="w"> </span>/tmp/tiktok-video-skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
-find<span class="w"> </span>/tmp/tiktok-video-skills<span class="w"> </span>-path<span class="w"> </span><span class="s1">'*references*'</span><span class="w"> </span>-name<span class="w"> </span><span class="s1">'*.md'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+find<span class="w"> </span>/tmp/tiktok-video-skills<span class="w"> </span>-path<span class="w"> </span><span class="s1">&#39;*references*&#39;</span><span class="w"> </span>-name<span class="w"> </span><span class="s1">&#39;*.md&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 head<span class="w"> </span>-3<span class="w"> </span>/tmp/tiktok-video-skills/skills/short-form-video/SKILL.md
 </code></pre></div>
 <p>The first count should print 4, the second 5, and <code>head</code> should show <code>name: short-form-video</code> and the description the runtime routes on. On the installed copy:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'short-form-video|caption-animation|lower-thirds|countdown-video'</span>
-grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'references/'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/short-form-video/SKILL.md
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;short-form-video|caption-animation|lower-thirds|countdown-video&#39;</span>
+grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;references/&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/short-form-video/SKILL.md
 </code></pre></div>
 <p>Four directories and a non-zero pointer count mean the skills can still reach their detail.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

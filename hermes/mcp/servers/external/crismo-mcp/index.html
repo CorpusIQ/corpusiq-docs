@@ -14530,14 +14530,14 @@ Endpoints:     mcp.crismo.io/mcp (hosted) | npx -y @crismo-io/mcp (local)
 Auth:          hosted answers 401 with a protected-resource pointer; local needs CRISMO_API_KEY
 Registry:      io.github.crismo-io/crismo-mcp, version 0.8.2
 Source:        github.com/crismo-io/crismo-mcp (packages/mcp), MIT
-Tools:         55 counted from the repository's annotation table
+Tools:         55 counted from the repository&#39;s annotation table
 Split:         23 read, 16 write, 16 destructive
 Pricing:       14-day trial, no card; Optimise EUR 99 per modeller a month, billed annually
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p>The hosted endpoint answers <strong>401</strong> to a keyless <code>initialize</code>, and the header carries the pointer rather than a bare realm:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer error="invalid_token",
-  resource_metadata="https://mcp.crismo.io/.well-known/oauth-protected-resource/mcp"
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer error=&quot;invalid_token&quot;,
+  resource_metadata=&quot;https://mcp.crismo.io/.well-known/oauth-protected-resource/mcp&quot;
 </code></pre></div>
 <p>The protected-resource document at that address answers <strong>200</strong> with the resource named <strong>Crismo</strong>, its own authorization server, one scope, <strong><code>mcp</code></strong>, and <code>resource_documentation</code> pointing at <code>https://www.crismo.io/mcp</code>. The bare host is not the endpoint: <code>POST https://mcp.crismo.io/</code> returns <strong>404 Cannot POST /</strong>, so a client pointed at the root fails before OAuth even starts.</p>
 <p>The local path is an npm package on stdio with one required secret, <code>CRISMO_API_KEY</code> (format <code>crismo_XXXX_...</code>, created under Settings, then API keys), and one optional switch, <code>CRISMO_TELEMETRY=0</code> to turn error reporting off.</p>
@@ -14648,11 +14648,11 @@ Pricing:       14-day trial, no card; Optimise EUR 99 per modeller a month, bill
 </code></pre></div>
 <p>Local, with a key from Crismo:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"crismo"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"npx"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-y"</span><span class="p">,</span><span class="w"> </span><span class="s2">"@crismo-io/mcp"</span><span class="p">],</span>
-<span class="w">      </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"CRISMO_API_KEY"</span><span class="p">:</span><span class="w"> </span><span class="s2">"crismo_XXXX_your_api_key"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;crismo&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@crismo-io/mcp&quot;</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;CRISMO_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;crismo_XXXX_your_api_key&quot;</span><span class="w"> </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

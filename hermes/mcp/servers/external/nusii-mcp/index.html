@@ -14597,7 +14597,7 @@ Docs:        nusii.com/mcp
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> is refused rather than redirected:</p>
 <div class="highlight"><pre><span></span><code>POST https://app.nusii.com/mcp   -&gt;   401
-{"jsonrpc":"2.0","error":{"code":-32001,"message":"Unauthorized"},"id":null}
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;error&quot;:{&quot;code&quot;:-32001,&quot;message&quot;:&quot;Unauthorized&quot;},&quot;id&quot;:null}
 </code></pre></div>
 <p>The protected-resource document is published and it is unusually blunt about the reach of this connector: the resource is <code>https://app.nusii.com/admin_mcp</code>, the authorization server is <code>https://app.nusii.com</code>, and the only scopes offered are <code>admin:read</code> and <code>admin:write</code>. That is the tier this entry rests on: <strong>live, gated, with the scopes documented by the vendor.</strong> There is no keyless path, so nothing below is a claim about output from a live call. What the guide can measure is the endpoint, the scope pair and the vendor's own description of what the assistant does.</p>
 <h2 id="what-the-assistant-is-asked-to-do">What the assistant is asked to do<a class="headerlink" href="#what-the-assistant-is-asked-to-do" title="Anchor link to this section">&para;</a></h2>

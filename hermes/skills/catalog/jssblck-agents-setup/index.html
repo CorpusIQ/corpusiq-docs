@@ -14566,7 +14566,7 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Installation is a single shell script in the repository root. Run it from the repo checkout:</p>
 <div class="highlight"><pre><span></span><code>./install<span class="w"> </span>-g<span class="w">   </span><span class="c1"># replace user-level skills with the machine skills</span>
-./install<span class="w">      </span><span class="c1"># sync project skills into the current repo; keep the project's own</span>
+./install<span class="w">      </span><span class="c1"># sync project skills into the current repo; keep the project&#39;s own</span>
 </code></pre></div>
 <p>With -g, the script deletes the user-level skill directories and installs only the machine/ skills globally. Without -g, it installs the project skills into the current directory under .agents/skills/, linked from .claude/skills/, and records the result in skills-lock.json. Copies of skills this repo has since deleted are removed when git does not track them; project-owned skills and installs from other sources are kept. The README points browser and desktop tasks at Codex's built-in computer use and browser tools rather than bundled skills.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

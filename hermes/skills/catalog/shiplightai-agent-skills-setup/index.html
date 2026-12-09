@@ -14566,7 +14566,7 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the skills and the Shiplight MCP server for Claude Code:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>ShiplightAI/agent-skills<span class="w"> </span>-a<span class="w"> </span>claude-code<span class="w"> </span>-y<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="se">\</span>
-npx<span class="w"> </span>-y<span class="w"> </span>add-mcp<span class="w"> </span><span class="s2">"npx -y @shiplightai/mcp@latest"</span><span class="w"> </span>-n<span class="w"> </span>shiplight<span class="w"> </span>--env<span class="w"> </span><span class="nv">PWDEBUG</span><span class="o">=</span>console<span class="w"> </span>-a<span class="w"> </span>claude-code<span class="w"> </span>-y
+npx<span class="w"> </span>-y<span class="w"> </span>add-mcp<span class="w"> </span><span class="s2">&quot;npx -y @shiplightai/mcp@latest&quot;</span><span class="w"> </span>-n<span class="w"> </span>shiplight<span class="w"> </span>--env<span class="w"> </span><span class="nv">PWDEBUG</span><span class="o">=</span>console<span class="w"> </span>-a<span class="w"> </span>claude-code<span class="w"> </span>-y
 </code></pre></div>
 <p>For Cursor or Codex, swap the <code>-a</code> flag. Install to every detected agent with <code>--all</code>, or to a user-level directory with <code>-g</code>. Install a subset by name:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>ShiplightAI/agent-skills<span class="w"> </span>--skill<span class="w"> </span>verify<span class="w"> </span>--skill<span class="w"> </span>triage<span class="w"> </span>-a<span class="w"> </span>claude-code
@@ -14695,7 +14695,7 @@ npx<span class="w"> </span>-y<span class="w"> </span>add-mcp<span class="w"> </s
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe one skill on the <code>main</code> branch before installing. It returns 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/ShiplightAI/agent-skills/main/skills/review/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/ShiplightAI/agent-skills/main/skills/review/SKILL.md
 </code></pre></div>
 <p>Then install the skills and the MCP server, restart the agent, and ask it to verify a change to confirm the loop works. The archived repository means the tree will not change, so the probe stays stable.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

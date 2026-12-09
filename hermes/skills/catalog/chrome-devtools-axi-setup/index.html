@@ -14641,7 +14641,7 @@ chrome-devtools-axi<span class="w"> </span>setup<span class="w"> </span>hooks
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw SKILL.md path in this guide returned 200 on branch main when the guide was written on 2026-10-29:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/kunchenguid/chrome-devtools-axi/main/skills/chrome-devtools-axi/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. There is exactly one SKILL.md in the repository tree, at <code>skills/chrome-devtools-axi/SKILL.md</code>, and the npm package ships that same directory, so the raw URL and the published package agree.</p>

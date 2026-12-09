@@ -14570,9 +14570,9 @@
 <p>For a manual install, clone the repo and symlink each skill directory:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/getagentseal/founder-playbook.git
 <span class="k">for</span><span class="w"> </span>skill<span class="w"> </span><span class="k">in</span><span class="w"> </span>founder-playbook/skills/*/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span><span class="nv">dir</span><span class="o">=</span><span class="k">$(</span>dirname<span class="w"> </span><span class="s2">"</span><span class="nv">$skill</span><span class="s2">"</span><span class="k">)</span>
-<span class="w">  </span><span class="nv">name</span><span class="o">=</span><span class="k">$(</span>basename<span class="w"> </span><span class="s2">"</span><span class="nv">$dir</span><span class="s2">"</span><span class="k">)</span>
-<span class="w">  </span>ln<span class="w"> </span>-sfn<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/</span><span class="nv">$dir</span><span class="s2">"</span><span class="w"> </span>~/.claude/skills/<span class="nv">$name</span>
+<span class="w">  </span><span class="nv">dir</span><span class="o">=</span><span class="k">$(</span>dirname<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$skill</span><span class="s2">&quot;</span><span class="k">)</span>
+<span class="w">  </span><span class="nv">name</span><span class="o">=</span><span class="k">$(</span>basename<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$dir</span><span class="s2">&quot;</span><span class="k">)</span>
+<span class="w">  </span>ln<span class="w"> </span>-sfn<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/</span><span class="nv">$dir</span><span class="s2">&quot;</span><span class="w"> </span>~/.claude/skills/<span class="nv">$name</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>For ChatGPT, Gemini or another LLM, open the relevant <code>SKILL.md</code> and paste it into the conversation; the YAML frontmatter is just metadata. For Cursor, Windsurf or Cline, drop the repo into the project's rules or docs folder.</p>
@@ -14715,8 +14715,8 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the skills on the <code>main</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/getagentseal/founder-playbook/main/skills/100m-offers/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/getagentseal/founder-playbook/main/skills/diagnose/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/getagentseal/founder-playbook/main/skills/lean-startup/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/getagentseal/founder-playbook/main/skills/diagnose/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/getagentseal/founder-playbook/main/skills/lean-startup/SKILL.md
 </code></pre></div>
 <p>Each skill lives at <code>skills/&lt;name&gt;/SKILL.md</code>, with supporting files (frameworks.md, cases.md, examples.md, integration.md) alongside it.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

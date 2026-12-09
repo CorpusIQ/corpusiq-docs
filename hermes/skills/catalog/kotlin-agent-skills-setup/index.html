@@ -14610,7 +14610,7 @@ codex<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </sp
 <tr>
 <td>kotlin-tooling-cocoapods-spm-migration</td>
 <td>1,933</td>
-<td>KMP dependency migration from CocoaPods to Swift Package Manager: pod() becomes swiftPackage(), cocoapods.* imports become swiftPMImport.*, and the Xcode project is reconfigured</td>
+<td>KMP dependency migration from CocoaPods to Swift Package Manager: pod() becomes swiftPackage(), cocoapods.<em> imports become swiftPMImport.</em>, and the Xcode project is reconfigured</td>
 </tr>
 <tr>
 <td>kotlin-backend-jpa-entity-mapping</td>
@@ -14699,7 +14699,7 @@ codex<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </sp
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/kotlin/kotlin-agent-skills/main/skills/kotlin-tooling-agp9-migration/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 </code></pre></div>
 <p>Then list the installed directories to confirm the copy landed whole:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-1<span class="w"> </span>.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">'^kotlin-'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-1<span class="w"> </span>.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;^kotlin-&#39;</span>
 </code></pre></div>
 <p>Ten entries means every skill arrived. If a directory is present but the build steps fail, check that its <code>references/</code> and <code>scripts/</code> folders came across with it, since the manual route copies a folder rather than a file.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

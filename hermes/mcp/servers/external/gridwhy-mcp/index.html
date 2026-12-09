@@ -14614,21 +14614,21 @@ Not affiliated with Google
 <p>Measured at the handshake, not driven. There is no keyless path to this server and no public demo credential, so what follows is the door and the documented surface rather than a session of tool calls, and the guide says which claims came from which of the two.</p>
 <p>A keyless <code>initialize</code> to <code>https://gridwhy.com/mcp</code> answers <strong>401</strong> with a challenge that names everything needed to connect:</p>
 <div class="highlight"><pre><span></span><code>HTTP 401
-Www-Authenticate: Bearer realm="gridwhy",
-  resource_metadata="https://gridwhy.com/.well-known/oauth-protected-resource/mcp",
-  scope="read scan"
+Www-Authenticate: Bearer realm=&quot;gridwhy&quot;,
+  resource_metadata=&quot;https://gridwhy.com/.well-known/oauth-protected-resource/mcp&quot;,
+  scope=&quot;read scan&quot;
 
-{"jsonrpc":"2.0","id":null,"error":{"code":-32001,
- "message":"Missing or malformed API key. Send Authorization: Bearer ***
- (create one at /app/settings/api)."}}
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:null,&quot;error&quot;:{&quot;code&quot;:-32001,
+ &quot;message&quot;:&quot;Missing or malformed API key. Send Authorization: Bearer ***
+ (create one at /app/settings/api).&quot;}}
 </code></pre></div>
 <p>That 401 is better than most: it points at the metadata document instead of making a client fail with a bare "unauthorized", and the error body names the page where a human creates a key. The protected-resource document answers <strong>200</strong> and is complete, which is the part that separates a real OAuth deployment from a server that merely answers 401:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://gridwhy.com/mcp"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://gridwhy.com"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"read"</span><span class="p">,</span><span class="s2">"scan"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="s2">"GridWhy"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="s2">"https://gridwhy.com/docs/mcp"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://gridwhy.com/mcp&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://gridwhy.com&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;read&quot;</span><span class="p">,</span><span class="s2">&quot;scan&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="s2">&quot;GridWhy&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://gridwhy.com/docs/mcp&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>The authorization-server document at <code>/.well-known/oauth-authorization-server</code> answers <strong>200</strong> with <code>issuer</code> <code>https://gridwhy.com</code>, <code>/oauth/authorize</code>, <code>/oauth/token</code>, <code>/oauth/register</code>, <code>/oauth/revoke</code>, <code>response_types_supported</code> <code>["code"]</code>, <code>grant_types_supported</code> <code>["authorization_code","refresh_token"]</code>, <code>token_endpoint_auth_methods_supported</code> <code>["none","client_secret_post","client_secret_basic"]</code>, <code>code_challenge_methods_supported</code> <code>["S256"]</code> and <code>authorization_response_iss_parameter_supported</code> true. <code>/.well-known/openid-configuration</code> answers <strong>404</strong>: this is an OAuth resource server, not an identity provider, and a client that only tries OIDC discovery will conclude the server has no metadata.</p>
 <p>The registration endpoint matters for a practical reason. It is what lets Claude and ChatGPT connect from the URL alone, and the vendor says so in its own instructions: paste <code>https://gridwhy.com/mcp</code>, keep the authentication options the client marks "Detected", and the client registers itself. No key to copy, no support ticket.</p>
@@ -14710,7 +14710,7 @@ Www-Authenticate: Bearer realm="gridwhy",
 <p>The same three operations are served as JSON under <code>/api/v1</code> with the same key and the same quotas, which is the sensible shape for this class: a scheduled report generator on the agency's own box should not have to speak MCP to pull a history.</p>
 <div class="highlight"><pre><span></span><code>GET  https://gridwhy.com/api/v1/history?location=Wilson&amp;keyword=plumber&amp;limit=5
 GET  https://gridwhy.com/api/v1/explain?scan_id=&lt;scan id&gt;
-POST https://gridwhy.com/api/v1/scans   {"location":"...","keyword":"..."}   -&gt; 202 Accepted
+POST https://gridwhy.com/api/v1/scans   {&quot;location&quot;:&quot;...&quot;,&quot;keyword&quot;:&quot;...&quot;}   -&gt; 202 Accepted
 </code></pre></div>
 <p>Errors arrive as <code>{"error": "..."}</code> with <strong>400, 401, 403, 404, 409 or 429</strong>, and the 429 carries <code>Retry-After</code>. A 409 on a scan start is the shape you want from a service that can already have a scan running for that keyword: it is a conflict, not a silent duplicate.</p>
 <p>Keys start with <code>gw_</code> and are shown once, in Settings, API and MCP. A key acts for the whole workspace, so the key an agency hands a client-side assistant is the key that can reach every location in the account, which is the argument for OAuth with <code>read</code> only rather than a shared key. Connected apps and keys draw on the same limits, and disconnecting an app stops it at once.</p>

@@ -14547,17 +14547,17 @@ Languages:   68
 </code></pre></div>
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p>Two calls answer with no credential at all. <code>initialize</code> returns <strong>200</strong> over <code>text/event-stream</code>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"result"</span><span class="p">:{</span><span class="nt">"protocolVersion"</span><span class="p">:</span><span class="s2">"2025-06-18"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"capabilities"</span><span class="p">:{</span><span class="nt">"tools"</span><span class="p">:{</span><span class="nt">"listChanged"</span><span class="p">:</span><span class="kc">true</span><span class="p">}},</span>
-<span class="w"> </span><span class="nt">"serverInfo"</span><span class="p">:{</span><span class="nt">"name"</span><span class="p">:</span><span class="s2">"transept"</span><span class="p">,</span><span class="nt">"version"</span><span class="p">:</span><span class="s2">"1.0.0"</span><span class="p">},</span>
-<span class="w"> </span><span class="nt">"instructions"</span><span class="p">:</span><span class="s2">"Transept is a translation workspace: documents are split into</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;result&quot;</span><span class="p">:{</span><span class="nt">&quot;protocolVersion&quot;</span><span class="p">:</span><span class="s2">&quot;2025-06-18&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;capabilities&quot;</span><span class="p">:{</span><span class="nt">&quot;tools&quot;</span><span class="p">:{</span><span class="nt">&quot;listChanged&quot;</span><span class="p">:</span><span class="kc">true</span><span class="p">}},</span>
+<span class="w"> </span><span class="nt">&quot;serverInfo&quot;</span><span class="p">:{</span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="s2">&quot;transept&quot;</span><span class="p">,</span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="s2">&quot;1.0.0&quot;</span><span class="p">},</span>
+<span class="w"> </span><span class="nt">&quot;instructions&quot;</span><span class="p">:</span><span class="s2">&quot;Transept is a translation workspace: documents are split into</span>
 <span class="s2">  blocks, workflows (translate / proofread / review steps) run over them per</span>
-<span class="s2">  target language, and results read back per block. ..."</span><span class="p">}}</span>
+<span class="s2">  target language, and results read back per block. ...&quot;</span><span class="p">}}</span>
 </code></pre></div>
 <p><code>tools/list</code> returns <strong>42</strong> tools. Execution is where the wall is, and the refusal is worth reading because of its shape:</p>
-<div class="highlight"><pre><span></span><code>{"jsonrpc":"2.0","id":11,"error":{"code":-32001,
- "message":"Authenticate with a Transept API key: Authorization: Bearer ***
-  (mint one under Settings -&gt; Developer)."}}
+<div class="highlight"><pre><span></span><code>{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:11,&quot;error&quot;:{&quot;code&quot;:-32001,
+ &quot;message&quot;:&quot;Authenticate with a Transept API key: Authorization: Bearer ***
+  (mint one under Settings -&gt; Developer).&quot;}}
 </code></pre></div>
 <p>There is <strong>no <code>content</code> block and no <code>isError</code> field</strong>: the refusal arrives as a JSON-RPC protocol error, so a client that renders only tool results will show nothing at all and the agent will look broken rather than unauthorised. That is a defect worth recording, and it is the reason this guide names the fix in the agent's own words: the key is minted under <strong>Settings -&gt; Developer</strong>.</p>
 <h2 id="the-loop-the-server-describes-itself">The loop the server describes itself<a class="headerlink" href="#the-loop-the-server-describes-itself" title="Anchor link to this section">&para;</a></h2>

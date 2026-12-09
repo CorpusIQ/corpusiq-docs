@@ -14654,14 +14654,14 @@ cp<span class="w"> </span>-R<span class="w"> </span>/tmp/swiftui-agent-skill/ski
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-29, which matters here because the second skill lives under a dot directory:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} swiftui-expert-skill\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} swiftui-expert-skill\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/avdlee/swiftui-agent-skill/main/skills/swiftui-expert-skill/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} update-swiftui-apis\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} update-swiftui-apis\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/avdlee/swiftui-agent-skill/main/.agents/skills/update-swiftui-apis/SKILL.md
 </code></pre></div>
 <p>Read the first one before installing it. The frontmatter is only <code>name</code> and <code>description</code> (851 characters, no <code>allowed-tools</code>, no <code>license</code> key), the Operating Rules block is a short list of behavioural constraints, and the executable surface is two Python scripts plus <code>scripts/instruments_parser/</code>. Counting the checklist confirms the file that arrived is the file described here:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/avdlee/swiftui-agent-skill/main/skills/swiftui-expert-skill/SKILL.md<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^- \[ \]'</span>
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^- \[ \]&#39;</span>
 </code></pre></div>
 <p>Expect <code>17</code>. Then confirm the installed copy kept the references directory, which is where almost all of the guidance lives:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/swiftui-expert-skill/references<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l

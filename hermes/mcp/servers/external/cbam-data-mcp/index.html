@@ -14623,8 +14623,8 @@ Local:       npx -y @cbamdata/mcp  (stdio, CBAM_API_KEY)
 <p>This is one of the few entries here that answers without a key, so the tier is measured rather than declared. A keyless <code>initialize</code> returns <code>200</code> with the server name <code>eu.cbamdata/cbam</code> at version <code>1.0.0</code> and an instruction block that is the product in one line: calculate emissions and certificate cost, verify Annex I coverage, read the certificate price, read the default values, read the dataset change feed. <code>tools/list</code> returns all <strong>six</strong> tools.</p>
 <p>The free tier is real but narrow, and the vendor states the arithmetic in the OpenAPI document: without a key each IP gets <strong>3 calls a day</strong> to <code>/v1/resolve</code> and <code>/v1/eudr/resolve</code> together, while <code>/v1/status</code> and <code>/openapi.json</code> are free. The other data endpoints return <code>401 UNAUTHORIZED</code> and say why:</p>
 <div class="highlight"><pre><span></span><code>cbam_scope  -&gt;  401
-{"code": -32001, "message": "This endpoint needs a Developer plan API key.
-                            Without a key, only /v1/resolve answers"}
+{&quot;code&quot;: -32001, &quot;message&quot;: &quot;This endpoint needs a Developer plan API key.
+                            Without a key, only /v1/resolve answers&quot;}
 </code></pre></div>
 <p>The fourth call of the day returns <code>429</code> in the same voice: <code>3 free calls a day, and this one is over it</code>. A Developer plan carries <strong>50,000 calls a month</strong> shared by every key on the account, the Importer plan is the web app with no API access, and a key without an active plan gets <code>403 PLAN_REQUIRED</code>.</p>
 <h2 id="the-six-tools">The six tools<a class="headerlink" href="#the-six-tools" title="Anchor link to this section">&para;</a></h2>

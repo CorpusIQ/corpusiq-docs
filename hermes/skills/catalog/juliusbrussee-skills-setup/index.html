@@ -14684,7 +14684,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/JuliusBrussee/skills/main/skills/caveman/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-5
 </code></pre></div>
 <p>A response opening with <code>name: caveman</code> and a quoted description confirms the tree still matches what skills.sh indexed. Then run this from the directory your agent loads skills from to confirm the copies landed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-d<span class="w"> </span>*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">"^(caveman|grill-me|interface-kit|loop-factory)</span>$<span class="s2">"</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-d<span class="w"> </span>*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">&quot;^(caveman|grill-me|interface-kit|loop-factory)</span>$<span class="s2">&quot;</span>
 </code></pre></div>
 <p>Four matching directory names is the expected result. The repository itself carries eight SKILL.md directories, so a full install writes eight skill folders while skills.sh lists nine names.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

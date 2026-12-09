@@ -14568,7 +14568,7 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>kunchenguid/lavish-axi<span class="w"> </span>--skill<span class="w"> </span>lavish
 </code></pre></div>
 <p>The skill lands in the current project's skills directory by default; the README notes that adding <code>-g</code> installs it for all projects. In agents that expose skills as slash commands the skill is then invocable directly:</p>
-<div class="highlight"><pre><span></span><code>/lavish let's discuss our plan here
+<div class="highlight"><pre><span></span><code>/lavish let&#39;s discuss our plan here
 </code></pre></div>
 <p>The CLI also runs with nothing installed at all, which is the fallback worth knowing when a global install is not allowed:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>lavish-axi<span class="w"> </span>--help
@@ -14657,9 +14657,9 @@ pnpm<span class="w"> </span>link
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} public\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} public\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/kunchenguid/lavish-axi/main/skills/lavish/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} internal\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} internal\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/kunchenguid/lavish-axi/main/.agents/skills/lavish-design/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Read the first one before installing, because it is short on purpose: the only things worth checking are that <code>description:</code> names the trigger situations you care about and that the <code>hermes-category</code> metadata survived, since those two fields are what routing and classification depend on.</p>

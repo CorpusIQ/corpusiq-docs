@@ -15031,9 +15031,9 @@
 </table>
 <p>A single call that opens a page, reads the title and saves a screenshot looks like this:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># One browser_exec call: open the page, read it, capture it</span>
-<span class="n">new_tab</span><span class="p">(</span><span class="s2">"https://example.com/pricing"</span><span class="p">)</span>
+<span class="n">new_tab</span><span class="p">(</span><span class="s2">&quot;https://example.com/pricing&quot;</span><span class="p">)</span>
 <span class="n">wait_for_load</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">js</span><span class="p">(</span><span class="s2">"document.title"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">js</span><span class="p">(</span><span class="s2">&quot;document.title&quot;</span><span class="p">))</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">page_info</span><span class="p">())</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">capture_screenshot</span><span class="p">())</span>
 </code></pre></div>

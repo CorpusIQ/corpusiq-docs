@@ -14570,8 +14570,8 @@
 claude<span class="w"> </span>plugin<span class="w"> </span>install<span class="w"> </span>apple-skills@apple-skills
 </code></pre></div>
 <p>Codex and Cursor go through the skills CLI, with the whole suite selected:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>Prisma-Labs-Dev/apple-skills<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-g<span class="w"> </span>-y
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>Prisma-Labs-Dev/apple-skills<span class="w"> </span>--agent<span class="w"> </span>cursor<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-g<span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>Prisma-Labs-Dev/apple-skills<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-g<span class="w"> </span>-y
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>Prisma-Labs-Dev/apple-skills<span class="w"> </span>--agent<span class="w"> </span>cursor<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-g<span class="w"> </span>-y
 </code></pre></div>
 <p>For a single skill through the skills CLI, the indexed install line names the skill:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/prisma-labs-dev/apple-skills<span class="w"> </span>--skill<span class="w"> </span>hig
@@ -14756,7 +14756,7 @@ curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubuserc
 </code></pre></div>
 <p>The HIG file should open with frontmatter holding <code>name: hig</code>, <code>user-invocable: true</code>, a <code>description</code> that starts <code>Fact lookup: Apple Human Interface Guidelines corpus</code>, plus <code>context: fork</code> and <code>agent: Explore</code>. Below the closing delimiter the first heading is <code># Human Interface Guidelines Reference</code>. The coordinator file should open with <code>name: ios-dev</code> and a body that opens by telling the reader to start there for any iOS or SwiftUI task.</p>
 <p>The skill count is checkable against the tree, and it is the fastest way to spot a restructure:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">"https://api.github.com/repos/prisma-labs-dev/apple-skills/git/trees/main?recursive=1"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'SKILL.md'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">&quot;https://api.github.com/repos/prisma-labs-dev/apple-skills/git/trees/main?recursive=1&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;SKILL.md&#39;</span>
 </code></pre></div>
 <p>That prints 34, of which 29 sit under <code>skills/</code> and five under <code>disabled-skills/</code>. If the number moves, the suite has gained or lost a skill and the install index will lag behind it.</p>
 <p>Promoting a disabled skill is a two step check, because the file exists in the repository whether or not the agent loads it:</p>

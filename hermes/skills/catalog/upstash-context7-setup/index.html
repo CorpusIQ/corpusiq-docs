@@ -14658,9 +14658,9 @@ cp<span class="w"> </span>-R<span class="w"> </span>skills/context7-cli<span cla
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch master when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} find-docs\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} find-docs\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/upstash/context7/master/skills/find-docs/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} cursor-plugin\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} cursor-plugin\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/upstash/context7/master/plugins/cursor/context7/skills/context7-mcp/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Those two paths are deliberately different layouts: <code>skills/find-docs/</code> is the canonical copy, and <code>plugins/cursor/context7/skills/</code> is a generated host adapter, so a 200 on both tells you the tree still carries the pair the index describes. Read a <code>SKILL.md</code> before installing, because its description is the whole routing contract: <code>find-docs</code> wins its triggers by naming React, Next.js, Prisma, Express, Tailwind, Django and Spring Boot explicitly and by telling the agent to distrust its own recall.</p>
@@ -14669,7 +14669,7 @@ curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span
 ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/context7-cli/references/
 </code></pre></div>
 <p>A good copy shows <code>name: find-docs</code> and a multi-line <code>description:</code> and nothing else, and the directory listing shows <code>docs.md</code> and <code>setup.md</code>. For a functional check, the skill's own worked example is the cheapest proof the CLI can reach the service:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>ctx7@latest<span class="w"> </span>docs<span class="w"> </span>/facebook/react<span class="w"> </span><span class="s2">"How to clean up useEffect with async operations"</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>ctx7@latest<span class="w"> </span>docs<span class="w"> </span>/facebook/react<span class="w"> </span><span class="s2">&quot;How to clean up useEffect with async operations&quot;</span>
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-10-30) - re-check the security pages on skills.sh before production use:</p>

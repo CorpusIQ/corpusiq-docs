@@ -14735,12 +14735,12 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/gemini-cli/tools/gemini
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the top skill returned HTTP 200 on branch main when this guide was written on 2026-10-31. Note the leading dot in the path:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} code-reviewer\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} code-reviewer\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/google-gemini/gemini-cli/main/.gemini/skills/code-reviewer/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm how many directories arrived and that the frontmatter parsed, since these files use several YAML description styles including folded blocks:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>/tmp/gemini-cli/.gemini/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
-ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-Ec<span class="w"> </span><span class="s1">'code-reviewer|pr-creator|tui-tester|behavioral-evals'</span>
+ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-Ec<span class="w"> </span><span class="s1">&#39;code-reviewer|pr-creator|tui-tester|behavioral-evals&#39;</span>
 head<span class="w"> </span>-5<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ci/SKILL.md
 </code></pre></div>
 <p>The count should print 13, the filter should match four, and the header should show <code>name: ci</code> with an indented multi-line description. Inside Gemini CLI, <code>gemini skills list --all</code> or <code>/skills list</code> should show the same names once the session reloads.</p>

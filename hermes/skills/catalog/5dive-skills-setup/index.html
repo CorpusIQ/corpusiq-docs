@@ -14570,7 +14570,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>5dive-ai/skills<span class="w"> </span>--skill<span class="w"> </span>zero-human-dev-team
 </code></pre></div>
 <p>The whole set installs with a wildcard:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>5dive-ai/skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>5dive-ai/skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
 </code></pre></div>
 <p>On a 5dive runtime host, the README documents the platform command and a fully specified upstream call:</p>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>5dive<span class="w"> </span>agent<span class="w"> </span>skill<span class="w"> </span>&lt;agent-name&gt;<span class="w"> </span>add<span class="w"> </span><span class="se">\</span>
@@ -14716,7 +14716,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/5dive-ai/skills/main/verify/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
 </code></pre></div>
 <p>It should name the three-state verdict. Then confirm the install landed as one directory per skill in the skills directory your installer targets:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'5dive|compile-knowledge|code-review'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;5dive|compile-knowledge|code-review&#39;</span>
 </code></pre></div>
 <p>From a clone, the repository enforces its own description budget:</p>
 <div class="highlight"><pre><span></span><code>./scripts/check-descriptions.sh

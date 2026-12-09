@@ -14609,10 +14609,10 @@ Probe:        401 plus both metadata documents, tools not driven
 </code></pre></div>
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>POST initialize</code> answered <strong>401</strong> with a full challenge rather than a bare refusal:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer error="invalid_token",
-  error_description="Missing Authorization header",
-  scope="read write",
-  resource_metadata="https://mcp.patroltech.online/.well-known/oauth-protected-resource/mcp"
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer error=&quot;invalid_token&quot;,
+  error_description=&quot;Missing Authorization header&quot;,
+  scope=&quot;read write&quot;,
+  resource_metadata=&quot;https://mcp.patroltech.online/.well-known/oauth-protected-resource/mcp&quot;
 </code></pre></div>
 <p>Two details are worth keeping. The body is a plain OAuth error object, <code>{"error":"invalid_token","error_description":"Missing Authorization header"}</code>, not a JSON-RPC error, so this server sits behind an edge that answers before the protocol layer sees the request. And the challenge carries the <code>scope</code> value, so a client knows before it registers that there are exactly two scopes and one of them writes.</p>
 <p>The protected-resource document at the named path answered <strong>200</strong>: the resource is the <code>/mcp</code> URL itself, the authorization server is a different host, <code>https://api.patroltech.online</code>, and <code>bearer_methods_supported</code> is <code>header</code> only. The authorization-server metadata on that issuer answered <strong>200</strong> and is complete: <code>authorization_code</code> and <code>refresh_token</code>, <code>S256</code> only for PKCE, <code>none</code> for token-endpoint auth (a public client), a revocation endpoint, a JWKS, <code>client_id_metadata_document_supported: true</code>, and <code>authorization_response_iss_parameter_supported: true</code>. The same document requested from the MCP host answers <strong>404</strong>, which is the split worth remembering: the resource lives on one host and the identity provider on another, and only the protected-resource document connects them. An openid-configuration route returns a structured 404 with a JSON envelope rather than HTML, which says the API is JSON all the way down.</p>
@@ -14624,7 +14624,7 @@ patroltech_&lt;area&gt;_propose_&lt;verb&gt;    proposes a change, changes nothi
 patroltech_proposals_confirm        executes the whole pending batch, in order,
                                     with the parameters that were proposed
 patroltech_proposals_cancel         withdraws the pending batch
-patroltech_account_get_context      the user's organizations, roles, locations
+patroltech_account_get_context      the user&#39;s organizations, roles, locations
 patroltech_locations_get_qr_sheet   a signed link, valid one hour, to the
                                     printable QR sheet of a location
 </code></pre></div>

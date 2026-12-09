@@ -14693,7 +14693,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/crontap/skills/main/skills/crontap-quickstart/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
 </code></pre></div>
 <p>The response should carry <code>name: crontap-quickstart</code>, the MIT licence line and the declared tool list. After <code>npx skills add</code>, confirm the files landed in the skill directory your harness uses, adjusting the path if it is not <code>~/.claude</code>:</p>
-<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.claude<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-path<span class="w"> </span><span class="s1">'*crontap*'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.claude<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-path<span class="w"> </span><span class="s1">&#39;*crontap*&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>Twelve files means the set is complete. Then ask the agent which Crontap resources it can see; if <code>get_account_usage</code> and <code>list_timezones</code> are unavailable, the account connection is missing rather than the skills.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

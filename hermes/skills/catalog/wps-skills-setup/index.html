@@ -14577,10 +14577,10 @@ npm<span class="w"> </span>run<span class="w"> </span>build
 </code></pre></div>
 <p>Register the server with your client. For Claude Code the README writes this block to <code>~/.claude/settings.json</code>, with the path replaced by the real absolute path:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"wps-office"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"node"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"/your/path/wps-skills/wps-office-mcp/dist/index.js"</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;wps-office&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;node&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;/your/path/wps-skills/wps-office-mcp/dist/index.js&quot;</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
@@ -14598,10 +14598,10 @@ bash<span class="w"> </span>scripts/install.sh
 </code></pre></div>
 <p>Claude Code also needs the four skills linked into its skills directory:</p>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.claude/skills
-ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-excel"</span><span class="w"> </span>~/.claude/skills/wps-excel
-ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-word"</span><span class="w"> </span>~/.claude/skills/wps-word
-ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-ppt"</span><span class="w"> </span>~/.claude/skills/wps-ppt
-ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-office"</span><span class="w"> </span>~/.claude/skills/wps-office
+ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-excel&quot;</span><span class="w"> </span>~/.claude/skills/wps-excel
+ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-word&quot;</span><span class="w"> </span>~/.claude/skills/wps-word
+ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-ppt&quot;</span><span class="w"> </span>~/.claude/skills/wps-ppt
+ln<span class="w"> </span>-sf<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/wps-office&quot;</span><span class="w"> </span>~/.claude/skills/wps-office
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>

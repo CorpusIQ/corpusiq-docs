@@ -14565,10 +14565,10 @@
 <p>The practical consequence is that a partial install is a bad install. The README says plainly that partial installs must include <code>ccf-humanization</code> and <code>ccf-common</code> and must not copy only a <code>SKILL.md</code>, and the docs warn that the LaTeX templates and other sibling resources are not installed by the skills CLI at all. Take the whole 18 or take a documented subset with both preflights, and add the templates by hand if you intend to build PDFs.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README's one-line route installs all 18 skills for a named agent. The command is shown in a PowerShell fence, but it is a plain <code>npx</code> invocation:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mikubaka88/CCFA-Skills<span class="w"> </span>--global<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--yes<span class="w"> </span>--copy
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mikubaka88/CCFA-Skills<span class="w"> </span>--global<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--yes<span class="w"> </span>--copy
 </code></pre></div>
 <p>Swap the agent identifier for the client you actually use, and use <code>--all</code> to hit every detected agent:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mikubaka88/CCFA-Skills<span class="w"> </span>--global<span class="w"> </span>--agent<span class="w"> </span>&lt;agent-id&gt;<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--yes<span class="w"> </span>--copy
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mikubaka88/CCFA-Skills<span class="w"> </span>--global<span class="w"> </span>--agent<span class="w"> </span>&lt;agent-id&gt;<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--yes<span class="w"> </span>--copy
 npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w"> </span>--global<span class="w"> </span>--agent<span class="w"> </span>&lt;agent-id&gt;
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mikubaka88/CCFA-Skills<span class="w"> </span>--all
 </code></pre></div>
@@ -14769,7 +14769,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/ccfa-skills/ccf-common<
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the shared preflight returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} ccf-common\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} ccf-common\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/mikubaka88/CCFA-Skills/main/ccf-common/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the count and read one header:</p>

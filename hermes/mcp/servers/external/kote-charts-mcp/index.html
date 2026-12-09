@@ -14583,7 +14583,7 @@
 <p>Kote Charts is the version of that answer that ships its own working. <strong>114 charts</strong> in <strong>13</strong> categories, computed from the vendor's own Bitcoin full node, free and keyless, and every one of them carries the <strong>formula</strong>, the <strong>payload fields with units</strong>, the <strong>input categories</strong>, the <strong>update cadence</strong>, the <strong>known limitations</strong>, the <strong>analysed block height</strong> and a <strong>ready-made citation string</strong>. The pass below drove all <strong>four</strong> tools through <strong>17</strong> <code>tools/call</code> requests, called both prompts, listed the resource surface, and reproduced one chart's figures from the other's.</p>
 <div class="highlight"><pre><span></span><code>Server type:   remote Streamable HTTP
 Endpoint:      https://kotecharts.com/api/v1/mcp
-Server:        kote-analytics, version 1.1.0, title "Kote Charts - Bitcoin on-chain analytics"
+Server:        kote-analytics, version 1.1.0, title &quot;Kote Charts - Bitcoin on-chain analytics&quot;
 Protocol:      2025-06-18
 Auth:          none (60 requests a minute per IP); an optional free key raises the REST tier to 3 requests a second
 Tools:         4 (list_charts, describe_chart, get_chart, get_latest)
@@ -14746,7 +14746,7 @@ Listed on:     the mcp.so submission queue as #7473
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>kote-charts<span class="w"> </span>https://kotecharts.com/api/v1/mcp
 </code></pre></div>
 <p>Any client that takes a JSON config:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"kote-charts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"streamable-http"</span><span class="p">,</span><span class="w"> </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://kotecharts.com/api/v1/mcp"</span><span class="p">}}}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;kote-charts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;streamable-http&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://kotecharts.com/api/v1/mcp&quot;</span><span class="p">}}}</span>
 </code></pre></div>
 <p>Local stdio bridge for a client that cannot reach a remote server:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>kotecharts-mcp

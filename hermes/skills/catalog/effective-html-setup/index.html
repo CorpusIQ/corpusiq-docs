@@ -14687,7 +14687,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/effective-html/skills/h
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/plannotator/effective-html/main/skills/html/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the collection really is eight skills and that the reference tree came with the router:</p>
@@ -14699,7 +14699,7 @@ grep<span class="w"> </span>-H<span class="w"> </span>allow_implicit_invocation<
 <p>The count should print 8, the reference listing should show five Markdown files (<code>charts-and-data.md</code>, <code>creative-direction.md</code>, <code>diagrams.md</code>, <code>documents-and-presentations.md</code>, <code>interfaces.md</code>), and the grep should show two <code>true</code> values (<code>html</code>, <code>design-artifact</code>) and six <code>false</code> values.</p>
 <p>On the installed copy, check that the router can still see its siblings, because its handoff instructions are relative links:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/html/references
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">"\.\./html-prototype/SKILL.md"</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/html/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;\.\./html-prototype/SKILL.md&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/html/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
 </code></pre></div>
 <p>If the sibling directories are missing, <code>html</code> still works but loses the handoff, and the agent will build every artifact at the router's default fidelity.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14680,7 +14680,7 @@ ls<span class="w"> </span>.agents/hooks.json
 npm<span class="w"> </span>run<span class="w"> </span>check:antigravity
 
 <span class="c1"># Verify the safety hook blocks a destructive command</span>
-<span class="nb">printf</span><span class="w"> </span><span class="s1">'%s'</span><span class="w"> </span><span class="s1">'{"tool_args":{"CommandLine":"rm -rf /"}}'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>node<span class="w"> </span>.agents/hooks/validate-tool-call.mjs
+<span class="nb">printf</span><span class="w"> </span><span class="s1">&#39;%s&#39;</span><span class="w"> </span><span class="s1">&#39;{&quot;tool_args&quot;:{&quot;CommandLine&quot;:&quot;rm -rf /&quot;}}&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>node<span class="w"> </span>.agents/hooks/validate-tool-call.mjs
 </code></pre></div>
 <p>The last command must exit non-zero and print <code>BLOCKED by AG Kit</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

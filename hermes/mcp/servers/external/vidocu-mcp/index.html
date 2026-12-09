@@ -14528,23 +14528,23 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Endpoint:    https://mcp.vidocu.ai/
 Auth:        OAuth (protected-resource metadata) or an API key as a Bearer token
-Tools:       146 according to the vendor's docs; the mcp.so listing counts 168
+Tools:       146 according to the vendor&#39;s docs; the mcp.so listing counts 168
 Pricing:     free tier, then $19 to $149 a month; analysis draws 50 credits a minute
 </code></pre></div>
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> with no credential answers <strong>401</strong> with a short body and a challenge that carries the documentation pointer:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata="https://mcp.vidocu.ai/.well-known/oauth-protected-resource"
-body: {"error":"Unauthorized"}
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=&quot;https://mcp.vidocu.ai/.well-known/oauth-protected-resource&quot;
+body: {&quot;error&quot;:&quot;Unauthorized&quot;}
 </code></pre></div>
 <p>The protected-resource document answers <strong>200</strong> on both the bare and the trailing-slash form of that route and declares a partial scope set:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://mcp.vidocu.ai"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://api.vidocu.ai"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"videos:read"</span><span class="p">,</span><span class="s2">"videos:write"</span><span class="p">,</span><span class="s2">"projects:read"</span><span class="p">,</span><span class="s2">"projects:write"</span><span class="p">,</span>
-<span class="w">   </span><span class="s2">"subtitles:read"</span><span class="p">,</span><span class="s2">"subtitles:write"</span><span class="p">,</span><span class="s2">"export:write"</span><span class="p">,</span><span class="s2">"translate:write"</span><span class="p">,</span><span class="s2">"voiceover:write"</span><span class="p">,</span>
-<span class="w">   </span><span class="s2">"article:read"</span><span class="p">,</span><span class="s2">"article:write"</span><span class="p">,</span><span class="s2">"analyze:write"</span><span class="p">,</span><span class="s2">"tools:read"</span><span class="p">,</span><span class="s2">"tools:write"</span><span class="p">,</span>
-<span class="w">   </span><span class="s2">"jobs:read"</span><span class="p">,</span><span class="s2">"usage:read"</span><span class="p">,</span><span class="s2">"process:write"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="s2">"Vidocu MCP Server"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="s2">"https://vidocu.ai/docs/mcp"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://mcp.vidocu.ai&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://api.vidocu.ai&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;videos:read&quot;</span><span class="p">,</span><span class="s2">&quot;videos:write&quot;</span><span class="p">,</span><span class="s2">&quot;projects:read&quot;</span><span class="p">,</span><span class="s2">&quot;projects:write&quot;</span><span class="p">,</span>
+<span class="w">   </span><span class="s2">&quot;subtitles:read&quot;</span><span class="p">,</span><span class="s2">&quot;subtitles:write&quot;</span><span class="p">,</span><span class="s2">&quot;export:write&quot;</span><span class="p">,</span><span class="s2">&quot;translate:write&quot;</span><span class="p">,</span><span class="s2">&quot;voiceover:write&quot;</span><span class="p">,</span>
+<span class="w">   </span><span class="s2">&quot;article:read&quot;</span><span class="p">,</span><span class="s2">&quot;article:write&quot;</span><span class="p">,</span><span class="s2">&quot;analyze:write&quot;</span><span class="p">,</span><span class="s2">&quot;tools:read&quot;</span><span class="p">,</span><span class="s2">&quot;tools:write&quot;</span><span class="p">,</span>
+<span class="w">   </span><span class="s2">&quot;jobs:read&quot;</span><span class="p">,</span><span class="s2">&quot;usage:read&quot;</span><span class="p">,</span><span class="s2">&quot;process:write&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="s2">&quot;Vidocu MCP Server&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://vidocu.ai/docs/mcp&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>Seventeen scopes, and they are <strong>resource-scoped rather than identity-scoped</strong>, which is the opposite of the OIDC-only designs elsewhere in this catalogue: <code>videos:write</code> and <code>translate:write</code> say what the token can do to what, and a client can request the narrow set it needs.</p>
 <p>The authorization-server document is where the interesting detail lives. Its issuer is <strong><code>https://api.vidocu.ai</code></strong> while the authorization endpoint is <strong><code>https://vidocu.ai/oauth/authorize</code></strong>, so the browser sign-in happens on the product domain and the token is issued on the API domain. That two-host split is common enough to be worth flagging: a client that validates that the authorization endpoint shares the issuer's origin will refuse this server, and the fix is the client's, not the vendor's. Registration and revocation endpoints are published, authorization code and refresh grants are supported, and <strong>PKCE S256</strong> is advertised, so a public client can complete the flow with no secret at all.</p>

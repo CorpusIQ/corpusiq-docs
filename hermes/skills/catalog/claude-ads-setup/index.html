@@ -14815,22 +14815,22 @@ bash<span class="w"> </span>install.sh<span class="w"> </span>--source<span clas
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths cited in this guide returned 200 on branch main when it was written on 2026-10-29:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} ads/SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} ads/SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/agricidaniel/claude-ads/main/ads/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} ads-audit/SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} ads-audit/SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/agricidaniel/claude-ads/main/skills/ads-audit/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> on both. The capability manifest, which is the authoritative record of what a skill may read or change live, is fetchable the same way and also returned 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} capability-manifest.json\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} capability-manifest.json\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/agricidaniel/claude-ads/main/control-plane/manifests/capability-manifest.json
 </code></pre></div>
 <p>Review a skill before installing it by reading the first forty lines of its own file, which is the frontmatter and the procedure head, and compare the claimed scope against the manifest:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/agricidaniel/claude-ads/main/skills/ads-optimize/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-40
 </code></pre></div>
 <p>After an install, confirm the conductor and the platform skills landed side by side under the profile, and that the conductor still carries its routing table:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">'^ads'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;^ads&#39;</span>
 head<span class="w"> </span>-3<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ads/SKILL.md
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'^## Command routing'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ads/SKILL.md
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;^## Command routing&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ads/SKILL.md
 </code></pre></div>
 <p>Expect 34 entries in that listing, the three lines of frontmatter head showing <code>name: ads</code> and its description, and the routing heading present in the conductor, which sits around line 48 of the file.</p>
 <p>If dependencies were installed, the deterministic core reports its own version, and the suite reports its own state once a run has been recorded:</p>

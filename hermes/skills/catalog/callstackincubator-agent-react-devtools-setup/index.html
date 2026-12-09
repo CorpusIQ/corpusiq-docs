@@ -14638,7 +14638,7 @@ npx<span class="w"> </span>agent-react-devtools<span class="w"> </span>init
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw SKILL.md path below returned 200 on branch main on 2026-11-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/callstackincubator/agent-react-devtools/main/packages/agent-react-devtools/skills/react-devtools/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the skill directory and its reference files landed in place:</p>

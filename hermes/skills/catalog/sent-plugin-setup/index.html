@@ -14576,7 +14576,7 @@
 <span class="w">  </span>--skill<span class="w"> </span>sent-messaging<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--skill<span class="w"> </span>messaging-performance-analyzer
 </code></pre></div>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/sentdm/sent-plugin<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/sentdm/sent-plugin<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
 </code></pre></div>
 <p>The README is explicit that the CLI installs agent instructions only: live account reads and mutations additionally require the Sent MCP server through a compatible, authorized client. The Claude Code route is the plugin marketplace, and a local checkout can be loaded directly for development:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add sentdm/sent-plugin
@@ -14739,9 +14739,9 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-29:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} analyzer\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} analyzer\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/sentdm/sent-plugin/main/claude-plugins/sent/skills/messaging-performance-analyzer/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} webhook\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} webhook\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/sentdm/sent-plugin/main/claude-plugins/sent/skills/sent-webhook-engineer/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Those URLs are the Claude Code adapter copies, which is what the pack sampled; the canonical file for the same skill sits at <code>packages/sent/skills/&lt;name&gt;/SKILL.md</code> and carries the identical frontmatter. Read one before installing, because the description is the whole routing contract: a good Sent skill description names the trigger phrases, the MCP tools it will call and the skill it should hand off to.</p>

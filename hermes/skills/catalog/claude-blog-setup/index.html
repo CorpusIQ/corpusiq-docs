@@ -14735,7 +14735,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>It should open with <code>name: blog</code> and a description that names the sub-skills, the 100-point scoring and the five agents, which is how you confirm you have the orchestrator and not a leftover file.</p>
 <p>After install, confirm the skill count. The tree holds 32 skill directories besides the brain, so a <code>blog</code> prefix count of 32 is the expected shape:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^blog'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^blog&#39;</span>
 </code></pre></div>
 <p>Then run <code>/blog</code> in the session and check that the command list matches the README's six groups. If the command list is empty, the plugin installed but Claude Code has not restarted, and the skills are not loaded yet.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

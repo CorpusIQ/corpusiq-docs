@@ -14588,9 +14588,9 @@ Brief overview of what this skill covers.
 <h2 id="cron-template">Cron Template<a class="headerlink" href="#cron-template" title="Anchor link to this section">&para;</a></h2>
 <p>Schedule recurring tasks with <code>hermes cron create</code>. The schedule and the prompt are positional arguments, not flags:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Daily at 9 AM</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 9 * * *"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"Generate the daily activity report and email it"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--name<span class="w"> </span><span class="s2">"daily-report"</span><span class="w"> </span><span class="se">\</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 9 * * *&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;Generate the daily activity report and email it&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--name<span class="w"> </span><span class="s2">&quot;daily-report&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--deliver<span class="w"> </span><span class="nb">local</span>
 </code></pre></div>
 <p><code>--deliver</code> accepts <code>origin</code>, <code>local</code>, <code>telegram</code>, <code>discord</code>, <code>signal</code>, <code>platform:chat_id</code>, <code>bot-chat[:profile]</code>, or <code>room:&lt;room_id&gt;[@profile]</code>. To run the job under a different profile, set the profile for that invocation with <code>HERMES_PROFILE=default hermes cron create ...</code>, or change the sticky default with <code>hermes profile use default</code>. Add <code>--skill &lt;name&gt;</code> (repeatable) to attach skills, or <code>--script &lt;file&gt; --no-agent</code> for a script-only job that never wakes the model.</p>

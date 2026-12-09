@@ -14643,7 +14643,7 @@ Tools:         12 listed, 10 driven in this pass
 <p>Keyless at the handshake, keyed at the call.</p>
 <p><code>initialize</code> answered <strong>200</strong> with no credential and <code>tools/list</code> returned all <strong>twelve</strong> tools with their schemas. A <code>tools/call</code> with no key answered a JSON-RPC error rather than a silent empty result:</p>
 <div class="highlight"><pre><span></span><code>Esta tool requiere autorización. Conseguí una key de prueba con
-POST .../v1/keys (sin registro) y mandala como "Authorization: Bearer ***"
+POST .../v1/keys (sin registro) y mandala como &quot;Authorization: Bearer ***&quot;
 </code></pre></div>
 <p>That route exists and works. <code>POST /v1/keys</code> with an empty JSON body returned a key, fifty credits, and a checkout URL in one response, with no email and no account. The same key and the same balance cover the author's three APIs (AR Tools, Índices AR and Direcciones AR), which is the right shape for a suite: one credential, one ledger, three surfaces.</p>
 <p>Ten of the twelve tools were driven with that key, and two were left alone on purpose: <code>ejecutar</code> runs JavaScript in a sandbox with the same authenticated API object, and <code>comprar_creditos</code> opens a checkout page. Neither is needed to measure the product.</p>
@@ -14750,7 +14750,7 @@ ipc_mensual  dato 2026-10-31  2.2 %  (asked on 2026-11-18)
 <div class="highlight"><pre><span></span><code>plazo_fijo  1,000,000 ARS, 30 days, no tna supplied
   TNA 24 % from the best of 33 banks reporting (Banco BICA), TEM 1.97, TEA 26.83
   interest 19,726.03, total 1,019,726.03
-  against IPC 2.2 % for the term: real return -0.22 %, "le_gana" false
+  against IPC 2.2 % for the term: real return -0.22 %, &quot;le_gana&quot; false
 </code></pre></div>
 <p>The interest is simple interest on a 365-day basis: 1,000,000 times 0.24 times 30 over 365 is 19,726.03 to the cent. The server chose the best rate of the day rather than a default, said which bank it came from, counted the banks, and compared the outcome with the most recent measured inflation instead of assuming a peso return is a real one. Its own notes are honest about the two limits: the rates are what each bank reports to the BCRA for that term and amount and home banking may differ, and the comparison assumes one inflation rate holds for the whole term.</p>
 <p><code>intereses_judiciales</code> is the more interesting one, because Argentine judicial interest changed shape recently and the old habit of applying a plain rate is now wrong:</p>
@@ -14779,11 +14779,11 @@ ipc_mensual  dato 2026-10-31  2.2 %  (asked on 2026-11-18)
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Add the remote endpoint. The handshake needs no credential; the calls do.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"indices-ar"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://indices-ar-api-103907796853.us-east1.run.app/mcp"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bearer ${INDICES_AR_KEY}"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;indices-ar&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://indices-ar-api-103907796853.us-east1.run.app/mcp&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer ${INDICES_AR_KEY}&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
@@ -14791,7 +14791,7 @@ ipc_mensual  dato 2026-10-31  2.2 %  (asked on 2026-11-18)
 </code></pre></div>
 <p>Get the key once, with no account:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>https://indices-ar-api-103907796853.us-east1.run.app/v1/keys<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-H<span class="w"> </span><span class="s1">'Content-Type: application/json'</span><span class="w"> </span>-d<span class="w"> </span><span class="s1">'{}'</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s1">&#39;Content-Type: application/json&#39;</span><span class="w"> </span>-d<span class="w"> </span><span class="s1">&#39;{}&#39;</span>
 </code></pre></div>
 <p>The response contains <code>key</code> (shown once), <code>credits: 50</code>, and a <code>checkout_url</code>. The key works on all three APIs of the suite, so the same value can be reused for AR Tools and Direcciones AR rather than minting three balances.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>

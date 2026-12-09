@@ -14647,10 +14647,10 @@ cp<span class="w"> </span>-R<span class="w"> </span>/tmp/swiftui-agent-skill/swi
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The two raw paths below returned 200 on branch main when this guide was written on 2026-11-02. The second matters, because a skill installed without its references is half an install:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"https://raw.githubusercontent.com/twostraws/swiftui-agent-skill/main/swiftui-pro/SKILL.md"</span>
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} references/api.md\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"https://raw.githubusercontent.com/twostraws/swiftui-agent-skill/main/swiftui-pro/references/api.md"</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;https://raw.githubusercontent.com/twostraws/swiftui-agent-skill/main/swiftui-pro/SKILL.md&quot;</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} references/api.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;https://raw.githubusercontent.com/twostraws/swiftui-agent-skill/main/swiftui-pro/references/api.md&quot;</span>
 </code></pre></div>
 <p>After a clone, confirm the shape of the install rather than the file count alone:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/twostraws/swiftui-agent-skill.git<span class="w"> </span>/tmp/swiftui-pro

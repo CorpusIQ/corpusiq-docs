@@ -14573,8 +14573,8 @@
 </code></pre></div>
 <p>Installation only delivers the instructions. Rendering needs a Remotion project, and the skills drive it from the shell. <code>chart-animation</code> documents the render-and-inspect loop it expects the agent to follow:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>remotion<span class="w"> </span>compositions
-npx<span class="w"> </span>remotion<span class="w"> </span>still<span class="w"> </span>Race<span class="w"> </span>out/f-mid.png<span class="w"> </span>--frame<span class="o">=</span><span class="m">90</span><span class="w"> </span>--props<span class="o">=</span><span class="s1">'{"data":[...]}'</span>
-npx<span class="w"> </span>remotion<span class="w"> </span>render<span class="w"> </span>Race<span class="w"> </span>out/race.mp4<span class="w"> </span>--props<span class="o">=</span><span class="s1">'{"data":[...]}'</span>
+npx<span class="w"> </span>remotion<span class="w"> </span>still<span class="w"> </span>Race<span class="w"> </span>out/f-mid.png<span class="w"> </span>--frame<span class="o">=</span><span class="m">90</span><span class="w"> </span>--props<span class="o">=</span><span class="s1">&#39;{&quot;data&quot;:[...]}&#39;</span>
+npx<span class="w"> </span>remotion<span class="w"> </span>render<span class="w"> </span>Race<span class="w"> </span>out/race.mp4<span class="w"> </span>--props<span class="o">=</span><span class="s1">&#39;{&quot;data&quot;:[...]}&#39;</span>
 </code></pre></div>
 <p>The repository also ships a verification toolkit in its root <code>scripts/</code> folder, and each SKILL.md points at it: <code>contact-sheet.sh</code> tiles frames into one sheet for review, and <code>probe-mp4.sh</code> asserts the encoded file's resolution, codec, frame rate and duration. Both sit outside the skill directories, so clone the repository if you want them alongside the skills.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

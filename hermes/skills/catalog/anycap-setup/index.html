@@ -14566,7 +14566,7 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the CLI, the Agent Skill and authenticate:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://anycap.ai/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
-npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>anycap-ai/anycap<span class="w"> </span>-s<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-g<span class="w"> </span>-y
+npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>anycap-ai/anycap<span class="w"> </span>-s<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-g<span class="w"> </span>-y
 anycap<span class="w"> </span>login
 anycap<span class="w"> </span>status
 </code></pre></div>
@@ -14670,8 +14670,8 @@ anycap<span class="w"> </span>status
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the skills on the main branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/anycap-ai/anycap/main/skills/anycap-media-production/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/anycap-ai/anycap/main/skills/anycap-deepresearch/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/anycap-ai/anycap/main/skills/anycap-ai-tool-seo/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/anycap-ai/anycap/main/skills/anycap-deepresearch/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/anycap-ai/anycap/main/skills/anycap-ai-tool-seo/SKILL.md
 </code></pre></div>
 <p>Skills live at skills/<name>/SKILL.md on main. Confirm the CLI is healthy with anycap status after login.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

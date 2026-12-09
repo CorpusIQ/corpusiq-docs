@@ -14573,7 +14573,7 @@
 </code></pre></div>
 <p>The README then points at the CLI the skills actually call. Each skill's <code>compatibility</code> line names it, and remote sessions need a key:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>browse
-<span class="nb">export</span><span class="w"> </span><span class="nv">BROWSERBASE_API_KEY</span><span class="o">=</span><span class="s2">"your-key"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">BROWSERBASE_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key&quot;</span>
 </code></pre></div>
 <p>Neither route knows about Hermes, so the durable install for this profile is a directory copy. Clone shallow and copy the skill directories, not the files, so each <code>SKILL.md</code> keeps its <code>scripts/</code> neighbours:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/browserbase/skills.git<span class="w"> </span>/tmp/browserbase-skills
@@ -14739,7 +14739,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/browserbase-skills/skil
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the core skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} browser\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} browser\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/browserbase/skills/main/skills/browser/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the count and that <code>scripts/</code> came along, since <code>browser-trace</code>, <code>browser-to-api</code> and <code>webmcp-gen</code> lose most of their value without it:</p>

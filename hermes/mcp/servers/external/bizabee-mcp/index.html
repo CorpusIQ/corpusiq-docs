@@ -14640,8 +14640,8 @@ Pricing:       Free $0 with welcome credits; Pro $20/mo; Scale $99/mo
 <p><strong>The MCP surface is narrower than the product, and that is worth saying plainly.</strong> The vendor's homepage sells lead pages plus social posts that Bizabee writes, schedules and publishes, with pixel and UTM tracking. The MCP server exposes the pages half only. There is no tool that creates a post, schedules one, or reads analytics.</p>
 <h2 id="the-generation-driven-end-to-end">The generation, driven end to end<a class="headerlink" href="#the-generation-driven-end-to-end" title="Anchor link to this section">&para;</a></h2>
 <p>One call, with the smallest useful brief and <code>goal: bookings</code>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"A dog grooming salon in Scottsdale Arizona offering mobile appointments, priced from $60."</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"goal"</span><span class="p">:</span><span class="w"> </span><span class="s2">"bookings"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;A dog grooming salon in Scottsdale Arizona offering mobile appointments, priced from $60.&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;goal&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;bookings&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>It answered <strong>200</strong> in about a second with <code>status: queued</code>, a <code>page_id</code>, a <code>claim_url</code> carrying a signed token, <code>ownership_status: guest</code>, and <code>poll_after_ms: 25000</code>. Three polls later, at roughly <strong>75 seconds</strong>, the page was ready:</p>
 <table>

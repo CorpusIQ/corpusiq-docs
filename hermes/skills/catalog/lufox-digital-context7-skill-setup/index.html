@@ -14639,7 +14639,7 @@ git<span class="w"> </span>clone<span class="w"> </span>https://github.com/lufox
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/lufox-digital/context7-skill/main/skills/context7/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/lufox-digital/context7-skill/main/skills/context7/scripts/context7.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}"</span><span class="w"> </span>https://skills.sh/lufox-digital/context7-skill
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}&quot;</span><span class="w"> </span>https://skills.sh/lufox-digital/context7-skill
 </code></pre></div>
 <p>The context7 SKILL.md, the context7.sh wrapper, and the skills.sh source page all resolve (the SKILL.md path and the source page return 200).</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14646,7 +14646,7 @@ ln<span class="w"> </span>-s<span class="w"> </span>~/dev/unslop/SKILL.md<span c
 <p>Expect YAML frontmatter naming the skill, then the audit and two-pass rewrite flow. Because the file sits at the repository root, there is no <code>skills/unslop/</code> directory to look for; a raw URL with a <code>skills/</code> segment returns 404.</p>
 <p>After install, confirm the skill is where your agent scans, then run one scanner directly from the clone to prove the scripts work without any agent in the loop:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.agents/skills/unslop/SKILL.md
-<span class="nb">printf</span><span class="w"> </span><span class="s2">"Here's the thing: the data tells a story.\n"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>python3<span class="w"> </span>~/dev/unslop/scripts/banned_phrase_scan.py
+<span class="nb">printf</span><span class="w"> </span><span class="s2">&quot;Here&#39;s the thing: the data tells a story.\n&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>python3<span class="w"> </span>~/dev/unslop/scripts/banned_phrase_scan.py
 </code></pre></div>
 <p>The first command confirms placement. The second should return <code>total_violations: 2</code> with one <code>throat_clearing</code> hit and one <code>false_agency</code> hit, both marked <code>hard</code>. Run it from the clone rather than from a copied single file, because the scanner imports a sibling module (<code>_lang.py</code>) that lives in the same <code>scripts/</code> directory.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

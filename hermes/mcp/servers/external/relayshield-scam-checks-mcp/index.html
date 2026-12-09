@@ -14628,14 +14628,14 @@ Family:      relayshield-firewall 0.3.0 (50 free calls, then $49/month),
 <p><code>check_link</code> on our own domain:</p>
 <div class="highlight"><pre><span></span><code>[UNKNOWN] https://corpusiq.io
 Signals: IOC corpus=False | threat feeds=False | domain age=Noned
-Note: the best verdict this check returns is 'unknown' - absence of
+Note: the best verdict this check returns is &#39;unknown&#39; - absence of
 evidence is not evidence of absence.
 </code></pre></div>
 <p>Three things are right and one is broken. Right: the verdict is <code>UNKNOWN</code> rather than <code>CLEAN</code>, the tool prints the two signals it consulted and both their values, and the note says the quiet part out loud. Broken: <strong><code>domain age=Noned</code></strong> - the string is a template that appends <code>d</code> to a null value, so "domain age" is both unavailable and unreadable. A signal the tool advertises and cannot fill is a defect, not a flourish.</p>
 <p><code>check_wallet</code> on the zero address returns the same discipline for crypto:</p>
 <div class="highlight"><pre><span></span><code>Address: 0x0000000000000000000000000000000000000000
 Chain: evm | Risk: LOW
-- No flags: nothing known against this address (verdict 'unknown', not 'safe').
+- No flags: nothing known against this address (verdict &#39;unknown&#39;, not &#39;safe&#39;).
 </code></pre></div>
 <p>"Risk: LOW" on an all-zero address would be alarming if the qualifier were missing. It is not missing, and the tool says which verdict it is giving.</p>
 <h2 id="where-the-batch-path-misbehaves">Where the batch path misbehaves<a class="headerlink" href="#where-the-batch-path-misbehaves" title="Anchor link to this section">&para;</a></h2>
@@ -14648,9 +14648,9 @@ Chain: evm | Risk: LOW
 </code></pre></div>
 <p>The count says <strong>one</strong> checked, <strong>one</strong> incomplete. The lookalike domain was checked and then printed again as not checked, while <code>example.com</code> was correctly skipped with its reason. A reader cannot tell which of the two links actually went to the corpus. <strong>Recorded as a defect: the batch result set and the batch count disagree, and one input appears twice with opposite dispositions.</strong> The single-URL path does not exhibit it, and every guide fact below comes from single calls.</p>
 <p>Bad input is refused cleanly and in band:</p>
-<div class="highlight"><pre><span></span><code>Error executing tool check_link: {"ok": false, "status_code": 400,
- "body": "{\"ok\": false, \"error\": \"url is required and must start with
- http:// or https://, or pass urls[] to check several at once\"}"}
+<div class="highlight"><pre><span></span><code>Error executing tool check_link: {&quot;ok&quot;: false, &quot;status_code&quot;: 400,
+ &quot;body&quot;: &quot;{\&quot;ok\&quot;: false, \&quot;error\&quot;: \&quot;url is required and must start with
+ http:// or https://, or pass urls[] to check several at once\&quot;}&quot;}
 </code></pre></div>
 <p>That is a specific rule with the remedy attached, which is what an agent needs to correct itself.</p>
 <h2 id="breach-exposure-and-what-a-test-address-teaches">Breach exposure, and what a test address teaches<a class="headerlink" href="#breach-exposure-and-what-a-test-address-teaches" title="Anchor link to this section">&para;</a></h2>
@@ -14661,7 +14661,7 @@ Chain: evm | Risk: LOW
 <div class="highlight"><pre><span></span><code>Claimed sender: ceo@corpusiq.io
 Risk: low | Score: 0
 Note: heuristic verdict over the fields you supplied - it never answers
-'safe', and a 'low' score on a vague forward is 'unknown', not 'legitimate'.
+&#39;safe&#39;, and a &#39;low&#39; score on a vague forward is &#39;unknown&#39;, not &#39;legitimate&#39;.
 </code></pre></div>
 <p>A score of <strong>0</strong> on that message is the single most useful thing in this guide. The tool scores <strong>the fields you give it</strong> - sender, display name, reply-to, links, attachment names - and a subject and body that read like a scam carry no weight on their own. An operator who forwards "is this email safe" and receives <code>Risk: low</code> will read it as clearance unless they understand the tool's scope. <strong>Feed it the reply-to, the links and the attachment names; a bare body is not a check.</strong></p>
 <p>The vendor says this in the note, which is why the tool deserves the four stars rather than two. The failure is in how a score reads to a human, not in what the tool claimed.</p>

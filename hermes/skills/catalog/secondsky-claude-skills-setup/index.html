@@ -14753,14 +14753,14 @@ npx<span class="w"> </span>skills<span class="w"> </span>remove<span class="w"> 
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. That file is also the best sample of house style: read the <code>description</code> field, because it carries the trigger phrases the agent routes on, and check whether an <code>allowed-tools</code> line is present before you plan to run the skill unattended.</p>
 <p>After installing, confirm what landed. The profile count should rise by exactly the number of skills you asked for, since each plugin holds one or more skill directories:</p>
 <div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 head<span class="w"> </span>-6<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/api-authentication/SKILL.md
-grep<span class="w"> </span>-c<span class="w"> </span><span class="s2">""</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/api-authentication/SKILL.md
+grep<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/api-authentication/SKILL.md
 </code></pre></div>
 <p>A good copy shows <code>name: api-authentication</code>, a description naming JWT, OAuth 2.0 and API keys, and a body that opens with the authentication methods section rather than a redirect to another file. Skills are large, so the line count matters: anything over a few hundred lines with <code>references/</code> beside it is meant to be read progressively, not pasted whole into a prompt.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

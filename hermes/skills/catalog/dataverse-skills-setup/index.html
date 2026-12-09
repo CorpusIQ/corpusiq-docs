@@ -14567,10 +14567,10 @@
 <p>One gap is worth knowing before you install: the tree carries 10 <code>SKILL.md</code> files, and <code>dv-python-sdk</code> is indexed but has no matching folder, so its documentation lives somewhere other than the skill tree.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The quick install is a single command that takes all skills and asks which agent to install into:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>microsoft/Dataverse-skills<span class="w"> </span>-s<span class="w"> </span><span class="s2">"*"</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>microsoft/Dataverse-skills<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;*&quot;</span>
 </code></pre></div>
 <p>Add <code>-g</code> to install globally so the skills are available in every project:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>microsoft/Dataverse-skills<span class="w"> </span>-s<span class="w"> </span><span class="s2">"*"</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>microsoft/Dataverse-skills<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;*&quot;</span><span class="w"> </span>-g
 </code></pre></div>
 <p>The repository also carries plugin manifests, so an agent that reads plugins can load it directly from the clone, and JetBrains IDEs have a native listing. After installing, the intended first step is to ask the agent to "Connect to Dataverse": the <code>dv-connect</code> skill fetches the helper scripts, walks through authentication and registers the MCP server.</p>
 <p>You need a Dataverse environment. That comes through Power Apps, Dynamics 365 or a Power Platform plan, and the README points at the free Power Apps Developer Plan for a trial environment.</p>
@@ -14677,7 +14677,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/microsoft/Dataverse-skills/main/.github/plugins/dataverse/skills/dv-overview/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-6
 </code></pre></div>
 <p>Check the connect skill as well, since it is the one that writes configuration:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/microsoft/Dataverse-skills/main/.github/plugins/dataverse/skills/dv-connect/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/microsoft/Dataverse-skills/main/.github/plugins/dataverse/skills/dv-connect/SKILL.md
 </code></pre></div>
 <p>After installing, ask the agent which skills it sees. The overview should be loaded first and the eight specialists should be present; a partial install that skips the overview leaves skills that answer without routing.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14573,7 +14573,7 @@
 <p>The install script copies source files, installs npm dependencies and creates a wrapper at <code>~/teneo-skill/teneo</code>. A wallet is auto-generated on first use; fund it with USDC to query paid agents or deploy your own. Then discover agents:</p>
 <div class="highlight"><pre><span></span><code>~/teneo-skill/teneo<span class="w"> </span>--version
 ~/teneo-skill/teneo<span class="w"> </span>list-agents
-~/teneo-skill/teneo<span class="w"> </span>list-agents<span class="w"> </span>--search<span class="w"> </span><span class="s2">"swap"</span>
+~/teneo-skill/teneo<span class="w"> </span>list-agents<span class="w"> </span>--search<span class="w"> </span><span class="s2">&quot;swap&quot;</span>
 ~/teneo-skill/teneo<span class="w"> </span>info<span class="w"> </span>&lt;agentId&gt;
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14695,7 +14695,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the CLI skill and one agent skill on the <code>main</code> branch before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/TeneoProtocolAI/teneo-skills/main/skills/teneo-cli/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/TeneoProtocolAI/teneo-skills/main/skills/agents/teneo-agent-amazon/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/TeneoProtocolAI/teneo-skills/main/skills/agents/teneo-agent-amazon/SKILL.md
 </code></pre></div>
 <p>The CLI skill lives at <code>skills/teneo-cli/SKILL.md</code>, and each auto-generated agent skill lives under <code>skills/agents/teneo-agent-&lt;name&gt;/SKILL.md</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

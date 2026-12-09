@@ -14734,8 +14734,8 @@ pip<span class="w"> </span>install<span class="w"> </span>composio<span class="w
 <span class="w">         </span>.agents/skills/repo-guidance/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>.agents/skills/typescript-sdk/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>AGENTS.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/ComposioHQ/composio/next/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/ComposioHQ/composio/next/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Read two of them before copying anything: the router decides product and job, and <code>AGENTS.md</code> carries the skill routing table that maps a request to the smallest relevant skill:</p>
@@ -14744,7 +14744,7 @@ pip<span class="w"> </span>install<span class="w"> </span>composio<span class="w
 <li>https://raw.githubusercontent.com/ComposioHQ/composio/next/AGENTS.md</li>
 </ul>
 <p>After the copy, confirm what landed and that the frontmatter names match the directory names:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-cE<span class="w"> </span><span class="s1">'^(typescript-|python-|cli-|cross-sdk|repo-guidance|docs-decisions|good-docs|skill-maintenance|bug-fixing|composio)'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-cE<span class="w"> </span><span class="s1">&#39;^(typescript-|python-|cli-|cross-sdk|repo-guidance|docs-decisions|good-docs|skill-maintenance|bug-fixing|composio)&#39;</span>
 head<span class="w"> </span>-3<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/repo-guidance/SKILL.md
 </code></pre></div>
 <p>For the CLI side, <code>composio login</code> is the documented first call after install, and <code>composio search</code> is the documented way to find a tool rather than guess a slug. Check the binary is on PATH in a new shell before debugging anything else, since the installer only writes the PATH block for future terminals.</p>

@@ -14570,7 +14570,7 @@ unzip<span class="w"> </span>skill-name.zip<span class="w"> </span>-d<span class
 </code></pre></div>
 <p>Check the zip against the release manifest (SHA-256) before unzipping:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-LO<span class="w"> </span>https://github.com/markpitt/claude-skills/releases/latest/download/manifest.json
-jq<span class="w"> </span>-r<span class="w"> </span><span class="s1">'.skills[] | select(.file == "skill-name.zip") | "\(.sha256)  \(.file)"'</span><span class="w"> </span>manifest.json<span class="w"> </span><span class="p">|</span><span class="w"> </span>sha256sum<span class="w"> </span>-c<span class="w"> </span>-
+jq<span class="w"> </span>-r<span class="w"> </span><span class="s1">&#39;.skills[] | select(.file == &quot;skill-name.zip&quot;) | &quot;\(.sha256)  \(.file)&quot;&#39;</span><span class="w"> </span>manifest.json<span class="w"> </span><span class="p">|</span><span class="w"> </span>sha256sum<span class="w"> </span>-c<span class="w"> </span>-
 </code></pre></div>
 <p>On macOS, use <code>shasum -a 256 -c -</code> in place of <code>sha256sum -c -</code>. For one project only, unzip into that project's <code>.claude/skills/</code> instead. Alternatively, copy a skill straight from a group clone:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/markpitt/claude-skills-dotnet.git

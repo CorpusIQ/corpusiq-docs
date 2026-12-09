@@ -14569,7 +14569,7 @@
 pnpm<span class="w"> </span>build
 </code></pre></div>
 <p>It does not document a <code>npx skills</code> command for the agent skills, so install them explicitly:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>woocommerce/woocommerce<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'woocommerce-backend-dev'</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>woocommerce/woocommerce<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;woocommerce-backend-dev&#39;</span><span class="w"> </span>-g
 </code></pre></div>
 <p>Install the full set with <code>--skill '*'</code> instead of a single name.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14652,8 +14652,8 @@ pnpm<span class="w"> </span>build
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe skills on the <code>trunk</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/woocommerce/woocommerce/trunk/.ai/skills/woocommerce-backend-dev/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/woocommerce/woocommerce/trunk/.ai/skills/woocommerce-code-review/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/woocommerce/woocommerce/trunk/.ai/skills/woocommerce-performance/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/woocommerce/woocommerce/trunk/.ai/skills/woocommerce-code-review/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/woocommerce/woocommerce/trunk/.ai/skills/woocommerce-performance/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>.ai/skills/&lt;name&gt;/SKILL.md</code> on <code>trunk</code>; use <code>trunk</code>, not <code>main</code>, when constructing raw URLs.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14541,16 +14541,16 @@ Operator:      xolqy.com, the team that builds and runs the service
 </code></pre></div>
 <h2 id="the-gate-measured-in-two-documents">The gate, measured in two documents<a class="headerlink" href="#the-gate-measured-in-two-documents" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>POST initialize</code> answered <strong>401</strong> with the challenge in the header rather than in a body:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm="OAuth",
-  resource_metadata="https://photoproof.io/.well-known/oauth-protected-resource/mcp",
-  scope="galleries:read galleries:write"
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm=&quot;OAuth&quot;,
+  resource_metadata=&quot;https://photoproof.io/.well-known/oauth-protected-resource/mcp&quot;,
+  scope=&quot;galleries:read galleries:write&quot;
 </code></pre></div>
 <p>Following the named path returned the protected-resource document, and this is the part that saves a client from guessing:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://photoproof.io/mcp"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://photoproof.io"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"galleries:read"</span><span class="p">,</span><span class="s2">"galleries:write"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="s2">"photoproof.io"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://photoproof.io/mcp&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://photoproof.io&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;galleries:read&quot;</span><span class="p">,</span><span class="s2">&quot;galleries:write&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="s2">&quot;photoproof.io&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>The authorization-server metadata on the same host then completes the picture: <code>authorization_endpoint</code> <code>/oauth/authorize</code>, <code>token_endpoint</code> <code>/oauth/token</code>, <code>registration_endpoint</code> <code>/oauth/register</code>, <code>response_types</code> <code>code</code> only, <code>grant_types</code> <code>authorization_code</code> and <code>refresh_token</code>, token auth methods <code>client_secret_basic</code>, <code>client_secret_post</code> and <strong><code>none</code></strong>, <code>code_challenge_methods</code> <strong><code>S256</code> only</strong>, a revocation endpoint, and the <code>iss</code> authorization-response parameter supported.</p>
 <p>Two scopes in a read and write pair is the cleanest delegation story in this catalog: <strong>a reporting assistant can hold <code>galleries:read</code> and never be able to create or change a gallery</strong>, while the working assistant holds both. No wildcard scope, no account-wide token, and nothing in either document suggests a permission beyond galleries. The <code>none</code> token auth method and the registration endpoint together mean a client can onboard itself without a shared secret, which is what makes this usable from a personal assistant rather than only from a registered partner.</p>

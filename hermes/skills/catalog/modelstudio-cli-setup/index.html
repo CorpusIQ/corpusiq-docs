@@ -14683,11 +14683,11 @@ bl<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </sp
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw paths below returned 200 on branch main when this guide was written on 2026-10-29:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} bailian-cli\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} bailian-cli\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/modelstudioai/cli/main/skills/bailian-cli/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} protocol\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} protocol\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/modelstudioai/cli/main/skills/bailian-protocol/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} bailian-kb\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} bailian-kb\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/modelstudioai/cli/main/packages/bailian-kb-dsh/skills/bailian-kb/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> on each. After install, confirm the canonical copy and the lock file, then ask the CLI to diff local state against the registry:</p>
@@ -14699,7 +14699,7 @@ bl<span class="w"> </span>skill<span class="w"> </span>list<span class="w"> </sp
 <p>The installer fans each skill out to every supported agent it detects, and Hermes Agent is on that list through <code>getHermesHome</code>, which reads <code>HERMES_HOME</code> first. Export the profile before installing if you want the copy there rather than in the default home:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">HERMES_HOME</span><span class="o">=</span>~/.hermes/profiles/corpusiq
 bl<span class="w"> </span>skill<span class="w"> </span>init
-ls<span class="w"> </span><span class="s2">"</span><span class="nv">$HERMES_HOME</span><span class="s2">/skills/bailian-cli/SKILL.md"</span>
+ls<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HERMES_HOME</span><span class="s2">/skills/bailian-cli/SKILL.md&quot;</span>
 </code></pre></div>
 <p>To review a skill before installing it, read the raw file directly and check that the frontmatter still declares the binary dependency and a version:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/modelstudioai/cli/main/skills/bailian-cli/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-30

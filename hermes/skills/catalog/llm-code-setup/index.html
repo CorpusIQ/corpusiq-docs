@@ -14711,8 +14711,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>llm-code/skills/vite<span cl
 <p>Probe the paths before installing, on branch <code>master</code>. The four below returned 200 when this guide was written, and every row in the table above resolves at <code>skills/&lt;name&gt;/SKILL.md</code> on the same branch:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/react-testing-library/SKILL.md<span class="w"> </span>skills/skill-master/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/vite/SKILL.md<span class="w"> </span>skills/openspec/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/itechmeat/llm-code/master/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/itechmeat/llm-code/master/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>The two to read first are <code>skill-master</code>, because it defines the format everything else follows, and <code>react-testing-library</code>, the most installed skill and a fair sample of how much reference depth a directory carries:</p>

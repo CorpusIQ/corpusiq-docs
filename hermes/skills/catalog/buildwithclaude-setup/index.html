@@ -14577,8 +14577,8 @@
 <p>The manual path clones the repository and copies the markdown files into the Claude Code directories:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/davepoon/buildwithclaude.git
 <span class="nb">cd</span><span class="w"> </span>buildwithclaude
-find<span class="w"> </span>plugins/agents-*/agents<span class="w"> </span>-name<span class="w"> </span><span class="s2">"*.md"</span><span class="w"> </span>-exec<span class="w"> </span>cp<span class="w"> </span><span class="o">{}</span><span class="w"> </span>~/.claude/agents/<span class="w"> </span><span class="se">\;</span>
-find<span class="w"> </span>plugins/commands-*/commands<span class="w"> </span>-name<span class="w"> </span><span class="s2">"*.md"</span><span class="w"> </span>-exec<span class="w"> </span>cp<span class="w"> </span><span class="o">{}</span><span class="w"> </span>~/.claude/commands/<span class="w"> </span><span class="se">\;</span>
+find<span class="w"> </span>plugins/agents-*/agents<span class="w"> </span>-name<span class="w"> </span><span class="s2">&quot;*.md&quot;</span><span class="w"> </span>-exec<span class="w"> </span>cp<span class="w"> </span><span class="o">{}</span><span class="w"> </span>~/.claude/agents/<span class="w"> </span><span class="se">\;</span>
+find<span class="w"> </span>plugins/commands-*/commands<span class="w"> </span>-name<span class="w"> </span><span class="s2">&quot;*.md&quot;</span><span class="w"> </span>-exec<span class="w"> </span>cp<span class="w"> </span><span class="o">{}</span><span class="w"> </span>~/.claude/commands/<span class="w"> </span><span class="se">\;</span>
 </code></pre></div>
 <p>Restart Claude Code afterward. For non-Claude runtimes there is no packaged installer: the skill, agent, command and hook files are plain markdown, so the practical path is to read the SKILL.md files you want and adapt them into your own agent's skill directory.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15120,7 +15120,7 @@ find<span class="w"> </span>plugins/commands-*/commands<span class="w"> </span>-
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-27:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/all-skills/skills/anti-ui-slop/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the plugin layout and read a skill before adapting it:</p>

@@ -14580,10 +14580,10 @@ Directory:    mcp.so, submitted by SocialTap, category Data and Analytics
 <p>Errors carry <code>code</code>, <code>retryable</code>, <code>retry-after</code>, <code>param</code>, <code>remediation</code> and <code>doc_url</code>, and the documented rule is to branch on <code>code</code> and never on <code>message</code>. POSTs take an <code>idempotency-key</code> so a retry runs the work once, and webhook deliveries are signed with Standard Webhooks, verified on the raw body.</p>
 <h2 id="connecting-it">Connecting it<a class="headerlink" href="#connecting-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"socialtap"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://socialtap.dev/mcp"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;socialtap&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://socialtap.dev/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

@@ -14583,7 +14583,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>/tmp/playwright-skill-main/s
 <p>That setup step is the one the README and SKILL.md both prescribe: <code>npm run setup</code> expands to <code>npm install &amp;&amp; npx playwright install chromium</code>. SKILL.md also offers <code>npm run install-all-browsers</code> when Firefox or WebKit is required. Node.js 20 or newer is a hard prerequisite, and the first setup needs network access to download Playwright and the Chromium build. Before running scripts, export the directory containing <code>SKILL.md</code>, since the executor and helper paths are built from it:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SKILL_DIR</span><span class="o">=</span>~/.hermes/profiles/corpusiq/skills/playwright-skill
 <span class="nb">export</span><span class="w"> </span><span class="nv">PW_ARTIFACT_DIR</span><span class="o">=</span>~/playwright-artifacts
-node<span class="w"> </span><span class="s2">"</span><span class="nv">$SKILL_DIR</span><span class="s2">/run.js"</span><span class="w"> </span>tests/smoke.js
+node<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$SKILL_DIR</span><span class="s2">/run.js&quot;</span><span class="w"> </span>tests/smoke.js
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14649,7 +14649,7 @@ node<span class="w"> </span><span class="s2">"</span><span class="nv">$SKILL_DIR
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw SKILL.md path below returned 200 on the main branch when this guide was written:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/lackeyjb/playwright-skill/main/skills/playwright-skill/SKILL.md
 </code></pre></div>
 <p>Confirm the directory landed with the files the executor needs, not just the markdown. The frontmatter names the skill <code>playwright-skill</code>, version 5.0.0, with <code>license: MIT</code> and an <code>allowed-tools</code> line of <code>Bash(node:*) Bash(npm:*) Read Write</code>:</p>

@@ -14544,10 +14544,10 @@ Billing:     per call, at the Apify Store list price of the underlying Actor
 </code></pre></div>
 <h2 id="what-was-measured">What was measured<a class="headerlink" href="#what-was-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> and <code>tools/list</code> both answer <strong>HTTP 200</strong> with no credential, so the tool surface is public and an agent can decide whether it wants the server before anyone signs in:</p>
-<div class="highlight"><pre><span></span><code>initialize  -&gt; 200  {"name":"steadyscrape-seo-data","title":"SteadyScrape SEO Data","version":"0.2.0"}
+<div class="highlight"><pre><span></span><code>initialize  -&gt; 200  {&quot;name&quot;:&quot;steadyscrape-seo-data&quot;,&quot;title&quot;:&quot;SteadyScrape SEO Data&quot;,&quot;version&quot;:&quot;0.2.0&quot;}
 tools/list  -&gt; 200  9 tools, every one annotated readOnlyHint: true
-tools/call  -&gt; 401  {"jsonrpc":"2.0","error":{"code":-32001,
-                    "message":"Sign in with Apify to use this tool."}}
+tools/call  -&gt; 401  {&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;error&quot;:{&quot;code&quot;:-32001,
+                    &quot;message&quot;:&quot;Sign in with Apify to use this tool.&quot;}}
 </code></pre></div>
 <p>That shape is worth naming because it is the opposite of the common failure. Most gated servers refuse the handshake and tell you nothing. This one publishes its whole inventory and refuses only the thing that costs money. The refusal is <strong>JSON-RPC in band</strong> with <code>-32001</code>, not a bare HTTP error page, so any client renders it as an answer rather than as a transport failure.</p>
 <p>The discovery chain is complete on both hops. <code>https://mcp.steadyscrape.dev/.well-known/oauth-protected-resource/seo/mcp</code> answers <strong>200</strong>:</p>

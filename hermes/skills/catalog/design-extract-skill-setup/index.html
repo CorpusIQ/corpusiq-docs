@@ -14653,7 +14653,7 @@ designlang<span class="w"> </span>install-browser
 </code></pre></div>
 <p>It should open with YAML frontmatter holding <code>name: extract-design</code> and a <code>description</code> that lists the eight outputs and the trigger phrases, followed by <code>allowed-tools: Bash, Read, Write, Glob</code>. The body below it opens with <code># Extract Design Language</code>. If the <code>allowed-tools</code> line is gone, the skill no longer declares what it will run and the file has been rewritten.</p>
 <p>The README is the source for anything the 86-line body does not cover:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/manavarya09/design-extract/main/README.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">"designlang install-browser"</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/manavarya09/design-extract/main/README.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;designlang install-browser&quot;</span>
 </code></pre></div>
 <p>A hit there confirms the browser step is still the documented prerequisite. A miss means the install procedure moved and the commands above are stale.</p>
 <p>After installing the CLI, check the local stack before the first extraction rather than after a failure:</p>

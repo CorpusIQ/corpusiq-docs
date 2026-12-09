@@ -14575,14 +14575,14 @@ Transport:   Streamable HTTP at the /mcp path; the same document serves the suff
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p>This server publishes its tool surface before it asks for anything. A keyless <code>initialize</code> answers <strong>200</strong> on protocol <code>2025-06-18</code> with serverInfo <code>planningledger 1.0.0</code>, and the same session returns <strong>all fourteen tools</strong>. The call itself is where it stops:</p>
 <div class="highlight"><pre><span></span><code>POST https://mcp.planningledger.com/mcp
-{"jsonrpc":"2.0","id":9,"method":"tools/call","params":{"name":"list_appeals","arguments":{}}}
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:9,&quot;method&quot;:&quot;tools/call&quot;,&quot;params&quot;:{&quot;name&quot;:&quot;list_appeals&quot;,&quot;arguments&quot;:{}}}
 
 HTTP/2 401
 www-authenticate: Bearer
-  resource_metadata="https://mcp.planningledger.com/.well-known/oauth-protected-resource/mcp"
+  resource_metadata=&quot;https://mcp.planningledger.com/.well-known/oauth-protected-resource/mcp&quot;
 content-type: application/json
 
-{"error":"unauthorized","error_description":"a bearer token from our sign-in is required"}
+{&quot;error&quot;:&quot;unauthorized&quot;,&quot;error_description&quot;:&quot;a bearer token from our sign-in is required&quot;}
 </code></pre></div>
 <p>That is the <strong>discovery-open, execution-gated</strong> tier, and it is a good one: an operator can read what the server does and decide whether to connect before creating an account, and a client that only renders <code>content</code> blocks still shows the refusal because the body is plain JSON with a readable description rather than an empty JSON-RPC envelope.</p>
 <h2 id="the-oauth-chain-end-to-end">The OAuth chain, end to end<a class="headerlink" href="#the-oauth-chain-end-to-end" title="Anchor link to this section">&para;</a></h2>

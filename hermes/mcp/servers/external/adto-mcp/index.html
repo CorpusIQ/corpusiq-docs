@@ -14536,18 +14536,18 @@ Billing unit:  monthly active users, not clicks
 </code></pre></div>
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> without a credential answers <strong>401</strong> with a complete refusal:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm="adto", error="invalid_token",
-  resource_metadata="https://api.adto.app/.well-known/oauth-protected-resource/mcp"
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm=&quot;adto&quot;, error=&quot;invalid_token&quot;,
+  resource_metadata=&quot;https://api.adto.app/.well-known/oauth-protected-resource/mcp&quot;
 </code></pre></div>
 <p>and a JSON body naming the reason: <code>{"error": {"code": "missing_api_key", "message": "Missing API key", "request_id": "ff8bb157-85a0-447a"}}</code>. The request id on a refusal is the small thing that makes a support ticket possible.</p>
 <p>The protected-resource document answers <strong>200</strong> and is complete:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"resource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://api.adto.app/mcp"</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"authorization_servers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"https://api.adto.app"</span><span class="p">],</span>
-<span class="w">  </span><span class="nt">"bearer_methods_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"header"</span><span class="p">],</span>
-<span class="w">  </span><span class="nt">"scopes_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"mcp"</span><span class="p">],</span>
-<span class="w">  </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"AdTo"</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://docs.adto.app/guides/automation-and-agents/"</span>
+<span class="w">  </span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.adto.app/mcp&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;https://api.adto.app&quot;</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp&quot;</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;AdTo&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://docs.adto.app/guides/automation-and-agents/&quot;</span>
 <span class="p">}</span>
 </code></pre></div>
 <p>One scope, one authorization server on the same host, and a documentation pointer on the resource itself. No tool schema was captured, because the gate refuses before <code>tools/list</code> - so the tool list below is the vendor's filing, not a measurement.</p>
@@ -14631,11 +14631,11 @@ Billing unit:  monthly active users, not clicks
 </code></pre></div>
 <p>Or in a JSON client:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"adto"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://api.adto.app/mcp"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bearer ${ADTO_API_KEY}"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;adto&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.adto.app/mcp&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer ${ADTO_API_KEY}&quot;</span><span class="w"> </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

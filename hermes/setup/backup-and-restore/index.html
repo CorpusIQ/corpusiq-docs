@@ -15213,7 +15213,7 @@ unzip<span class="w"> </span>-l<span class="w"> </span>~/hermes-backup-2026-11-0
 
 <span class="c1"># 2. The state database inside it is a real SQLite file</span>
 unzip<span class="w"> </span>-p<span class="w"> </span>~/hermes-backup-2026-11-06.zip<span class="w"> </span>state.db<span class="w"> </span>&gt;<span class="w"> </span>/tmp/state.check.db
-sqlite3<span class="w"> </span>/tmp/state.check.db<span class="w"> </span><span class="s2">"PRAGMA integrity_check;"</span>
+sqlite3<span class="w"> </span>/tmp/state.check.db<span class="w"> </span><span class="s2">&quot;PRAGMA integrity_check;&quot;</span>
 </code></pre></div>
 <p><code>PRAGMA integrity_check</code> should print <code>ok</code>. If it prints anything else, take a new backup and investigate before relying on the old one.</p>
 <h2 id="scheduled-backups">Scheduled Backups<a class="headerlink" href="#scheduled-backups" title="Anchor link to this section">&para;</a></h2>

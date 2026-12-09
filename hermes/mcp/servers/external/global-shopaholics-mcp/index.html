@@ -14620,10 +14620,10 @@ GB, 2.5 kg        London E16AN
 <p>That delivery date is the detail worth noticing. A rate quote that returns a transit band is a quote; one that also resolves the band onto a calendar date is the thing a buyer can actually plan against.</p>
 <h3 id="what-happens-when-the-destination-is-wrong">What happens when the destination is wrong?<a class="headerlink" href="#what-happens-when-the-destination-is-wrong" title="Anchor link to this section">&para;</a></h3>
 <p>It refuses by name and points at the fallback:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Unknown or unsupported destination country \"ZZ\". Use a 2-letter</span>
-<span class="s2"> ISO code (e.g. AO, SA, GB) or a country name GS ships to."</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"input"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"calculator"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://globalshopaholics.com/international-shipping-calculator/"</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Unknown or unsupported destination country \&quot;ZZ\&quot;. Use a 2-letter</span>
+<span class="s2"> ISO code (e.g. AO, SA, GB) or a country name GS ships to.&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;kind&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;input&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;calculator&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://globalshopaholics.com/international-shipping-calculator/&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>An unknown country is a boundary the server states, and the calculator link is the recovery path for anything the tool itself cannot answer.</p>
 <h2 id="the-duty-rule-is-the-product-not-the-arithmetic">The duty rule is the product, not the arithmetic<a class="headerlink" href="#the-duty-rule-is-the-product-not-the-arithmetic" title="Anchor link to this section">&para;</a></h2>
@@ -14673,7 +14673,7 @@ total        326.63 to 342.96
 <p><strong>Fifty-one dollars between the two readings, and the wrong one is the one that looks finished.</strong> The tool does not declare <code>additionalProperties: false</code> and does not warn on an unknown key, so a caller that guesses an argument name receives a total that omits the largest component. Read the reply for <code>international_shipping: null</code> before quoting the number; that null is the only signal that the total is incomplete.</p>
 <h2 id="tracking-is-a-link-and-the-server-says-so">Tracking is a link, and the server says so<a class="headerlink" href="#tracking-is-a-link-and-the-server-says-so" title="Anchor link to this section">&para;</a></h2>
 <p><code>track_shipment</code> takes a tracking number and returns carrier links for all four carriers plus the detected one:</p>
-<div class="highlight"><pre><span></span><code>1Z999AA10123456784  carrier ups, carrier_detected "guessed_from_format"
+<div class="highlight"><pre><span></span><code>1Z999AA10123456784  carrier ups, carrier_detected &quot;guessed_from_format&quot;
 note: GS has no public tracking-lookup page; tracking comes from the
       carrier. GS emails the tracking number when the shipment leaves
       the warehouse.

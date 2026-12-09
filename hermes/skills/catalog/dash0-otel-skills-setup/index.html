@@ -14674,7 +14674,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>That should return the redaction rule heading and the start of its OTTL guidance. A 404 means the <code>rules/</code> layout moved and every relative reference inside the skill body is broken.</p>
 <p>The listing count is a one-line check against the repository:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">"https://api.github.com/repos/dash0hq/agent-skills/git/trees/main?recursive=1"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'"path": ".*SKILL.md"'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">&quot;https://api.github.com/repos/dash0hq/agent-skills/git/trees/main?recursive=1&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;&quot;path&quot;: &quot;.*SKILL.md&quot;&#39;</span>
 </code></pre></div>
 <p>That returns 4, which matches the four indexed listings exactly. There is no page-cap problem on this repository.</p>
 <p>After the Codex or OpenCode clone, confirm the skills landed one level inside the clone rather than at its root:</p>

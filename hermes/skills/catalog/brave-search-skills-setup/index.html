@@ -14567,13 +14567,13 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README lists your key first. Its own security note prefers agent-native config over shell profile exports, because scoped configs limit what a coding agent can read. Claude Code takes the key through settings:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"BRAVE_SEARCH_API_KEY"</span><span class="p">:</span><span class="w"> </span><span class="s2">"your-key"</span>
+<span class="w">  </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;BRAVE_SEARCH_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-key&quot;</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
 <p>For any other agent, the portable version is an environment variable:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">BRAVE_SEARCH_API_KEY</span><span class="o">=</span><span class="s2">"your-key"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">BRAVE_SEARCH_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key&quot;</span>
 </code></pre></div>
 <p>Claude Code also supports the plugin marketplace, which needs no git and auto-updates:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add brave/brave-search-skills
@@ -14720,7 +14720,7 @@
 </code></pre></div>
 <p>Frontmatter plus an endpoint description confirms the listing is backed by a real file. <code>skills/llm-context/SKILL.md</code> and <code>clawhub/bx-search/SKILL.md</code> are the other two paths worth checking, since the second one sits outside <code>skills/</code>. The install index is at https://www.skills.sh/brave/brave-search-skills.</p>
 <p>To check the key end to end, the README's own web search call is the smallest test:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">"https://api.search.brave.com/res/v1/web/search?q=agent+skills"</span><span class="w"> </span>-H<span class="w"> </span><span class="s2">"Accept: application/json"</span><span class="w"> </span>-H<span class="w"> </span><span class="s2">"X-Subscription-Token: </span><span class="si">${</span><span class="nv">BRAVE_SEARCH_API_KEY</span><span class="si">}</span><span class="s2">"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;https://api.search.brave.com/res/v1/web/search?q=agent+skills&quot;</span><span class="w"> </span>-H<span class="w"> </span><span class="s2">&quot;Accept: application/json&quot;</span><span class="w"> </span>-H<span class="w"> </span><span class="s2">&quot;X-Subscription-Token: </span><span class="si">${</span><span class="nv">BRAVE_SEARCH_API_KEY</span><span class="si">}</span><span class="s2">&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified November 4, 2026) - re-check the security pages on skills.sh before production use:</p>

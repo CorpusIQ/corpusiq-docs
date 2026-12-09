@@ -14722,7 +14722,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/apollo-skills/skills/.<
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the top skill returned HTTP 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} rust-best-practices\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} rust-best-practices\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/apollographql/skills/main/skills/rust-best-practices/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the count and the frontmatter:</p>
@@ -14735,7 +14735,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/apollo-skills/skills/.<
 head<span class="w"> </span>-6<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/graphql-schema/SKILL.md
 </code></pre></div>
 <p>The count should print 15, and the header should show <code>name: graphql-schema</code>, a multi-line <code>description:</code> written as a numbered trigger list, and <code>license: MIT</code>. Check that <code>references/</code> came along too, since <code>apollo-router</code>, <code>apollo-mcp-server</code> and <code>graphos-factory</code> lose most of their value without it:</p>
-<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/apollo-router<span class="w"> </span>-type<span class="w"> </span>f<span class="w"> </span>-name<span class="w"> </span><span class="s2">"*.md"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/apollo-router<span class="w"> </span>-type<span class="w"> </span>f<span class="w"> </span>-name<span class="w"> </span><span class="s2">&quot;*.md&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-10-30) - re-check the security pages on skills.sh before production use:</p>

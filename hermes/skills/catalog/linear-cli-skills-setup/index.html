@@ -14580,7 +14580,7 @@ git<span class="w"> </span>clone<span class="w"> </span>https://github.com/nessz
 </code></pre></div>
 <p>Authenticate, then add the skills:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># API key (get one at https://linear.app/settings/api)</span>
-<span class="nb">printf</span><span class="w"> </span><span class="s1">'%s\n'</span><span class="w"> </span><span class="s2">"</span><span class="nv">$LINEAR_API_KEY</span><span class="s2">"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>linear-cli<span class="w"> </span>config<span class="w"> </span>set-key
+<span class="nb">printf</span><span class="w"> </span><span class="s1">&#39;%s\n&#39;</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$LINEAR_API_KEY</span><span class="s2">&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>linear-cli<span class="w"> </span>config<span class="w"> </span>set-key
 
 <span class="c1"># Or OAuth 2.0 (browser based, auto-refreshing)</span>
 linear-cli<span class="w"> </span>auth<span class="w"> </span>oauth

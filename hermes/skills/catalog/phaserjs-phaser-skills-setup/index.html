@@ -14570,7 +14570,7 @@
 <p>The framework itself comes from npm, per the repository README:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>phaser
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="nx">Phaser</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'phaser'</span><span class="p">;</span>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="nx">Phaser</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">&#39;phaser&#39;</span><span class="p">;</span>
 </code></pre></div>
 <p>The README's scaffold app is the fastest way to get a project the skills can talk about:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>create<span class="w"> </span>@phaserjs/game@latest
@@ -14779,10 +14779,10 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/phaserjs/phaser/master/skills/game-setup-and-config/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-5
 </code></pre></div>
 <p>A response opening with <code>name: game-setup-and-config</code> and a quoted description confirms the tree still matches what skills.sh indexed. Then confirm the directory count:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">"https://api.github.com/repos/phaserjs/phaser/contents/skills"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'"type": "dir"'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;https://api.github.com/repos/phaserjs/phaser/contents/skills&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;&quot;type&quot;: &quot;dir&quot;&#39;</span>
 </code></pre></div>
 <p>That returns 28. After the install, run this from the directory your agent loads skills from to confirm the copies landed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-d<span class="w"> </span>*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">"^(game-setup-and-config|scenes|tilemaps)</span>$<span class="s2">"</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-d<span class="w"> </span>*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">&quot;^(game-setup-and-config|scenes|tilemaps)</span>$<span class="s2">&quot;</span>
 </code></pre></div>
 <p>Three matching directory names is the expected result.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

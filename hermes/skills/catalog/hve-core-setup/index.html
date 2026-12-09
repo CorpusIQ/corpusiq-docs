@@ -14688,7 +14688,7 @@ curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubuserc
 </code></pre></div>
 <p>Each should open with frontmatter whose <code>description</code> starts "OWASP Top 10 for Web Applications (2025) knowledge base" or "Secure by Design principles knowledge base", followed by a numbered list of reference files.</p>
 <p>Confirm the references landed after copying, because a <code>SKILL.md</code> without its <code>references/</code> folder is an index of files that do not exist:</p>
-<div class="highlight"><pre><span></span><code>find<span class="w"> </span>.agents/skills/owasp-top-10<span class="w"> </span>-name<span class="w"> </span><span class="s1">'*.md'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>.agents/skills/owasp-top-10<span class="w"> </span>-name<span class="w"> </span><span class="s1">&#39;*.md&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>The count should be above one. If it is 1, only the entry file came across.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

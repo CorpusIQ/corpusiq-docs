@@ -14700,7 +14700,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>youtube-skills/skills/youtub
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-02:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/ZeroPointRepo/youtube-skills/main/skills/youtube-full/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the references came with the skill and that the two trees really do hold twelve skills each:</p>
@@ -14711,7 +14711,7 @@ head<span class="w"> </span>-3<span class="w"> </span>/tmp/yt-skills/skills/yout
 </code></pre></div>
 <p>Both counts should print 12, and <code>head</code> should show <code>name: youtube-full</code> followed by the description the runtime routes on. On the installed copy:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/youtube-full/references
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'TRANSCRIPT_API_KEY'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/youtube-full/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;TRANSCRIPT_API_KEY&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/youtube-full/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
 </code></pre></div>
 <p>The reference listing should show <code>auth-setup.md</code> and <code>curl-examples.md</code>, and the grep should show the required environment variable block. If the references are missing, the skill will still load and then fail at the first request.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

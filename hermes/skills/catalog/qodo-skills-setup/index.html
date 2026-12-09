@@ -14708,8 +14708,8 @@ qodo<span class="w"> </span>login
 <p>Probe the paths before installing, on branch <code>main</code>. The four below returned 200 when this guide was written, and the seven canonical directories resolve the same way:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/qodo-setup/SKILL.md<span class="w"> </span>skills/qodo-review/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/qodo-review-resolver/SKILL.md<span class="w"> </span>skills/qodo-get-rules/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/qodo-ai/qodo-skills/main/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/qodo-ai/qodo-skills/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>The two to read first are the review skill and the resolver, because one decides when work gets reviewed and the other decides what happens to the findings:</p>
@@ -14718,7 +14718,7 @@ qodo<span class="w"> </span>login
 <li>https://raw.githubusercontent.com/qodo-ai/qodo-skills/main/skills/qodo-review-resolver/SKILL.md</li>
 </ul>
 <p>After install, confirm the directory count, the CLI version and what each side can see:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^qodo-'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^qodo-&#39;</span>
 qodo<span class="w"> </span>--version
 qodo<span class="w"> </span>agents<span class="w"> </span>status<span class="w"> </span>--json
 npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w"> </span>--json

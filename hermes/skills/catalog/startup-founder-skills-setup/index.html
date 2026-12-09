@@ -14744,7 +14744,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe two skills on the branch before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/pitch-deck/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/terms-of-service/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/terms-of-service/SKILL.md
 </code></pre></div>
 <p>After installing, confirm 50 folders under <code>skills/</code> with one <code>SKILL.md</code> each. The repo carries 53 files in total, so there is almost no runtime surface to go wrong: a missing skill is a copy problem, not a dependency problem.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

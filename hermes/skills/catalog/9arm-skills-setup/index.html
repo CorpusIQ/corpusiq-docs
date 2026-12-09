@@ -14665,7 +14665,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/9arm-skills/skills/prod
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the top skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} scrutinize\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} scrutinize\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/thananon/9arm-skills/main/skills/engineering/scrutinize/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. The nested path matters: there is no <code>skills/scrutinize/SKILL.md</code>, so a URL built from the skill name alone will 404. After the copy lands, confirm the six skills and their frontmatter:</p>

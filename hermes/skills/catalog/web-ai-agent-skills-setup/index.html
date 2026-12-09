@@ -14570,8 +14570,8 @@
 &gt;<span class="w"> </span>/plugin<span class="w"> </span>install<span class="w"> </span>web-ai-skills@webmaxru-ai-native-dev
 </code></pre></div>
 <p>VS Code takes the marketplace through settings instead, then installs from the Extensions sidebar:</p>
-<div class="highlight"><pre><span></span><code>"chat.plugins.marketplaces": [
-    "webmaxru/ai-native-dev"
+<div class="highlight"><pre><span></span><code>&quot;chat.plugins.marketplaces&quot;: [
+    &quot;webmaxru/ai-native-dev&quot;
 ]
 </code></pre></div>
 <p>Search <code>@agentPlugins</code> in that sidebar for <strong>web-ai-skills</strong>, or run <strong>Chat: Install Plugin From Source</strong> and enter <code>https://github.com/webmaxru/ai-native-dev</code>.</p>
@@ -14706,8 +14706,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>web-ai-agent-skills/skills/*
 <span class="w">         </span>skills/proofreader-api<span class="w"> </span>skills/language-detector-api<span class="w"> </span>skills/writing-assistance-apis<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>.github/skills/skill-creator<span class="w"> </span>.github/skills/agent-package-manager<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>.github/skills/agent-skill-deploy<span class="w"> </span>.github/skills/github-agentic-workflows<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/webmaxru/web-ai-agent-skills/main/</span><span class="nv">$p</span><span class="s2">/SKILL.md"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/webmaxru/web-ai-agent-skills/main/</span><span class="nv">$p</span><span class="s2">/SKILL.md&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Read two of them before installing anything, because they set the pattern the rest follow: the WebMCP skill for how the tool contract is described, and the Prompt API skill for how a session wrapper is scoped.</p>
@@ -14716,14 +14716,14 @@ cp<span class="w"> </span>-R<span class="w"> </span>web-ai-agent-skills/skills/*
 <li>https://raw.githubusercontent.com/webmaxru/web-ai-agent-skills/main/skills/prompt-api/SKILL.md</li>
 </ul>
 <p>After the copy, confirm what landed and that the frontmatter name matches the directory, which is rule one of the repository conventions:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(webmcp|prompt-api|translator-api|webnn|proofreader-api|language-detector-api|writing-assistance-apis)$'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(webmcp|prompt-api|translator-api|webnn|proofreader-api|language-detector-api|writing-assistance-apis)$&#39;</span>
 head<span class="w"> </span>-4<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/webmcp/SKILL.md
 </code></pre></div>
 <p>Run a scanner against a real app before trusting the skill's focus. It prints candidate entry points and existing API markers, and takes no action:</p>
 <div class="highlight"><pre><span></span><code>node<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/webmcp/scripts/find-webmcp-targets.mjs<span class="w"> </span>~/path/to/app
 </code></pre></div>
 <p>One path in the repository documentation is stale. The README and <code>AGENTS.md</code> both point at <code>.agents/skills/skill-creator/scripts/validate-metadata.py</code>, which returns 404, while <code>.github/skills/skill-creator/scripts/validate-metadata.py</code> returns 200. Use the second path:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/webmaxru/web-ai-agent-skills/main/.github/skills/skill-creator/scripts/validate-metadata.py
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

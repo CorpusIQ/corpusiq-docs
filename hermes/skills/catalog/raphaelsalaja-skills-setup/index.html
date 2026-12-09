@@ -14714,7 +14714,7 @@ node<span class="w"> </span>kit/sync.mjs<span class="w"> </span>--check<span cla
 </code></pre></div>
 <p>It should open with <code>disable-model-invocation: true</code> in the frontmatter and the sentence that the skill owns no interface rule, only scope, order, consolidation and the verdict.</p>
 <p>After install, confirm the collection landed as directories rather than as a single file:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">"motion|verify|audit"</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">&quot;motion|verify|audit&quot;</span>
 </code></pre></div>
 <p>You should see three separate entries. Each skill directory ships on its own, by design, so a relative link to a sibling would break; that is why hand-offs are written in backticks as names rather than as links.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

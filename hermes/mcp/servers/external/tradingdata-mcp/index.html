@@ -14599,10 +14599,10 @@ Docs:        tradingdata.io/docs
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>The discovery half is open, which is why this guide can state the surface rather than quote a brochure. A keyless <code>initialize</code> returned <code>200</code> with the server name <code>tradingdata</code> at version <code>0.1.0</code> and declared the <code>tools</code>, <code>prompts</code> and <code>resources</code> capabilities, with <code>listChanged</code> set on tools. <code>tools/list</code> returned <strong>48 tools</strong>, all 48 of them listed below.</p>
 <p>The call half is closed and says so in the protocol's own voice:</p>
-<div class="highlight"><pre><span></span><code>tools/call get_quotes {"symbols":["AAPL","SPY"]}  -&gt;  200
-{"jsonrpc":"2.0","id":null,
- "error":{"code":-32001,
-          "message":"A valid API key or OAuth access token is required to call tools."}}
+<div class="highlight"><pre><span></span><code>tools/call get_quotes {&quot;symbols&quot;:[&quot;AAPL&quot;,&quot;SPY&quot;]}  -&gt;  200
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:null,
+ &quot;error&quot;:{&quot;code&quot;:-32001,
+          &quot;message&quot;:&quot;A valid API key or OAuth access token is required to call tools.&quot;}}
 </code></pre></div>
 <p>The protected-resource document names the terms: resource <code>https://mcp.tradingdata.io</code>, authorization server <code>https://tradingdata.io</code>, bearer method <code>header</code>, and exactly one scope, <code>market:read</code>. A free account is the entry point the vendor advertises, and it is OAuth rather than a key pasted into a config.</p>
 <p>One measurement worth keeping: the two well-known routes disagree about the resource identifier. <code>/.well-known/oauth-protected-resource</code> returns <code>https://mcp.tradingdata.io</code>, while <code>/.well-known/oauth-protected-resource/mcp</code> returns <code>https://tradingdata.io/mcp</code>. Both answer <code>200</code>, both name <code>https://tradingdata.io</code> as the authorization server, and both advertise the same single scope. A client that validates the resource field against the URL it connected to will pass on one route and may object on the other, so register against the host you actually call.</p>

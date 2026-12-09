@@ -14674,7 +14674,7 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe one skill on the <code>main</code> branch before installing. It returns 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/SylphxAI/skills/main/skills/challenge/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/SylphxAI/skills/main/skills/challenge/SKILL.md
 </code></pre></div>
 <p>Then install and run the repository's own verifier, which checks YAML frontmatter, plugin manifests, links, reference coverage, and each skill's trigger contracts:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>SylphxAI/skills<span class="w"> </span>-g<span class="w"> </span>-y

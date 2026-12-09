@@ -14573,12 +14573,12 @@ mkdir<span class="w"> </span>-p<span class="w"> </span>.agents/skills<span class
 </code></pre></div>
 <p>The repository also ships a Claude Code marketplace manifest at <code>.claude-plugin/marketplace.json</code> with two entries: <code>daisyui</code>, which is this skill, and <code>daisyui-blueprint</code>, an MCP server marked as needing a paid licence. The skill does not depend on the second one.</p>
 <p>Separately from the skill, the project itself still has to be installed in the application. That is what the <code>daisyui-install</code> guide covers, quoted here from <code>skills/daisyui/install/SKILL.md</code>: run <code>npm i -D daisyui@latest</code>, then add <code>@plugin "daisyui";</code> to the CSS file. The guide's own example is:</p>
-<div class="highlight"><pre><span></span><code><span class="p">@</span><span class="k">import</span><span class="w"> </span><span class="s2">"tailwindcss"</span><span class="p">;</span>
-<span class="p">@</span><span class="k">plugin</span><span class="w"> </span><span class="s2">"daisyui"</span><span class="p">;</span>
+<div class="highlight"><pre><span></span><code><span class="p">@</span><span class="k">import</span><span class="w"> </span><span class="s2">&quot;tailwindcss&quot;</span><span class="p">;</span>
+<span class="p">@</span><span class="k">plugin</span><span class="w"> </span><span class="s2">&quot;daisyui&quot;</span><span class="p">;</span>
 </code></pre></div>
 <p>For a browser setup with no build step it gives the CDN pair verbatim:</p>
-<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">link</span> <span class="na">href</span><span class="o">=</span><span class="s">"https://cdn.jsdelivr.net/npm/daisyui@5"</span> <span class="na">rel</span><span class="o">=</span><span class="s">"stylesheet"</span> <span class="na">type</span><span class="o">=</span><span class="s">"text/css"</span> <span class="p">/&gt;</span>
-<span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">link</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;https://cdn.jsdelivr.net/npm/daisyui@5&quot;</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;stylesheet&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text/css&quot;</span> <span class="p">/&gt;</span>
+<span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">&quot;https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4&quot;</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
 </code></pre></div>
 <p>The same guide states the compatibility line plainly: Tailwind CSS 4 with daisyUI 5, and <code>tailwind.config.js</code> is deprecated, so do not create one.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

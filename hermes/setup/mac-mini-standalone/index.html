@@ -14959,8 +14959,8 @@
 <h2 id="step-by-step-installation">Step-by-Step Installation<a class="headerlink" href="#step-by-step-installation" title="Anchor link to this section">&para;</a></h2>
 <h3 id="step-1-macos-prerequisites">Step 1: macOS Prerequisites<a class="headerlink" href="#step-1-macos-prerequisites" title="Anchor link to this section">&para;</a></h3>
 <p>Tier-1 support on macOS is Apple Silicon. Intel Macs are best-effort only: <code>pip install</code> is not a supported install method for any platform, and Intel desktop bundles ship only for releases cut with <code>--with macos-intel</code>. The installer brings its own pinned Python 3.14, Node.js, ripgrep and FFmpeg, so Homebrew is only needed for extras.</p>
-<div class="highlight"><pre><span></span><code><span class="c1"># Install Homebrew if you don't have it</span>
-/bin/bash<span class="w"> </span>-c<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">"</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Install Homebrew if you don&#39;t have it</span>
+/bin/bash<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">&quot;</span>
 
 <span class="c1"># Optional extras</span>
 brew<span class="w"> </span>install<span class="w"> </span>ffmpeg<span class="w"> </span>git
@@ -14986,7 +14986,7 @@ hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set
 hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>model.default<span class="w"> </span>llama3.2
 </code></pre></div>
 <p><strong>Cloud Models (OpenRouter - Pay-per-use):</strong></p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>OPENROUTER_API_KEY<span class="w"> </span><span class="s2">"your-key"</span><span class="w">   </span><span class="c1"># written to ~/.hermes/.env</span>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>OPENROUTER_API_KEY<span class="w"> </span><span class="s2">&quot;your-key&quot;</span><span class="w">   </span><span class="c1"># written to ~/.hermes/.env</span>
 hermes<span class="w"> </span>model<span class="w">                                      </span><span class="c1"># pick provider + default model</span>
 </code></pre></div>
 <p>Model ids are provider-relative: <code>llama3.2</code> under <code>ollama</code>, <code>anthropic/claude-sonnet-4.6</code> under <code>openrouter</code>. Do not prefix the id with the provider name. For a fallback chain, edit <code>fallback_providers</code> in <code>config.yaml</code> (a YAML list that <code>hermes config set</code> cannot build).</p>
@@ -14997,7 +14997,7 @@ hermes<span class="w"> </span>model<span class="w">                             
 playwright<span class="w"> </span>install<span class="w"> </span>chromium
 
 <span class="c1"># Test</span>
-python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"from playwright.sync_api import sync_playwright; print('OK')"</span>
+python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;from playwright.sync_api import sync_playwright; print(&#39;OK&#39;)&quot;</span>
 </code></pre></div>
 <p>For sites with Cloudflare protection, add patchright:</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>patchright
@@ -15018,14 +15018,14 @@ hermes<span class="w"> </span>gateway<span class="w"> </span>status
 </code></pre></div>
 <p><strong>Cron Jobs:</strong></p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Email monitoring every 15 minutes</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"*/15 * * * *"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"Check inbox for unread. Summarize new emails. Silent if empty."</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--name<span class="w"> </span><span class="s2">"email-watch"</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;*/15 * * * *&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;Check inbox for unread. Summarize new emails. Silent if empty.&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--name<span class="w"> </span><span class="s2">&quot;email-watch&quot;</span>
 
 <span class="c1"># Daily summary at 6 PM</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 18 * * *"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"Summarize today's activity. What happened? What's pending?"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--name<span class="w"> </span><span class="s2">"daily-report"</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 18 * * *&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;Summarize today&#39;s activity. What happened? What&#39;s pending?&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--name<span class="w"> </span><span class="s2">&quot;daily-report&quot;</span>
 </code></pre></div>
 <p>See <a href="https://www.corpusiq.io/docs/hermes/best-practices/cron-design">cron design best practices</a> for production-grade scheduling patterns.</p>
 <p><strong>Keep Alive:</strong></p>

@@ -14688,8 +14688,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>agent-skills/exa/skills/*<sp
 <span class="w">         </span>exa/skills/exa-rag/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>exa/skills/exa-research/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>exa/skills/exa-entities/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/ejirocodes/agent-skills/main/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/ejirocodes/agent-skills/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Read svelte5-best-practices first, since it is the skill almost every install in the index represents, then exa-search, because the other three Exa skills build on the same SDK surface:</p>
@@ -14701,12 +14701,12 @@ cp<span class="w"> </span>-R<span class="w"> </span>agent-skills/exa/skills/*<sp
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>svelte/skills/svelte5-best-practices/references/runes.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>svelte/skills/svelte5-best-practices/references/migration.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>exa/skills/exa-rag/references/mcp-tools.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/ejirocodes/agent-skills/main/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/ejirocodes/agent-skills/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>After install, confirm what actually landed and that the directory name matches the frontmatter name:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(svelte5|vue-best|nestjs|exa-)'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(svelte5|vue-best|nestjs|exa-)&#39;</span>
 head<span class="w"> </span>-5<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/svelte5-best-practices/SKILL.md
 </code></pre></div>
 <p>If the Exa skills are the reason for installing, check the key is visible to the process before blaming the skill: <code>python3 -c "import os; print(bool(os.environ.get('EXA_API_KEY')))"</code> should print <code>True</code>.</p>

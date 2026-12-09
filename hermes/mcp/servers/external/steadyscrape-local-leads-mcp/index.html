@@ -14543,10 +14543,10 @@ Auth:        OAuth 2.1 against Apify, scope full_api_access
 Billing:     per business, per review and per report, at Apify Store list price
 </code></pre></div>
 <h2 id="what-was-measured">What was measured<a class="headerlink" href="#what-was-measured" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>initialize  -&gt; 200  {"name":"steadyscrape-local-leads","title":"SteadyScrape Local Leads","version":"0.1.0"}
+<div class="highlight"><pre><span></span><code>initialize  -&gt; 200  {&quot;name&quot;:&quot;steadyscrape-local-leads&quot;,&quot;title&quot;:&quot;SteadyScrape Local Leads&quot;,&quot;version&quot;:&quot;0.1.0&quot;}
 tools/list  -&gt; 200  4 tools
-tools/call  -&gt; 401  {"jsonrpc":"2.0","error":{"code":-32001,
-                    "message":"Sign in with Apify to use this tool."}}
+tools/call  -&gt; 401  {&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;error&quot;:{&quot;code&quot;:-32001,
+                    &quot;message&quot;:&quot;Sign in with Apify to use this tool.&quot;}}
 </code></pre></div>
 <p><code>find_local_businesses</code> with <code>{"categories": ["coffee shop"], "city": "Austin"}</code> was the call that refused, so the tool path is live behind the gate rather than absent from it. The protected-resource document at <code>/.well-known/oauth-protected-resource/leads/mcp</code> answers <strong>200</strong> with <code>resource</code> <code>https://mcp.steadyscrape.dev/leads/mcp</code>, <code>authorization_servers: ["https://console-backend.apify.com"]</code>, <code>scopes_supported: ["full_api_access"]</code> and <code>resource_documentation</code> pointing at the vendor's own page.</p>
 <h2 id="the-four-tools">The four tools<a class="headerlink" href="#the-four-tools" title="Anchor link to this section">&para;</a></h2>

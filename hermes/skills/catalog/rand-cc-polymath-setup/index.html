@@ -14558,9 +14558,9 @@
 
 <h1 id="cc-polymath-atomic-skills-discovery-setup-guide">CC Polymath - Atomic Skills Discovery Setup Guide<a class="headerlink" href="#cc-polymath-atomic-skills-discovery-setup-guide" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Source:</strong> <a href="https://www.skills.sh/rand/cc-polymath">rand/cc-polymath</a> via skills.sh - 4.3K combined installs across 46 indexed listings; first seen Nov 20, 2026 (Nov 20, 2026 evening sweep)
-<strong>GitHub:</strong> <a href="https://github.com/rand/cc-polymath">rand/cc-polymath</a> - 193 stars, MIT license, main branch, last pushed Feb 28, 2026; 2,163 files including 23 discover-* gateway Agent Skills under <code>skills/discover-*/SKILL.md</code>, category indexes under <code>skills/&lt;category&gt;/INDEX.md</code>, individual skills under <code>skills/&lt;category&gt;/&lt;skill&gt;.md</code>, and an MCP server under <code>mcp-server/</code>.
-<strong>Category:</strong> Claude Code Skills / Skill Discovery
-<strong>Quality Tier:</strong> 🟢 Green - all 20 sampled verdicts Pass across Gen Agent Trust Hub, Socket and Snyk.</p>
+<strong>GitHub:</strong> <a href="https://github.com/rand/cc-polymath">rand/cc-polymath</a> - 193 stars, MIT license, main branch, last pushed Feb 28, 2026; 2,163 files including 23 discover-<em> gateway Agent Skills under <code>skills/discover-*/SKILL.md</code>, category indexes under <code>skills/&lt;category&gt;/INDEX.md</code>, individual skills under <code>skills/&lt;category&gt;/&lt;skill&gt;.md</code>, and an MCP server under <code>mcp-server/</code>.
+</em><em>Category:</em><em> Claude Code Skills / Skill Discovery
+</em><em>Quality Tier:</em>* 🟢 Green - all 20 sampled verdicts Pass across Gen Agent Trust Hub, Socket and Snyk.</p>
 <p><code>cc-polymath</code> is an atomic-skill index from Rand Lee for Claude Code. Each skill is a small, self-contained discovery entry that routes an agent to deeper references instead of dumping the whole catalog into context on boot. It solves the context-vs-coverage tradeoff: loading every skill upfront burns tens of thousands of tokens before any real work begins, while loading nothing leaves the agent without the patterns it needs. The repository ships 410+ atomic skills behind 23 discover-* gateway Agent Skills that activate on task keywords, plus category indexes and on-demand individual skill files.</p>
 <p>The repo is MIT-licensed and installs as a Claude Code plugin. Gateways are roughly 200 lines each and act as entry points that point into category indexes, which in turn point at individual skills. The README counts 410+ atomic skills, 23 gateway Agent Skills and 30+ categories, all CI-validated, while skills.sh indexes 46 listings totaling 4,294 combined installs.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
@@ -14571,7 +14571,7 @@
 <div class="highlight"><pre><span></span><code>/plugin<span class="w"> </span>install<span class="w"> </span>https://github.com/rand/cc-polymath
 </code></pre></div>
 <p>All 410+ skills and the <code>/skills</code> command become available immediately. For local development, clone the repo and install from a local path with <code>/plugin install /path/to/cc-polymath</code>. Your first commands after install:</p>
-<div class="highlight"><pre><span></span><code>/skills<span class="w">                      </span><span class="c1"># see what's recommended for your project</span>
+<div class="highlight"><pre><span></span><code>/skills<span class="w">                      </span><span class="c1"># see what&#39;s recommended for your project</span>
 /discover-frontend<span class="w">           </span><span class="c1"># load React, Next.js, TypeScript skills (example)</span>
 bash<span class="w"> </span>scripts/verify-install.sh<span class="w">  </span><span class="c1"># verify installation</span>
 </code></pre></div>

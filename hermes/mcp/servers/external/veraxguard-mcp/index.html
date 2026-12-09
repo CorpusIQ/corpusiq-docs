@@ -14571,15 +14571,15 @@ Coverage:      France (INSEE Sirene / INPI RNE), more countries stated as coming
 <div class="highlight"><pre><span></span><code>id: FR:855200887
 registry_number: 855200887, type SIREN
 name: COMPAGNIE GENERALE DES ETABLISSEMENTS MICHELIN
-other_names: ["CGEM"]
-status: active, status_raw: "A"
-legal_form: 5308, "Société en commandite par actions (SCA, partnership limited by shares)"
+other_names: [&quot;CGEM&quot;]
+status: active, status_raw: &quot;A&quot;
+legal_form: 5308, &quot;Société en commandite par actions (SCA, partnership limited by shares)&quot;
 is_sole_trader: false
 incorporated_on: 1955-01-01, closed_on: null
 registered_address: lines, postal_code, city, region, country
-industry: NAF_REV2, codes ["77.40Z"]
-source: registry "INSEE Sirene / INPI RNE via API Recherche d'entreprises",
-        licence "Licence Ouverte / Etalab 2.0", url, retrieved_at
+industry: NAF_REV2, codes [&quot;77.40Z&quot;]
+source: registry &quot;INSEE Sirene / INPI RNE via API Recherche d&#39;entreprises&quot;,
+        licence &quot;Licence Ouverte / Etalab 2.0&quot;, url, retrieved_at
 </code></pre></div>
 <p>Two details in that shape are the reason to use it rather than a web search. <code>status</code> is normalised to one of <code>active</code>, <code>closed</code>, <code>insolvent</code> or <code>unknown</code> whatever the country, while the registry's own value survives in <code>status_raw</code>, so a downstream rule can branch on four values instead of on per-country codes. And <code>source</code> carries the registry name, the licence (<code>Licence Ouverte / Etalab 2.0</code>), a URL and a <code>retrieved_at</code> timestamp, which is what makes a record quotable in a report. The REST errors the vendor documents are equally concrete: 400 for an unsupported country or a query under two characters, 401 for a missing or wrong key, 404 when no company has that number, with French SIRENs check-digit validated first, and 502 when the official registry does not answer.</p>
 <h2 id="getting-a-key-and-what-it-costs">Getting a key, and what it costs<a class="headerlink" href="#getting-a-key-and-what-it-costs" title="Anchor link to this section">&para;</a></h2>
@@ -14589,12 +14589,12 @@ source: registry "INSEE Sirene / INPI RNE via API Recherche d'entreprises",
 <p>"Does this supplier exist and is it still trading", "what is this company's legal form and incorporation date", "give me the registered address and NAF code for this SIREN", "check the five French companies in this invoice batch against the official register". That is a due-diligence and KYB loop, and it is the sort of question where a cached web page is not good enough: the record names the register, the licence and the time it was fetched. What it will not do: cover a country other than France today, search by address or by officer, return financial statements, or answer anything at all without a key placed by a human.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"veraxguard"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://api.veraxguard.com/mcp"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">"X-API-Key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_API_KEY"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;veraxguard&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.veraxguard.com/mcp&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;X-API-Key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;YOUR_API_KEY&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>

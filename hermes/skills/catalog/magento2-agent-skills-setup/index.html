@@ -14565,7 +14565,7 @@
 <p>The tree holds 30 <code>SKILL.md</code> files under <code>skills/&lt;name&gt;/</code>, one per listing, so the index and the repo agree exactly. The README documents each skill's domain with a "Use when" clause, which makes the whole set easy to reason about before installing.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README does not document a <code>npx skills</code> install command; it describes skills that Cursor's agent system invokes automatically when a task matches a skill's domain. Install them explicitly with the skills CLI:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>maxnorm/magento2-agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'magento-hyva-specialist'</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>maxnorm/magento2-agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;magento-hyva-specialist&#39;</span><span class="w"> </span>-g
 </code></pre></div>
 <p>Install the full set of 30 with <code>--skill '*'</code> instead of a single name.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14653,8 +14653,8 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe skills on the <code>main</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/maxnorm/magento2-agent-skills/main/skills/magento-hyva-specialist/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/maxnorm/magento2-agent-skills/main/skills/magento-code-reviewer/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/maxnorm/magento2-agent-skills/main/skills/magento-xml-specialist/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/maxnorm/magento2-agent-skills/main/skills/magento-code-reviewer/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/maxnorm/magento2-agent-skills/main/skills/magento-xml-specialist/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>skills/&lt;name&gt;/SKILL.md</code> on the <code>main</code> branch; keep the name exactly as listed when constructing raw URLs.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

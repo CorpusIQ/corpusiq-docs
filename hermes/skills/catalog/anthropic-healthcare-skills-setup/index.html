@@ -14684,7 +14684,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>healthcare/plugins/healthcar
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/anthropics/healthcare/main/plugins/healthcare/skills/fhir-developer/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-5
 </code></pre></div>
 <p>It should open with YAML frontmatter carrying a <code>name</code> and <code>description</code> field. To confirm the bundle arrives complete, list the skill directories after install and check that all ten are present:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'fhir|prior-auth|icd10|clinical|contracts|doc-extract|fraud|procedure-coding'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;fhir|prior-auth|icd10|clinical|contracts|doc-extract|fraud|procedure-coding&#39;</span>
 </code></pre></div>
 <p>If the hosted servers are part of what you want, check the MCP configuration separately, because the skill copy does not register them:</p>
 <div class="highlight"><pre><span></span><code>cat<span class="w"> </span>healthcare/plugins/healthcare/.mcp.json

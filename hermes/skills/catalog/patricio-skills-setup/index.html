@@ -14573,7 +14573,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>path/to/skills/frontend/fram
 cp<span class="w"> </span>-r<span class="w"> </span>patricio-skills/frontend/framer-motion-animator<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/framer-motion-animator
 </code></pre></div>
 <p>The tree holds exactly 155 <code>SKILL.md</code> files, one per skill directory: no scripts, no assets and no plugin manifest, and only two skills ship a <code>references/</code> file (<code>foundation/project-scaffolder</code> and <code>foundation/repo-structure-linter</code>). The group folder is organisation only, so <code>frontend/framer-motion-animator</code> lands as <code>skills/framer-motion-animator</code>. Copying a whole shelf is a loop over directories:</p>
-<div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>d<span class="w"> </span><span class="k">in</span><span class="w"> </span>patricio-skills/foundation/*/<span class="p">;</span><span class="w"> </span><span class="k">do</span><span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">"</span><span class="nv">$d</span><span class="s2">"</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="p">;</span><span class="w"> </span><span class="k">done</span>
+<div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>d<span class="w"> </span><span class="k">in</span><span class="w"> </span>patricio-skills/foundation/*/<span class="p">;</span><span class="w"> </span><span class="k">do</span><span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$d</span><span class="s2">&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="p">;</span><span class="w"> </span><span class="k">done</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14735,14 +14735,14 @@ cp<span class="w"> </span>-r<span class="w"> </span>patricio-skills/frontend/fra
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} framer\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} framer\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/patricio0312rev/skills/main/frontend/framer-motion-animator/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} eslint\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} eslint\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/patricio0312rev/skills/main/foundation/eslint-prettier-config/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. After a copy lands in the profile, confirm what arrived and that the count matches your intent:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/framer-motion-animator
-sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">'1,3p'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/framer-motion-animator/SKILL.md
+sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;1,3p&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/framer-motion-animator/SKILL.md
 find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>A good copy is a directory holding one <code>SKILL.md</code> and nothing else, with <code>name:</code> and <code>description:</code> on lines 2 and 3, which is the whole routing surface. A count of 155 means every skill in the suite is present.</p>

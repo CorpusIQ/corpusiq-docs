@@ -14566,9 +14566,9 @@ URL: https://www.youtube.com/watch?v=jNQXAC9IVRw
 <p>The same call a minute later returned <strong>20,168,194</strong> likes, so the numbers are live rather than cached for the day, and a reader should expect the like count to move between calls on an active video.</p>
 <h2 id="what-the-comments-look-like">What the comments look like<a class="headerlink" href="#what-the-comments-look-like" title="Anchor link to this section">&para;</a></h2>
 <p><code>get_youtube_comments</code> with <code>max: 5</code> returned a header line naming the video, the count it satisfied and the order it used, then one line per top-level comment with the like count first, the author handle, the text, and the reply count where there are replies, and indented lines for the first replies:</p>
-<div class="highlight"><pre><span></span><code>YouTube comments for "Me at the zoo" by jawed (5 top-level comments of about 10642800 including replies, order: relevance). Format: [likes] author: text; replies are indented.
+<div class="highlight"><pre><span></span><code>YouTube comments for &quot;Me at the zoo&quot; by jawed (5 top-level comments of about 10642800 including replies, order: relevance). Format: [likes] author: text; replies are indented.
 
-[4888070] @SanDiegoZoo: We're so honored that the first ever YouTube video was filmed here! (1000 replies)
+[4888070] @SanDiegoZoo: We&#39;re so honored that the first ever YouTube video was filmed here! (1000 replies)
     ↳ [206503] @TheGreekPianist: ...
     ↳ [71902] @twitchgraal9030: Very cool!
 </code></pre></div>
@@ -14583,10 +14583,10 @@ URL: https://www.youtube.com/watch?v=jNQXAC9IVRw
 <p>"What do viewers want next under this video", "which complaint repeats", "quote the top objection in the audience's own words", "how does sentiment differ between the top comments by likes and the newest ones". For an operator it is a voice-of-customer surface that needs no sign-up: point it at a competitor's launch video, a tutorial in your category, or your own last upload, and ask what the audience said. What it will not do: read private or members-only comments, reply, moderate, or count beyond the daily allowance without a key.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"commentfile"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://commentfile.com/mcp"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;commentfile&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://commentfile.com/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

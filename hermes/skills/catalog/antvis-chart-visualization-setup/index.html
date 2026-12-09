@@ -14572,7 +14572,7 @@
 </code></pre></div>
 <p>There is no <code>apm.yml</code> here; the plugin manifest lives in <code>.claude-plugin/</code>, and the two commands above are the documented install paths. The npm package is a separate thing: it installs the retrieval CLI, which searches the same reference corpus locally or against the hosted service, and it does not install the skill directories:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>@antv/chart-visualization-skills
-antv<span class="w"> </span>retrieve<span class="w"> </span><span class="s2">"bar chart"</span><span class="w"> </span>--library<span class="w"> </span>g2<span class="w"> </span>--topk<span class="w"> </span><span class="m">10</span>
+antv<span class="w"> </span>retrieve<span class="w"> </span><span class="s2">&quot;bar chart&quot;</span><span class="w"> </span>--library<span class="w"> </span>g2<span class="w"> </span>--topk<span class="w"> </span><span class="m">10</span>
 </code></pre></div>
 <p>For a Hermes profile, copy the directories. Nothing in the repository mentions Hermes, and the skills are plain folders plus Markdown:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/antvis/chart-visualization-skills.git
@@ -14705,8 +14705,8 @@ cp<span class="w"> </span>-r<span class="w"> </span>chart-visualization-skills/s
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch master when this guide was written on 2026-11-02:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} chart-visualization\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"https://raw.githubusercontent.com/antvis/chart-visualization-skills/master/skills/chart-visualization/SKILL.md"</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} chart-visualization\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;https://raw.githubusercontent.com/antvis/chart-visualization-skills/master/skills/chart-visualization/SKILL.md&quot;</span>
 </code></pre></div>
 <p>After a clone, count what actually ships, since the install index lists 13 names against 9 directories:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/antvis/chart-visualization-skills.git<span class="w"> </span>/tmp/antv-chart-skills

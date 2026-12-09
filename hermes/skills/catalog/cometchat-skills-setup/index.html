@@ -14743,7 +14743,7 @@ npx<span class="w"> </span>@cometchat/skills<span class="w"> </span>add<span cla
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Confirm the source page and two representative skills resolve on main</span>
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"skills.sh: %{http_code}\n"</span><span class="w"> </span>https://skills.sh/cometchat/cometchat-skills
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;skills.sh: %{http_code}\n&quot;</span><span class="w"> </span>https://skills.sh/cometchat/cometchat-skills
 curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/cometchat/cometchat-skills/main/skills/cometchat/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">12</span>
 curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/cometchat/cometchat-skills/main/skills/cometchat-a11y/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">12</span>
 </code></pre></div>

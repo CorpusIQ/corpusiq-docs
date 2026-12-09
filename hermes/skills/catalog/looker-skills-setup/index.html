@@ -14754,7 +14754,7 @@ claude<span class="w"> </span>plugin<span class="w"> </span>install<span class="
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/looker-open-source/looker-skills/main/skills/lookml-view/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-6
 </code></pre></div>
 <p>Check the onboarding parent, since it is the entry point that references the seven step skills:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/looker-open-source/looker-skills/main/skills/looker-developer-onboarding/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/looker-open-source/looker-skills/main/skills/looker-developer-onboarding/SKILL.md
 </code></pre></div>
 <p>After installing, confirm all 26 folders arrived. A partial install that skips the onboarding parent leaves the individual steps present but unsequenced, which is the failure mode this pack exists to prevent.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

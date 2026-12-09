@@ -14703,7 +14703,7 @@
 <p>It should open with quoted frontmatter holding <code>name: "warranty-tracker"</code> and a description about tracking construction warranties, plus a <code>homepage</code> pointing at the vendor site, then the instruction body. Paths are not uniform: the same category holds skills at different depths, so confirm the path from the tree rather than assuming a layout.</p>
 <p>After an install, confirm the skill landed as a directory holding <code>SKILL.md</code>, and confirm the Python side independently:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-f<span class="w"> </span>~/.claude/skills/warranty-tracker/SKILL.md<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>skill<span class="w"> </span>ok
-python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import ifcopenshell, pandas, openpyxl; print('deps ok')"</span>
+python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;import ifcopenshell, pandas, openpyxl; print(&#39;deps ok&#39;)&quot;</span>
 </code></pre></div>
 <p>If the second command fails, the IFC skills will run and produce nothing useful, which is a worse failure than an import error.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

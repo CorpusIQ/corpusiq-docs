@@ -14568,7 +14568,7 @@
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>bootstrap@6.0.0-alpha.1
 </code></pre></div>
 <p>It also lists yarn, Bun, Composer and NuGet variants. The README does not document a <code>npx skills</code> command for the agent skills, so install them explicitly:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>twbs/bootstrap<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'bootstrap-v6-install'</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>twbs/bootstrap<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;bootstrap-v6-install&#39;</span><span class="w"> </span>-g
 </code></pre></div>
 <p>Install the full set with <code>--skill '*'</code> instead of a single name.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14681,8 +14681,8 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe skills on the <code>main</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/twbs/bootstrap/main/skills/bootstrap-v6-install/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/twbs/bootstrap/main/skills/bootstrap-color-system/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/twbs/bootstrap/main/skills/bootstrap-v5-v6-migration/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/twbs/bootstrap/main/skills/bootstrap-color-system/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/twbs/bootstrap/main/skills/bootstrap-v5-v6-migration/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>skills/&lt;name&gt;/SKILL.md</code> on <code>main</code>; the release skill is the one exception at <code>.cursor/skills/bootstrap-release/SKILL.md</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

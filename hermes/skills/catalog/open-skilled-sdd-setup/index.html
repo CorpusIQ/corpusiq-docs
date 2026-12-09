@@ -14715,7 +14715,7 @@ npx<span class="w"> </span>open-skilled-sdd<span class="w"> </span>sync
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Two skill files on the <code>main</code> branch, both returning 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/forztf/open-skilled-sdd/main/skills/openspec-proposal-creation/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/forztf/open-skilled-sdd/main/skills/openspec-archiving/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/forztf/open-skilled-sdd/main/skills/openspec-archiving/SKILL.md
 </code></pre></div>
 <p>After installation, confirm 16 folders with one <code>SKILL.md</code> each. A missing folder is a copy problem rather than an install problem. Read a proposal SKILL.md before you use it: these files are the method, and you are meant to edit them.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

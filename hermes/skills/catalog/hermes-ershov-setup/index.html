@@ -14620,7 +14620,7 @@
 </code></pre></div>
 <h3 id="local-development-install">Local Development Install<a class="headerlink" href="#local-development-install" title="Anchor link to this section">&para;</a></h3>
 <p>Clone into the profile's plugins directory, then register that checkout so updates are tracked:</p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ersh123/self-ershov-memory.git<span class="w"> </span><span class="s2">"</span><span class="nv">$HERMES_HOME</span><span class="s2">/plugins/self-ershov-memory"</span>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ersh123/self-ershov-memory.git<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HERMES_HOME</span><span class="s2">/plugins/self-ershov-memory&quot;</span>
 hermes<span class="w"> </span>plugins<span class="w"> </span>adopt<span class="w"> </span>self-ershov-memory
 </code></pre></div>
 <h3 id="verify-installation">Verify Installation<a class="headerlink" href="#verify-installation" title="Anchor link to this section">&para;</a></h3>
@@ -14629,7 +14629,7 @@ self-ershov-memory<span class="w"> </span>--help
 </code></pre></div>
 <h3 id="configure-the-llm-backend">Configure the LLM Backend<a class="headerlink" href="#configure-the-llm-backend" title="Anchor link to this section">&para;</a></h3>
 <p>The provider policy is direct DeepSeek. Set the key in the environment Hermes runs in:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span><span class="s2">"your-key"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key&quot;</span>
 </code></pre></div>
 <h2 id="4-capabilities">4. Capabilities<a class="headerlink" href="#4-capabilities" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14686,7 +14686,7 @@ self-ershov-memory<span class="w"> </span>rebuild<span class="w"> </span>--sessi
 
 <span class="c1"># Local context index</span>
 self-ershov-memory<span class="w"> </span>fts-index
-self-ershov-memory<span class="w"> </span>fts-search<span class="w"> </span><span class="s2">"checkpoint"</span>
+self-ershov-memory<span class="w"> </span>fts-search<span class="w"> </span><span class="s2">&quot;checkpoint&quot;</span>
 </code></pre></div>
 <h2 id="6-corpusiq-use-cases">6. CorpusIQ Use Cases<a class="headerlink" href="#6-corpusiq-use-cases" title="Anchor link to this section">&para;</a></h2>
 <p><strong>For the CorpusIQ growth agent profile.</strong> The profile flag is <code>-p</code> (<code>hermes -p &lt;profile&gt; &lt;command&gt;</code>); <code>--profile</code> is not a flag.</p>
@@ -14700,8 +14700,8 @@ self-ershov-memory<span class="w"> </span>--dry-run<span class="w"> </span>--ful
 self-ershov-memory<span class="w"> </span>--execute<span class="w"> </span>--full
 </code></pre></div>
 <p><strong>CorpusIQ-specific config:</strong></p>
-<div class="highlight"><pre><span></span><code><span class="c1"># In the environment of the profile's process</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span><span class="s2">"your-key"</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># In the environment of the profile&#39;s process</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">DEEPSEEK_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key&quot;</span>
 </code></pre></div>
 <p><strong>Integration with CorpusIQ's existing memory stack:</strong>
 - Ershov complements (doesn't replace) the Hermes <code>memory</code> tool and the Sibyl provider

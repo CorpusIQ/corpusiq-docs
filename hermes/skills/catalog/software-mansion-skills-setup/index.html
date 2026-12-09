@@ -14757,7 +14757,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/swm-skills/skills/react
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/software-mansion-labs/skills/main/skills/react-native-best-practices/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the file count and that the two routers really do have their references:</p>
@@ -14768,7 +14768,7 @@ ls<span class="w"> </span>/tmp/swm-skills/skills/fishjam/references
 </code></pre></div>
 <p>The count should print 26, the first listing nine topic directories, and the second six sub-skill directories. On the installed copy:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/react-native-best-practices/references
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'MUST USE'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/react-native-best-practices/SKILL.md
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;MUST USE&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/react-native-best-practices/SKILL.md
 </code></pre></div>
 <p>The reference listing should match the clone, and the grep should show the trigger sentence the router uses. A missing <code>references/</code> tree is the failure that matters: the skill still loads, then has nothing to route to.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

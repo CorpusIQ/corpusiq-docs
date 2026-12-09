@@ -14572,9 +14572,9 @@
 <p>Skills can also be linked individually from a clone, which is the route to take when you only want one capability:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/zenstory-ai/drama-skills.git<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">cd</span><span class="w"> </span>drama-skills
 </code></pre></div>
-<div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.claude/skills"</span>
+<div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.claude/skills&quot;</span>
 <span class="k">for</span><span class="w"> </span>skill<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/*<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">/</span><span class="nv">$skill</span><span class="s2">"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.claude/skills/</span><span class="k">$(</span>basename<span class="w"> </span><span class="s2">"</span><span class="nv">$skill</span><span class="s2">"</span><span class="k">)</span><span class="s2">"</span>
+<span class="w">  </span>ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$PWD</span><span class="s2">/</span><span class="nv">$skill</span><span class="s2">&quot;</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.claude/skills/</span><span class="k">$(</span>basename<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$skill</span><span class="s2">&quot;</span><span class="k">)</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Invocation differs by runtime: Claude Code uses <code>/short-drama</code>, Codex uses <code>$short-drama</code>, and plain language works everywhere.</p>

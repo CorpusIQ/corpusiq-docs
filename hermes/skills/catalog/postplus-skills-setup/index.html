@@ -14738,8 +14738,8 @@ postplus<span class="w"> </span>auth<span class="w"> </span>login
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below was built from the repository layout on branch main. Probe it before installing, and expect an HTTP 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} audio-transcription\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"https://raw.githubusercontent.com/postplusai/postplus-skills/main/skills/40-creative/audio-transcription/SKILL.md"</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} audio-transcription\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;https://raw.githubusercontent.com/postplusai/postplus-skills/main/skills/40-creative/audio-transcription/SKILL.md&quot;</span>
 </code></pre></div>
 <p>Installed content is confirmed through the CLI, which verifies what it wrote rather than trusting a listing:</p>
 <div class="highlight"><pre><span></span><code>postplus<span class="w"> </span>list

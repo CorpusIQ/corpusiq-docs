@@ -14655,12 +14655,12 @@ incidentio<span class="w"> </span>list<span class="w"> </span>incidents
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on the main branch when this guide was written, so the install command in it is the one to copy:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/paymog/incidentio-cli/main/skills/incidentio-cli/SKILL.md
 </code></pre></div>
 <p>You can also confirm the skill's central claim about its own size without installing anything, by counting the command entries the skill points at:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/paymog/incidentio-cli/main/src/commands/generated.ts<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-o<span class="w"> </span><span class="s1">'"[A-Z]*"'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;&quot;[A-Z]*&quot;&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>In the cloned tree that count is 179, against 121 generated and 24 hand-written internal commands, which matches the roughly 324 the SKILL.md documents. After installing, confirm the file landed under the Hermes profile and that the frontmatter name matches the directory:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-l<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/incidentio-cli/SKILL.md

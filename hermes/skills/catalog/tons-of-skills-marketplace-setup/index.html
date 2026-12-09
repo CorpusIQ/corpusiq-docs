@@ -14746,14 +14746,14 @@ npx<span class="w"> </span>@intentsolutionsio/ccpi<span class="w"> </span>doctor
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw paths below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/jeremylongshore/tons-of-skills-marketplace/main/README.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/jeremylongshore/tons-of-skills-marketplace/main/skills/18-visual-content/svg-icon-generator/SKILL.md
 </code></pre></div>
 <p>After a full-depth install, confirm the tree really is a catalogue and that the CLI reads the same picture:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>@intentsolutionsio/ccpi<span class="w"> </span>list
-node<span class="w"> </span>-e<span class="w"> </span><span class="s2">"console.log(require('./.claude-plugin/marketplace.json').metadata.totalPlugins)"</span>
+node<span class="w"> </span>-e<span class="w"> </span><span class="s2">&quot;console.log(require(&#39;./.claude-plugin/marketplace.json&#39;).metadata.totalPlugins)&quot;</span>
 ls<span class="w"> </span>-d<span class="w"> </span>skills/*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>The <code>list</code> command should print installed plugins rather than the whole catalogue. The manifest metadata should print 444 plugins with <code>skillsEnabled</code> at 2954, while the README's labeled scale table counts 428 catalog plugins and 2,713 marketplace-visible skills; these are different cohorts, which is exactly why the README prints the cohort and the reproduce command beside every number. The directory count should print 20, the numbered topic folders under <code>skills/</code>.</p>

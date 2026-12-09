@@ -14565,11 +14565,11 @@
 <p>The repository is broader than the index suggests: the skills.sh listing caps at 96 rows, while the tree holds 188 top-level skill directories. Alongside the engineering skills it codifies patterns for making agents governable, observable and trustworthy, including evaluations, production operations, AI governance and multi-agent coordination.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the full catalog for Hermes with the open skills CLI (requires Node.js 22.20+ and Git):</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>magnus919/agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>hermes-agent<span class="w"> </span>--global<span class="w"> </span>--yes
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>magnus919/agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>hermes-agent<span class="w"> </span>--global<span class="w"> </span>--yes
 </code></pre></div>
 <p>For other harnesses, swap the <code>--agent</code> value for codex, claude-code, opencode, github-copilot, cursor, gemini-cli or openclaw. Omit <code>--global</code> for a project-scoped install.</p>
 <p>Alternatively mount the repository as an external skill directory in <code>~/.hermes/config.yaml</code>:</p>
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/magnus919/agent-skills.git<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/agent-skills"</span>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/magnus919/agent-skills.git<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/agent-skills&quot;</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="nt">skills</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">external_dirs</span><span class="p">:</span>

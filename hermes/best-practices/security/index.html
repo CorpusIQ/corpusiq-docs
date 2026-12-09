@@ -14847,9 +14847,9 @@
 <p>Below the approval layer sits a floor nothing lifts: a fixed hardline blocklist (<code>rm -rf /</code> and its variants, fork bombs, <code>mkfs</code> on a mounted root device, <code>dd</code> onto a block device, Windows format/recursive-drive-wipe commands, piping untrusted URLs to a root shell). <code>--yolo</code>, <code>/yolo</code>, <code>approvals.mode: off</code> and a headless <code>approve</code> cron mode all walk around the prompts but never around that list - the call returns an error and nothing runs. For your own exceptions there is <code>approvals.deny</code>, a list of glob patterns blocked before any of those bypasses are consulted:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">approvals</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">deny</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">"git</span><span class="nv"> </span><span class="s">push</span><span class="nv"> </span><span class="s">--force*"</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">"*curl*|*sh*"</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">"dd</span><span class="nv"> </span><span class="s">if=*</span><span class="nv"> </span><span class="s">of=/dev/*"</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&quot;git</span><span class="nv"> </span><span class="s">push</span><span class="nv"> </span><span class="s">--force*&quot;</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&quot;*curl*|*sh*&quot;</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&quot;dd</span><span class="nv"> </span><span class="s">if=*</span><span class="nv"> </span><span class="s">of=/dev/*&quot;</span>
 </code></pre></div>
 <p>Patterns are case-insensitive fnmatch globs matched against the whole command and against each executable candidate, and they follow the same de-obfuscation the dangerous-pattern detector uses. Always quote them: a bare leading <code>*</code> is a YAML alias and the file will not parse.</p>
 <h3 id="credential-management">Credential Management<a class="headerlink" href="#credential-management" title="Anchor link to this section">&para;</a></h3>

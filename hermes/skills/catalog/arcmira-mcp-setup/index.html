@@ -14568,7 +14568,7 @@
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>--scope<span class="w"> </span>user<span class="w"> </span>arcmira<span class="w"> </span>https://mcp.arcmira.com/mcp
 </code></pre></div>
 <p>Or send an account key as a bearer token:</p>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>--scope<span class="w"> </span>user<span class="w"> </span>arcmira<span class="w"> </span>https://mcp.arcmira.com/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">"Authorization: Bearer ***"</span>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>--scope<span class="w"> </span>user<span class="w"> </span>arcmira<span class="w"> </span>https://mcp.arcmira.com/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">&quot;Authorization: Bearer ***&quot;</span>
 </code></pre></div>
 <p>Install the bundled skills as a Claude Code plugin:</p>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>plugin<span class="w"> </span>marketplace<span class="w"> </span>add<span class="w"> </span>arcmira/mcp
@@ -14660,9 +14660,9 @@ claude<span class="w"> </span>plugin<span class="w"> </span>install<span class="
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the skills on the <code>master</code> branch before installing. All return 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/arcmira/mcp/master/plugins/arcmira/skills/arcmira/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/arcmira/mcp/master/plugins/arcmira/skills/find-quotes/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/arcmira/mcp/master/plugins/arcmira/skills/sponsor-research/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/arcmira/mcp/master/plugins/arcmira/skills/arcmira/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/arcmira/mcp/master/plugins/arcmira/skills/find-quotes/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/arcmira/mcp/master/plugins/arcmira/skills/sponsor-research/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>plugins/arcmira/skills/&lt;name&gt;/SKILL.md</code>. The default branch is <code>master</code>, not <code>main</code>, so keep <code>master</code> in raw URLs.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

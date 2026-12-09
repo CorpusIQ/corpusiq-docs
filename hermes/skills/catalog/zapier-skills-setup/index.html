@@ -14685,8 +14685,8 @@ zapier-sdk<span class="w"> </span>get-profile<span class="w"> </span>--json
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w"> </span>--json
 </code></pre></div>
 <p>That returns JSON rather than a table, so it is safe to parse. For the directory check the README names, look in the two locations it documents, relative to the project or the user home depending on how the CLI was run:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">'^workflows-'</span>
-ls<span class="w"> </span>.cursor/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">'^workflows-'</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;^workflows-&#39;</span>
+ls<span class="w"> </span>.cursor/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;^workflows-&#39;</span>
 </code></pre></div>
 <p>Seven lines means the full set landed; one line means you installed a single skill by name. The CLI check is separate from the skill check and worth running on its own, because a missing command group looks like a broken skill:</p>
 <div class="highlight"><pre><span></span><code>zapier-sdk<span class="w"> </span>--version

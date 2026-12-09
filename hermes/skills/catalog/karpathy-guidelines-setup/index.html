@@ -14572,7 +14572,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-o<span class="w"> </span>CLAUDE.md<span class="w"> </span>https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md
 </code></pre></div>
 <p>To add it to a project that already has one, append rather than overwrite:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s2">""</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>CLAUDE.md
+<div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>CLAUDE.md
 curl<span class="w"> </span>https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md<span class="w"> </span>&gt;&gt;<span class="w"> </span>CLAUDE.md
 </code></pre></div>
 <p>For Cursor the rule is committed with <code>alwaysApply: true</code>, so opening the repository as a workspace is enough; <code>CURSOR.md</code> explains copying the rule into another project.</p>
@@ -14649,7 +14649,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>andrej-karpathy-skills/skill
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-02:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/skills/karpathy-guidelines/SKILL.md
 </code></pre></div>
 <p>After installing, confirm the skill is the one the runtime routes on, and that a copy did not land twice:</p>
@@ -14660,8 +14660,8 @@ ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/karpathy-guidelines
 </code></pre></div>
 <p>The count should print 1, and <code>head</code> should show the <code>name: karpathy-guidelines</code> line and the description the agent reads when deciding to load it. The last command should list a single <code>SKILL.md</code>.</p>
 <p>The three distributions should carry the same four sections. This check confirms it before you trust one copy over another:</p>
-<div class="highlight"><pre><span></span><code>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^## '</span><span class="w"> </span>/tmp/karpathy-skills/CLAUDE.md
-grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^## '</span><span class="w"> </span>/tmp/karpathy-skills/skills/karpathy-guidelines/SKILL.md
+<div class="highlight"><pre><span></span><code>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^## &#39;</span><span class="w"> </span>/tmp/karpathy-skills/CLAUDE.md
+grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^## &#39;</span><span class="w"> </span>/tmp/karpathy-skills/skills/karpathy-guidelines/SKILL.md
 </code></pre></div>
 <p>Both should print 4, which is the four principles and nothing else.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14644,11 +14644,11 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/multi-agent-review/plug
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>All three raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} skill\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} skill\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/riekelt/multi-agent-review/main/plugins/multi-agent-review/skills/multi-agent-review/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} juror\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} juror\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/riekelt/multi-agent-review/main/plugins/multi-agent-review/skills/multi-agent-review/agents/synthesis-agent.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} rules\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} rules\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/riekelt/multi-agent-review/main/plugins/multi-agent-review/skills/multi-agent-review/assets/project-rules.example.md
 </code></pre></div>
 <p>Expect <code>200</code> three times. Read the coordinator before installing it: its description is the routing contract, listing the trigger phrases ("review my spec", "is this plan ready to execute", "second opinion on this plan") and naming the two skills it hands off to. <code>/multi-agent-review spec</code> and <code>/multi-agent-review plan</code> are the two documented entry points, and the optional path argument plus <code>--fast</code> are the only modifiers.</p>

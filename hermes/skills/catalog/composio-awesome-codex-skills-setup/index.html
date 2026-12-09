@@ -14745,7 +14745,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/awesome-codex-skills/mc
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the top skill returned HTTP 200 on branch master when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} theme-factory\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} theme-factory\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/composio-community/awesome-codex-skills/master/theme-factory/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. Note that the branch here is <code>master</code>, not <code>main</code>, so any URL built from habit will 404. After the copy lands, confirm the skill and its support files arrived:</p>

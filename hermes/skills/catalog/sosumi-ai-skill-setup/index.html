@@ -14578,10 +14578,10 @@
 <p>The two routes are not equivalent. The GitHub route pins the repository content, and the hosted route always serves what <code>https://sosumi.ai/SKILL.md</code> returns today.</p>
 <p>For the MCP server, any client that speaks Streamable HTTP or SSE can connect straight to <code>https://sosumi.ai/mcp</code>. Clients without either transport proxy it over stdio:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"sosumi"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"npx"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-y"</span><span class="p">,</span><span class="w"> </span><span class="s2">"mcp-remote"</span><span class="p">,</span><span class="w"> </span><span class="s2">"https://sosumi.ai/mcp"</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;sosumi&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;mcp-remote&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;https://sosumi.ai/mcp&quot;</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
@@ -14592,7 +14592,7 @@
 <p>For regular use, install it once and call <code>sosumi</code> directly:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>i<span class="w"> </span>-g<span class="w"> </span>@nshipster/sosumi
 sosumi<span class="w"> </span>fetch<span class="w"> </span>/documentation/swift/array
-sosumi<span class="w"> </span>search<span class="w"> </span><span class="s2">"SwiftData"</span>
+sosumi<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;SwiftData&quot;</span>
 </code></pre></div>
 <p>Every route ends at the same place: a Markdown document. The skill works with nothing installed but a fetch tool, because the primary mechanism is a host swap on a URL.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

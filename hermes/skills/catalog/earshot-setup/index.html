@@ -14566,17 +14566,17 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the agent skills and the tool separately. Install from GitHub, because the name <code>earshot</code> on PyPI belongs to another project:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>Leonxlnx/earshot<span class="w">                                   </span><span class="c1"># the agent skills</span>
-pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"earshot @ git+https://github.com/Leonxlnx/earshot"</span><span class="w">   </span><span class="c1"># the tool</span>
+pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;</span><span class="w">   </span><span class="c1"># the tool</span>
 </code></pre></div>
 <p>As a uv tool, with the extras in the brackets:</p>
-<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span><span class="s2">"earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"</span>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;earshot[mcp] @ git+https://github.com/Leonxlnx/earshot&quot;</span>
 </code></pre></div>
 <p>The <code>listen</code> extra brings the two listening models and downloads about 1.1 GB on first use; making sounds needs none of that. For Claude Code, install the plugin, which brings both skills, the MCP server and the <code>/earshot:make</code> and <code>/earshot:make-set</code> commands:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add Leonxlnx/earshot
 /plugin install earshot@earshot
 </code></pre></div>
 <p>The MCP server also runs from any client's <code>.mcp.json</code>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"earshot"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/path/to/earshot/.venv/bin/python"</span><span class="p">,</span><span class="w"> </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-m"</span><span class="p">,</span><span class="w"> </span><span class="s2">"earshot"</span><span class="p">,</span><span class="w"> </span><span class="s2">"mcp"</span><span class="p">],</span><span class="w"> </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"EARSHOT_THREADS"</span><span class="p">:</span><span class="w"> </span><span class="s2">"3"</span><span class="p">}}}}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;earshot&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;/path/to/earshot/.venv/bin/python&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-m&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;earshot&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;mcp&quot;</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;EARSHOT_THREADS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;3&quot;</span><span class="p">}}}}</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14642,8 +14642,8 @@ pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"ears
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The two skills sit at fixed paths on branch main (from the repository tree). Fetch the raw SKILL.md files to review before install; each should return 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/leonxlnx/earshot/main/skills/earshot/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/leonxlnx/earshot/main/skills/real-sound/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/leonxlnx/earshot/main/skills/earshot/SKILL.md
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/leonxlnx/earshot/main/skills/real-sound/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the skill layout:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/leonxlnx/earshot<span class="w"> </span>/tmp/earshot

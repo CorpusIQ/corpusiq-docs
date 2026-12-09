@@ -14536,9 +14536,9 @@ Plans:       Free (3 pages) · Pro $8 a month
 </code></pre></div>
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> on <code>https://mcp.docpin.app/mcp</code> answers <strong>401</strong> with</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm="OAuth",
-  resource_metadata="https://mcp.docpin.app/.well-known/oauth-protected-resource/mcp",
-  scope="publish settings"
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm=&quot;OAuth&quot;,
+  resource_metadata=&quot;https://mcp.docpin.app/.well-known/oauth-protected-resource/mcp&quot;,
+  scope=&quot;publish settings&quot;
 </code></pre></div>
 <p>and the document it names answers <strong>200</strong> with <code>resource</code> set to the MCP URL, the authorization server on the same host, <code>scopes_supported</code> of <code>publish</code> and <code>settings</code>, <code>bearer_methods_supported</code> of <code>header</code>, and <code>resource_name</code> of <code>DocPin</code>. That is the whole auth model in two reads: there is no API key to paste into a chat client, and the two scopes are the split that matters operationally. A connection approved without the settings tick can publish pages and cannot touch branding, domains, members or billing.</p>
 <p>The registry record is a single active version, <code>1.0.0</code>, published four minutes before the submission was filed, with one <code>streamable-http</code> remote and the website <code>docpin.app</code>.</p>

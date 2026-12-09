@@ -14836,9 +14836,9 @@ curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span
 <span class="w">  </span>plugins/elasticsearch/skills/elasticsearch-ingest/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>plugins/elasticsearch/skills/elasticsearch-anomaly-detection/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>plugins/elasticsearch/skills/elasticsearch-anomaly-detection-explainer/SKILL.md<span class="w"> </span><span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span><span class="nb">printf</span><span class="w"> </span><span class="s2">"%s "</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s1">'%{http_code}'</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>https://raw.githubusercontent.com/elastic/agent-skills/main/<span class="nv">$p</span><span class="k">)</span><span class="s2">"</span>
-<span class="w">  </span><span class="nb">echo</span><span class="w"> </span><span class="s2">"</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span><span class="nb">printf</span><span class="w"> </span><span class="s2">&quot;%s &quot;</span><span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s1">&#39;%{http_code}&#39;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>https://raw.githubusercontent.com/elastic/agent-skills/main/<span class="nv">$p</span><span class="k">)</span><span class="s2">&quot;</span>
+<span class="w">  </span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Expect eight lines of <code>200</code>. The <code>plugins/</code> mirror and the <code>skills/</code> mirror are byte-identical for all 31 skills, which was checked by diffing every pair in the checkout, so either path fetches the same file. A delisted name is easy to spot the same way: substitute <code>plugins/elasticsearch/skills/elasticsearch-authn/SKILL.md</code> and the probe returns 404.</p>
@@ -14846,10 +14846,10 @@ curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>elastic/agent-skills<span class="w"> </span>--list
 </code></pre></div>
 <p>After install, read the frontmatter rather than trusting the summary. Every skill in this repository has the same four keys, <code>name</code>, <code>description</code>, <code>metadata</code> (author, version, and a <code>universal</code> flag) and <code>compatibility</code>:</p>
-<div class="highlight"><pre><span></span><code>sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">'1,16p'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/elasticsearch-esql/SKILL.md
+<div class="highlight"><pre><span></span><code>sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;1,16p&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/elasticsearch-esql/SKILL.md
 </code></pre></div>
 <p>To review a skill before it goes anywhere near a cluster, read three things: the <code>description</code> (it is the trigger, so check it fires on the tasks you want), the <code>compatibility</code> block (deployment types and CLI version), and the folder listing, because three security skills ship executable helper scripts:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/elastic/agent-skills/main/plugins/elasticsearch/skills/elasticsearch-anomaly-detection/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">'1,12p'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/elastic/agent-skills/main/plugins/elasticsearch/skills/elasticsearch-anomaly-detection/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;1,12p&#39;</span>
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-10-29) - re-check the security pages on skills.sh before production use:</p>

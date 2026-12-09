@@ -14598,9 +14598,9 @@ Cost:         free
 <p>The document entries here generate: template-to-DOCX and PDF, native .pptx on a company's own slide masters, invoice and proposal builders. Those start from data and produce a file. This starts from the file the business already runs on and returns it changed, which is the only shape that works for a model with macros in it. On the spreadsheet side the catalog now carries <strong><a href="https://www.corpusiq.io/docs/hermes/mcp/servers/external/basis-mcp">Basis MCP</a></strong>, catalogued the evening before this entry, and the split between them is clean: Basis turns an .xlsx into a typed cell graph, recomputes every formula against Excel's cached values and reports the divergences and the plugs, while SumOffice opens the same kind of file, reads its package including the VBA project and the Power Query connections, and ships the edited artifact back with those parts intact. An operator who wants to know whether the numbers are right wants the first; an operator who wants the file updated without breaking it wants the second. The older spreadsheet class here, carried by <strong>SheetsFinance</strong> and held for <code>workbook-tools-mcp</code>, builds a model from vendor statement data, which is a third job again.</p>
 <h2 id="connect">Connect<a class="headerlink" href="#connect" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"sumoffice"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://view.sumoffice.com/mcp"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;sumoffice&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://view.sumoffice.com/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

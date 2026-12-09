@@ -14568,7 +14568,7 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README documents a one-step CLI install per skill and a manual copy. The CLI line uses the <code>@</code> selector rather than a flag, and reproduces the repository owner in upper case:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>RKiding/Awesome-finance-skills@alphaear-news
-npx<span class="w"> </span>skills<span class="w"> </span>find<span class="w"> </span><span class="s2">"alphaear"</span>
+npx<span class="w"> </span>skills<span class="w"> </span>find<span class="w"> </span><span class="s2">&quot;alphaear&quot;</span>
 </code></pre></div>
 <p>The README also gives a manual route, cloning the repository and copying every skill into an agent framework's skills directory. It uses OpenCode as the example target, so translate the destination for Hermes:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/rkiding/awesome-finance-skills.git<span class="w"> </span>/tmp/awesome-finance-skills
@@ -14685,7 +14685,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/awesome-finance-skills/
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the news skill returned HTTP 200 on branch main when this guide was written on 2026-11-01:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} alphaear-news\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} alphaear-news\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/rkiding/awesome-finance-skills/main/skills/alphaear-news/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the clone, confirm that the tree holds ten skills and that the one you are installing carries its scripts and the sources reference the entrypoint relies on:</p>

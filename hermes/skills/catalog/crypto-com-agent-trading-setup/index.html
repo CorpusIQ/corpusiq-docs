@@ -14565,8 +14565,8 @@
 <p>The install index lists 4 skills: those two plus a repo-level entry skill (crypto-agent-trading) and a focused Exchange Spot request skill (spot). The table below shows 3 of them; the low-install spot listing is noted underneath.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Set the API key and secret, then install the Main App skill:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">CDC_API_KEY</span><span class="o">=</span><span class="s2">"your-api-key"</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">CDC_API_SECRET</span><span class="o">=</span><span class="s2">"your-api-secret"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">CDC_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-api-key&quot;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">CDC_API_SECRET</span><span class="o">=</span><span class="s2">&quot;your-api-secret&quot;</span>
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>crypto-com/crypto-agent-trading/crypto-com-app<span class="w"> </span>-g<span class="w"> </span>-y
 </code></pre></div>
 <p>Manual copy locations: <code>~/.openclaw/skills/crypto-com-app/</code> (OpenClaw), <code>~/.cursor/skills/crypto-com-app/</code> (Cursor), or <code>~/.claude/skills/crypto-com-app/</code> (Claude Code). The App skill uses relative script paths, so it runs from any install location. For the Exchange skill, copy the <code>crypto-com-exchange/</code> folder and provide an Exchange API key; it has no runtime dependencies because the agent reads the SKILL.md and handles signing itself.</p>

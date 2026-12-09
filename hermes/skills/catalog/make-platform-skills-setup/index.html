@@ -14567,7 +14567,7 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README documents two release channels, <code>main</code> for verified skills and <code>beta</code> for candidates, and gives both a makecli path and a direct npx path:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/qfeius/make-platform-skills/tree/main<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>claude-code<span class="w"> </span>-y<span class="w"> </span>--global
+<span class="w">  </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>claude-code<span class="w"> </span>-y<span class="w"> </span>--global
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="c1"># switch channel, then install what is missing</span>
 makecli<span class="w"> </span>settings<span class="w"> </span><span class="nb">set</span><span class="w"> </span>channel<span class="w"> </span>beta
@@ -14711,7 +14711,7 @@ makecli<span class="w"> </span>skills<span class="w"> </span>update
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The tree is <code>skills/&lt;name&gt;/SKILL.md</code> on <code>main</code>. Both probes returned 200 when this guide was written:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/qfeius/make-platform-skills/main/skills/makecli/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/qfeius/make-platform-skills/main/skills/makedsl/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/qfeius/make-platform-skills/main/skills/makedsl/SKILL.md
 </code></pre></div>
 <p>After a global install, confirm 18 directories under the skills target. Check the channel too: <code>makecli skills list</code> reports the target channel and branch, so a beta install that was meant to be stable shows up there rather than in a failing task.</p>
 <p>Read <code>make-env-setup</code> before running any other skill. Several of the others assume a verified makecli login and a pinned Node baseline, and they fail in confusing ways when either is missing.</p>

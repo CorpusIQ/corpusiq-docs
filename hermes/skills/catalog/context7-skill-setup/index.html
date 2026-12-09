@@ -14601,10 +14601,10 @@ git<span class="w"> </span>clone<span class="w"> </span>https://github.com/netre
 <p>The body is a trigger document plus a script contract. The triggers are the phrasings a developer actually uses: "how do I use [library]", "what's the API for [library]", "[library] documentation", "show me [library] patterns". The README lists 50 or more libraries by example, React, Next.js, Vue, Express and Prisma among them, and the frontmatter widens that to "ANY library" with React, Next.js, Vue, Django and Laravel as samples.</p>
 <p>The script has two commands, and they are the whole interface:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Search for a library ID</span>
-scripts/context7.sh<span class="w"> </span>search<span class="w"> </span><span class="s2">"prisma"</span>
+scripts/context7.sh<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;prisma&quot;</span>
 
 <span class="c1"># Fetch documentation with topic</span>
-scripts/context7.sh<span class="w"> </span>docs<span class="w"> </span><span class="s2">"/prisma/prisma"</span><span class="w"> </span><span class="s2">"queries"</span>
+scripts/context7.sh<span class="w"> </span>docs<span class="w"> </span><span class="s2">&quot;/prisma/prisma&quot;</span><span class="w"> </span><span class="s2">&quot;queries&quot;</span>
 </code></pre></div>
 <p>The two-step shape is the part worth understanding. <code>search</code> resolves a human library name to the identifier the docs endpoint expects, and <code>docs</code> takes that identifier plus an optional topic, so a request for Prisma query patterns returns the queries section rather than the full manual. Topic filtering is the feature that keeps the payload small, and it is why this fits a narrow context budget better than a general documentation fetch.</p>
 <h2 id="why-this-matters-for-hermes-agents">Why This Matters for Hermes Agents<a class="headerlink" href="#why-this-matters-for-hermes-agents" title="Anchor link to this section">&para;</a></h2>

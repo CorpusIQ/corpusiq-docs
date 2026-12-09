@@ -14562,7 +14562,7 @@
 <strong>Category:</strong> Cryptocurrency and Exchange Operations
 <strong>Quality Tier:</strong> 🟠 Orange - 5 Fail cells in the 20-skill sample: Gen Agent Trust Hub Fails on gate-exchange-marketanalysis, gate-dex-market and gate-dex-trade, and Snyk Fails on gate-info-coinanalysis and gate-mcp-installer.</p>
 <p>Gate Skills is the Gate exchange's own skills marketplace for agents that work inside the Gate cryptocurrency ecosystem, from market analysis and derivatives monitoring to one-click MCP setup, all through natural language. The repository splits into several product lines: six CEX source skills (trade, earn, assets, subaccount, affiliate and bot) that build standalone packages against an approved CLI contract, a set of read-only Gate-Info and Gate-News skills for market and news queries, Gate DEX skills for on-chain swaps and wallet work, and a unified MCP installer.</p>
-<p>The skills.sh index tells an older story than the tree. The highest-count listings carry gate-exchange-* names (futures, spot, marketanalysis) that predate the CEX 2.0 restructure and have no counterpart directory in the current repository, which ships gate-cex-* source skills instead. The index also lists low-count gate-cex-* and gate-dex-mcp* names alongside the active set, so the install counts and the current tree only partially line up.</p>
+<p>The skills.sh index tells an older story than the tree. The highest-count listings carry gate-exchange-<em> names (futures, spot, marketanalysis) that predate the CEX 2.0 restructure and have no counterpart directory in the current repository, which ships gate-cex-</em> source skills instead. The index also lists low-count gate-cex-<em> and gate-dex-mcp</em> names alongside the active set, so the install counts and the current tree only partially line up.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The six CEX skills are source packages, not install-ready directories. The README instructs building standalone packages and copying only the generated output. From the repository root:</p>
 <div class="highlight"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>scripts/requirements-cex.txt
@@ -14853,7 +14853,7 @@ this one can be combined with a company's own business data in a single answer.<
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Snapshot data, verified Nov 21, 2026: 8,962 combined installs across 85 indexed listings; 50 GitHub stars; no LICENSE file; last pushed Nov 5, 2026. Counts drift over time.</li>
-<li>The install index outruns the tree: the high-count gate-exchange-* listings (futures, spot, marketanalysis and more) have no counterpart directory in the current repository, which ships gate-cex-* source skills (trade, earn, assets, subaccount, affiliate, bot) instead.</li>
+<li>The install index outruns the tree: the high-count gate-exchange-<em> listings (futures, spot, marketanalysis and more) have no counterpart directory in the current repository, which ships gate-cex-</em> source skills (trade, earn, assets, subaccount, affiliate, bot) instead.</li>
 <li>The six CEX skills are source packages, not install-ready directories: the README instructs building standalone packages with <code>scripts/cex_skills.py build</code> and copying only the generated output, so cloning the repository does not install usable CEX skills.</li>
 <li>The security sample carries 5 Fail cells across the 20 sampled skills, so review each write-capable skill before connecting a live account.</li>
 <li>The README's own disclaimer states the output is informational, not investment or trading advice; an agent wired to a live account can move real funds.</li>
@@ -14871,7 +14871,7 @@ this one can be combined with a company's own business data in a single answer.<
 <li>Use gate-info-research for any query that mixes dimensions; the single-dimension skills deliberately reject multi-part questions rather than half-answer them.</li>
 <li>For CEX work, build the standalone packages from source and verify each against the CLI contract with <code>scripts/cex_skills.py check</code> instead of copying source directories directly.</li>
 <li>Prefer <code>--no-skills</code> when you only need the MCP servers, and scope <code>--platform</code> so you do not install servers for hosts you do not run.</li>
-<li>Treat the skills.sh install counts for gate-exchange-* names as historical; install the current gate-cex-* and gate-info-<em>/gate-news-</em>/gate-dex-* set instead.</li>
+<li>Treat the skills.sh install counts for gate-exchange-<em> names as historical; install the current gate-cex-</em> and gate-info-<em>/gate-news-</em>/gate-dex-* set instead.</li>
 </ul>
 <hr />
 <p><em>← <a href="https://www.corpusiq.io/docs/hermes/skills/catalog">Skills Catalog</a> | <a href="https://www.corpusiq.io/docs/hermes/skills/marketplace">Skills Marketplace</a> →</em>

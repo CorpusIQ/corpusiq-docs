@@ -14566,13 +14566,13 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p><code>bunx</code> is preferred in this environment; <code>npx</code> also works. Install all skills, specific skills, or explicit target agents:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># All skills</span>
-bunx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>djalmajr/skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
+bunx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>djalmajr/skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
 
 <span class="c1"># Specific skills</span>
 bunx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>djalmajr/skills<span class="w"> </span>--skill<span class="w"> </span>agile-epic<span class="w"> </span>--skill<span class="w"> </span>agile-story
 
 <span class="c1"># Explicit target agents</span>
-bunx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>djalmajr/skills<span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>--agent<span class="w"> </span>opencode<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
+bunx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>djalmajr/skills<span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>--agent<span class="w"> </span>opencode<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14722,7 +14722,7 @@ bunx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm skills landed in the agent skills directory after install, and probe one SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/djalmajr/skills/main/skills/agile-epic/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/djalmajr/skills/main/skills/agile-epic/SKILL.md
 </code></pre></div>
 <p>Claude Code loads installed skills from <code>.claude/skills/&lt;name&gt;/SKILL.md</code> or <code>~/.claude/skills/&lt;name&gt;/SKILL.md</code>; OpenCode reads <code>.opencode/skills</code>, <code>.claude/skills</code>, or <code>.agents/skills</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

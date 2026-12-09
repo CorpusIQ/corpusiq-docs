@@ -14570,7 +14570,7 @@ omo
 </code></pre></div>
 <p>On Windows, in PowerShell: <code>irm https://get.omo.dev/install.ps1 | iex</code>. The script installs the native <code>omo</code> binary into <code>~/.local/bin</code>, checks it against the release checksums, and falls back to GitHub Releases when the mirror is unreachable. A package-manager install is <code>bun add -g omo-ai</code> (or <code>npm i -g omo-ai</code>).</p>
 <p>The skills themselves are indexed on skills.sh; install one by name with the skills.sh CLI, confirming the name exists in the current dev tree first:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>code-yeongyu/oh-my-openagent<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'github-triage'</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>code-yeongyu/oh-my-openagent<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;github-triage&#39;</span><span class="w"> </span>-g
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14696,8 +14696,8 @@ omo
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the skills on the <code>dev</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/.agents/skills/github-triage/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/.agents/skills/pre-publish-review/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/.agents/skills/work-with-pr/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/.agents/skills/pre-publish-review/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/.agents/skills/work-with-pr/SKILL.md
 </code></pre></div>
 <p>Skills live under <code>.agents/skills/&lt;name&gt;/SKILL.md</code>, mirrored in <code>.opencode/skills/</code>, with some under <code>packages/</code>; use <code>dev</code>, not <code>main</code>, when constructing raw URLs.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

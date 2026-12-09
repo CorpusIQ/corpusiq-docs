@@ -14587,8 +14587,8 @@
 <h1 id="marketprint-mcp">MarketPrint MCP<a class="headerlink" href="#marketprint-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Merchandising has two halves and the AI assistant only ever touches one of them. Design an image and the chat can help. Turn that image into a shippable product with a price, a stock rule and a live listing, and the conversation stops.</strong></p>
 <p>MarketPrint publishes a remote MCP endpoint at <code>https://mcp.marketprint.de/mcp</code> over Streamable HTTP with OAuth. A keyless <code>tools/list</code> answers <strong>HTTP 401</strong> with a refusal that names both supported credential paths in one sentence:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"error"</span><span class="p">:</span><span class="s2">"unauthorized"</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">"error_description"</span><span class="p">:</span><span class="s2">"Missing bearer token. Connect via OAuth, or use a static mcpacct_ token from your account settings."</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="s2">&quot;unauthorized&quot;</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">&quot;error_description&quot;</span><span class="p">:</span><span class="s2">&quot;Missing bearer token. Connect via OAuth, or use a static mcpacct_ token from your account settings.&quot;</span><span class="p">}</span>
 </code></pre></div>
 <p>That is a better 401 than most. It tells the agent what to do next instead of reporting a bare failure, and it confirms the OAuth flow and a static account token are both first-class.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
@@ -14604,10 +14604,10 @@ Docs:        help.marketprint.de
 <p>The connector covers the gap between a finished design and a product on a shelf nobody has to pack. MarketPrint prints and ships the things you sell in your own store, and the MCP surface is the layer that lets an assistant do everything in between: take a saved design, apply it to a product, set the commercial terms and publish the listing to the storefront.</p>
 <p>The configuration is one entry, which is the right shape for a hosted service:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"marketprint-print-on-demand"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.marketprint.de/mcp"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;marketprint-print-on-demand&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.marketprint.de/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

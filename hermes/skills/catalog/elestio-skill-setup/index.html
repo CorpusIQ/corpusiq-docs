@@ -14577,7 +14577,7 @@ curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span
 </code></pre></div>
 <p>The skill is useless without the CLI, which the installer would have added for you:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>elestio
-elestio<span class="w"> </span>login<span class="w"> </span>--email<span class="w"> </span><span class="s2">"you@example.com"</span><span class="w"> </span>--token<span class="w"> </span><span class="s2">"your_api_token"</span>
+elestio<span class="w"> </span>login<span class="w"> </span>--email<span class="w"> </span><span class="s2">&quot;you@example.com&quot;</span><span class="w"> </span>--token<span class="w"> </span><span class="s2">&quot;your_api_token&quot;</span>
 elestio<span class="w"> </span>auth<span class="w"> </span><span class="nb">test</span>
 </code></pre></div>
 <p>The API token comes from the Elestio dashboard security page, and the SKILL.md is explicit that signup, payment and account approval are human steps: a new account needs a credit card and approval before anything deploys. Nothing is billed by installing or authenticating; billing starts when a service is created.</p>
@@ -14646,9 +14646,9 @@ elestio<span class="w"> </span>auth<span class="w"> </span><span class="nb">test
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw paths below returned 200 on the <code>main</code> branch when this guide was written, SKILL.md and the installer both:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/elestio/elestio-skill/main/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} install.sh\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} install.sh\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/elestio/elestio-skill/main/scripts/install.sh
 </code></pre></div>
 <p>Before installing, read the file and check three things against your own setup: that the frontmatter <code>name</code> is <code>elestio</code> and <code>version</code> is <code>2.4</code>, that the CLI version the file requires (<code>&gt;= 1.4.0</code> in the compatibility line) is what <code>elestio --version</code> reports, and that the MCP mapping table exists, since that is what the file uses instead of CLI calls when a connector is present:</p>

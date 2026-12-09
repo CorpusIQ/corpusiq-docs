@@ -14733,7 +14733,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The tree is <code>skills/&lt;name&gt;/SKILL.md</code> on <code>main</code> for every listing. Two probes returned 200 when this guide was written:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/gauss314/skills/main/skills/fred-macro/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/gauss314/skills/main/skills/backtesting/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/gauss314/skills/main/skills/backtesting/SKILL.md
 </code></pre></div>
 <p>After <code>--all</code>, confirm 32 directories under the skills target, each with a <code>SKILL.md</code>. The count is the check that matters: an interrupted install leaves some skills present and others missing, and the agent will not tell you which.</p>
 <p>Read the skill's own references before a first live call. Several of these skills ship a limitations file next to the endpoint documentation, and it is the fastest place to learn a provider's rate limit or which fields are known to be unreliable.</p>

@@ -14572,9 +14572,9 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <span class="nb">cd</span><span class="w"> </span>pubmed-mcp-server<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>npm<span class="w"> </span>install
 </code></pre></div>
 <p>Then run a pipeline to confirm it works:</p>
-<div class="highlight"><pre><span></span><code>python<span class="w"> </span>pipelines/twitter-content/generate.py<span class="w"> </span><span class="s2">"What are statin side effects?"</span>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>pipelines/twitter-content/generate.py<span class="w"> </span><span class="s2">&quot;What are statin side effects?&quot;</span>
 python<span class="w"> </span>research-engine/run_pipeline.py<span class="w"> </span>--quick
-python<span class="w"> </span>rag-pipeline/src/knowledge_pipeline.py<span class="w"> </span>--query<span class="w"> </span><span class="s2">"SGLT2 heart failure"</span>
+python<span class="w"> </span>rag-pipeline/src/knowledge_pipeline.py<span class="w"> </span>--query<span class="w"> </span><span class="s2">&quot;SGLT2 heart failure&quot;</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>

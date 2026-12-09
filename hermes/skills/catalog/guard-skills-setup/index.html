@@ -14577,7 +14577,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>The README also documents an agent-specific form and a global install:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>amElnagdy/guard-skills<span class="w"> </span>--skill<span class="w"> </span>clean-code-guard<span class="w"> </span>--agent<span class="w"> </span>codex
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>amElnagdy/guard-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>cursor
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>amElnagdy/guard-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>cursor
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>amElnagdy/guard-skills<span class="w"> </span>--global
 </code></pre></div>
 <p>Because skills install as a copy, the README is explicit that updates do not arrive on their own, and documents the refresh commands:</p>
@@ -14669,7 +14669,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/guard-skills/skills/.<s
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for <code>clean-code-guard</code> returned HTTP 200 on branch master when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} clean-code-guard\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} clean-code-guard\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/amelnagdy/guard-skills/master/skills/clean-code-guard/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm all five guards arrived with their references:</p>

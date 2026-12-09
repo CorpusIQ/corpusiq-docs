@@ -14731,14 +14731,14 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch <code>release</code> on 2026-11-02, and so did the reference it links:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/lynx-devtool/SKILL.md<span class="w"> </span>skills/lynx-devtool/references/screenshot-annotate.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/lynx-community/skills/release/</span><span class="nv">$p</span><span class="s2">"</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/lynx-community/skills/release/</span><span class="nv">$p</span><span class="s2">&quot;</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>After a clone, confirm the branch and the skill count. Note the explicit <code>--branch release</code>, which is the check that matters here:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>--branch<span class="w"> </span>release<span class="w"> </span>https://github.com/lynx-community/skills.git<span class="w"> </span>/tmp/lynx-skills
 git<span class="w"> </span>-C<span class="w"> </span>/tmp/lynx-skills<span class="w"> </span>rev-parse<span class="w"> </span>--abbrev-ref<span class="w"> </span>HEAD
-find<span class="w"> </span>/tmp/lynx-skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-not<span class="w"> </span>-path<span class="w"> </span><span class="s1">'*/.git/*'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+find<span class="w"> </span>/tmp/lynx-skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-not<span class="w"> </span>-path<span class="w"> </span><span class="s1">&#39;*/.git/*&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 head<span class="w"> </span>-3<span class="w"> </span>/tmp/lynx-skills/skills/lynx-devtool/SKILL.md
 </code></pre></div>
 <p>The branch should print <code>release</code>, the count should print 18, and <code>head</code> should show <code>name: lynx-devtool</code> with the description the runtime routes on. On the installed copy:</p>

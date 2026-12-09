@@ -14676,16 +14676,16 @@ mediakit-cli<span class="w"> </span>version
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned <code>200</code> on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} audio\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} audio\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/volcengine/mediakit-cli/main/skills/byted-mediakit-audio/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} shared\n"</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} shared\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/volcengine/mediakit-cli/main/skills/byted-mediakit-shared/SKILL.md
 </code></pre></div>
 <p>After the install, confirm the CLI and the five skill directories:</p>
 <div class="highlight"><pre><span></span><code>mediakit-cli<span class="w"> </span>version
 mediakit-cli<span class="w"> </span>doctor
 mediakit-cli<span class="w"> </span>--domains
-grep<span class="w"> </span>-h<span class="w"> </span><span class="s1">'^name:'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/mediakit/*/SKILL.md
+grep<span class="w"> </span>-h<span class="w"> </span><span class="s1">&#39;^name:&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/mediakit/*/SKILL.md
 </code></pre></div>
 <p>A good install reports a version, passes <code>doctor</code> for local dependencies, lists its capability domains (editing, audio, image, video and the shared task query), and prints the five <code>name:</code> values: <code>byted-mediakit-audio</code>, <code>byted-mediakit-editing</code>, <code>byted-mediakit-image</code>, <code>byted-mediakit-shared</code> and <code>byted-mediakit-video</code>. The shared directory must be present, because every domain skill stops and asks for a reinstall when it cannot read the shared skill.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

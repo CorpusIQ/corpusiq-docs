@@ -14644,25 +14644,25 @@ xurl<span class="w"> </span>whoami
 <h3 id="cli-command-reference">CLI Command Reference<a class="headerlink" href="#cli-command-reference" title="Anchor link to this section">&para;</a></h3>
 <p>The skill calls the <code>xurl</code> binary directly. <code>hermes xurl</code> is not a Hermes subcommand.</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Post a post</span>
-xurl<span class="w"> </span>post<span class="w"> </span><span class="s2">"Hello from Hermes"</span>
+xurl<span class="w"> </span>post<span class="w"> </span><span class="s2">&quot;Hello from Hermes&quot;</span>
 
 <span class="c1"># Search posts (returns raw post JSON with IDs you can engage)</span>
-xurl<span class="w"> </span>search<span class="w"> </span><span class="s2">"hermes agent"</span><span class="w"> </span>-n<span class="w"> </span><span class="m">10</span>
+xurl<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;hermes agent&quot;</span><span class="w"> </span>-n<span class="w"> </span><span class="m">10</span>
 
 <span class="c1"># Home timeline / mentions</span>
 xurl<span class="w"> </span>timeline<span class="w"> </span>-n<span class="w"> </span><span class="m">20</span>
 xurl<span class="w"> </span>mentions<span class="w"> </span>-n<span class="w"> </span><span class="m">10</span>
 
 <span class="c1"># Send a DM</span>
-xurl<span class="w"> </span>dm<span class="w"> </span>@username<span class="w"> </span><span class="s2">"Message text"</span>
+xurl<span class="w"> </span>dm<span class="w"> </span>@username<span class="w"> </span><span class="s2">&quot;Message text&quot;</span>
 
 <span class="c1"># Upload media, then attach it to a post</span>
 xurl<span class="w"> </span>media<span class="w"> </span>upload<span class="w"> </span>path/to/image.png
-xurl<span class="w"> </span>post<span class="w"> </span><span class="s2">"Check this out"</span><span class="w"> </span>--media-id<span class="w"> </span>MEDIA_ID
+xurl<span class="w"> </span>post<span class="w"> </span><span class="s2">&quot;Check this out&quot;</span><span class="w"> </span>--media-id<span class="w"> </span>MEDIA_ID
 
 <span class="c1"># Reply, quote, delete</span>
-xurl<span class="w"> </span>reply<span class="w"> </span>POST_ID<span class="w"> </span><span class="s2">"Nice post!"</span>
-xurl<span class="w"> </span>quote<span class="w"> </span>POST_ID<span class="w"> </span><span class="s2">"My take"</span>
+xurl<span class="w"> </span>reply<span class="w"> </span>POST_ID<span class="w"> </span><span class="s2">&quot;Nice post!&quot;</span>
+xurl<span class="w"> </span>quote<span class="w"> </span>POST_ID<span class="w"> </span><span class="s2">&quot;My take&quot;</span>
 xurl<span class="w"> </span>delete<span class="w"> </span>POST_ID
 </code></pre></div>
 <hr />

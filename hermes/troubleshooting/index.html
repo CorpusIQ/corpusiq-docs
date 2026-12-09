@@ -15407,7 +15407,7 @@ ps<span class="w"> </span>aux<span class="w"> </span><span class="p">|</span><sp
 <h3 id="symptom-intermittent-tool-failures-sometimes-works-sometimes-doesnt">Symptom: Intermittent tool failures ("sometimes works, sometimes doesn't")<a class="headerlink" href="#symptom-intermittent-tool-failures-sometimes-works-sometimes-doesnt" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Diagnosis:</strong></p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Check MCP server logs for timeout patterns</span>
-hermes<span class="w"> </span>logs<span class="w"> </span>agent<span class="w"> </span>-n<span class="w"> </span><span class="m">100</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">"timeout\|mcp\|error"</span>
+hermes<span class="w"> </span>logs<span class="w"> </span>agent<span class="w"> </span>-n<span class="w"> </span><span class="m">100</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">&quot;timeout\|mcp\|error&quot;</span>
 
 <span class="c1"># Check network latency to MCP server</span>
 ping<span class="w"> </span>-c<span class="w"> </span><span class="m">10</span><span class="w"> </span>&lt;mcp-server-host&gt;
@@ -15481,14 +15481,14 @@ hermes<span class="w"> </span>auth<span class="w"> </span>status<span class="w">
 hermes<span class="w"> </span>auth<span class="w"> </span>status<span class="w"> </span>openrouter<span class="w">       </span><span class="c1"># confirm the new expiry</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="c1"># cron: refresh the pooled credential before it expires</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 4 * * *"</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">"Run: hermes auth refresh openrouter. Report only if it fails."</span><span class="w"> </span><span class="se">\</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 4 * * *&quot;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">&quot;Run: hermes auth refresh openrouter. Report only if it fails.&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>token-refresh
 </code></pre></div>
 <p>A refresh token that has itself expired cannot be refreshed - that needs a fresh <code>hermes auth add &lt;provider&gt;</code> round trip.</p>
 <h3 id="manual-token-reset">Manual Token Reset<a class="headerlink" href="#manual-token-reset" title="Anchor link to this section">&para;</a></h3>
 <p>When automated refresh fails, reset the credential path:</p>
-<div class="highlight"><pre><span></span><code><span class="c1"># Clear exhaustion state for a provider's pooled credentials</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># Clear exhaustion state for a provider&#39;s pooled credentials</span>
 hermes<span class="w"> </span>auth<span class="w"> </span>reset<span class="w"> </span>&lt;provider&gt;
 
 <span class="c1"># Refresh a pooled OAuth credential and clear its cooldown</span>
@@ -15516,24 +15516,24 @@ hermes<span class="w"> </span>mcp<span class="w"> </span><span class="nb">test</
 <div class="highlight"><pre><span></span><code><span class="c1"># List recent cron executions with actual output</span>
 hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">20</span>
 
-<span class="c1"># Check a specific job's full execution log</span>
+<span class="c1"># Check a specific job&#39;s full execution log</span>
 hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">5</span><span class="w"> </span>&lt;job_id&gt;
 
-<span class="c1"># Look for jobs that "succeeded" but produced no output</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">50</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"status: ok"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"output_lines: 0"</span>
+<span class="c1"># Look for jobs that &quot;succeeded&quot; but produced no output</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">50</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;status: ok&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;output_lines: 0&quot;</span>
 </code></pre></div>
 <p><strong>Fix:</strong> Every cron job must include an outcome validation step:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Bad: Just tracks exit code</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">my_cron_job</span><span class="p">():</span>
+<span class="k">def</span> <span class="nf">my_cron_job</span><span class="p">():</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">do_something</span><span class="p">()</span>
     <span class="c1"># If do_something() returned None due to an error it caught,</span>
     <span class="c1"># cron sees exit 0 and marks success</span>
 
 <span class="c1"># Good: Validates actual output</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">my_cron_job</span><span class="p">():</span>
+<span class="k">def</span> <span class="nf">my_cron_job</span><span class="p">():</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">do_something</span><span class="p">()</span>
-    <span class="k">if</span> <span class="ow">not</span> <span class="n">result</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"success"</span><span class="p">):</span>
-        <span class="k">raise</span> <span class="n">CronFailureError</span><span class="p">(</span><span class="s2">"Job produced no valid output"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">result</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;success&quot;</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="n">CronFailureError</span><span class="p">(</span><span class="s2">&quot;Job produced no valid output&quot;</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">result</span>
 </code></pre></div>
 <h3 id="symptom-job-skipped-silently">Symptom: Job skipped silently<a class="headerlink" href="#symptom-job-skipped-silently" title="Anchor link to this section">&para;</a></h3>
@@ -15546,10 +15546,10 @@ hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> <
 hermes<span class="w"> </span>cron<span class="w"> </span>status
 
 <span class="c1"># Check system resources at scheduled time</span>
-journalctl<span class="w"> </span>--since<span class="w"> </span><span class="s2">"2026-06-16 03:00"</span><span class="w"> </span>--until<span class="w"> </span><span class="s2">"2026-06-16 03:05"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">"memory\|oom"</span>
+journalctl<span class="w"> </span>--since<span class="w"> </span><span class="s2">&quot;2026-06-16 03:00&quot;</span><span class="w"> </span>--until<span class="w"> </span><span class="s2">&quot;2026-06-16 03:05&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">&quot;memory\|oom&quot;</span>
 
 <span class="c1"># Check rate limit logs</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">20</span><span class="w"> </span>&lt;job_id&gt;<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">"rate_limit\|backoff"</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">20</span><span class="w"> </span>&lt;job_id&gt;<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">&quot;rate_limit\|backoff&quot;</span>
 </code></pre></div>
 <p><strong>Fix:</strong> There is no per-job concurrency policy to set. A job that is still mid-run when its next occurrence comes due is refused with "already running" instead of double-firing, so the fix is to make the job finish inside its own period: shrink the work, raise the interval, or move long work to a <code>--script</code> job that exits fast. Confirm the overlap in the run history before changing anything:</p>
 <div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">20</span><span class="w"> </span>&lt;job_id&gt;<span class="w">     </span><span class="c1"># look for back-to-back runs with no gap</span>
@@ -15558,13 +15558,13 @@ hermes<span class="w"> </span>cron<span class="w"> </span>edit<span class="w"> <
 <h3 id="symptom-upstream-dependency-failed-context_from-chain-broken">Symptom: Upstream dependency failed (context_from chain broken)<a class="headerlink" href="#symptom-upstream-dependency-failed-context_from-chain-broken" title="Anchor link to this section">&para;</a></h3>
 <p>Jobs that depend on other jobs (<code>context_from</code>) fail when the upstream fails.</p>
 <p><strong>Fix:</strong> <code>context_from</code> takes one job id or a list of them, nothing else - there is no <code>primary:</code>/<code>fallback:</code>/<code>max_staleness_hours:</code> mapping. List the upstream jobs in priority order so the second one covers when the first has no output, and check the upstream job's own state before blaming the chain:</p>
-<div class="highlight"><pre><span></span><code>context_from: ["daily_data_sync", "daily_data_sync_cached"]
+<div class="highlight"><pre><span></span><code>context_from: [&quot;daily_data_sync&quot;, &quot;daily_data_sync_cached&quot;]
 </code></pre></div>
 <p>Outputs are concatenated in the order listed, silent ticks and empty outputs are skipped when the context is assembled, and error documents stay eligible so the next run still gets recovery context. If the upstream really is stale, <code>hermes cron runs --limit 5 &lt;job_id&gt;</code> reports <code>last_error</code> / <code>last_fire_error</code> for it - fix that job rather than teaching the consumer to guess.</p>
 <h3 id="cron-monitoring-setup">Cron Monitoring Setup<a class="headerlink" href="#cron-monitoring-setup" title="Anchor link to this section">&para;</a></h3>
 <p>There is no separate cron monitor config file and no <code>alert_channel:</code> key. Jobs live in one flat <code>~/.hermes/cron/jobs.json</code> table, so the monitor is itself a cron job - a no-agent script job whose only job is to look at the others:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Script is a file under $HERMES_HOME/scripts/, never a command line</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"*/15 * * * *"</span><span class="w"> </span><span class="se">\</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;*/15 * * * *&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--no-agent<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--script<span class="w"> </span>cron-health.sh<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>cron-health<span class="w"> </span><span class="se">\</span>
@@ -15581,8 +15581,8 @@ npx<span class="w"> </span>playwright<span class="w"> </span>install-deps<span c
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="c1"># ~/.hermes/config.yaml</span>
 <span class="nt">browser</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">executable_path</span><span class="p">:</span><span class="w"> </span><span class="s">""</span><span class="w">     </span><span class="c1"># "" = the packaged Chromium</span>
-<span class="w">  </span><span class="nt">chromium_args</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"--no-sandbox"</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">"--disable-dev-shm-usage"</span><span class="p p-Indicator">]</span>
+<span class="w">  </span><span class="nt">executable_path</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="w">     </span><span class="c1"># &quot;&quot; = the packaged Chromium</span>
+<span class="w">  </span><span class="nt">chromium_args</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">&quot;--no-sandbox&quot;</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">&quot;--disable-dev-shm-usage&quot;</span><span class="p p-Indicator">]</span>
 <span class="w">  </span><span class="nt">headed</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
 </code></pre></div>
 <p><code>browser.executable_path</code> accepts a path or a bare command name. On aarch64 Linux where no packaged build exists, install a system Chromium and leave <code>executable_path</code> empty so the <code>PATH</code> fallback finds it.</p>
@@ -15601,11 +15601,11 @@ nslookup<span class="w"> </span>target-site.com
 <p><strong>Fix:</strong></p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Configure browser with appropriate timeouts</span>
 <span class="n">browser_config</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">"navigation_timeout"</span><span class="p">:</span> <span class="mi">60000</span><span class="p">,</span>  <span class="c1"># 60 seconds</span>
-    <span class="s2">"action_timeout"</span><span class="p">:</span> <span class="mi">30000</span><span class="p">,</span>       <span class="c1"># 30 seconds per action</span>
-    <span class="s2">"wait_until"</span><span class="p">:</span> <span class="s2">"networkidle"</span><span class="p">,</span>   <span class="c1"># Wait for network to settle</span>
-    <span class="s2">"retry_on_timeout"</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span>
-    <span class="s2">"max_retries"</span><span class="p">:</span> <span class="mi">2</span>
+    <span class="s2">&quot;navigation_timeout&quot;</span><span class="p">:</span> <span class="mi">60000</span><span class="p">,</span>  <span class="c1"># 60 seconds</span>
+    <span class="s2">&quot;action_timeout&quot;</span><span class="p">:</span> <span class="mi">30000</span><span class="p">,</span>       <span class="c1"># 30 seconds per action</span>
+    <span class="s2">&quot;wait_until&quot;</span><span class="p">:</span> <span class="s2">&quot;networkidle&quot;</span><span class="p">,</span>   <span class="c1"># Wait for network to settle</span>
+    <span class="s2">&quot;retry_on_timeout&quot;</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span>
+    <span class="s2">&quot;max_retries&quot;</span><span class="p">:</span> <span class="mi">2</span>
 <span class="p">}</span>
 </code></pre></div>
 <h3 id="symptom-captcha-or-anti-bot-detection">Symptom: CAPTCHA or anti-bot detection<a class="headerlink" href="#symptom-captcha-or-anti-bot-detection" title="Anchor link to this section">&para;</a></h3>
@@ -15622,11 +15622,11 @@ nslookup<span class="w"> </span>target-site.com
 <h3 id="symptom-target-closed-mid-operation">Symptom: "Target closed" mid-operation<a class="headerlink" href="#symptom-target-closed-mid-operation" title="Anchor link to this section">&para;</a></h3>
 <p>The page navigated away or closed unexpectedly.</p>
 <p><strong>Fix:</strong> Re-navigate and snapshot before interacting:</p>
-<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">safe_interact</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">action</span><span class="p">:</span> <span class="nb">callable</span><span class="p">):</span>
+<div class="highlight"><pre><span></span><code><span class="k">def</span> <span class="nf">safe_interact</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">action</span><span class="p">:</span> <span class="nb">callable</span><span class="p">):</span>
     <span class="k">for</span> <span class="n">attempt</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">):</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="n">page</span> <span class="o">=</span> <span class="n">browser</span><span class="o">.</span><span class="n">navigate</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
-            <span class="n">snapshot</span> <span class="o">=</span> <span class="n">browser</span><span class="o">.</span><span class="n">snapshot</span><span class="p">()</span>  <span class="c1"># Verify we're on the right page</span>
+            <span class="n">snapshot</span> <span class="o">=</span> <span class="n">browser</span><span class="o">.</span><span class="n">snapshot</span><span class="p">()</span>  <span class="c1"># Verify we&#39;re on the right page</span>
             <span class="k">return</span> <span class="n">action</span><span class="p">(</span><span class="n">page</span><span class="p">)</span>
         <span class="k">except</span> <span class="n">TargetClosedError</span><span class="p">:</span>
             <span class="k">if</span> <span class="n">attempt</span> <span class="o">==</span> <span class="mi">2</span><span class="p">:</span>
@@ -15769,7 +15769,7 @@ htop
 ss<span class="w"> </span>-tunap<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>&lt;gateway_port&gt;
 
 <span class="c1"># Check for hung threads on the Python gateway process</span>
-py-spy<span class="w"> </span>dump<span class="w"> </span>--pid<span class="w"> </span><span class="k">$(</span>pgrep<span class="w"> </span>-f<span class="w"> </span><span class="s2">"hermes gateway"</span><span class="k">)</span>
+py-spy<span class="w"> </span>dump<span class="w"> </span>--pid<span class="w"> </span><span class="k">$(</span>pgrep<span class="w"> </span>-f<span class="w"> </span><span class="s2">&quot;hermes gateway&quot;</span><span class="k">)</span>
 </code></pre></div>
 <p><strong>Common causes:</strong>
 - <strong>Connection pool exhaustion:</strong> All connections to an upstream service are in use
@@ -15777,7 +15777,7 @@ py-spy<span class="w"> </span>dump<span class="w"> </span>--pid<span class="w"> 
 - <strong>Blocked event loop:</strong> A synchronous tool call holding the loop, starving every other request</p>
 <p><strong>Fix:</strong> Restart the gateway with <code>hermes gateway restart</code>. For recurring issues, tune connection pool size and move blocking work off the event loop.</p>
 <h3 id="gateway-recovery-procedure">Gateway Recovery Procedure<a class="headerlink" href="#gateway-recovery-procedure" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="c1"># 1. Check what's wrong</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># 1. Check what&#39;s wrong</span>
 hermes<span class="w"> </span>gateway<span class="w"> </span>status
 hermes<span class="w"> </span>logs<span class="w"> </span>gateway<span class="w"> </span>-n<span class="w"> </span><span class="m">50</span>
 
@@ -15799,7 +15799,7 @@ hermes<span class="w"> </span>cron<span class="w"> </span>run<span class="w"> </
 <h2 id="ssh-worker-node-connectivity">SSH &amp; Worker Node Connectivity<a class="headerlink" href="#ssh-worker-node-connectivity" title="Anchor link to this section">&para;</a></h2>
 <h3 id="symptom-connection-refused-to-worker-node">Symptom: "Connection refused" to worker node<a class="headerlink" href="#symptom-connection-refused-to-worker-node" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="c1"># Check if SSH is running on the worker</span>
-ssh<span class="w"> </span>user@worker-node.local<span class="w"> </span><span class="s2">"echo 'SSH is alive'"</span>
+ssh<span class="w"> </span>user@worker-node.local<span class="w"> </span><span class="s2">&quot;echo &#39;SSH is alive&#39;&quot;</span>
 
 <span class="c1"># If not, check worker node status</span>
 ping<span class="w"> </span>worker-node.local
@@ -15818,7 +15818,7 @@ ssh<span class="w"> </span>user@worker-node.local
 </code></pre></div>
 <h3 id="worker-node-health-check">Worker Node Health Check<a class="headerlink" href="#worker-node-health-check" title="Anchor link to this section">&para;</a></h3>
 <p>Cron jobs are created through the CLI (or the <code>cronjob_manage</code> tool), not by dropping a YAML file into a directory. A worker check is a no-agent script job: the script runs on the worker-facing host and stays silent while everything is healthy.</p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"*/5 * * * *"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;*/5 * * * *&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--no-agent<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--script<span class="w"> </span>worker-health.sh<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>worker-health<span class="w"> </span><span class="se">\</span>
@@ -15832,13 +15832,13 @@ hermes<span class="w"> </span>status<span class="w"> </span>--full
 <span class="c1"># Restart the messaging gateway</span>
 hermes<span class="w"> </span>gateway<span class="w"> </span>restart
 
-<span class="c1"># Check what's consuming resources</span>
+<span class="c1"># Check what&#39;s consuming resources</span>
 hermes<span class="w"> </span>status<span class="w"> </span>--deep
 
 <span class="c1"># View recent errors across all components</span>
 hermes<span class="w"> </span>logs<span class="w"> </span>errors<span class="w"> </span>-n<span class="w"> </span><span class="m">50</span>
 
-<span class="c1"># Test the project's build/test/start recipe end to end</span>
+<span class="c1"># Test the project&#39;s build/test/start recipe end to end</span>
 hermes<span class="w"> </span>verify
 
 <span class="c1"># Re-run a failed cron job</span>

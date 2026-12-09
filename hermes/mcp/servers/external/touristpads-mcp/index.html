@@ -14578,8 +14578,8 @@ rounding down                                             -0.52
 <p>Then the server did the thing that makes this entry worth a guide. It returned a <code>cheaperTimingOptions</code> array whose first entry moved the collection to <strong>Monday 23 November at 10:30</strong> and re-priced the identical order at <strong>1,907.00 SGD</strong>, exactly <strong>500 SGD</strong> less, with the after-hours charge still standing. The assistant is instructed to tell the customer that option exists. A quote tool that computes a cheaper alternative and surfaces it without being asked is arguing against its own invoice, and that is the behaviour an operator can build a process on.</p>
 <h3 id="who-has-to-agree-to-the-extra-charges">Who has to agree to the extra charges?<a class="headerlink" href="#who-has-to-agree-to-the-extra-charges" title="Anchor link to this section">&para;</a></h3>
 <p>The response carries <code>afterHoursChargeNeedsAgreement: true</code>, and the published rules say the customer <strong>must agree to any after-hours charge before a quote is issued</strong>. The distinction matters because an estimate and a quote are different instruments here: the price response ends with</p>
-<div class="highlight"><pre><span></span><code>"note": "An estimate only: no quote has been issued. A credit note held against the
- customer's email, if any, comes off when the quote is issued."
+<div class="highlight"><pre><span></span><code>&quot;note&quot;: &quot;An estimate only: no quote has been issued. A credit note held against the
+ customer&#39;s email, if any, comes off when the quote is issued.&quot;
 </code></pre></div>
 <p>so an assistant that reports a price as a booking has misrepresented the state. <code>request_quote</code> is the only tool that issues the numbered quote and emails it with its PDF, and it is the only tool annotated as a write.</p>
 <h2 id="the-rules-that-decide-the-invoice">The rules that decide the invoice<a class="headerlink" href="#the-rules-that-decide-the-invoice" title="Anchor link to this section">&para;</a></h2>

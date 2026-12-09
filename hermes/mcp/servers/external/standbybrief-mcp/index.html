@@ -14586,8 +14586,8 @@ Trial:       14 days, started from the consent screen, no card
 <h2 id="what-the-endpoints-say-about-themselves">What the endpoints say about themselves<a class="headerlink" href="#what-the-endpoints-say-about-themselves" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> is refused with a pointer rather than a login page:</p>
 <div class="highlight"><pre><span></span><code>POST https://app.standbybrief.com/mcp   -&gt;   401
-www-authenticate: Bearer resource_metadata="https://standbybrief.com/.well-known/oauth-protected-resource/mcp"
-{"jsonrpc":"2.0","id":null,"error":{"code":-32001,"message":"Bearer token required"}}
+www-authenticate: Bearer resource_metadata=&quot;https://standbybrief.com/.well-known/oauth-protected-resource/mcp&quot;
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:null,&quot;error&quot;:{&quot;code&quot;:-32001,&quot;message&quot;:&quot;Bearer token required&quot;}}
 </code></pre></div>
 <p>The metadata documents are served from the app host and describe the apex as the resource: <code>https://standbybrief.com/mcp</code>, scope <code>standbybrief</code>, a <code>registration_endpoint</code> for dynamic client registration, <code>S256</code> as the only challenge method and the documentation URL. One routing caveat is measured rather than assumed: at the time of this pass the apex <code>/mcp</code> route answers with the parent company's website rather than an MCP handshake, so a client configured with the published URL does not connect today. The app host accepts the handshake and returns the OAuth challenge, which is why it appears as the endpoint line above. Check the published route before reporting a broken connector, and check the app route before reporting a dead one.</p>
 <p>That is the tier this entry rests on: <strong>live, gated, documented by the vendor, not driven.</strong> No tool list is visible behind the 401.</p>

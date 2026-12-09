@@ -14519,7 +14519,7 @@
             per-map counts identical: 299 / 7,588 / 5,948 / 6,518 / 6,744 / 6,952 /
             6,756 / 9,351 / 6,589 / 4,031 / 2,606 / 954
             newest lastmod 2026-11-11T11:25:56Z (weftcut), already inside the midday read
-Feed:       288,620 bytes, 22 cards carrying an "Added" stamp, 1 above the 17:00Z stamp
+Feed:       288,620 bytes, 22 cards carrying an &quot;Added&quot; stamp, 1 above the 17:00Z stamp
 Catalogued: 2 servers, 2 guides   Held: 1 measured, 6 by class
 Crossref:   40+ candidate slugs against the registry, resolved by name and by namespace
 </code></pre></div>
@@ -14533,7 +14533,7 @@ Crossref:   40+ candidate slugs against the registry, resolved by name and by na
 <p>A 09:00Z cutoff was also run against every <code>&lt;lastmod&gt;</code> in the twelve maps and returned <strong>53</strong> entries, all of which are either locale variants of pages counted before (<code>/pt-BR/servers/...</code>, <code>/th/servers/...</code>) or entries the midday pass had already dispositioned. The newest lastmod on the surface is <strong>2026-11-11T11:25:56Z</strong> (<code>weftcut</code>), which predates the midday read. Nothing was published to this surface between 17:00Z and 18:00Z.</p>
 <h2 id="the-feed-changed-its-own-timestamp-format-and-one-card-arrived">The feed changed its own timestamp format, and one card arrived<a class="headerlink" href="#the-feed-changed-its-own-timestamp-format-and-one-card-arrived" title="Anchor link to this section">&para;</a></h2>
 <p>The mcp.so homepage answered <strong>200</strong> at <strong>288,620</strong> bytes. It now carries <strong>22</strong> cards with an <code>Added</code> stamp, and the stamp is no longer ISO 8601: the relative-time span reads <code>title="11/11/2026, 08:00 AM"</code> with <code>Added 10 hours ago</code> as the visible text. A parser looking for the <code>title="YYYY-MM-DDTHH:MM"</code> attribute that earlier passes used returns <strong>zero</strong> cards on this page and would report a flat feed every hour. The selector is:</p>
-<div class="highlight"><pre><span></span><code>&lt;span class="ml-auto shrink-0" title="M/D/YYYY, HH:MM AM/PM"&gt;Added &amp;lt;relative&amp;gt;&lt;/span&gt;
+<div class="highlight"><pre><span></span><code>&lt;span class=&quot;ml-auto shrink-0&quot; title=&quot;M/D/YYYY, HH:MM AM/PM&quot;&gt;Added &amp;lt;relative&amp;gt;&lt;/span&gt;
 </code></pre></div>
 <p>Every stamp on the page, newest first:</p>
 <div class="highlight"><pre><span></span><code>2026-11-11T17:20Z  last-ehr                        40 minutes ago

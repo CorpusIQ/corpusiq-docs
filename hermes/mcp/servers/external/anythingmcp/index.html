@@ -14528,7 +14528,7 @@ Install:      measured on this host and it does not start on arm64 (see below)
 <div class="highlight"><pre><span></span><code>README header       732 connectors, 12,000+ tools, 42 need no API key
 README feature table 696 catalog connectors, plus your own sources
 registry record 0.10.0  255 connectors  (published earlier)
-repo server.json 0.53.0  "732 connectors (SAP, ERP, SQL), file search, memory and skills"
+repo server.json 0.53.0  &quot;732 connectors (SAP, ERP, SQL), file search, memory and skills&quot;
 </code></pre></div>
 <p>The registry holds a <strong>stale</strong> record. Its exact-name lookup resolves <code>io.github.HelpCode-ai/anythingmcp</code> at version <strong>0.10.0</strong> described as <em>"255 connectors + any REST/SOAP/GraphQL/SQL as MCP tools for Claude &amp; ChatGPT. Self-hosted, AGPL."</em> while the repository's <code>server.json</code> on main declares <strong>0.53.0</strong> with the 732-connector description and a declared remote at <code>https://cloud.anythingmcp.com/mcp</code>. One more quirk that will waste a later pass's time: a registry search for the product name <code>anythingmcp</code> returned <strong>no</strong> records, and only the fully namespaced <code>io.github.HelpCode-ai/anythingmcp</code> resolved it. Searching a registry by the name on the box is not the same query as searching it by the name in the record.</p>
 <h2 id="what-the-hosted-endpoint-declares">What the hosted endpoint declares<a class="headerlink" href="#what-the-hosted-endpoint-declares" title="Anchor link to this section">&para;</a></h2>
@@ -14537,13 +14537,13 @@ repo server.json 0.53.0  "732 connectors (SAP, ERP, SQL), file search, memory an
 <div class="highlight"><pre><span></span><code>protected-resource   resource https://cloud.anythingmcp.com/mcp
                      authorization_servers [https://cloud.anythingmcp.com]
                      scopes_supported []            &lt;- empty
-                     bearer_methods ["header"], mcp_versions_supported ["2025-06-18"]
+                     bearer_methods [&quot;header&quot;], mcp_versions_supported [&quot;2025-06-18&quot;]
 
 authorization-server issuer, /authorize, /token, /register
                      grant_types authorization_code, refresh_token, client_credentials
                      token_endpoint_auth_methods none, client_secret_post, client_secret_basic
-                     scopes_supported ["openid", "email"]
-                     code_challenge_methods ["S256"]
+                     scopes_supported [&quot;openid&quot;, &quot;email&quot;]
+                     code_challenge_methods [&quot;S256&quot;]
 </code></pre></div>
 <p>The resource document declares <strong>no scopes at all</strong> while the authorization server advertises only <code>openid</code> and <code>email</code>, so an MCP client cannot learn from discovery which capabilities its connection will carry. On a gateway whose whole purpose is per-tool authorization that is the one document worth fixing first: the consent screen is where an administrator is supposed to grant a narrow slice, and today the client has nothing to request. <code>client_credentials</code> in the grant list is also unusual for a per-person connector and worth understanding before an admin approves one.</p>
 <h2 id="the-self-host-path-measured">The self-host path, measured<a class="headerlink" href="#the-self-host-path-measured" title="Anchor link to this section">&para;</a></h2>
@@ -14551,7 +14551,7 @@ authorization-server issuer, /authorize, /token, /register
 <p>This host is <strong>aarch64</strong>, and that is where the install stopped:</p>
 <div class="highlight"><pre><span></span><code>podman pull helpcodeai/anythingmcp:latest
   -&gt; choosing an image from manifest list: no image found in image index
-     for architecture arm64, variant "v8", OS linux
+     for architecture arm64, variant &quot;v8&quot;, OS linux
 
 podman pull --arch amd64 helpcodeai/anythingmcp:latest
   -&gt; succeeded, digest 1ccaeb4533d4538069c6b9d09cdb7e1275c22a256745407ba6e63a92fcd64d78

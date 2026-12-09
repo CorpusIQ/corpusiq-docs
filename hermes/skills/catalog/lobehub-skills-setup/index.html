@@ -14737,7 +14737,7 @@ lh<span class="w"> </span>acceptance<span class="w"> </span>update
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch canary on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/lobehub/lobehub/canary/.agents/skills/zustand/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the branch, the skill count and the symlink that lets Claude Code read the same tree:</p>
@@ -14747,8 +14747,8 @@ readlink<span class="w"> </span>/tmp/lobehub/.claude/skills
 head<span class="w"> </span>-3<span class="w"> </span>/tmp/lobehub/.agents/skills/zustand/SKILL.md
 </code></pre></div>
 <p>The count should print 56, <code>readlink</code> should print <code>../.agents/skills</code>, and <code>head</code> should show <code>name: zustand</code> with the store guidance description. To see the frontmatter convention in one command:</p>
-<div class="highlight"><pre><span></span><code>grep<span class="w"> </span>-rl<span class="w"> </span><span class="s2">"disable-model-invocation: true"</span><span class="w"> </span>/tmp/lobehub/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
-grep<span class="w"> </span>-rl<span class="w"> </span><span class="s2">"user-invocable: false"</span><span class="w"> </span>/tmp/lobehub/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>grep<span class="w"> </span>-rl<span class="w"> </span><span class="s2">&quot;disable-model-invocation: true&quot;</span><span class="w"> </span>/tmp/lobehub/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+grep<span class="w"> </span>-rl<span class="w"> </span><span class="s2">&quot;user-invocable: false&quot;</span><span class="w"> </span>/tmp/lobehub/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>Both counts should be non-zero. Those two flags are the reason a skill can be present in the library and still not be something the model triggers on its own, and they are worth copying into any profile that has grown past a dozen skills.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

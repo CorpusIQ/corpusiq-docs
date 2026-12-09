@@ -14532,8 +14532,8 @@ Auth:         none on initialize, tools/list, fechas_icsoe_sisub,
               buscar_recursos, leer_recurso
               Bearer &lt;llave&gt; on consultar_rfc and consultar_rfcs, in band
 Registry:     mx.vigialegal/mcp 1.0.0, published 2026-11-26T14:55:27Z
-Instructions: "1 crédito por RFC con al menos una fuente consultada.
-               No es una opinión fiscal."
+Instructions: &quot;1 crédito por RFC con al menos una fuente consultada.
+               No es una opinión fiscal.&quot;
 Tools:        5, read from a keyless tools/list
 Credits:      a free key carries 100 credits, 1 credit per RFC that returns
               at least one consulted source
@@ -14612,7 +14612,7 @@ Confirme la fecha en el portal de cada autoridad antes de presentar.
 <span class="w">  </span><span class="nt">vigialegal</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://www.vigialegal.mx/mcp</span>
 <span class="w">    </span><span class="nt">headers</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">Authorization</span><span class="p">:</span><span class="w"> </span><span class="s">"Bearer</span><span class="nv"> </span><span class="s">${VIGIALEGAL_LLAVE}"</span>
+<span class="w">      </span><span class="nt">Authorization</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Bearer</span><span class="nv"> </span><span class="s">${VIGIALEGAL_LLAVE}&quot;</span>
 </code></pre></div>
 <p>Request the key at <code>https://www.vigialegal.mx/mcp</code>. Check that the host carries <code>www</code> before blaming the server. Treat <code>isError: true</code> on <code>consultar_rfc</code> as <em>no credential or bad credential</em> and read the message before retrying, because the two are the same failure here.</p>
 <h2 id="why-this-one-is-in-the-catalogue">Why this one is in the catalogue<a class="headerlink" href="#why-this-one-is-in-the-catalogue" title="Anchor link to this section">&para;</a></h2>
