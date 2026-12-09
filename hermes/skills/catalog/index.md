@@ -178,6 +178,17 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 9, 2026 Morning Sweep (8 publisher guides)
+
+- [Mobile Taste Skills - Anti-Slop React Native Design](/hermes/skills/catalog/mobile-taste-skill-setup) - draftbit/mobile-taste-skill, 1.2K combined, 6 listings, 48 stars, NOASSERTION, anti-slop design taste for React Native and Expo apps that commits to an App Read and Nav Read before writing any code.
+- [Avoid AI Design - De-Slop AI-Generated Frontends](/hermes/skills/catalog/avoid-ai-design-setup) - funboy322/avoid-ai-design, 1.3K combined, 1 listings, 189 stars, MIT, audits AI-generated frontend and rewrites it to stop looking AI-made, with a zero-dependency slop scanner.
+- [Finesse Skills - High-Craft Web Interface Design](/hermes/skills/catalog/finesse-skill-setup) - mouse-lin/finesse-skill, 1.4K combined, 1 listings, 1,092 stars, MIT, high-craft web interface design guidance with a runnable detector and 30 example pages.
+- [Craft - Design Engineering Concepts](/hermes/skills/catalog/craft-setup) - gustavo-fior/craft, 0.9K combined, 1 listings, 460 stars, no LICENSE file, design engineering concepts covering color, layout, motion and typography.
+- [Social Media Image Sizes - Check and Resize Setup](/hermes/skills/catalog/social-media-image-sizes-setup) - branding5/social-media-image-sizes, 1.9K combined, 1 listings, 7 stars, MIT, social media image size reference with check and resize scripts per platform.
+- [Swiss Design Skill - Swiss Style Tailwind System Setup](/hermes/skills/catalog/swiss-design-skill-setup) - zeke/swiss-design-skill, 1.1K combined, 1 listings, 168 stars, MIT, Swiss International Style design system for Tailwind, with component and prompting references.
+- [AWS Architecture Diagram Skill - Draw.io Diagram Setup](/hermes/skills/catalog/aws-architecture-diagram-skill-setup) - vidanov/aws-architecture-diagram-skill, 1.0K combined, 1 listings, 183 stars, MIT, generates AWS architecture diagrams in draw.io format with 270+ verified icons.
+- [Talking Head Skills - AI Presenter Film Setup](/hermes/skills/catalog/talking-head-skills-setup) - iart-ai/talking-head-skills, 1.5K combined, 1 listings, 2 stars, MIT, generates talking-head films from photos, a voice and a script with fal H3, ElevenLabs and editable motion graphics.
+
 ### New - December 8, 2026 Evening Sweep (12 publisher guides)
 
 - [Eraser Diagram Skills - Architecture Diagrams for Agents](/hermes/skills/catalog/eraserlabs-eraser-io-setup) - eraserlabs/eraser-io, 6.1K combined, 5 listings, 48 stars, MIT, five skills that generate editable Eraser architecture diagrams from Terraform, AWS, Azure and Bicep sources or a plain description.
