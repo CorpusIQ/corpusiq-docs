@@ -7392,9 +7392,9 @@ Curated use cases, agent templates, skills, plugins, and workflows for Hermes Ag
 ### FazGPT/hermes-agent-2-agent-acp
 ⭐ **0** · `Python` · [github.com/FazGPT/hermes-agent-2-agent-acp](https://github.com/FazGPT/hermes-agent-2-agent-acp)
 
-ACP (Agent Context Protocol) plugin for NousResearch's Hermes agent -- capability-based discovery and task routing between independently-run agents.
+ACP (Agent Context Protocol) plugin for NousResearch's Hermes agent - capability-based discovery and task routing between independently-run agents.
 
-**Key capabilities:** ACP (Agent Context Protocol) plugin for NousResearch's Hermes agent -- capability-based discovery and task routing betwe
+**Key capabilities:** ACP (Agent Context Protocol) plugin for NousResearch's Hermes agent - capability-based discovery and task routing betwe
 
 ---
 
