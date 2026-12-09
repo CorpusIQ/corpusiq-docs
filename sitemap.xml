@@ -4297,6 +4297,10 @@
          <lastmod>2026-11-22</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/espcost-mcp</loc>
+         <lastmod>2026-12-09</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/etfiq-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -4371,6 +4375,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/falpha-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/fame-am-mcp</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/family-office-registry-mcp</loc>
@@ -8607,6 +8615,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december8-2026-night</loc>
          <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december9-2026-midday</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december9-2026-night</loc>
