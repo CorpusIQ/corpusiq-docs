@@ -14565,8 +14565,8 @@
 <p>The search API caps a source at 96 rows, so the 96 listings in this pack are a floor. The combined-installs figure counts only those 96 rows, while the tree shows more skills than that. The repo is not prompt-only either - it ships 397 XML files, 171 <code>.feature</code> files and Maven wrapper files alongside the markdown skills. Apache-2.0.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install every skill for your preferred agent:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>jabrena/plinth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>-y
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>jabrena/plinth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>cursor<span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>jabrena/plinth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>-y
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>jabrena/plinth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>cursor<span class="w"> </span>-y
 </code></pre></div>
 <p>Then install the commands and agents the skills rely on:</p>
 <div class="highlight"><pre><span></span><code>install @004-commands-installation claude-code
@@ -14687,8 +14687,8 @@ install @005-agents-installation claude-code
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe skills on the <code>main</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/jabrena/plinth/main/skills/110-java-maven-best-practices/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/jabrena/plinth/main/skills/121-java-object-oriented-design/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/jabrena/plinth/main/skills/124-java-secure-coding/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/jabrena/plinth/main/skills/121-java-object-oriented-design/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/jabrena/plinth/main/skills/124-java-secure-coding/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>skills/&lt;NNN-name&gt;/SKILL.md</code>, with the number prefix in the directory name, so keep the prefix when constructing raw URLs.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14665,9 +14665,9 @@ curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} review\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} review\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/google/adk-docs/main/.agents/skills/integration-review/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} api-audit\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} api-audit\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/google/adk-docs/main/.agents/skills/api-reference-audit/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Read one before installing: the frontmatter is the routing contract, and both files state their trigger phrases in the <code>description</code> field, which is what decides whether your agent picks the skill up at all.</p>

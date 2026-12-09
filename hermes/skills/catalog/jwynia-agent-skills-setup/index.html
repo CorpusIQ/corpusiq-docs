@@ -14743,14 +14743,14 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} presentation-design\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} presentation-design\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/jwynia/agent-skills/main/skills/general/communication/presentation-design/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. Read that file before installing a category, because the frontmatter is the whole routing contract: <code>name</code>, a <code>description</code> that names the trigger situations, a <code>license</code> line, and a <code>metadata</code> block with <code>type</code> and <code>mode</code>.</p>
 <p>After an install, confirm the files landed and that the tree still matches the index:</p>
 <div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 head<span class="w"> </span>-12<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/presentation-design/SKILL.md
-grep<span class="w"> </span>-rl<span class="w"> </span><span class="s2">&quot;^license: MIT&quot;</span><span class="w"> </span>--include<span class="o">=</span>SKILL.md<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+grep<span class="w"> </span>-rl<span class="w"> </span><span class="s2">"^license: MIT"</span><span class="w"> </span>--include<span class="o">=</span>SKILL.md<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>The first command should account for the skills you installed against the 119 in the repository. A good file shows <code>name: presentation-design</code>, the description and the <code>metadata:</code> block with <code>type: diagnostic</code> and <code>mode: diagnostic+assistive</code>. The licence count comes to 117 of 119 in a full copy, because two skills carry no frontmatter licence field.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14609,7 +14609,7 @@ Docs:          analytics-docs.laplacetec.com/guide/mcp/start
 <p>Auth gated, and the gate is well published. This guide states what was measured and refuses to invent the rest.</p>
 <p><code>initialize</code> and <code>tools/list</code> both returned <strong>401</strong> with no body. The challenge header names the metadata document that describes the resource:</p>
 <div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata=
-  &quot;https://gateway.laplacetec.com/.well-known/oauth-protected-resource/mcp/&quot;
+  "https://gateway.laplacetec.com/.well-known/oauth-protected-resource/mcp/"
 </code></pre></div>
 <p>That document answered 200 with a complete RFC 9728 protected-resource record: resource <code>https://gateway.laplacetec.com/mcp/</code>, authorization server <code>https://gateway.laplacetec.com/mcp</code>, scopes <code>email</code>, <code>openid</code>, <code>phone</code>, <code>profile</code>, and bearer token in a header. A client that follows the challenge can find the authorization server without being told out of band.</p>
 <p>The error tier is the weak part. A request carrying an obviously invalid API key also returned 401, with an <strong>empty body</strong> and no error text. An integrator cannot tell a wrong key from an expired one, a missing scope, or a disabled account. Compare that against servers that answer with a named error and a route forward.</p>
@@ -14627,9 +14627,9 @@ Docs:          analytics-docs.laplacetec.com/guide/mcp/start
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Add the remote endpoint and let the client perform the OAuth flow:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;laplace&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://gateway.laplacetec.com/mcp/&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"laplace"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://gateway.laplacetec.com/mcp/"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

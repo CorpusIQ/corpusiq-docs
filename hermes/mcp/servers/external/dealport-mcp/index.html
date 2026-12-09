@@ -14624,12 +14624,12 @@ Billing:      plain USD pay-as-you-go, $5.00 of free balance on a new account
 <p><strong>The rate card is a resource, not a web page.</strong> <code>resources/read</code> on <code>dealport://rate-card</code> answered <strong>200</strong> keyless with <code>"billing_model": "plain_usd"</code> and a per-action table, and <code>resources/list</code> returned the five playbooks (<code>buy-box-sourcer</code>, <code>monday-watchlist-check</code>, <code>pre-call-partner-brief</code>, <code>departing-rep-continuity</code>, <code>b2b-commercial-gtm</code>) as portable Markdown. A client can therefore read the price of an action before it takes one, without a session and without a credential, which is the cleanest cost story in this catalogue.</p>
 <h2 id="one-state-driven-six-ways">One state, driven six ways<a class="headerlink" href="#one-state-driven-six-ways" title="Anchor link to this section">&para;</a></h2>
 <p><code>preview_companies</code> is the only call an unauthenticated client can spend, so it was called six times on 2026-11-27 and the shape of the answer is the finding.</p>
-<div class="highlight"><pre><span></span><code>{&quot;state&quot;: &quot;OH&quot;}                          -&gt; 10,000  matching_count_more: true
-{&quot;state&quot;: &quot;TX&quot;, &quot;counties&quot;: [&quot;Harris&quot;]}  -&gt; 10,000  matching_count_more: true
-{&quot;state&quot;: &quot;OH&quot;, &quot;cities&quot;: [&quot;Cincinnati&quot;]}-&gt; 10,000  matching_count_more: true
-{&quot;name_starts_with&quot;: &quot;Ace&quot;}              -&gt; 10,000  matching_count_more: true
-{&quot;state&quot;: &quot;ZZ&quot;}                          -&gt;      0  matching_count_more: false
-{&quot;state&quot;: &quot;OH&quot;, &quot;naics&quot;: [&quot;722511&quot;]}     -&gt; isError: true, &quot;search_too_broad&quot;
+<div class="highlight"><pre><span></span><code>{"state": "OH"}                          -&gt; 10,000  matching_count_more: true
+{"state": "TX", "counties": ["Harris"]}  -&gt; 10,000  matching_count_more: true
+{"state": "OH", "cities": ["Cincinnati"]}-&gt; 10,000  matching_count_more: true
+{"name_starts_with": "Ace"}              -&gt; 10,000  matching_count_more: true
+{"state": "ZZ"}                          -&gt;      0  matching_count_more: false
+{"state": "OH", "naics": ["722511"]}     -&gt; isError: true, "search_too_broad"
 </code></pre></div>
 <p>The samples prove the filters are applied. Ohio returns <code>PORTER PRECISION PRODUCTS COMPANY</code> (51 employees, a <code>$12M</code> to <code>$18M</code> revenue band, independent) beside <code>DEER CREEK HONEY FARMS, LTD.</code> and <code>OKI FURNITURE FAIR LLC</code>; Harris County returns trucking sole proprietors and a 2,298-employee staffing firm; Cincinnati returns <code>UC Health</code> at 7,601 employees and <code>THE CINCINNATI REDS LLC</code> at 150; and <code>Ace</code> returns five companies actually named ACE across WA, MN, NY, NH and AZ.</p>
 <p><strong>What does not move is the count.</strong> Every filter shape that matched anything returned exactly <strong>10,000</strong> with <code>matching_count_more: true</code>, including a three-letter name prefix that cannot describe ten thousand US companies. The number is a cap with an honest flag, but it is not a size, so the <code>tam_gate_passed: true</code> beside it is decided on a truncated value. An agent asked <em>"how big is this market"</em> will answer <em>"more than ten thousand"</em> for Ohio, for one Ohio city, and for every business whose name starts with Ace.</p>
@@ -14646,10 +14646,10 @@ Billing:      plain USD pay-as-you-go, $5.00 of free balance on a new account
 <p>The other 40 tools answer <strong>401</strong> with a standard challenge:</p>
 <div class="highlight"><pre><span></span><code>POST https://app.dealport.com/api/mcp      tools/call search_companies
 HTTP 401
-www-authenticate: Bearer error=&quot;invalid_token&quot;,
-                  error_description=&quot;No authorization provided&quot;,
-                  resource_metadata=&quot;https://app.dealport.com/.well-known/oauth-protected-resource&quot;
-{&quot;error&quot;: &quot;invalid_token&quot;, &quot;error_description&quot;: &quot;No authorization provided&quot;}
+www-authenticate: Bearer error="invalid_token",
+                  error_description="No authorization provided",
+                  resource_metadata="https://app.dealport.com/.well-known/oauth-protected-resource"
+{"error": "invalid_token", "error_description": "No authorization provided"}
 </code></pre></div>
 <p>A protected-resource document, an error code, and a plain JSON body: a compliant MCP client can discover the credential path, open the OAuth flow with dynamic registration and PKCE, and retry, which is the difference between a paid surface and a paywall. <code>preview_companies</code> stays free on the same endpoint, so the first contact costs nothing and the gate is met only when a record is actually wanted.</p>
 <h2 id="what-it-costs-in-the-vendors-own-numbers">What it costs, in the vendor's own numbers<a class="headerlink" href="#what-it-costs-in-the-vendors-own-numbers" title="Anchor link to this section">&para;</a></h2>
@@ -14662,7 +14662,7 @@ www-authenticate: Bearer error=&quot;invalid_token&quot;,
 <span class="w">  </span><span class="nt">dealport</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://app.dealport.com/api/mcp</span>
 <span class="w">    </span><span class="nt">headers</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">Authorization</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Bearer</span><span class="nv"> </span><span class="s">${DEALPORT_API_KEY}&quot;</span>
+<span class="w">      </span><span class="nt">Authorization</span><span class="p">:</span><span class="w"> </span><span class="s">"Bearer</span><span class="nv"> </span><span class="s">${DEALPORT_API_KEY}"</span>
 </code></pre></div>
 <p>Treat <code>matching_count: 10000</code> as <em>at least ten thousand</em>, quote <code>matching_count_more</code>, and never compare two buy-boxes on a number that is capped for both. Read <code>dealport://rate-card</code> before spending, and read <code>remaining_balance_usd: null</code> as an unauthenticated call.</p>
 <h2 id="does-dealport-work-without-an-account">Does Dealport work without an account?<a class="headerlink" href="#does-dealport-work-without-an-account" title="Anchor link to this section">&para;</a></h2>

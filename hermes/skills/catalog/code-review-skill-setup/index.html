@@ -14652,7 +14652,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/awesome-skills/code-review-skill/main/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-6
 </code></pre></div>
 <p>The core file should be around 220 lines and reference the per-language guides rather than embedding them. Confirm the references came with the install, because the skill cites them by relative path:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/awesome-skills/code-review-skill/main/reference/security-review-guide.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/awesome-skills/code-review-skill/main/reference/security-review-guide.md
 </code></pre></div>
 <p>If you installed by copying a single file, that second check is the one that matters: a skills directory holding <code>SKILL.md</code> without <code>reference/</code> will run, and will not have the language guidance.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14728,7 +14728,7 @@ curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercon
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/trilwu/secskills.git<span class="w"> </span>/tmp/secskills
 <span class="nb">cd</span><span class="w"> </span>/tmp/secskills
 python3<span class="w"> </span>scripts/validate.py<span class="w"> </span>--strict
-grep<span class="w"> </span>-L<span class="w"> </span><span class="s2">&quot;^verified:&quot;</span><span class="w"> </span>secskills-*/skills/*/SKILL.md
+grep<span class="w"> </span>-L<span class="w"> </span><span class="s2">"^verified:"</span><span class="w"> </span>secskills-*/skills/*/SKILL.md
 </code></pre></div>
 <p>The validate script reports the verified count across the collection, and the grep returns nothing when every skill carries a verified date.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

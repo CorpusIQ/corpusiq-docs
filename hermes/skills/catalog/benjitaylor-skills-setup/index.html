@@ -14645,7 +14645,7 @@ npm<span class="w"> </span>run<span class="w"> </span>dev
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-02. The file sits at the root of the skill folder, not at the repository root:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/benjitaylor/skills/main/stageshow/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm that the skill arrived with its references, examples and kit, because the folder is the unit and a partial copy is the common failure:</p>
@@ -14657,7 +14657,7 @@ head<span class="w"> </span>-3<span class="w"> </span>/tmp/benjitaylor-skills/st
 </code></pre></div>
 <p>The first count should print 1, the second 15, the third 69, and <code>head</code> should show <code>name: stageshow</code> with the description the runtime routes on. On the installed copy:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/stageshow<span class="w"> </span><span class="p">|</span><span class="w"> </span>head
-grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;references/&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/stageshow/SKILL.md
+grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'references/'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/stageshow/SKILL.md
 </code></pre></div>
 <p>You should see <code>SKILL.md</code>, <code>README.md</code>, <code>kit</code>, <code>examples</code>, <code>references</code>, <code>teaching</code>, <code>scripts</code> and <code>playground</code>, and a non-zero pointer count. If you want the film gate to work, <code>npm install</code> and <code>npm run typecheck</code> in that folder are the next check.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

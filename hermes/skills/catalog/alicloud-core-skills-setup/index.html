@@ -14570,10 +14570,10 @@
 </code></pre></div>
 <p>It notes that if a selection prompt still appears, pressing <code>a</code> selects all and Enter submits.</p>
 <p>Credentials come from environment variables, and the README is explicit that a RAM user or role with least privilege should be used rather than a root account:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ALIBABACLOUD_ACCESS_KEY_ID</span><span class="o">=</span><span class="s2">&quot;your-ak&quot;</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">ALIBABACLOUD_ACCESS_KEY_SECRET</span><span class="o">=</span><span class="s2">&quot;your-sk&quot;</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">ALIBABACLOUD_REGION_ID</span><span class="o">=</span><span class="s2">&quot;cn-beijing&quot;</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">DASHSCOPE_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-dashscope-api-key&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ALIBABACLOUD_ACCESS_KEY_ID</span><span class="o">=</span><span class="s2">"your-ak"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">ALIBABACLOUD_ACCESS_KEY_SECRET</span><span class="o">=</span><span class="s2">"your-sk"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">ALIBABACLOUD_REGION_ID</span><span class="o">=</span><span class="s2">"cn-beijing"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">DASHSCOPE_API_KEY</span><span class="o">=</span><span class="s2">"your-dashscope-api-key"</span>
 </code></pre></div>
 <p>The <code>ALIBABACLOUD_*</code> prefix is the documented default. The README notes that runtime scripts also accept the legacy <code>ALIBABA_CLOUD_*</code> and <code>ALICLOUD_*</code> aliases, which matters if you already have older exports in a shell profile. An STS session token is supported through <code>ALIBABACLOUD_SECURITY_TOKEN</code>.</p>
 <p>If you prefer a file, the README documents <code>~/.alibabacloud/credentials</code> with an ini block holding the key pair and an optional <code>dashscope_api_key</code>, and environment variables take precedence over it. The DashScope key is separate from the AccessKey pair, and the model skills need it while the platform skills do not.</p>
@@ -14692,7 +14692,7 @@
 </code></pre></div>
 <p>It should open with frontmatter holding <code>name: aliyun-qwen-image</code> and a description beginning <code>Use when generating images with Model Studio DashScope SDK</code>, then the delimiter and the instruction body. The tree is three levels deep on the AI skills and shallower elsewhere, so resolve the path from the tree rather than assuming a shape.</p>
 <p>Credentials can be checked independently of any skill:</p>
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;import os; print(&#39;ak&#39; if os.getenv(&#39;ALIBABACLOUD_ACCESS_KEY_ID&#39;) else &#39;no ak&#39;, &#39;dashscope&#39; if os.getenv(&#39;DASHSCOPE_API_KEY&#39;) else &#39;no dashscope&#39;)&quot;</span>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import os; print('ak' if os.getenv('ALIBABACLOUD_ACCESS_KEY_ID') else 'no ak', 'dashscope' if os.getenv('DASHSCOPE_API_KEY') else 'no dashscope')"</span>
 </code></pre></div>
 <p>If the second value reads <code>no dashscope</code>, the image, video and audio skills have nothing to call even though the platform skills will still work.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

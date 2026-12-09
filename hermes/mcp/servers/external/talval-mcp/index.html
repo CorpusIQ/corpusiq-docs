@@ -14582,10 +14582,10 @@
 <p><strong>"Is this business cheap?" is the question an assistant answers worst, because the answer has to be a dated number against a stated value.</strong> An assistant asked to value a listed company will produce a multiple from memory, and the multiple will be a year stale and unlabelled. Talval answers with a fair value, the upside to it, a quality and safety score, the filed results behind them, and an <code>as_of</code> date it asks the client to quote. It is keyless, it covers the US, the UK and continental Europe, and the free tier is enough to answer the valuation question on its own.</p>
 <div class="highlight"><pre><span></span><code>Server type:  Remote (Streamable HTTP)
 Endpoint:     https://talval.com/mcp            keyless, no account
-              https://talval.com/mcp/pro        OAuth, subscriber&#39;s own plan
+              https://talval.com/mcp/pro        OAuth, subscriber's own plan
 Auth:         none on /mcp; Bearer on /mcp/pro (401 invalid_token)
 Registry:     com.talval/research 1.0.2, published 2026-11-20T08:57:06Z
-Instructions: &quot;Talval is a value-investing research platform in the Graham/Buffett tradition.&quot;
+Instructions: "Talval is a value-investing research platform in the Graham/Buffett tradition."
 Tools:        7, read from a keyless tools/list
 Pay door:     GET /api/agent/reports/{TICKER} answers HTTP 402 with an MPP challenge, $2
 </code></pre></div>
@@ -14733,16 +14733,16 @@ Pay door:     GET /api/agent/reports/{TICKER} answers HTTP 402 with an MPP chall
 <div class="highlight"><pre><span></span><code>GET https://talval.com/api/agent/reports/AAPL
 HTTP/2 402
 content-type: application/problem+json
-www-authenticate: Payment id=&quot;Dd9x2oNWi-rAm64lv51Q_HaFRAWZ8_oJXfy90AaoUk4&quot;,
-                  realm=&quot;talval.com&quot;, method=&quot;stripe&quot;, intent=&quot;charge&quot;,
-                  expires=&quot;2026-11-26T10:07:48.759119Z&quot;,
-                  description=&quot;Talval research report (JSON): AAPL&quot;
+www-authenticate: Payment id="Dd9x2oNWi-rAm64lv51Q_HaFRAWZ8_oJXfy90AaoUk4",
+                  realm="talval.com", method="stripe", intent="charge",
+                  expires="2026-11-26T10:07:48.759119Z",
+                  description="Talval research report (JSON): AAPL"
 
-{&quot;type&quot;: &quot;https://paymentauth.org/problems/payment-required&quot;,
- &quot;title&quot;: &quot;Payment Required&quot;, &quot;status&quot;: 402,
- &quot;detail&quot;: &quot;Payment is required for \&quot;talval.com\&quot; (Talval research report (JSON): AAPL).&quot;,
- &quot;challengeId&quot;: &quot;Dd9x2oNWi-rAm64lv51Q_HaFRAWZ8_oJXfy90AaoUk4&quot;,
- &quot;hint&quot;: &quot;Use a supported wallet to pay for this resource ... https://mpp.dev/tools/wallet.md&quot;}
+{"type": "https://paymentauth.org/problems/payment-required",
+ "title": "Payment Required", "status": 402,
+ "detail": "Payment is required for \"talval.com\" (Talval research report (JSON): AAPL).",
+ "challengeId": "Dd9x2oNWi-rAm64lv51Q_HaFRAWZ8_oJXfy90AaoUk4",
+ "hint": "Use a supported wallet to pay for this resource ... https://mpp.dev/tools/wallet.md"}
 </code></pre></div>
 <p>A <strong>five-minute</strong> payment window from the request, <code>method=stripe</code>, <code>intent=charge</code>, and an RFC 9457 problem document naming the challenge so a client can retry against the same quote instead of re-pricing it. This is the <strong>pay-per-resource</strong> tier our catalog had not carried: Octio priced individual API calls behind an account balance, and this prices one document behind a payment challenge with <strong>no account at all</strong>. The published prices are <strong>$2</strong> for the JSON report and <strong>$2</strong> for the PDF, with prepaid passes at <strong>$14.99 a month or $149 a year</strong> for Premium and <strong>$29 or $290</strong> for Pro, sold over the same challenge or as a Stripe Checkout link the person pays themselves, and the same items exposed to commerce protocols as <code>report:TICKER</code> and <code>pdf:TICKER</code>. The report adds institutional ownership and insider flow, the Wall Street consensus and the outlook scenarios, none of which the free tools carry.</p>
 <h2 id="seven-defects-measured">Seven defects, measured<a class="headerlink" href="#seven-defects-measured" title="Anchor link to this section">&para;</a></h2>
@@ -14756,7 +14756,7 @@ www-authenticate: Payment id=&quot;Dd9x2oNWi-rAm64lv51Q_HaFRAWZ8_oJXfy90AaoUk4&q
 <li><strong>The screen's ranking key is not published.</strong> The tool description says <em>"The screen is already ranked"</em>, and the returned order is neither upside-descending (<strong>SYF 29.8%</strong> above <strong>NTES 39.7%</strong>) nor quality-descending (<strong>XP 89</strong> above <strong>SYF 92</strong>), with no rank or score field on any row. A caller asked to show "the top five undervalued names" is showing Talval's order without being able to say what it means, so a re-sort by upside gives a different list from the one the vendor ranked.</li>
 </ol>
 <h2 id="coverage-and-what-the-vendors-own-numbers-say">Coverage, and what the vendor's own numbers say<a class="headerlink" href="#coverage-and-what-the-vendors-own-numbers-say" title="Anchor link to this section">&para;</a></h2>
-<p>The vendor's agent page states <strong>1,700+ listed companies in the US, the UK and continental Europe</strong>, and its <code>mcp.so</code> card repeats <strong>1,700+ listed companies</strong>. Its own <strong>/dataset</strong> page carries a dated snapshot, taken <strong>7 September 2026</strong>, that is narrower and more useful: <em>"</em><em>Daily prices</em><em> - 2,294,261 rows - five years per company, end-of-day closes across </em><em>960 covered companies</em><em>, not redistributed."</em> Those two figures describe different things (companies covered for research against companies with a price series), and this pass did not reproduce a universe count on either definition. <strong>Quote the dated dataset figure when the claim is about prices and the marketing figure only as a vendor claim.</strong></p>
+<p>The vendor's agent page states <strong>1,700+ listed companies in the US, the UK and continental Europe</strong>, and its <code>mcp.so</code> card repeats <strong>1,700+ listed companies</strong>. Its own <strong>/dataset</strong> page carries a dated snapshot, taken <strong>7 September 2026</strong>, that is narrower and more useful: <em>"<strong>Daily prices</strong> - 2,294,261 rows - five years per company, end-of-day closes across <strong>960 covered companies</strong>, not redistributed."</em> Those two figures describe different things (companies covered for research against companies with a price series), and this pass did not reproduce a universe count on either definition. <strong>Quote the dated dataset figure when the claim is about prices and the marketing figure only as a vendor claim.</strong></p>
 <p>The same page states the reuse terms plainly, and they are more permissive than most finance surfaces here: <em>"Quote our figures, reproduce our tables, and use the 13F export in your own work, including commercially - with attribution and a link. You do not need to ask."</em> The one condition is the one that matters to an assistant: <em>"What we ask in return is that you carry the limits with the number."</em></p>
 <h2 id="connecting-it">Connecting it<a class="headerlink" href="#connecting-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>talval<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>https://talval.com/mcp

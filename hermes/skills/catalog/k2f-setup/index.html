@@ -14720,11 +14720,11 @@ cp<span class="w"> </span>-R<span class="w"> </span>/tmp/k2f-main/skills/core/k2
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw paths below returned 200 on branch main when this guide was written on 2026-10-29:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} core SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} core SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/suzheng/k2f/main/skills/core/k2f/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} grant-proposal SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} grant-proposal SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/suzheng/k2f/main/skills/academic/k2f-grant-proposal/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} idml SKILL.md\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} idml SKILL.md\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/suzheng/k2f/main/skills/expert/k2f-idml/SKILL.md
 </code></pre></div>
 <p>Expect three <code>200</code> lines. Reviewing a SKILL.md before install is worth doing on this suite because the names are the contract: the frontmatter carries a <code>name:</code> and a long <code>description:</code>, and the description is what the agent matches a request against, so a task skill with a vague description will not fire. Fetch the file, read the <code>name:</code> and the "When to Use" section, and confirm the "Built on K2F" section still tells you to install the core skill.</p>
@@ -14736,7 +14736,7 @@ k2f<span class="w"> </span>--version
 <p>A good copy shows <code>SKILL.md</code>, <code>references/</code>, <code>scripts/</code>, <code>schema/</code>, <code>catalog/</code> and <code>starter/</code>, the head prints <code>name: k2f</code> and its description, and <code>k2f --version</code> reports the 0.3.x line the repo is currently on. The machine index at <code>skills/registry.json</code> is the other thing to read, because it maps skill ids to category folders and is the only place that lists the suite in one place.</p>
 <p>A dry run is cheap and catches most setup faults: init a package, pack it, and open the PNG.</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/k2f
-python<span class="w"> </span>scripts/init_package.py<span class="w"> </span>--workspace<span class="w"> </span>/tmp/k2f-smoke<span class="w"> </span>--title<span class="w"> </span><span class="s2">&quot;Hello K2F&quot;</span><span class="w"> </span>--page<span class="w"> </span>a4
+python<span class="w"> </span>scripts/init_package.py<span class="w"> </span>--workspace<span class="w"> </span>/tmp/k2f-smoke<span class="w"> </span>--title<span class="w"> </span><span class="s2">"Hello K2F"</span><span class="w"> </span>--page<span class="w"> </span>a4
 python<span class="w"> </span>scripts/pack_verify.py<span class="w"> </span>/tmp/k2f-smoke/source<span class="w"> </span>-o<span class="w"> </span>/tmp/k2f-smoke/doc.K2F<span class="w"> </span>--render<span class="w"> </span>preview.png
 </code></pre></div>
 <p>The pack prints <code>UNSIGNED</code>, which is expected and by design, and the render lands under <code>/tmp/k2f-smoke/tmp/</code>.</p>

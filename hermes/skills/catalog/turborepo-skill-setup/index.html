@@ -14577,7 +14577,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/turborepo/skills/turbor
 ls<span class="w"> </span>node_modules/turbo/docs/README.md
 </code></pre></div>
 <p>For a global install rather than a project dependency, <code>npm install -g turbo</code> also works, but the docs lookup path in the skill assumes the project layout and resolves the package location when it does not find it there. On a non-flat <code>node_modules</code> layout, a pnpm workspace for example, the skill's first instruction is to resolve the real path:</p>
-<div class="highlight"><pre><span></span><code>node<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;require.resolve(&#39;turbo/package.json&#39;)&quot;</span>
+<div class="highlight"><pre><span></span><code>node<span class="w"> </span>-p<span class="w"> </span><span class="s2">"require.resolve('turbo/package.json')"</span>
 </code></pre></div>
 <p>Read <code>docs/README.md</code> relative to whatever that prints. The skill also covers the case where <code>turbo</code> is absent: inspect the repository's package manager and existing version constraints before adding it, rather than pinning the newest release into a workspace that is deliberately behind.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14641,7 +14641,7 @@ ls<span class="w"> </span>node_modules/turbo/docs/README.md
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/vercel/turborepo/main/skills/turborepo/SKILL.md
 </code></pre></div>
 <p>The skill is short enough to read in full, which is the fastest verification there is:</p>
@@ -14650,8 +14650,8 @@ wc<span class="w"> </span>-l<span class="w"> </span>/tmp/turborepo/skills/turbor
 head<span class="w"> </span>-4<span class="w"> </span>/tmp/turborepo/skills/turborepo/SKILL.md
 </code></pre></div>
 <p>That should print 26 lines, with <code>name: turborepo</code> and the pipeline-and-cache description on the first two. The claim that matters is the one about the bundled docs, and it is easy to check in the published package:</p>
-<div class="highlight"><pre><span></span><code><span class="nv">TURBO_PKG</span><span class="o">=</span><span class="k">$(</span>node<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;require.resolve(&#39;turbo/package.json&#39;)&quot;</span><span class="k">)</span>
-ls<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>dirname<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$TURBO_PKG</span><span class="s2">&quot;</span><span class="k">)</span><span class="s2">/docs/README.md&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nv">TURBO_PKG</span><span class="o">=</span><span class="k">$(</span>node<span class="w"> </span>-p<span class="w"> </span><span class="s2">"require.resolve('turbo/package.json')"</span><span class="k">)</span>
+ls<span class="w"> </span><span class="s2">"</span><span class="k">$(</span>dirname<span class="w"> </span><span class="s2">"</span><span class="nv">$TURBO_PKG</span><span class="s2">"</span><span class="k">)</span><span class="s2">/docs/README.md"</span>
 </code></pre></div>
 <p>If that <code>ls</code> fails, the installed <code>turbo</code> predates the docs bundling and the skill's central instruction will not resolve. In that case upgrade <code>turbo</code> rather than installing the skill into a repository that cannot satisfy it.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

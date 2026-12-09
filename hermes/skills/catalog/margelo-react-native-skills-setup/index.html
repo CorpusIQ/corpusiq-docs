@@ -14675,7 +14675,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/margelo/react-native-skills/main/skills/react-native-nitro-fetch/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
 </code></pre></div>
 <p>It should open with <code>name: nitro-fetch</code> and a description naming <code>react-native-nitro-fetch</code>, <code>react-native-nitro-websockets</code> and <code>react-native-nitro-text-decoder</code>. Note the path: the indexed listing is called <code>nitro-fetch</code>, but the directory in the repository is <code>react-native-nitro-fetch</code>, so a raw URL built from the listing name alone returns 404. Then confirm what landed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;react-native|nitro&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'react-native|nitro'</span>
 </code></pre></div>
 <p>You should see one directory per skill you selected. A functional check from the skill's own test list: ask "How do I prewarm a websocket connection in this repo?" and expect <code>prewarmOnAppStart</code> plus the Android <code>Application.onCreate</code> wiring, not a generic reconnect loop.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

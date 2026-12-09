@@ -14573,7 +14573,7 @@ npm<span class="w"> </span>run<span class="w"> </span>install-skills<span class=
 npm<span class="w"> </span>run<span class="w"> </span>install-global<span class="w">   </span><span class="c1"># into ~/.claude/skills/, for every project</span>
 </code></pre></div>
 <p>The skills pass each script to Chrome DevTools MCP by path, and the server only reads files inside its workspace roots. For skills outside the project, such as in <code>~/.claude/skills/</code>, add a <code>--workspace</code> argument to the server with the real folder of the skills and not a symlink to it:</p>
-<div class="highlight"><pre><span></span><code><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;chrome-devtools-mcp@latest&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;--workspace=/absolute/path/to/skills&quot;</span><span class="p">]</span>
+<div class="highlight"><pre><span></span><code><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-y"</span><span class="p">,</span><span class="w"> </span><span class="s2">"chrome-devtools-mcp@latest"</span><span class="p">,</span><span class="w"> </span><span class="s2">"--workspace=/absolute/path/to/skills"</span><span class="p">]</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>

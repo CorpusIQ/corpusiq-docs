@@ -14533,23 +14533,23 @@ Vendor page:   https://raising.fi/mcp (HTTP 200, 97,262 bytes)
 Developer doc: https://raising.fi/developers#mcp (HTTP 200, 62,862 bytes)
 Scope:         raises:read (the only scope)
 Plan:          Growth or Enterprise; MCP and REST share the same monthly token allowance
-Evidence tier: documented from the vendor&#39;s own surfaces, not driven
+Evidence tier: documented from the vendor's own surfaces, not driven
 </code></pre></div>
 <h2 id="the-refusal-is-informative">The refusal is informative<a class="headerlink" href="#the-refusal-is-informative" title="Anchor link to this section">&para;</a></h2>
 <p>An anonymous <code>initialize</code> answers HTTP <strong>401</strong> with a JSON-RPC error and a complete challenge:</p>
 <div class="highlight"><pre><span></span><code>HTTP/1.1 401
-WWW-Authenticate: Bearer resource_metadata=&quot;https://raising.fi/.well-known/oauth-protected-resource/api/mcp&quot;, scope=&quot;raises:read&quot;
+WWW-Authenticate: Bearer resource_metadata="https://raising.fi/.well-known/oauth-protected-resource/api/mcp", scope="raises:read"
 
-{&quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;id&quot;: 1,
- &quot;error&quot;: {&quot;code&quot;: -32001, &quot;message&quot;: &quot;Sign in to Raising.fi to use this server.&quot;}}
+{"jsonrpc": "2.0", "id": 1,
+ "error": {"code": -32001, "message": "Sign in to Raising.fi to use this server."}}
 </code></pre></div>
 <p>The protected-resource document at that URL answers <strong>200</strong> and is 251 bytes of exactly what the spec asks for:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://raising.fi/api/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;https://raising.fi&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;raises:read&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Raising.fi&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://raising.fi/developers#mcp&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raising.fi/api/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"https://raising.fi"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"raises:read"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"header"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Raising.fi"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raising.fi/developers#mcp"</span><span class="p">}</span>
 </code></pre></div>
 <p>The issuer's RFC 8414 document resolves on the same host and completes the chain: authorization endpoint <code>/oauth/authorize</code>, token endpoint <code>/api/oauth/token</code>, a <strong>dynamic registration endpoint</strong> at <code>/api/oauth/register</code>, revocation at <code>/api/oauth/revoke</code>, authorization code with refresh and PKCE <strong>S256</strong>, token auth by <code>none</code>, <code>client_secret_post</code> or <code>client_secret_basic</code>, and <code>client_id_metadata_document_supported: true</code>. A client that supports DCR and PKCE needs no hand-issued client id, which is the difference between a server an agent can connect itself and one that waits on a support ticket.</p>
 <p>One scope, and it is a read scope. Nothing on this surface can write, which is the right shape for a data product.</p>
@@ -14593,8 +14593,8 @@ WWW-Authenticate: Bearer resource_metadata=&quot;https://raising.fi/.well-known/
 <li><strong>REST with an API key</strong>, sent as <code>X-Api-Key</code> or as an <code>Authorization: Bearer</code> header, for servers and scripts that cannot open a browser.</li>
 </ul>
 <p>Both need a <strong>Growth or Enterprise</strong> plan. Keys are created at Settings, API Keys, shown once. The REST surface is live and measurable without a key at the cheap end:</p>
-<div class="highlight"><pre><span></span><code>GET https://raising.fi/api/v1/health        200  {&quot;healthy&quot;:true,&quot;authenticated&quot;:false,&quot;requestId&quot;:&quot;062d519e-...&quot;}
-GET https://raising.fi/api/v1/openapi.json  200  11,917 bytes, OpenAPI 3.1.0, &quot;Raising.fi API&quot; 1.0.0
+<div class="highlight"><pre><span></span><code>GET https://raising.fi/api/v1/health        200  {"healthy":true,"authenticated":false,"requestId":"062d519e-..."}
+GET https://raising.fi/api/v1/openapi.json  200  11,917 bytes, OpenAPI 3.1.0, "Raising.fi API" 1.0.0
 </code></pre></div>
 <p>The spec names the read routes the key unlocks: <code>/api/v1/me</code>, <code>/api/v1/raises</code>, <code>/api/v1/trends/tlds</code> and <code>/api/v1/trends/keywords</code>, with health and me free to call. A <code>trends/tlds</code> route beside <code>trends/keywords</code> is worth noting: the vendor ships domain-level trend data as its own endpoint, which is a growth signal rather than a funding one.</p>
 <h2 id="what-this-entry-can-and-cannot-claim">What this entry can and cannot claim<a class="headerlink" href="#what-this-entry-can-and-cannot-claim" title="Anchor link to this section">&para;</a></h2>
@@ -14609,7 +14609,7 @@ GET https://raising.fi/api/v1/openapi.json  200  11,917 bytes, OpenAPI 3.1.0, &q
 hermes<span class="w"> </span>mcp<span class="w"> </span>login<span class="w"> </span>raising
 </code></pre></div>
 <p>Hermes handles dynamic client registration and PKCE against the document above, so the login flow is the browser sign-in and one consent screen for <code>raises:read</code>. For a headless worker, use the key path instead and keep the key out of the command line:</p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>mcp_servers.raising.headers.X-Api-Key<span class="w"> </span><span class="s2">&quot;rk_live_...&quot;</span>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>mcp_servers.raising.headers.X-Api-Key<span class="w"> </span><span class="s2">"rk_live_..."</span>
 </code></pre></div>
 <p>Then the question this dataset answers: <em>which startups in the last 90 days raised a seed round and are now hiring engineers in Phoenix.</em> That answer is a funding query crossed with a hiring signal, which is why the two tools sit on the same server.</p>
 <h2 id="why-it-earns-a-slot">Why it earns a slot<a class="headerlink" href="#why-it-earns-a-slot" title="Anchor link to this section">&para;</a></h2>

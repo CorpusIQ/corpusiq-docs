@@ -14624,16 +14624,16 @@ Tools:         5, all read-only
 <h2 id="boards-measured">Boards, measured<a class="headerlink" href="#boards-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>list_categories</code> returned <strong>35</strong> categories with a writer count on each - Finance 179, Sports 178, Business 176, Travel 175, Culture 174, Literature 174, Art &amp; Illustration 172, Home &amp; Garden 172, Humor 172, U.S. Politics 172 and so on down the list. That count is the tracked population per board, not the size of Substack.</p>
 <p>The Technology bestsellers board on 2026-11-20, top three:</p>
-<div class="highlight"><pre><span></span><code>#1  semianalysis        SemiAnalysis        388,534 followers   paid band &quot;Tens of thousands&quot;   72 recommenders
-#2  natesnewsletter    Nate&#39;s Substack     187,346 followers   paid band &quot;Tens of thousands&quot;   59 recommenders
-#3  pragmaticengineer  The Pragmatic Engineer 1,241,686 followers  paid band &quot;Tens of thousands&quot;  77 recommenders
+<div class="highlight"><pre><span></span><code>#1  semianalysis        SemiAnalysis        388,534 followers   paid band "Tens of thousands"   72 recommenders
+#2  natesnewsletter    Nate's Substack     187,346 followers   paid band "Tens of thousands"   59 recommenders
+#3  pragmaticengineer  The Pragmatic Engineer 1,241,686 followers  paid band "Tens of thousands"  77 recommenders
 </code></pre></div>
 <p>Read that carefully, because it is the most useful thing in the product: the board is <strong>not</strong> ordered by followers. The third-ranked writer has 3.2 times the audience of the first, and the ordering holds only because bestsellers ranks by paid subscribers - which is why the rank is the honest number for a sponsor and the follower count is the flattering one.</p>
 <p>The <strong>rising</strong> board is a different population and a different ordering: Gary Marcus at 158,674 followers takes first, Andrew Lu at 24,771 takes second. Rising is a movement board, not a size board, so the two must never be compared as if they shared a scale.</p>
 <h2 id="one-writer-measured">One writer, measured<a class="headerlink" href="#one-writer-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>get_writer</code> on <code>pragmaticengineer</code>:</p>
-<div class="highlight"><pre><span></span><code>followers              1,241,686        subscribers_rounded   &quot;1.1M+&quot;
-paid_band              &quot;Tens of thousands&quot;    bestseller_badge  10000
+<div class="highlight"><pre><span></span><code>followers              1,241,686        subscribers_rounded   "1.1M+"
+paid_band              "Tens of thousands"    bestseller_badge  10000
 change_7d              3,068 over 7 days      change_30d         null
 recommended_by         77               new_recommenders_30d   32
 recommends             11
@@ -14644,15 +14644,15 @@ boards                 Technology bestsellers #3, Podcasts bestsellers #25, Tech
 <p><code>recent_activity</code> with <code>kind: "followers"</code> came back current to the hour: ten events between <strong>00:36Z</strong> and <strong>03:10Z</strong> on 2026-11-20, the newest reading "SheWritesAI passed 5,000 followers" at 03:10:09Z.</p>
 <p><code>recent_activity</code> with <code>kind: "rank"</code> had a newest entry of <strong>2026-10-31T19:47:01Z</strong> - twenty days behind the follower stream, with a whole batch of "entered Bestsellers at #98" and "#100" events stamped in the same second. The follower stream is live; the rank-event stream is stale, and <code>kind: "all"</code> mixes them without saying which is which. Treat rank events as history until the vendor refreshes that lane.</p>
 <h2 id="refusals-measured">Refusals, measured<a class="headerlink" href="#refusals-measured" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>board            category &quot;not-a-category&quot;
+<div class="highlight"><pre><span></span><code>board            category "not-a-category"
   isError: true
-  &quot;No category matches \&quot;not-a-category\&quot;. Some categories: finance, sports, business,
+  "No category matches \"not-a-category\". Some categories: finance, sports, business,
    travel, culture, literature, art, home-garden. Every category is listed at
-   https://stackblade.app/categories.&quot;
+   https://stackblade.app/categories."
 
-get_writer       handle &quot;zzzz-not-a-writer-9999&quot;
+get_writer       handle "zzzz-not-a-writer-9999"
   found: false, status: not_tracked
-  &quot;Stackblade does not track a writer matching ... The handle is the part after @ ...&quot;
+  "Stackblade does not track a writer matching ... The handle is the part after @ ..."
   suggestions: aaronrupar (667,034 followers), notboring (377,845), staceyabrams (348,846)
 </code></pre></div>
 <p>The unknown-writer path returns a "guess" field and three alternative writers, which is helpful and also a trap: a fuzzy match is not the writer asked for, and an agent that silently follows the first suggestion will report the wrong publication.</p>

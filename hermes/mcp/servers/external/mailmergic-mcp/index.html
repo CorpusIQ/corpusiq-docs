@@ -14537,8 +14537,8 @@ Vendor:       MailMergic GmbH, Eschborn, Germany
 </code></pre></div>
 <h2 id="the-oauth-chain-was-walked-not-quoted">The OAuth chain was walked, not quoted<a class="headerlink" href="#the-oauth-chain-was-walked-not-quoted" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> answers <strong>401</strong> with the header that tells a client everything it needs:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer realm=&quot;MailMergic&quot;,
-  resource_metadata=&quot;https://api.mailmergic.com/.well-known/oauth-protected-resource/v1/mcp&quot;
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer realm="MailMergic",
+  resource_metadata="https://api.mailmergic.com/.well-known/oauth-protected-resource/v1/mcp"
 </code></pre></div>
 <p>That document answers <strong>200</strong> naming the resource <code>https://api.mailmergic.com/v1/mcp</code>, the same host as the authorization server, header bearer only, the resource name <strong>MailMergic</strong>, and the four scopes above. The authorization-server metadata at <code>/.well-known/oauth-authorization-server</code> answers <strong>200</strong> with <code>response_types_supported: ["code"]</code>, <code>code_challenge_methods_supported: ["S256"]</code>, grants <code>authorization_code</code> and <code>refresh_token</code>, a <code>registration_endpoint</code>, a <code>revocation_endpoint</code>, and <code>token_endpoint_auth_methods_supported: ["none", "client_secret_post", "client_secret_basic"]</code>.</p>
 <p>A registration POST to <code>https://api.mailmergic.com/v1/oauth/register</code> with a client name, a redirect URI, the code grant and <code>token_endpoint_auth_method: none</code> answered <strong>201</strong> and issued a <code>client_id</code> on the spot - so a client can self-register with no human and no vendor call, which is the property that separates a connector that works in ChatGPT and Claude from one that works in a screenshot. The <code>authorization_endpoint</code> then answered <strong>200</strong> rendering the MailMergic sign-in page for that client, which is the boundary: <strong>the token requires a person.</strong> No account was created for this entry, so the ten tools are documented from the vendor's own contract rather than driven.</p>
@@ -14618,10 +14618,10 @@ Vendor:       MailMergic GmbH, Eschborn, Germany
 <h2 id="where-it-belongs">Where it belongs<a class="headerlink" href="#where-it-belongs" title="Anchor link to this section">&para;</a></h2>
 <p>Beside the document and office entries already in this catalog, and it earns the place on the <strong>output</strong> side: those read and edit a document, this one produces thousands of them from one template and a spreadsheet. The business cases named by the vendor are the ones that actually recur in an SMB - certificates and awards, letters and notices, invoices and receipts, contracts, labels and badges, filled-in PDF forms, tax and HR forms, donation receipts. For a corpus of business data, a mail merge is the last mile of a report: the numbers are already in the spreadsheet, and what the customer wants is one PDF per account with the numbers in it.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;mailmergic&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.mailmergic.com/v1/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"mailmergic"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://api.mailmergic.com/v1/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

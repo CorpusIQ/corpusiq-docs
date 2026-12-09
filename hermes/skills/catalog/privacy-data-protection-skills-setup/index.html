@@ -14722,7 +14722,7 @@ cat<span class="w"> </span>SKILL.md
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/mukul975/Privacy-Data-Protection-Skills/main/skills/privacy/conducting-gdpr-dpia/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-6
 </code></pre></div>
 <p>The plugin bundles carry the same skill at a different path, which is the duplication that produces 824 files for 283 skills:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/mukul975/Privacy-Data-Protection-Skills/main/plugins/gdpr-compliance-skills/skills/gdpr-compliance-audit/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/mukul975/Privacy-Data-Protection-Skills/main/plugins/gdpr-compliance-skills/skills/gdpr-compliance-audit/SKILL.md
 </code></pre></div>
 <p>After installing, confirm one folder per procedure and check that the frontmatter carries the regulation and the article. If your agent loads every skill into context, install the bundle rather than the whole tree.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

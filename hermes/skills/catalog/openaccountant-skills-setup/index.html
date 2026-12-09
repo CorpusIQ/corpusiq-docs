@@ -14731,7 +14731,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Two skills on the branch, both returning 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/openaccountant/skills/main/shared/bank-sync/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-10
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/openaccountant/skills/main/business/profit-loss/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/openaccountant/skills/main/business/profit-loss/SKILL.md
 </code></pre></div>
 <p>After installation, confirm the three folders arrived: <code>personal/</code>, <code>business/</code> and <code>shared/</code>, with 44 skill directories between them and one <code>SKILL.md</code> in each. The repository holds 62 files in total, so 18 files sit alongside the skill definitions.</p>
 <p>If you are using Wilson, confirm discovery from <code>~/.openaccountant/skills/</code> before trusting a skill's tool calls; the README lists that path as the only one Wilson reads.</p>

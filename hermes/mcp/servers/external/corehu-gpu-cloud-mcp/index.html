@@ -14591,11 +14591,11 @@ workload llm_inference, modelSizeB 8, precision fp16   -&gt; neededVramGb 24
 <p>The first reproduces to the decimal; the second rounds to a card size, which is why an 8B fp16 job is quoted a 24 GB GPU rather than a 22 GB one. The estimate came back with a ready recipe too - the Ollama template, <code>ollama pull &lt;MODEL&gt;</code> after start, and the port-forward line for the API on 11434.</p>
 <h2 id="the-refusals-are-the-schema">The Refusals Are the Schema<a class="headerlink" href="#the-refusals-are-the-schema" title="Anchor link to this section">&para;</a></h2>
 <p>Two calls were made wrong on purpose, and both were refused with the rule named rather than answered with a guess:</p>
-<div class="highlight"><pre><span></span><code>recommend_gpu {workload: &quot;serve a 70B LLM in int4&quot;}
+<div class="highlight"><pre><span></span><code>recommend_gpu {workload: "serve a 70B LLM in int4"}
   -&gt; -32602 Invalid option: expected one of
-     &quot;llm_inference&quot; | &quot;llm_finetune&quot; | &quot;training&quot; | &quot;image_generation&quot; | &quot;notebook&quot;
+     "llm_inference" | "llm_finetune" | "training" | "image_generation" | "notebook"
 
-estimate_cost {gpuModel: &quot;RTX 4090&quot;}          (hours omitted)
+estimate_cost {gpuModel: "RTX 4090"}          (hours omitted)
   -&gt; -32602 Invalid input: expected string, received undefined at gpuModel
 </code></pre></div>
 <p>The first error lists the five accepted workloads; the second names the exact missing field. Both are the shape an agent can recover from without a human, which is the difference between a strict schema and a hostile one.</p>

@@ -14518,9 +14518,9 @@
 <div class="highlight"><pre><span></span><code>Server type:   Remote, Streamable HTTP
 Endpoint:      https://joinbackrow.com/api/mcp
 Auth:          OAuth 2.1 with PKCE; sign-in with Google (Microsoft for Enterprise)
-Tools:         126, each with a parameter schema in the publisher&#39;s agent document
+Tools:         126, each with a parameter schema in the publisher's agent document
 Languages:     slides in English, Dutch and French at once
-Hosting:       EU, stated on the vendor&#39;s agent page
+Hosting:       EU, stated on the vendor's agent page
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>POST https://joinbackrow.com/api/mcp</code> with a JSON-RPC <code>initialize</code> and no credential answered <strong>401</strong> with a <code>WWW-Authenticate: Bearer</code> challenge naming <code>resource_metadata="https://joinbackrow.com/.well-known/oauth-protected-resource"</code> and <code>error="invalid_token"</code>, and the body says plainly <code>{"error":"invalid_token","error_description":"Sign in to Backrow first"}</code>. So the endpoint is live, it is OAuth-gated at the transport, and the discovery document is named in the refusal rather than hidden behind a login page.</p>
@@ -14634,10 +14634,10 @@ Hosting:       EU, stated on the vendor&#39;s agent page
 <div class="highlight"><pre><span></span><code>claude mcp add --transport http backrow https://joinbackrow.com/api/mcp
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;backrow&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://joinbackrow.com/api/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"backrow"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://joinbackrow.com/api/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

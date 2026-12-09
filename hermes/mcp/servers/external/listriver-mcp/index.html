@@ -14582,9 +14582,9 @@ Price:       free tier 500 records/month, then $50 to $450 a month
 <h2 id="what-the-package-says-about-itself">What the package says about itself<a class="headerlink" href="#what-the-package-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>Started with no API key configured, the stdio server completes <code>initialize</code> as <strong><code>ListRiver</code> 0.1.0</strong> on protocol <code>2025-06-18</code> and returns its full <code>instructions</code> string, then lists all three tools with complete input schemas. Nothing is hidden behind the credential. The credential is only needed to spend records:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;ok&quot;</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;status&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">401</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;LISTRIVER_API_KEY is not set. Get a free key at https://listriver.com/Account/ApiSignUp.aspx and add it to this MCP server&#39;s environment.&quot;</span>
+<span class="w">  </span><span class="nt">"ok"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">401</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"LISTRIVER_API_KEY is not set. Get a free key at https://listriver.com/Account/ApiSignUp.aspx and add it to this MCP server's environment."</span>
 <span class="p">}</span>
 </code></pre></div>
 <p>That is the whole integration surface: an operator reads the schemas, decides against them, and only then goes and gets a key.</p>

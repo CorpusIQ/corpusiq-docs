@@ -14567,7 +14567,7 @@
 <p>Install the Claude Code plugin:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add dagster-io/skills
 /plugin install dagster@dagster
-/dagster-expert &quot;What&#39;s an asset?&quot;
+/dagster-expert "What's an asset?"
 </code></pre></div>
 <p>Or install with the skills.sh CLI:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>dagster-io/skills#release-stable
@@ -14643,7 +14643,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the dagster-expert skill on the <code>master</code> branch before installing. Both paths return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/dagster-io/skills/master/plugins/dagster-expert/skills/dagster-expert/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/dagster-io/skills/master/plugins/dagster/skills/dagster-expert/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/dagster-io/skills/master/plugins/dagster/skills/dagster-expert/SKILL.md
 </code></pre></div>
 <p>The skill ships in two plugin directories: <code>plugins/dagster/skills/dagster-expert/SKILL.md</code> is the current plugin, and <code>plugins/dagster-expert/skills/dagster-expert/SKILL.md</code> is the deprecated stub.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14688,14 +14688,14 @@ cp<span class="w"> </span>-R<span class="w"> </span>/tmp/cbx-skills/skills/agent
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below is built from the layout in this pack and returned 200 on branch main when this guide was written on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;https://raw.githubusercontent.com/coinbase/agentic-wallet-skills/main/skills/agentic-wallet/SKILL.md&quot;</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"https://raw.githubusercontent.com/coinbase/agentic-wallet-skills/main/skills/agentic-wallet/SKILL.md"</span>
 </code></pre></div>
 <p>After a clone, confirm that the directory count matches the pack and that the reference files the routing table names are present:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/coinbase/agentic-wallet-skills.git<span class="w"> </span>/tmp/cbx-skills
 find<span class="w"> </span>/tmp/cbx-skills/skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 ls<span class="w"> </span>/tmp/cbx-skills/skills/agentic-wallet/references
-grep<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;awal@[0-9][0-9.]*&#39;</span><span class="w"> </span>-r<span class="w"> </span>/tmp/cbx-skills/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>sort<span class="w"> </span>-u
+grep<span class="w"> </span>-o<span class="w"> </span><span class="s1">'awal@[0-9][0-9.]*'</span><span class="w"> </span>-r<span class="w"> </span>/tmp/cbx-skills/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>sort<span class="w"> </span>-u
 </code></pre></div>
 <p>The count should be 1, because the repository ships one skill directory. The listing should include <code>auth.md</code>, <code>balance.md</code>, <code>send-usdc.md</code>, <code>trade.md</code>, <code>fund.md</code>, <code>x402-search.md</code>, <code>x402-pay.md</code>, <code>x402-monetize.md</code> and <code>query-onchain.md</code>. The last command prints the pinned CLI versions, which should be a single version across every file if the bump script was run last.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14576,7 +14576,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 npx<span class="w"> </span>skills<span class="w"> </span>experimental_sync
 </code></pre></div>
 <p>Target one agent with <code>-a</code>, and check your project's versions with the companion CLI:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>PyModel/react-frontend-skills<span class="w"> </span>-a<span class="w"> </span>claude-code<span class="w"> </span>-s<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>PyModel/react-frontend-skills<span class="w"> </span>-a<span class="w"> </span>claude-code<span class="w"> </span>-s<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-y
 npx<span class="w"> </span>-y<span class="w"> </span>@pymodel/react-frontend-skills<span class="w"> </span>detect
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14722,7 +14722,7 @@ npx<span class="w"> </span>-y<span class="w"> </span>@pymodel/react-frontend-ski
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe one skill on the <code>main</code> branch before installing. It returns 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/PyModel/react-frontend-skills/main/skills/react/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/PyModel/react-frontend-skills/main/skills/react/SKILL.md
 </code></pre></div>
 <p>Then install the set:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>PyModel/react-frontend-skills<span class="w"> </span>--all

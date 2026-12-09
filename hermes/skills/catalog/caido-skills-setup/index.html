@@ -14564,10 +14564,10 @@
 <p>Caido publishes a single skill, caido-mode, that gives coding agents the full Caido SDK through the official <code>@caido/sdk-client</code>. Caido is an interception proxy for web application security testing, and the skill lets an agent search HTTP history with HTTPQL, replay and edit requests, manage match-and-replace rules, and organize handoffs into named replay sessions and collections.</p>
 <p>The family is one skill in the install index. Frame the skill for authorized testing only: it drives a proxy you control against targets you are permitted to test. Personal access token (PAT) auth is recommended. First seen in the Nov 21, 2026 morning sweep.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>pnpm<span class="w"> </span>dlx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>caido/skills<span class="w"> </span>--skill<span class="o">=</span><span class="s1">&#39;*&#39;</span>
+<div class="highlight"><pre><span></span><code>pnpm<span class="w"> </span>dlx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>caido/skills<span class="w"> </span>--skill<span class="o">=</span><span class="s1">'*'</span>
 </code></pre></div>
 <p>Or install all skills globally:</p>
-<div class="highlight"><pre><span></span><code>pnpm<span class="w"> </span>dlx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>caido/skills<span class="w"> </span>--skill<span class="o">=</span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>pnpm<span class="w"> </span>dlx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>caido/skills<span class="w"> </span>--skill<span class="o">=</span><span class="s1">'*'</span><span class="w"> </span>-g
 </code></pre></div>
 <p>The skill talks to a running Caido instance, so install Caido first and walk through the setup guide in the Caido documentation. Authenticate with a personal access token for headless use.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

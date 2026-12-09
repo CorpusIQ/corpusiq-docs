@@ -14692,8 +14692,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>opencode-workflows/cowork/.o
 <span class="w">         </span>.opencode/skill/opencode-config/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>.opencode/skill/skill-creator/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>cowork/.opencode/skill/excel/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/igorwarzocha/opencode-workflows/master/</span><span class="nv">$p</span><span class="s2">&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/igorwarzocha/opencode-workflows/master/</span><span class="nv">$p</span><span class="s2">"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Read two before installing the rest, because they set up everything else:</p>
@@ -14702,7 +14702,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>opencode-workflows/cowork/.o
 <li>https://raw.githubusercontent.com/igorwarzocha/opencode-workflows/master/.opencode/skill/skill-creator/SKILL.md</li>
 </ul>
 <p>After the copy, confirm what landed and that each directory kept its supporting files:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-cE<span class="w"> </span><span class="s1">&#39;^(powerpoint|word|excel|pdf|skill-creator|agent-architect|opencode-config)$&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-cE<span class="w"> </span><span class="s1">'^(powerpoint|word|excel|pdf|skill-creator|agent-architect|opencode-config)$'</span>
 ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/powerpoint
 </code></pre></div>
 <p>A directory holding only <code>SKILL.md</code> is incomplete if its body cites <code>scripts/</code> or <code>references/</code>, which is the usual reason a copied skill fails on first use.</p>

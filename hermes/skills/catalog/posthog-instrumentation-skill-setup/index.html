@@ -14643,7 +14643,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/posthog-for-claude/skil
 </code></pre></div>
 <p>It should open with frontmatter holding <code>name: posthog-instrumentation</code> and a description that starts <code>Automatically add PostHog analytics instrumentation to code</code>, and below the delimiter you should see <code># PostHog Instrumentation Skill</code> and a <code>## When to Use</code> list. There is no <code>version</code>, <code>license</code> or <code>homepage</code> field in this frontmatter.</p>
 <p>Because the repository is archived, confirming that the file has not moved is a cheap sanity check before a plugin install:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/posthog/posthog-for-claude/main/README.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/posthog/posthog-for-claude/main/README.md
 </code></pre></div>
 <p>A 200 from that URL should return the redirect notice pointing at <code>PostHog/ai-plugin</code>. If it returns something else, the listing and the repository have diverged.</p>
 <p>After a manual clone, confirm the skill landed as a directory containing <code>SKILL.md</code> rather than as nested files:</p>

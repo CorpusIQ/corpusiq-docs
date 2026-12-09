@@ -14565,7 +14565,7 @@
 <p>The agent skills live under <code>packages/agent-skills/</code> and cover SuiteScript records and fields, SDF roles and permissions, project documentation, SuiteScript 1.0/2.0/2.x-to-2.1 migration, UIF SPA components, OWASP secure coding and SDF best practices. The license is Oracle's Universal Permissive License (UPL) Version 1.0, an uncommon permissive license rather than a standard MIT or Apache grant.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The repo README documents the SuiteCloud SDK packages (CLI, VS Code extension, unit testing, UIF types) but no agent-skill install command. Install the skills with the standard skills.sh CLI:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>oracle/netsuite-suitecloud-sdk<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;netsuite-suitescript-records-reference&#39;</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>oracle/netsuite-suitecloud-sdk<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'netsuite-suitescript-records-reference'</span><span class="w"> </span>-g
 </code></pre></div>
 <p>Confirm the skill exists in the current tree first; see Limitations for the layout.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14664,8 +14664,8 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe skills on the <code>master</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/oracle/netsuite-suitecloud-sdk/master/packages/agent-skills/netsuite-suitescript-records-reference/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/oracle/netsuite-suitecloud-sdk/master/packages/agent-skills/netsuite-sdf-roles-and-permissions/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/oracle/netsuite-suitecloud-sdk/master/packages/agent-skills/netsuite-owasp-secure-coding/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/oracle/netsuite-suitecloud-sdk/master/packages/agent-skills/netsuite-sdf-roles-and-permissions/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/oracle/netsuite-suitecloud-sdk/master/packages/agent-skills/netsuite-owasp-secure-coding/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>packages/agent-skills/&lt;name&gt;/SKILL.md</code> on the <code>master</code> branch.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

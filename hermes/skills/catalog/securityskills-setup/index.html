@@ -14738,7 +14738,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/sec-skills/threat-model
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/securityskills/skills/main/threat-modeling/stride-threat-modeling/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the count and that the frontmatter carries the fields the README describes:</p>
@@ -14750,7 +14750,7 @@ head<span class="w"> </span>-6<span class="w"> </span>/tmp/sec-skills/agentic-se
 <p>The count should print 21. The first header should show <code>name</code> and <code>description</code>; the second should also show <code>phase: harden</code>, one of the optional phase values the README documents. Phase is derived from the category when it is omitted, so a missing phase is normal and not a broken skill.</p>
 <p>On the installed copy:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/stride-threat-modeling
-grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^## &#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/stride-threat-modeling/SKILL.md
+grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^## '</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/stride-threat-modeling/SKILL.md
 </code></pre></div>
 <p>The listing should show a single <code>SKILL.md</code>, and the grep should return a handful of numbered procedure sections. If a directory arrives empty, the copy step pointed at a category folder rather than a skill folder.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

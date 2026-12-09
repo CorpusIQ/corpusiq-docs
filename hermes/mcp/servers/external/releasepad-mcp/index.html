@@ -14536,30 +14536,30 @@ Pricing:     MCP access requires Pro, USD 35 a month per product;
 <p><code>initialize</code> with no credential answers <strong>401</strong> with a plain JSON body and a full bearer challenge:</p>
 <div class="highlight"><pre><span></span><code>HTTP/2 401
 www-authenticate: Bearer resource_metadata=
-  &quot;https://pro.releasepad.io/.well-known/oauth-protected-resource&quot;
+  "https://pro.releasepad.io/.well-known/oauth-protected-resource"
 
-{&quot;message&quot;:&quot;Missing or invalid authorization token&quot;,&quot;status&quot;:&quot;error&quot;}
+{"message":"Missing or invalid authorization token","status":"error"}
 </code></pre></div>
 <p><strong>The <code>resource_metadata</code> pointer resolves.</strong> This is the part that separates a usable OAuth server from a documented one. The protected-resource document answers <strong>200</strong>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://pro.releasepad.io&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://pro.releasepad.io&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;read&quot;</span><span class="p">,</span><span class="s2">&quot;write&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">]}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://pro.releasepad.io"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://pro.releasepad.io"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"read"</span><span class="p">,</span><span class="s2">"write"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">]}</span>
 </code></pre></div>
 <p>And the RFC 8414 authorization-server document on the same host answers <strong>200</strong> with the whole flow:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;issuer&quot;</span><span class="p">:</span><span class="s2">&quot;https://pro.releasepad.io&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_endpoint&quot;</span><span class="p">:</span><span class="s2">&quot;https://pro.releasepad.io/oauth/authorize&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;token_endpoint&quot;</span><span class="p">:</span><span class="s2">&quot;https://pro.releasepad.io/oauth/token&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;registration_endpoint&quot;</span><span class="p">:</span><span class="s2">&quot;https://pro.releasepad.io/oauth/register&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;revocation_endpoint&quot;</span><span class="p">:</span><span class="s2">&quot;https://pro.releasepad.io/oauth/revoke&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;response_types_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;code&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;grant_types_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;authorization_code&quot;</span><span class="p">,</span><span class="s2">&quot;refresh_token&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;code_challenge_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;S256&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;response_modes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;query&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;token_endpoint_auth_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;none&quot;</span><span class="p">,</span><span class="s2">&quot;client_secret_basic&quot;</span><span class="p">,</span><span class="s2">&quot;client_secret_post&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;revocation_endpoint_auth_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;none&quot;</span><span class="p">,</span><span class="s2">&quot;client_secret_basic&quot;</span><span class="p">,</span><span class="s2">&quot;client_secret_post&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;read&quot;</span><span class="p">,</span><span class="s2">&quot;write&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;service_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://releasepad.io/docs&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"issuer"</span><span class="p">:</span><span class="s2">"https://pro.releasepad.io"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_endpoint"</span><span class="p">:</span><span class="s2">"https://pro.releasepad.io/oauth/authorize"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"token_endpoint"</span><span class="p">:</span><span class="s2">"https://pro.releasepad.io/oauth/token"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"registration_endpoint"</span><span class="p">:</span><span class="s2">"https://pro.releasepad.io/oauth/register"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"revocation_endpoint"</span><span class="p">:</span><span class="s2">"https://pro.releasepad.io/oauth/revoke"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"response_types_supported"</span><span class="p">:[</span><span class="s2">"code"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"grant_types_supported"</span><span class="p">:[</span><span class="s2">"authorization_code"</span><span class="p">,</span><span class="s2">"refresh_token"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"code_challenge_methods_supported"</span><span class="p">:[</span><span class="s2">"S256"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"response_modes_supported"</span><span class="p">:[</span><span class="s2">"query"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"token_endpoint_auth_methods_supported"</span><span class="p">:[</span><span class="s2">"none"</span><span class="p">,</span><span class="s2">"client_secret_basic"</span><span class="p">,</span><span class="s2">"client_secret_post"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"revocation_endpoint_auth_methods_supported"</span><span class="p">:[</span><span class="s2">"none"</span><span class="p">,</span><span class="s2">"client_secret_basic"</span><span class="p">,</span><span class="s2">"client_secret_post"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"read"</span><span class="p">,</span><span class="s2">"write"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"service_documentation"</span><span class="p">:</span><span class="s2">"https://releasepad.io/docs"</span><span class="p">}</span>
 </code></pre></div>
 <p>Three details are worth an integrator's afternoon. <strong>Dynamic client registration and PKCE S256 are both present</strong>, with <code>none</code> accepted as a token endpoint auth method, which is what a desktop or web assistant needs and what a strict client will look for first. <strong>The issuer is the MCP host</strong>, so there is no second hostname to discover, unlike the split-host pattern this catalog records elsewhere. And <strong>the only response mode offered is <code>query</code></strong>, with no <code>form_post</code>, and the only response type is <code>code</code>: a client that defaults to a form-post callback or to an implicit flow will fail at the authorization endpoint rather than at token exchange. <code>/.well-known/openid-configuration</code> answers <strong>404 with an HTML page</strong>, so this server is OAuth with no OIDC layer, and a client that insists on an OIDC discovery document will refuse to connect to a server that would otherwise work.</p>
 <h2 id="what-the-assistant-can-do-per-the-vendor">What the assistant can do, per the vendor<a class="headerlink" href="#what-the-assistant-can-do-per-the-vendor" title="Anchor link to this section">&para;</a></h2>

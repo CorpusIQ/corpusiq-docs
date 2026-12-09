@@ -14598,16 +14598,16 @@ Vendor:        EasyWeek (easyweek.io), booking and business software for service
 </code></pre></div>
 <h2 id="what-answered-without-an-account">What answered without an account<a class="headerlink" href="#what-answered-without-an-account" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> on <strong>https://mcp.easyweek.io/mcp</strong> returned <strong>HTTP 401</strong> with the body <code>{"error":"Unauthorized"}</code> and this header, which carries both halves of the discovery:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata=&quot;https://mcp.easyweek.io/.well-known/oauth-protected-resource&quot;,
-                  scope=&quot;mcp:business mcp:messaging&quot;
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata="https://mcp.easyweek.io/.well-known/oauth-protected-resource",
+                  scope="mcp:business mcp:messaging"
 </code></pre></div>
 <p>The protected-resource document answers <strong>200</strong>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://mcp.easyweek.io/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://api.useruid.com/p/easyweek&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;mcp:business&quot;</span><span class="p">,</span><span class="s2">&quot;mcp:messaging&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://mcp.easyweek.io/api.md&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;mcp_protocol_versions&quot;</span><span class="p">:[</span><span class="s2">&quot;2026-07-28&quot;</span><span class="p">]}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://mcp.easyweek.io/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://api.useruid.com/p/easyweek"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"mcp:business"</span><span class="p">,</span><span class="s2">"mcp:messaging"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="s2">"https://mcp.easyweek.io/api.md"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"mcp_protocol_versions"</span><span class="p">:[</span><span class="s2">"2026-07-28"</span><span class="p">]}</span>
 </code></pre></div>
 <p>Two things stand out. The server <strong>publishes its own tool reference as a resource</strong>, <code>api.md</code>, 43 KB of it, which is where the 54 tools and their access annotations below come from; an operator can read the whole surface before signing in. And the document declares <strong>one protocol revision, 2026-07-28</strong>, rather than a range, which is either a deliberate statement of what this server speaks or a version list that has not been widened yet. The handshake was never negotiated in this pass, because the request is refused at authentication first, so treat that line as the document's claim.</p>
 <p>The authorization server lives at <strong>api.useruid.com/p/easyweek</strong>, not at the MCP host, so <code>mcp.easyweek.io/.well-known/oauth-authorization-server</code> answers <strong>404</strong>. The correct document answers <strong>200</strong> and is rich: <code>id.easyweek.app/oauth/authorize</code> as the authorize endpoint, <code>authorization_code</code>, <code>refresh_token</code> and <strong><code>client_credentials</code></strong> grants, S256 only, dynamic registration, revocation, and <strong>fifteen</strong> published scopes:</p>

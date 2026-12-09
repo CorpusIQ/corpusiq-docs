@@ -14575,7 +14575,7 @@ pnpm<span class="w"> </span>dlx<span class="w"> </span>skills<span class="w"> </
 pnpm<span class="w"> </span>dlx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>pilioai/skills<span class="w"> </span>--skill<span class="w"> </span>remove-pdf-watermark
 </code></pre></div>
 <p>The skills assume the CLI is reachable and the key is set. Both are documented in the README:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PILIO_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key-here&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PILIO_API_KEY</span><span class="o">=</span><span class="s2">"your-key-here"</span>
 pnpm<span class="w"> </span>dlx<span class="w"> </span>@pilio/cli<span class="w"> </span>task<span class="w"> </span><span class="nb">wait</span><span class="w"> </span>&lt;task_id&gt;
 </code></pre></div>
 <p>The README documents no install target and no Hermes path, so where the CLI writes is not specified. For a Hermes profile, clone once and copy the directory you want, which keeps the directory and skill names identical to the index:</p>
@@ -14683,13 +14683,13 @@ cp<span class="w"> </span>-R<span class="w"> </span>skills/gpt-image-2<span clas
 <span class="w">         </span>skills/upscale-image/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/remove-pdf-watermark/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/nano-banana-pro/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/pilioai/skills/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/pilioai/skills/main/</span><span class="nv">$p</span><span class="s2">"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>The seventh indexed listing does not resolve, which is worth confirming rather than assuming, because a 404 here means the install index is ahead of the repository:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;https://raw.githubusercontent.com/pilioai/skills/main/skills/nano-banana-2/SKILL.md&quot;</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"https://raw.githubusercontent.com/pilioai/skills/main/skills/nano-banana-2/SKILL.md"</span>
 </code></pre></div>
 <p>Read the two files that carry the most risk before installing them, since one generates new assets and the other strips marks from someone else's:</p>
 <ul>
@@ -14697,11 +14697,11 @@ cp<span class="w"> </span>-R<span class="w"> </span>skills/gpt-image-2<span clas
 <li>https://raw.githubusercontent.com/pilioai/skills/main/skills/remove-image-watermark/SKILL.md</li>
 </ul>
 <p>After install, confirm what landed and that the frontmatter name matches the directory you copied or installed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(gpt-image-2|nano-banana|remove-|upscale-image)&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(gpt-image-2|nano-banana|remove-|upscale-image)'</span>
 head<span class="w"> </span>-3<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/gpt-image-2/SKILL.md
 </code></pre></div>
 <p>Then confirm the key is visible to the agent's shell and that the CLI answers, which separates a missing credential from a bad command before you spend a credit:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$PILIO_API_KEY</span><span class="s2">&quot;</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>key<span class="w"> </span><span class="nb">set</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>key<span class="w"> </span>missing
+<div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-n<span class="w"> </span><span class="s2">"</span><span class="nv">$PILIO_API_KEY</span><span class="s2">"</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>key<span class="w"> </span><span class="nb">set</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span>key<span class="w"> </span>missing
 pnpm<span class="w"> </span>dlx<span class="w"> </span>@pilio/cli<span class="w"> </span>--help
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

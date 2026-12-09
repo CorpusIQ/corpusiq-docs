@@ -14622,8 +14622,8 @@ Pricing:     per record returned, per-record price printed per endpoint
 <h2 id="try-it-without-a-key-at-all">Try it without a key at all<a class="headerlink" href="#try-it-without-a-key-at-all" title="Anchor link to this section">&para;</a></h2>
 <p>The vendor publishes one free demo route, and it answered:</p>
 <div class="highlight"><pre><span></span><code>GET https://api.silklinedata.com/v1/demo/weibo/hot   -&gt;   200
-{&quot;data&quot;:[{&quot;type&quot;:&quot;hot&quot;,&quot;rank&quot;:2,&quot;keyword&quot;:&quot;129万一针抗癌药进医保&quot;,&quot;hotness&quot;:828298,
-          &quot;url&quot;:&quot;https://s.weibo.com/weibo?q=...&quot;}, ...]}
+{"data":[{"type":"hot","rank":2,"keyword":"129万一针抗癌药进医保","hotness":828298,
+          "url":"https://s.weibo.com/weibo?q=..."}, ...]}
 </code></pre></div>
 <p>A live Weibo hot-search board with rank, keyword, heat and the source link, no account and no charge. It is the right demo for this product: it proves the pipeline reaches a platform that has no public API before anyone pays for a record.</p>
 <h2 id="how-does-the-billing-actually-work">How does the billing actually work?<a class="headerlink" href="#how-does-the-billing-actually-work" title="Anchor link to this section">&para;</a></h2>
@@ -14636,7 +14636,7 @@ Pricing:     per record returned, per-record price printed per endpoint
 <h2 id="who-is-behind-it">Who is behind it<a class="headerlink" href="#who-is-behind-it" title="Anchor link to this section">&para;</a></h2>
 <p>Silkline publishes an OpenAPI spec, an <code>llms.txt</code> of 51 KB describing every endpoint for agents, a public status page per endpoint, a changelog of listed endpoints and price changes, and an on-site free demo. That is more transparency than most vendors in this catalogue offer, and for a pay-per-record seller it is the right kind: you can audit the price list without a conversation.</p>
 <h2 id="how-to-connect">How to connect<a class="headerlink" href="#how-to-connect" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>claude mcp add --transport http silkline https://api.silklinedata.com/mcp --header &quot;Authorization: Bearer $SILKLINE_KEY&quot;
+<div class="highlight"><pre><span></span><code>claude mcp add --transport http silkline https://api.silklinedata.com/mcp --header "Authorization: Bearer $SILKLINE_KEY"
 </code></pre></div>
 <p>The key goes in the header, or use the per-key path form <code>https://api.silklinedata.com/mcp/&lt;your key&gt;</code> if your client cannot send headers.</p>
 <h2 id="what-this-guide-can-and-cannot-certify">What this guide can and cannot certify<a class="headerlink" href="#what-this-guide-can-and-cannot-certify" title="Anchor link to this section">&para;</a></h2>

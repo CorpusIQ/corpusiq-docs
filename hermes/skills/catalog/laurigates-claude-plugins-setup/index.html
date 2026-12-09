@@ -14711,7 +14711,7 @@ just<span class="w"> </span>setup-opencode
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/laurigates/claude-plugins/main/python-plugin/skills/ruff-linting/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
 </code></pre></div>
 <p>Then confirm the plugin registered. Inside a Claude Code session, <code>/plugin</code> lists what is installed. On disk, count the Python plugin skills, adjusting the root if your harness keeps plugins elsewhere:</p>
-<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.claude<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-path<span class="w"> </span><span class="s1">&#39;*python-plugin*&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.claude<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-path<span class="w"> </span><span class="s1">'*python-plugin*'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>For the non-Claude routes, <code>just agy-check</code> reports what the Antigravity setup installed, and the OpenCode and pi recipes print the paths they wrote.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

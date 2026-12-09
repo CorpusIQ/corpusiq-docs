@@ -14569,10 +14569,10 @@ Language:    tool names and descriptions are Norwegian
 <h2 id="what-the-gate-says-measured">What the gate says, measured<a class="headerlink" href="#what-the-gate-says-measured" title="Anchor link to this section">&para;</a></h2>
 <p>An anonymous <code>initialize</code> on <code>https://utleio.no/api/mcp</code> answers <strong>HTTP 401</strong> with a complete challenge and a plain JSON body:</p>
 <div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer
-  resource_metadata=&quot;https://utleio.no/.well-known/oauth-protected-resource/api/mcp&quot;,
-  error=&quot;invalid_token&quot;, error_description=&quot;Logg inn med Utleio&quot;
+  resource_metadata="https://utleio.no/.well-known/oauth-protected-resource/api/mcp",
+  error="invalid_token", error_description="Logg inn med Utleio"
 
-{&quot;error&quot;:&quot;invalid_token&quot;,&quot;error_description&quot;:&quot;Logg inn med Utleio&quot;}
+{"error":"invalid_token","error_description":"Logg inn med Utleio"}
 </code></pre></div>
 <p>Three details are worth recording because most gates get them wrong. The body is <strong>plain JSON and not JSON-RPC</strong>, so a client that only renders <code>content</code> blocks shows the operator nothing at all. The <code>WWW-Authenticate</code> header carries the resource-metadata URL, which is the spec-correct discovery path and the reason a standards-following client can connect without any vendor documentation. And the description is in <strong>Norwegian</strong>, in the refusal itself, which tells you who the product is for before any tool list would.</p>
 <p><code>tools/list</code>, <code>ping</code> and a bare <code>GET</code> on the same path all answer the same <strong>401</strong>, so the surface is closed uniformly rather than leaking a tool inventory through one unguarded method.</p>

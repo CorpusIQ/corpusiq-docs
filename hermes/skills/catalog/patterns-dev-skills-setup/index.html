@@ -14743,12 +14743,12 @@ cp<span class="w"> </span>-r<span class="w"> </span>vue/composables<span class="
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/patternsdev/skills/main/react/ai-ui-patterns/SKILL.md
 </code></pre></div>
 <p>After a copy lands in the profile, confirm that the directories are present and that the frontmatter survived the copy:</p>
 <div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
-grep<span class="w"> </span>-h<span class="w"> </span><span class="s1">&#39;^name:&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/*/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>sort
+grep<span class="w"> </span>-h<span class="w"> </span><span class="s1">'^name:'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/*/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>sort
 head<span class="w"> </span>-14<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/hooks-pattern/SKILL.md
 </code></pre></div>
 <p>The count should equal the number of directories you copied, and a tree install should read 58. The <code>head</code> output should show <code>name: hooks-pattern</code>, the one-line <code>description</code>, the <code>paths</code> globs and <code>license: MIT</code>; if the <code>description</code> is missing, the copy took a file that is not a card and the skill will not route.</p>

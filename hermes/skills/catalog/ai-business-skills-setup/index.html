@@ -14733,7 +14733,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the two language trees before installing. Both return 200, and the second one is on <code>master</code>, not <code>main</code>:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/minhnv0807/ai-business-skills/master/skills/vi/04-script-video/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/minhnv0807/ai-business-skills/master/skills/en/21-ads-audit-global/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/minhnv0807/ai-business-skills/master/skills/en/21-ads-audit-global/SKILL.md
 </code></pre></div>
 <p>After installation, confirm that <code>.agents/product-marketing-context.md</code> exists in the project before running any marketing skill. Without it the skills answer from general knowledge, which is the failure mode this suite exists to remove.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

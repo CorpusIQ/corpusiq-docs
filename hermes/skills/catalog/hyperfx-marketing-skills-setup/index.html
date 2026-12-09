@@ -14756,11 +14756,11 @@ git<span class="w"> </span>submodule<span class="w"> </span>add<span class="w"> 
 </code></pre></div>
 <p>It opens with YAML frontmatter holding <code>name: brand-context</code>, a one-line description that starts "Create and maintain a single brand-context.md", then the heading <code># Brand Context</code>. A 404 here means the <code>skills/</code> layout moved and every path in this guide needs a new segment.</p>
 <p>After an install, confirm the skills landed where the agent reads them. The README's manual-copy lines name the two directories that matter:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(brand-context|google-ads|meta-ads|instagram)$&#39;</span>
-ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(brand-context|google-ads|meta-ads|instagram)$&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(brand-context|google-ads|meta-ads|instagram)$'</span>
+ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(brand-context|google-ads|meta-ads|instagram)$'</span>
 </code></pre></div>
 <p>An empty result on both lines means the CLI wrote somewhere else, which happens when it detects an agent other than the one you meant to target. The count check is the cheapest way to see how much of the tree skills.sh is not indexing:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">&quot;https://api.github.com/repos/hyperfx-ai/marketing-skills/git/trees/main?recursive=1&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;&quot;path&quot;: &quot;.*SKILL.md&quot;&#39;</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="s2">"https://api.github.com/repos/hyperfx-ai/marketing-skills/git/trees/main?recursive=1"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'"path": ".*SKILL.md"'</span>
 </code></pre></div>
 <p>That returns 30 against 20 indexed listings.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

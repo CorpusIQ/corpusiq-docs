@@ -14646,9 +14646,9 @@ cp<span class="w"> </span>-R<span class="w"> </span>prompt/skills/prompt-improve
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch main when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} reviewer\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} reviewer\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/dotneet/claude-code-marketplace/main/review-tool/skills/typescript-react-reviewer/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} improver\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} improver\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/dotneet/claude-code-marketplace/main/prompt/skills/prompt-improver/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Read one before installing: the reviewer's frontmatter description is the routing contract, listing the trigger phrases (code review requests, PR reviews, React architecture evaluation, code smells, type-safety checks, <code>useEffect</code> abuse), and a copy with a trimmed description stops being selected for the requests it was written for.</p>

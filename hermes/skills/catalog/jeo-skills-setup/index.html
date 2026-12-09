@@ -14570,7 +14570,7 @@
 <p>That guide detects the OS and the installed agents, and installs the full catalog by default unless you ask for "core only". The second route installs the router first and then lets you pick:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/akillness/jeo-skills/main/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>bash
 jeo-skill<span class="w"> </span>doctor
-jeo-skill<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;react performance&quot;</span>
+jeo-skill<span class="w"> </span>search<span class="w"> </span><span class="s2">"react performance"</span>
 jeo-skill<span class="w"> </span>install<span class="w"> </span>react-best-practices<span class="w"> </span>--global<span class="w"> </span>--dry-run
 jeo-skill<span class="w"> </span>install<span class="w"> </span>react-best-practices<span class="w"> </span>--global<span class="w"> </span>--yes
 </code></pre></div>
@@ -14746,7 +14746,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/jeo-skills/.agent-skill
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the most-installed skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} rtk\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} rtk\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/akillness/jeo-skills/main/.agent-skills/rtk/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the selection and read one header:</p>

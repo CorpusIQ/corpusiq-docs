@@ -14700,8 +14700,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>qianwen-ai/skills/*/qianwen-
 <span class="w">         </span>audio/qianwen-audio-tts<span class="w"> </span>text/qianwen-text<span class="w"> </span>video/qianwen-video-generation<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>models/qianwen-model-selector<span class="w"> </span>usage/qianwen-usage<span class="w"> </span>ops/qianwen-ops-auth<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>meta/qianwen-find-skills<span class="w"> </span>ops/qianwen-payment<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/QianWen-AI/qianwen-ai/main/skills/</span><span class="nv">$p</span><span class="s2">/SKILL.md&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/QianWen-AI/qianwen-ai/main/skills/</span><span class="nv">$p</span><span class="s2">/SKILL.md"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Read these two before installing, because one decides how the key is handled and the other decides how money is reported:</p>
@@ -14710,7 +14710,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>qianwen-ai/skills/*/qianwen-
 <li>https://raw.githubusercontent.com/QianWen-AI/qianwen-ai/main/skills/usage/qianwen-usage/SKILL.md</li>
 </ul>
 <p>After install, confirm what actually landed. Expect eleven directories and a frontmatter name that matches each directory:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^qianwen-&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^qianwen-'</span>
 head<span class="w"> </span>-5<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/qianwen-text/SKILL.md
 </code></pre></div>
 <p>For the account side, <code>qianwen auth status --format json</code> should return an authentication payload rather than a 401, and <code>qianwen version</code> should be 1.3.0 or newer before any billing command is trusted. The update checker can be run on demand with <code>python3 &lt;skill&gt;/scripts/check_update.py --print-response</code>.</p>

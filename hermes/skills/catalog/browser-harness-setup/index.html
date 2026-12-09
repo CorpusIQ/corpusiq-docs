@@ -14539,14 +14539,14 @@
 <p><code>uv</code> (Python 3.12 toolchain), Chrome or Chromium with a DevTools endpoint, and write access to the agent's skills directory.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>--python<span class="w"> </span><span class="m">3</span>.12<span class="w"> </span>--upgrade<span class="w"> </span>--force<span class="w"> </span>browser-harness
-browser-harness<span class="w"> </span>skill<span class="w"> </span>&gt;<span class="w"> </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/browser-harness/SKILL.md&quot;</span>
+browser-harness<span class="w"> </span>skill<span class="w"> </span>&gt;<span class="w"> </span><span class="s2">"</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/browser-harness/SKILL.md"</span>
 </code></pre></div>
 <p>Or register the skill through the skills CLI:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>browser-use/browser-harness<span class="w"> </span>--skill<span class="w"> </span>browser-harness
 </code></pre></div>
 <h2 id="usage">Usage<a class="headerlink" href="#usage" title="Anchor link to this section">&para;</a></h2>
 <p>Smoke-test the harness first:</p>
-<div class="highlight"><pre><span></span><code>browser-harness<span class="w"> </span><span class="s">&lt;&lt;&#39;PY&#39;</span>
+<div class="highlight"><pre><span></span><code>browser-harness<span class="w"> </span><span class="s">&lt;&lt;'PY'</span>
 <span class="s">print(page_info())</span>
 <span class="s">PY</span>
 </code></pre></div>

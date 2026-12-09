@@ -14743,13 +14743,13 @@ cp<span class="w"> </span>-R<span class="w"> </span>awesome-gamedev-agent-skills
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the raw files before installing anything. These four paths returned 200 on branch main on 2026-11-02:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>router<span class="w"> </span>skills/disciplines/game-feel<span class="w"> </span>skills/godot/godot-nodes-scenes<span class="w"> </span>skills/workflows/steam-publish<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/</span><span class="nv">$p</span><span class="s2">/SKILL.md&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/main/</span><span class="nv">$p</span><span class="s2">/SKILL.md"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>After a clone, count the skills instead of trusting a listing. The tree holds 78 <code>SKILL.md</code> files, 77 skills plus the router:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git<span class="w"> </span>/tmp/gamedev-skills
-find<span class="w"> </span>/tmp/gamedev-skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-not<span class="w"> </span>-path<span class="w"> </span><span class="s2">&quot;*/.git/*&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+find<span class="w"> </span>/tmp/gamedev-skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span>-not<span class="w"> </span>-path<span class="w"> </span><span class="s2">"*/.git/*"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 head<span class="w"> </span>-6<span class="w"> </span>/tmp/gamedev-skills/router/SKILL.md
 </code></pre></div>
 <p>The count should print 78, and the second command should show the router's folded <code>name:</code> and <code>description:</code> frontmatter, which is what the agent routes on. To confirm the copy landed in a Hermes profile:</p>

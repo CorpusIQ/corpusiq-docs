@@ -14631,7 +14631,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the skill before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/d4vinci/scrapling/main/agent-skill/Scrapling-Skill/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/d4vinci/scrapling/main/agent-skill/Scrapling-Skill/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/d4vinci/scrapling/main/agent-skill/Scrapling-Skill/SKILL.md
 </code></pre></div>
 <p>The canonical skill file is <code>agent-skill/Scrapling-Skill/SKILL.md</code> on <code>main</code>; the <code>docs/</code> tree also carries <code>docs/ai/agent-skill.md</code> and localized mirrors under <code>docs/locales/*/ai/agent-skill.md</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

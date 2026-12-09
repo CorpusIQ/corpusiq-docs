@@ -14565,7 +14565,7 @@
 <p>The suite splits into a free, open-source framework group and a paid EAS services group, with each services skill opening on a costs and plan-limits note. The index tracks 41 listings, but several names (building-native-ui, expo-tailwind-setup, native-data-fetching and others) carry install counts while having no SKILL.md in the current tree, so the live suite is a subset of the index.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README splits installation by runtime. For Claude Code and Codex, install the plugin so the official marketplace handles updates; for every other agent, use the skills CLI:</p>
-<div class="highlight"><pre><span></span><code>npx skills@latest add expo/skills --skill &#39;*&#39;
+<div class="highlight"><pre><span></span><code>npx skills@latest add expo/skills --skill '*'
 </code></pre></div>
 <p><code>--skill '*'</code> selects every Expo skill without selecting every agent. Add <code>--agent &lt;agent&gt;</code> to target one agent directly, then restart or refresh the session so the runtime discovers the installed SKILL.md files. Claude Code and Codex use their official plugin marketplaces instead:</p>
 <div class="highlight"><pre><span></span><code>claude plugin install expo@claude-plugins-official
@@ -14728,7 +14728,7 @@ codex plugin add expo@openai-curated
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-27:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/expo-dev-client/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the plugin layout and the number of in-tree skills:</p>

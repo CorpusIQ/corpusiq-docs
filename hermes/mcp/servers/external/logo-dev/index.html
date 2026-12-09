@@ -14609,22 +14609,22 @@ Category: Business Operations / Design data
 <p><code>brand</code>, <code>logo</code> and <code>brandmark</code> each take <strong>exactly one</strong> identifier, so a call is <code>{"ticker": "AAPL", "nosubscribe": true}</code> or <code>{"domain": "stripe.com"}</code>, never a bundle. Tool results carry the same <code>data</code> and <code>metadata</code> as the REST route but no response headers, so credit and rate-limit detail stays a REST-only reading.</p>
 <h2 id="measured-authentication-behaviour">Measured Authentication Behaviour<a class="headerlink" href="#measured-authentication-behaviour" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> answers <strong>HTTP 401</strong> with a short body and a complete challenge:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=&quot;https://mcp.logo.dev/.well-known/oauth-protected-resource&quot;
-{&quot;docs_url&quot;:&quot;https://www.logo.dev/docs/platform/api-keys&quot;,&quot;error&quot;:&quot;missing or malformed bearer token&quot;}
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata="https://mcp.logo.dev/.well-known/oauth-protected-resource"
+{"docs_url":"https://www.logo.dev/docs/platform/api-keys","error":"missing or malformed bearer token"}
 </code></pre></div>
 <p>The protected-resource document answers <strong>200</strong> at the bare path and <strong>404</strong> when the <code>/mcp</code> suffix is appended:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;https://mcpauth.logo.dev&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.logo.dev&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"authorization_servers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"https://mcpauth.logo.dev"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"header"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"resource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.logo.dev"</span><span class="p">}</span>
 </code></pre></div>
 <p>The authorization server advertises itself at <code>https://mcpauth.logo.dev/.well-known/oauth-authorization-server</code> (<strong>200</strong>) with authorization code, refresh, device code and token exchange grants, <code>code_challenge_methods_supported: ["S256"]</code>, and <code>client_id_metadata_document_supported: true</code>. So both paths are real: an OAuth sign-in through <code>mcpauth.logo.dev</code>, and a bearer key per the linked key documentation. <strong>No tool was called</strong>; the probe establishes the gate and the surface, not a lookup result.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>logo-dev<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>https://mcp.logo.dev/mcp
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;logo-dev&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.logo.dev/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"logo-dev"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.logo.dev/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

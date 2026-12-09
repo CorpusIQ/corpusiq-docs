@@ -14634,8 +14634,8 @@ Browser: opened a new tab
 </code></pre></div>
 <p>Traversal outside the repo is refused by the same message that explains the relative-path convention, which is the useful shape: the caller learns both the rule and the fix.</p>
 <p>Two argument errors, caused by this pass's own wrong vocabulary, were equally explicit:</p>
-<div class="highlight"><pre><span></span><code>unknown argument &quot;identifier&quot; (revue_definitions takes: name, path, side, repo, git, mode, ref, base, head, persist)
-unknown argument &quot;note&quot; (revue_annotate takes: path, line, endLine, text, side, author, show, ...)
+<div class="highlight"><pre><span></span><code>unknown argument "identifier" (revue_definitions takes: name, path, side, repo, git, mode, ref, base, head, persist)
+unknown argument "note" (revue_annotate takes: path, line, endLine, text, side, author, show, ...)
 </code></pre></div>
 <p>The prose calls it an identifier and a note; the schema calls it <code>name</code> and <code>text</code>. The error names the accepted set, so the correction is one retry, and both retries succeeded.</p>
 <h2 id="limits-worth-recording">Limits worth recording<a class="headerlink" href="#limits-worth-recording" title="Anchor link to this section">&para;</a></h2>
@@ -14652,8 +14652,8 @@ unknown argument &quot;note&quot; (revue_annotate takes: path, line, endLine, te
 </code></pre></div>
 <p>Download, verify, unpack, and place the binary on <code>PATH</code>; then register it with the client:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;revue&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;revue&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"revue"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"revue"</span><span class="p">,</span><span class="w"> </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"mcp"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>

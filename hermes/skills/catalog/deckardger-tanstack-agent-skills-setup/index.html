@@ -14650,7 +14650,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/tanstack-skills/skills/
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the largest skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} tanstack-query\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} tanstack-query\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/DeckardGer/tanstack-agent-skills/main/skills/tanstack-query/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the four directories and that <code>rules/</code> came along, since the rules are where the substance lives:</p>

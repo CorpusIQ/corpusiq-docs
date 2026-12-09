@@ -14648,7 +14648,7 @@ curl<span class="w"> </span>-L<span class="w"> </span>https://github.com/linear/
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/linear/linear-release/main/skills/linear-release-setup/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the repository really holds one skill and six templates:</p>
@@ -14659,7 +14659,7 @@ head<span class="w"> </span>-3<span class="w"> </span>/tmp/linear-release/skills
 </code></pre></div>
 <p>The count should print 1, <code>examples</code> should list <code>github-actions-continuous</code>, <code>github-actions-scheduled</code>, <code>gitlab-ci-continuous</code>, <code>gitlab-ci-scheduled</code>, <code>circleci-continuous</code> and <code>circleci-scheduled</code>, and <code>head</code> should show <code>name: linear-release-setup</code> followed by the description the runtime routes on.</p>
 <p>On the installed copy and the CLI, two checks settle whether the setup works:</p>
-<div class="highlight"><pre><span></span><code>grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;LINEAR_ACCESS_KEY&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/linear-release-setup/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
+<div class="highlight"><pre><span></span><code>grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">"LINEAR_ACCESS_KEY"</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/linear-release-setup/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
 <span class="nv">LINEAR_ACCESS_KEY</span><span class="o">=</span>...<span class="w"> </span>./linear-release<span class="w"> </span>sync<span class="w"> </span>--dry-run<span class="w"> </span>--json
 </code></pre></div>
 <p>The grep should show the secret instructions, and the dry run should return a release object or <code>{"release":null}</code> on stdout with JSON Lines logs on stderr. If it exits with code 2, the VCS provider could not be determined and <code>LINEAR_VCS_PROVIDER</code> needs to be set.</p>

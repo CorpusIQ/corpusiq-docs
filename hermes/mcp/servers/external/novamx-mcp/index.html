@@ -14572,7 +14572,7 @@ Directory:    mcp.so, submitted by Peter Bodelier, category Developer Tools
 <h2 id="one-record-two-verdicts">One record, two verdicts<a class="headerlink" href="#one-record-two-verdicts" title="Anchor link to this section">&para;</a></h2>
 <p>The checks are real and specific. A run against <code>example.com</code> returned <code>overall: needs_attention</code> with eight findings, and the two that were flagged as issues are worth printing because both are checkable from any resolver:</p>
 <div class="highlight"><pre><span></span><code>SPF     v=spf1 -all                                  status ok, 0 DNS lookups
-DMARC   v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s    flagged: &quot;Issue found&quot;
+DMARC   v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s    flagged: "Issue found"
 BIMI    not published                                 status info
 TLS-RPT not configured                                status info
 </code></pre></div>
@@ -14628,10 +14628,10 @@ TLS-RPT not configured                                status info
 <p>Every finding carries a <code>next_en</code> string, and on all eight findings of a single scan it pointed at the vendor's MailControl product with <code>utm_source=mcp</code> and the tool name in the campaign field, or at a contact page. The vendor does not hide this: the tool description says the next step points to MailControl, and the response's own note reads <em>"Public DNS only. No DNS records are generated. Fixing is a paid product."</em> The honest reading is that a free diagnostic is being used as the top of a paid funnel, and the disclosure is unusually good. The practical consequence is still worth knowing before connecting it: the model is handed a sales line and told to relay it as a next step, so an operator who wants only the finding should read the <code>risk_en</code> field and ignore <code>next_en</code>.</p>
 <h2 id="connecting-it">Connecting it<a class="headerlink" href="#connecting-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;novamx&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://novamx.eu/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"novamx"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://novamx.eu/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

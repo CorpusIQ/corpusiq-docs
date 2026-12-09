@@ -14683,7 +14683,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/jimliu/baoyu-design/main/skills/claude-design/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-6
 </code></pre></div>
 <p>The archived flagship still resolves if you want to compare the old and new instructions:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/jimliu/baoyu-design/main/archive/baoyu-design/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/jimliu/baoyu-design/main/archive/baoyu-design/SKILL.md
 </code></pre></div>
 <p>After installing, confirm the editor payload arrived: each skill folder should hold a <code>scripts/</code> directory with <code>artifact.mjs</code>, and the dashboard, Motion and whiteboard skills should point at Node 22. If <code>npx skills add</code> wrote into an agent-specific directory instead of your profile, list that directory before assuming the install failed.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

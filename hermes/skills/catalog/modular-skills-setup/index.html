@@ -14582,7 +14582,7 @@ mkdir<span class="w"> </span>-p<span class="w"> </span>~/.hermes/profiles/corpus
 <span class="k">for</span><span class="w"> </span>d<span class="w"> </span><span class="k">in</span><span class="w"> </span>mojo-syntax<span class="w"> </span>mojo-gpu-fundamentals<span class="w"> </span>mojo-python-interop<span class="w"> </span>new-modular-project<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>import-model<span class="w"> </span>debug-model<span class="w"> </span>profile-model<span class="w"> </span>eval-model<span class="w"> </span>serve-model<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>benchmark-model<span class="w"> </span>migrate-max-v2-to-v3<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;/tmp/modular-skills/</span><span class="nv">$d</span><span class="s2">&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/
+<span class="w">  </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">"/tmp/modular-skills/</span><span class="nv">$d</span><span class="s2">"</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/
 <span class="k">done</span>
 </code></pre></div>
 <p>Copy the directories, not just the <code>SKILL.md</code> files. Several skills carry their own <code>scripts/</code> folder and a <code>pixi.toml</code>, so <code>import-model</code> ships <code>inspect_hf.py</code>, <code>scaffold.py</code> and <code>check_port.py</code>, and <code>eval-model</code> ships <code>eval_dataset.py</code> with a test suite beside it.</p>
@@ -14705,7 +14705,7 @@ mkdir<span class="w"> </span>-p<span class="w"> </span>~/.hermes/profiles/corpus
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for <code>mojo-syntax</code> returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} mojo-syntax\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} mojo-syntax\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/modular/skills/main/mojo-syntax/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm all eleven directories arrived and that the script-bearing skills kept their helpers:</p>

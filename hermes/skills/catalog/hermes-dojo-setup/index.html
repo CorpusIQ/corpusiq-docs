@@ -14756,10 +14756,10 @@
 </ul>
 <h3 id="recommended-cron-setup">Recommended Cron Setup<a class="headerlink" href="#recommended-cron-setup" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="c1"># Weekly skill audit - Monday 6 AM</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 6 * * 1&quot;</span><span class="w"> </span><span class="s2">&quot;audit --profile &lt;your-profile&gt;&quot;</span><span class="w"> </span>--skill<span class="w"> </span>hermes-dojo
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 6 * * 1"</span><span class="w"> </span><span class="s2">"audit --profile &lt;your-profile&gt;"</span><span class="w"> </span>--skill<span class="w"> </span>hermes-dojo
 
 <span class="c1"># Daily improvement report - 6 PM</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 18 * * *&quot;</span><span class="w"> </span><span class="s2">&quot;report --profile &lt;your-profile&gt;&quot;</span><span class="w"> </span>--skill<span class="w"> </span>hermes-dojo
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 18 * * *"</span><span class="w"> </span><span class="s2">"report --profile &lt;your-profile&gt;"</span><span class="w"> </span>--skill<span class="w"> </span>hermes-dojo
 </code></pre></div>
 <hr />
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
@@ -14768,7 +14768,7 @@ hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w">
 hermes<span class="w"> </span>skills<span class="w"> </span>inspect<span class="w"> </span>hermes-dojo
 
 <span class="c1"># 2. Run a dry-run audit (no changes)</span>
-hermes<span class="w"> </span>-s<span class="w"> </span>hermes-dojo<span class="w"> </span>-z<span class="w"> </span><span class="s2">&quot;audit --dry-run&quot;</span>
+hermes<span class="w"> </span>-s<span class="w"> </span>hermes-dojo<span class="w"> </span>-z<span class="w"> </span><span class="s2">"audit --dry-run"</span>
 
 <span class="c1"># 3. Check the report directory</span>
 ls<span class="w"> </span>~/.hermes/dojo/reports/

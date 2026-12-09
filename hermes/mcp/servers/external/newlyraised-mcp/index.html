@@ -14597,7 +14597,7 @@ Metros:      Houston, Dallas-Fort Worth, Austin, San Antonio, Denver, Atlanta
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> is refused rather than silently redirected:</p>
 <div class="highlight"><pre><span></span><code>POST https://app.newlyraised.com/mcp   -&gt;   401
-{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;error&quot;:{&quot;code&quot;:-32001,&quot;message&quot;:&quot;Authentication required&quot;},&quot;id&quot;:null}
+{"jsonrpc":"2.0","error":{"code":-32001,"message":"Authentication required"},"id":null}
 </code></pre></div>
 <p>The protected-resource document names the resource, the authorization server and the single scope <code>newlyraised</code>, and the authorization-server document publishes an authorization endpoint, a token endpoint, a <code>registration_endpoint</code> for dynamic client registration, a revocation endpoint and <code>S256</code> as the only challenge method. That is the tier this entry rests on: <strong>live, gated, documented by the vendor, not driven.</strong> There is no key to paste and no free keyless path, so nothing below is a claim about data quality from a live call.</p>
 <h2 id="the-five-tools">The five tools<a class="headerlink" href="#the-five-tools" title="Anchor link to this section">&para;</a></h2>

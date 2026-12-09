@@ -14571,7 +14571,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/diodeinc/pcb/main/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>bash
 </code></pre></div>
 <p>Native Windows uses PowerShell (experimental; prefer WSL2):</p>
-<div class="highlight"><pre><span></span><code><span class="n">powershell</span> <span class="n">-ExecutionPolicy</span> <span class="n">Bypass</span> <span class="n">-c</span> <span class="s2">&quot;irm https://raw.githubusercontent.com/diodeinc/pcb/main/install.ps1 | iex&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="n">powershell</span> <span class="n">-ExecutionPolicy</span> <span class="n">Bypass</span> <span class="n">-c</span> <span class="s2">"irm https://raw.githubusercontent.com/diodeinc/pcb/main/install.ps1 | iex"</span>
 </code></pre></div>
 <p>The launcher downloads the toolchain each project selects. KiCad 10.x is required for layout generation, not for building Zener designs.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

@@ -14593,10 +14593,10 @@ Auth:        OAuth 2.1, 13 scopes; no public repository
 </tbody>
 </table>
 <p>Every 401 carried the same challenge header, which is what makes this a documented gate rather than a broken server:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer scope=&quot;jobs:read intel:read prep:read prep:write
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer scope="jobs:read intel:read prep:read prep:write
   resume:read profile:write tracker:read tracker:write contacts:read
-  contacts:write history:read notes:read notes:write&quot;
-  resource_metadata=&quot;https://trueinterview.io/.well-known/oauth-protected-resource/api/mcp&quot;
+  contacts:write history:read notes:read notes:write"
+  resource_metadata="https://trueinterview.io/.well-known/oauth-protected-resource/api/mcp"
 </code></pre></div>
 <h3 id="the-submission-claimed-four-tools-work-without-signing-in">The submission claimed four tools work without signing in<a class="headerlink" href="#the-submission-claimed-four-tools-work-without-signing-in" title="Anchor link to this section">&para;</a></h3>
 <p>The queue entry states that <em>company intel, question search, site search and job search work without signing in</em>. All four were called without a token and all four returned <strong>401</strong>. The guide records the measurement, not the claim: treat the whole surface as gated until a signed-in call proves otherwise. This is the discovery-open, execution-gated tier - the tool list is real and readable, the data behind it is not.</p>

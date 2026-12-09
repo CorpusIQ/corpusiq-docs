@@ -14747,19 +14747,19 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw skill files below returned 200 on branch main when this guide was written on 2026-10-29:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} mem-search\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} mem-search\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/thedotmack/claude-mem/main/claude-mem-cursor/skills/mem-search/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} install\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} install\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/thedotmack/claude-mem/main/claude-mem-cursor/skills/install/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} host-observer\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} host-observer\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/thedotmack/claude-mem/main/claude-mem-grok-bot/skills/host-observer/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} agent-cost-report\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} agent-cost-report\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/thedotmack/claude-mem/main/cowork/skills/agent-cost-report/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> on all four. Read one before installing: the frontmatter <code>name</code> and <code>description</code> are the routing contract, and <code>claude-mem-grok-bot/skills/host-observer/SKILL.md</code> is a good contrast case, since it is a five-paragraph output contract for a summarizer model rather than a workflow for a coding agent. The same file name means different things in different harness trees, so check which tree you are reading.</p>
 <p>After a Hermes install, confirm the files landed and the wiring is in place:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-l<span class="w"> </span>~/.hermes/plugins/claude-mem/
-grep<span class="w"> </span>-A6<span class="w"> </span><span class="s2">&quot;memory:&quot;</span><span class="w"> </span>~/.hermes/config.yaml
+grep<span class="w"> </span>-A6<span class="w"> </span><span class="s2">"memory:"</span><span class="w"> </span>~/.hermes/config.yaml
 ls<span class="w"> </span>-l<span class="w"> </span>~/.hermes/plugins/claude-mem/scripts/mcp-server.cjs
 </code></pre></div>
 <p>Then confirm the runtime itself is healthy, since everything else depends on the worker:</p>

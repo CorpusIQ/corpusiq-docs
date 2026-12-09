@@ -14569,7 +14569,7 @@
 </code></pre></div>
 <p>Or clone and symlink into Claude Code:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/nashsu/llm_wiki_skill.git
-ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/llm_wiki_skill&quot;</span><span class="w"> </span>~/.claude/skills/llm-wiki
+ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/llm_wiki_skill"</span><span class="w"> </span>~/.claude/skills/llm-wiki
 </code></pre></div>
 <p>The skill is three markdown files plus a README and can be dropped anywhere the agent runtime discovers skills.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14627,7 +14627,7 @@ ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;</spa
 <p>Smoke-test the API before relying on the skill (replace the token):</p>
 <div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">LLM_WIKI_API_TOKEN</span><span class="o">=</span>***
 curl<span class="w"> </span>-s<span class="w"> </span>http://127.0.0.1:19828/api/v1/health
-curl<span class="w"> </span>-s<span class="w"> </span>-H<span class="w"> </span><span class="s2">&quot;Authorization: Bearer </span><span class="nv">$LLM_WIKI_API_TOKEN</span><span class="s2">&quot;</span><span class="w"> </span>http://127.0.0.1:19828/api/v1/projects
+curl<span class="w"> </span>-s<span class="w"> </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$LLM_WIKI_API_TOKEN</span><span class="s2">"</span><span class="w"> </span>http://127.0.0.1:19828/api/v1/projects
 </code></pre></div>
 <p>Review the SKILL.md:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/nashsu/llm_wiki_skill/main/SKILL.md

@@ -14635,12 +14635,12 @@
 <h2 id="setup-2-minutes">Setup (2 minutes)<a class="headerlink" href="#setup-2-minutes" title="Anchor link to this section">&para;</a></h2>
 <p>Add this to your Claude Code MCP config:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;corpusiq&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp2.corpusiq.io/mcp&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer YOUR_CORPUSIQ_JWT&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"corpusiq"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp2.corpusiq.io/mcp"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bearer YOUR_CORPUSIQ_JWT"</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
@@ -14648,15 +14648,15 @@
 </code></pre></div>
 <p>Or add it from the terminal in one line:</p>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>corpusiq<span class="w"> </span>https://mcp2.corpusiq.io/mcp<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--header<span class="w"> </span><span class="s2">&quot;Authorization: Bearer YOUR_CORPUSIQ_JWT&quot;</span>
+<span class="w">  </span>--header<span class="w"> </span><span class="s2">"Authorization: Bearer YOUR_CORPUSIQ_JWT"</span>
 </code></pre></div>
 <p>The <code>type</code> field matters: Claude Code reads an entry that has a <code>url</code> but no <code>type</code> as a stdio server and skips it. Use <code>http</code> (or its alias <code>streamable-http</code>).</p>
 <p>Get your JWT from the CorpusIQ dashboard at <a href="https://corpusiq.io">corpusiq.io/dashboard</a>.</p>
 <p>Before you plug the token in, confirm the endpoint is live and speaking the current protocol (revision <code>2026-07-28</code>, <code>server/discover</code>):</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sS<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>https://mcp2.corpusiq.io/mcp<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-H<span class="w"> </span><span class="s1">&#39;Content-Type: application/json&#39;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-H<span class="w"> </span><span class="s1">&#39;Accept: application/json, text/event-stream&#39;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-d<span class="w"> </span><span class="s1">&#39;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;server/discover&quot;,&quot;params&quot;:{&quot;_meta&quot;:{&quot;io.modelcontextprotocol/protocolVersion&quot;:&quot;2026-07-28&quot;,&quot;io.modelcontextprotocol/clientInfo&quot;:{&quot;name&quot;:&quot;probe&quot;,&quot;version&quot;:&quot;0.1&quot;},&quot;io.modelcontextprotocol/clientCapabilities&quot;:{}}}}&#39;</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s1">'Content-Type: application/json'</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s1">'Accept: application/json, text/event-stream'</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-d<span class="w"> </span><span class="s1">'{"jsonrpc":"2.0","id":1,"method":"server/discover","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientInfo":{"name":"probe","version":"0.1"},"io.modelcontextprotocol/clientCapabilities":{}}}}'</span>
 </code></pre></div>
 <p>An unauthenticated call answers with a JSON-RPC <code>-32001 Authentication required</code> error naming the <code>Authorization: Bearer</code> header. That error is the proof you want: the endpoint is up and speaking current MCP, and the tool list is gated behind your token.</p>
 <h2 id="connect-your-tools">Connect Your Tools<a class="headerlink" href="#connect-your-tools" title="Anchor link to this section">&para;</a></h2>
@@ -14682,7 +14682,7 @@ Claude Code calls CorpusIQ MCP → pulls from Stripe → cross-checks with Shopi
 
 Claude Code calls CorpusIQ → pulls from Meta Ads + GA4 → returns:
 
-  Campaign &quot;Summer Launch - AZ&quot; drove $14,230 in attributed revenue
+  Campaign "Summer Launch - AZ" drove $14,230 in attributed revenue
   - Ad spend: $3,120
   - ROAS: 4.56x
   - 142 attributed orders

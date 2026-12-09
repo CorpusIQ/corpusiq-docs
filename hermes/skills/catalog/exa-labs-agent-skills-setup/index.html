@@ -14651,10 +14651,10 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/exa-labs/agent-skills/main/skills/exa-search/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
 </code></pre></div>
 <p>It should open with <code>name: exa-search</code> and a description naming POST /search over cURL or raw HTTP. After the install, check the directories:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;exa|company-research|lead-generation&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'exa|company-research|lead-generation'</span>
 </code></pre></div>
 <p>Five directories should appear. Then confirm the key is visible to the agent process, since every skill fails without it:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-n<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EXA_API_KEY</span><span class="s2">&quot;</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;EXA_API_KEY is set&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">test</span><span class="w"> </span>-n<span class="w"> </span><span class="s2">"</span><span class="nv">$EXA_API_KEY</span><span class="s2">"</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">echo</span><span class="w"> </span><span class="s2">"EXA_API_KEY is set"</span>
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-11-05) - re-check the security pages on skills.sh before production use:</p>

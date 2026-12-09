@@ -14746,14 +14746,14 @@ cp<span class="w"> </span>-r<span class="w"> </span>agent-skills/skills/*<span c
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw paths below returned 200 on branch main when this guide was written on 2026-11-02:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>azure-container-apps<span class="w"> </span>azure-sql-database<span class="w"> </span>azure-well-architected<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/MicrosoftDocs/agent-skills/main/skills/</span><span class="nv">$p</span><span class="s2">/SKILL.md&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/MicrosoftDocs/agent-skills/main/skills/</span><span class="nv">$p</span><span class="s2">/SKILL.md"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>After a clone, check the count and the two things that decide whether a skill will work at runtime, the freshness metadata and the fetch tool it expects:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/MicrosoftDocs/agent-skills.git<span class="w"> </span>/tmp/agent-skills
 find<span class="w"> </span>/tmp/agent-skills/skills<span class="w"> </span>-name<span class="w"> </span>SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
-sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;1,12p&#39;</span><span class="w"> </span>/tmp/agent-skills/skills/azure-container-apps/SKILL.md
+sed<span class="w"> </span>-n<span class="w"> </span><span class="s1">'1,12p'</span><span class="w"> </span>/tmp/agent-skills/skills/azure-container-apps/SKILL.md
 grep<span class="w"> </span>-m2<span class="w"> </span>mcp_microsoftdocs<span class="w"> </span>/tmp/agent-skills/skills/azure-container-apps/SKILL.md
 </code></pre></div>
 <p>The count should print 201. The frontmatter should show <code>metadata.generated_at</code> and <code>generator: docs2skills/1.0.0</code>, and the <code>grep</code> should return the <code>mcp_microsoftdocs:microsoft_docs_fetch</code> line the skill uses for network access. If a copied profile shows more skills than expected, compare <code>ls ~/.hermes/profiles/corpusiq/skills | wc -l</code> with the 201 directories here, since a copy of the <code>skills</code> directory itself produces one nested level that never routes.</p>

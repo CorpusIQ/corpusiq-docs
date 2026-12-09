@@ -14569,17 +14569,17 @@ Endpoint:    https://investorshelf.com/api/mcp
 Auth:        a Pro API key, sent as a bearer token; no OAuth discovery
 Registry:    com.investorshelf/investor-shelf 1.0.0
 Pricing:     Pro $29 a month, or $24 a month billed yearly at $290; free tier without MCP
-Tools:       8, named on the vendor&#39;s own MCP page and refused without a key
+Tools:       8, named on the vendor's own MCP page and refused without a key
 </code></pre></div>
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p>An anonymous <code>initialize</code> answers <strong>200</strong> on protocol <code>2025-06-18</code> with serverInfo <code>investor-shelf 1.0.0</code>, and the server's <code>instructions</code> string is the product brief in one line: <em>"Investor Shelf: free reports on funders and funding markets, and a directory of funders. Cite the report page numbers you are given."</em></p>
 <p>The tool list is where it closes, and it closes with a JSON-RPC error rather than an HTTP challenge:</p>
-<div class="highlight"><pre><span></span><code>POST https://investorshelf.com/api/mcp   {&quot;method&quot;:&quot;tools/list&quot;}
+<div class="highlight"><pre><span></span><code>POST https://investorshelf.com/api/mcp   {"method":"tools/list"}
 
 HTTP 200
-{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;error&quot;:{&quot;code&quot;:-32001,
-  &quot;message&quot;:&quot;A valid API key of an active Pro subscription is required:
-             create one at https://investorshelf.com/account&quot;}}
+{"jsonrpc":"2.0","id":2,"error":{"code":-32001,
+  "message":"A valid API key of an active Pro subscription is required:
+             create one at https://investorshelf.com/account"}}
 </code></pre></div>
 <p>That is the <strong>keyless-initialize, keyed-execution</strong> tier with a named price in the refusal, which is more honest than a bare 401 and unusual in that the refusal text names the exact page where the key is minted. An operator reading tool output in a client that renders errors sees the next step rather than a dead end.</p>
 <p><strong>There is no OAuth discovery document.</strong> All three well-known routes answer <strong>404</strong>, and not with an empty body: each returns the site's own application HTML at roughly 25 KB, so a client that follows the spec's discovery path finds a web page where a JSON document was expected. The key is a static secret created in the account, sent as a bearer token. That places this server in the static-token tier of this catalog, one rung below the servers that publish a protected-resource document.</p>

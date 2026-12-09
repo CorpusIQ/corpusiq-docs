@@ -14549,15 +14549,15 @@ Category: Legal / Business Operations
 <p>The MCP shape matters more than the incorporation claim. The vendor's agent guide states that the MCP <code>initialize</code> instructions own the conversation behaviour and that returned business data is canonical, so the agent is meant to run the workflow rather than narrate it. A tool that can file with a state registry is a tool that needs an authorization gate, and Corply publishes one.</p>
 <h2 id="measured-authentication-gate">Measured Authentication Gate<a class="headerlink" href="#measured-authentication-gate" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> on <code>https://corply.dev/mcp</code> answers <strong>HTTP 401</strong> with:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=&quot;https://corply.dev/.well-known/oauth-protected-resource&quot;
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata="https://corply.dev/.well-known/oauth-protected-resource"
 x-corply-interaction-id: cc763a5a-8db9-40e8-bfe3-ad4fa9146d8c
 content-length: 2884
 </code></pre></div>
 <p>The refusal is a full in-band gate rather than an empty 401: a JSON-RPC result carrying <code>isError: true</code>, a <code>content</code> text block that starts <code>AUTH_REQUIRED: missing bearer token</code>, a <code>structuredContent</code> object of <code>{authenticated: false, code: "AUTH_REQUIRED", recovery: "Use the client's native Corply OAuth login once...", setupUrl: "https://corply.dev/skills.md"}</code>, and a <code>_meta</code> entry under <code>mcp/www_authenticate</code> with <code>error: "invalid_token"</code>. A client that renders only <code>content</code> still sees the instruction, which is the right shape for a server that must not be driven half-authenticated.</p>
 <p>The protected-resource document answers <strong>200</strong>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://corply.dev/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;https://corply.dev&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;header&quot;</span><span class="p">]}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://corply.dev/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"https://corply.dev"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"header"</span><span class="p">]}</span>
 </code></pre></div>
 <p>The bare well-known path is the one that resolves here. No tool was called: the OAuth flow needs a browser and a real company account, so this guide describes the gate and the documented surface, not a live filing.</p>
 <h2 id="tools-and-workflow">Tools and Workflow<a class="headerlink" href="#tools-and-workflow" title="Anchor link to this section">&para;</a></h2>
@@ -14583,9 +14583,9 @@ opencode<span class="w"> </span>mcp<span class="w"> </span>auth<span class="w"> 
 </code></pre></div>
 <p>For any other client, add <code>https://corply.dev/mcp</code> in its MCP settings and authenticate through the client's own connect button. The vendor also ships a Codex setup script at <code>https://corply.dev/setup/codex.sh</code> for macOS and Linux, and a Windows PowerShell equivalent, and the full per-client walkthrough lives at <code>https://corply.dev/skills.md</code>.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;corply&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://corply.dev/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"corply"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://corply.dev/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

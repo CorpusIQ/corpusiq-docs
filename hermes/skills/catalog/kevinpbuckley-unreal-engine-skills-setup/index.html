@@ -14565,11 +14565,11 @@
 <p>The delivery is the most engineered part of the set. Skills install three ways: a hosted MCP server with <code>search</code>, <code>load</code> and <code>categories</code>; in-engine for UE 5.9 through <code>ToolsetRegistry.AgentSkillToolset</code>, where <code>scripts/install-engine-skills.mjs</code> rewrites each frontmatter to a one-line form the engine reader accepts; or as plain <code>SKILL.md</code> folders for any host. The repository also ships golden-task evals that measure whether a skill actually improves output, which is rare in this ecosystem.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># In-engine root for UE 5.9 (agent skills served by the editor MCP server)</span>
-node<span class="w"> </span>scripts/install-engine-skills.mjs<span class="w"> </span>--out<span class="w"> </span><span class="s2">&quot;&lt;Project&gt;/Skills/UnrealEngineSkills&quot;</span>
+node<span class="w"> </span>scripts/install-engine-skills.mjs<span class="w"> </span>--out<span class="w"> </span><span class="s2">"&lt;Project&gt;/Skills/UnrealEngineSkills"</span>
 
 <span class="c1"># Validate without writing, or install a subset</span>
 node<span class="w"> </span>scripts/install-engine-skills.mjs<span class="w"> </span>--check
-node<span class="w"> </span>scripts/install-engine-skills.mjs<span class="w"> </span>--out<span class="w"> </span><span class="s2">&quot;&lt;Project&gt;/Skills/UnrealEngineSkills&quot;</span><span class="w"> </span>--only<span class="w"> </span>ue-cpp-fundamentals,ue-materials-and-shaders
+node<span class="w"> </span>scripts/install-engine-skills.mjs<span class="w"> </span>--out<span class="w"> </span><span class="s2">"&lt;Project&gt;/Skills/UnrealEngineSkills"</span><span class="w"> </span>--only<span class="w"> </span>ue-cpp-fundamentals,ue-materials-and-shaders
 
 <span class="c1"># Any other agent: copy the skill folders directly</span>
 cp<span class="w"> </span>-r<span class="w"> </span>skills/*/*<span class="w"> </span>~/.claude/skills/
@@ -14687,7 +14687,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>skills/*/*<span class="w"> <
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Confirm a skill landed in the project skill root</span>
-ls<span class="w"> </span><span class="s2">&quot;&lt;Project&gt;/Skills/UnrealEngineSkills/ue-materials-and-shaders/SKILL.md&quot;</span>
+ls<span class="w"> </span><span class="s2">"&lt;Project&gt;/Skills/UnrealEngineSkills/ue-materials-and-shaders/SKILL.md"</span>
 <span class="c1"># Read the C++ fundamentals contract</span>
 curl<span class="w"> </span>-s<span class="w"> </span>https://raw.githubusercontent.com/kevinpbuckley/unreal-engine-skills/master/skills/ue-cpp-fundamentals/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">15</span>
 <span class="c1"># Validate sources against the engine install</span>

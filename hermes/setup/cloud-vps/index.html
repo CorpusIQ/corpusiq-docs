@@ -15047,7 +15047,7 @@ hermes<span class="w"> </span>profile<span class="w"> </span>use<span class="w">
 </code></pre></div>
 <h3 id="step-4-configure-cloud-models">Step 4: Configure Cloud Models<a class="headerlink" href="#step-4-configure-cloud-models" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="c1"># OpenRouter - free tier models available</span>
-hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>OPENROUTER_API_KEY<span class="w"> </span><span class="s2">&quot;your-key&quot;</span><span class="w">   </span><span class="c1"># written to ~/.hermes/.env</span>
+hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>OPENROUTER_API_KEY<span class="w"> </span><span class="s2">"your-key"</span><span class="w">   </span><span class="c1"># written to ~/.hermes/.env</span>
 hermes<span class="w"> </span>model<span class="w">                                      </span><span class="c1"># provider + default model picker</span>
 </code></pre></div>
 <p><code>hermes model</code> writes <code>model.provider</code> and <code>model.default</code> for you. A model id is provider-relative (<code>qwen/qwen3-235b-a22b:free</code> under the <code>openrouter</code> provider), not prefixed with the provider name. For multi-model fallback chains, edit <code>fallback_providers</code> in <code>config.yaml</code> (a YAML list that <code>hermes config set</code> cannot build).</p>
@@ -15071,7 +15071,7 @@ docker<span class="w"> </span>run<span class="w"> </span>-d<span class="w"> </sp
 hermes<span class="w"> </span>gateway<span class="w"> </span>status
 </code></pre></div>
 <p>If you want to own the unit yourself, this is the equivalent:</p>
-<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/systemd/system/hermes-gateway.service<span class="w"> </span><span class="s">&lt;&lt; &#39;EOF&#39;</span>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/systemd/system/hermes-gateway.service<span class="w"> </span><span class="s">&lt;&lt; 'EOF'</span>
 <span class="s">[Unit]</span>
 <span class="s">Description=Hermes Agent Gateway</span>
 <span class="s">After=network-online.target</span>
@@ -15095,20 +15095,20 @@ sudo<span class="w"> </span>systemctl<span class="w"> </span><span class="nb">en
 <h3 id="step-7-cron-persistence">Step 7: Cron Persistence<a class="headerlink" href="#step-7-cron-persistence" title="Anchor link to this section">&para;</a></h3>
 <p>The schedule and the prompt are positional arguments; <code>--name</code> and <code>--deliver</code> are flags:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Email monitoring</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;*/15 * * * *&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;Check inbox for unread. Summarize. Silent if empty.&quot;</span><span class="w"> </span><span class="se">\</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"*/15 * * * *"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"Check inbox for unread. Summarize. Silent if empty."</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>email-watch
 
 <span class="c1"># Daily health check</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 8 * * *&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;Verify services running. Check disk space. Report issues.&quot;</span><span class="w"> </span><span class="se">\</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 8 * * *"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"Verify services running. Check disk space. Report issues."</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>health-check
 </code></pre></div>
 <h3 id="step-8-security-hardening">Step 8: Security Hardening<a class="headerlink" href="#step-8-security-hardening" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>ufw<span class="w"> </span>allow<span class="w"> </span><span class="m">22</span>/tcp
 sudo<span class="w"> </span>ufw<span class="w"> </span><span class="nb">enable</span>
 ssh-copy-id<span class="w"> </span>hermes@your-server-ip
-sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">&#39;s/#PasswordAuthentication yes/PasswordAuthentication no/&#39;</span><span class="w"> </span>/etc/ssh/sshd_config
+sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">'s/#PasswordAuthentication yes/PasswordAuthentication no/'</span><span class="w"> </span>/etc/ssh/sshd_config
 sudo<span class="w"> </span>systemctl<span class="w"> </span>restart<span class="w"> </span>sshd
 sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>unattended-upgrades
 </code></pre></div>

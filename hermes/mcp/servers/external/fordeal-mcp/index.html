@@ -14577,7 +14577,7 @@
 <p><strong>A price is not a number until you know what it was last week and which shop is behind it. This server answers both, for six countries at once.</strong></p>
 <div class="highlight"><pre><span></span><code>Server type:   remote Streamable HTTP, keyless (SSE responses, event: message)
 Endpoint:      https://fordeal.ai/mcp
-Server:        fordeal 0.1.0, title &quot;Fordeal.ai&quot;, protocol 2025-06-18
+Server:        fordeal 0.1.0, title "Fordeal.ai", protocol 2025-06-18
 Vendor:        https://fordeal.ai (HTTP 200), docs at github.com/banbosh/fordeal-mcp
 Auth:          none for the public tools; an optional free agent key raises the rate limit
 Tools:         2, both read-only, both action-switched
@@ -14615,13 +14615,13 @@ Countries:     CZ, SK, PL, DE, AT, HU (the enum the server enforces)
 <p>The declared <code>outputSchema</code> on <code>search</code> promises <code>total</code>, <code>returned</code>, <code>limit</code>, <code>offset</code>, <code>more</code>, <code>commission_disclosure</code> and <code>cross_border_note</code>. The declared schema is not what comes back - see the drift note below.</p>
 <h2 id="one-product-measured">One product, measured<a class="headerlink" href="#one-product-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>product</code> with <code>action: find</code> and the query <em>iPhone 16</em> for <strong>CZ</strong> returned a complete verdict, not a table:</p>
-<div class="highlight"><pre><span></span><code>verdict:      &quot;wait&quot;
-headline:     &quot;Wait. The recommended offer today is CZK 19,990 at Mobil Pohotovost,
-               and the price has been lower recently.&quot;
-explanation:  &quot;In the last 51 days the goods sold for CZK 18,015 without shipping;
-               today&#39;s price sits well above that. Price checked 20/11, 11:54.&quot;
+<div class="highlight"><pre><span></span><code>verdict:      "wait"
+headline:     "Wait. The recommended offer today is CZK 19,990 at Mobil Pohotovost,
+               and the price has been lower recently."
+explanation:  "In the last 51 days the goods sold for CZK 18,015 without shipping;
+               today's price sits well above that. Price checked 20/11, 11:54."
 best:         Mobil Pohotovost  goods 19,990  shipping 0  total 19,990  CZK
-              trust &quot;rated&quot;, rating 0.82, 2,882 ratings, price_status &quot;verified&quot;
+              trust "rated", rating 0.82, 2,882 ratings, price_status "verified"
 price_verdict lowest 18,015.06 · percentile 40 · days 51 · current 19,990
 captured_at:  2026-11-20T10:54:58Z
 </code></pre></div>
@@ -14631,7 +14631,7 @@ first  2026-10-01   21,260.09
 last   2026-11-20   19,990
 min    2026-11-08   18,015.06
 max    2026-10-03   22,990
-summary_of &quot;daily lowest prices&quot;
+summary_of "daily lowest prices"
 </code></pre></div>
 <p>Every number in the verdict reconciles against the series: the <strong>18,015.06</strong> low is the <strong>2026-11-08</strong> point, the <strong>51</strong> days is the distance from that low to today, and the <strong>40th</strong> percentile follows from 21 points of which the current price sits above the minimum. The verdict is arithmetic on its own data, which is the test most "AI shopping" surfaces fail.</p>
 <h3 id="can-it-tell-me-whether-today-is-a-good-price">Can it tell me whether today is a good price?<a class="headerlink" href="#can-it-tell-me-whether-today-is-a-good-price" title="Anchor link to this section">&para;</a></h3>

@@ -14742,7 +14742,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/sf-skills/skills/.<span
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the top skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} sf-apex\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} sf-apex\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/Jaganpro/sf-skills/main/skills/sf-apex/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the count and read one header:</p>
@@ -14750,7 +14750,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/sf-skills/skills/.<span
 head<span class="w"> </span>-6<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/sf-apex/SKILL.md
 </code></pre></div>
 <p>The count should print 37, and the header should show <code>name: sf-apex</code>, a multi-line <code>description:</code> carrying both a TRIGGER and a DO NOT TRIGGER clause, and <code>license: MIT</code>. Check that the supporting folders came along as well, since the scorecards lose most of their value without them:</p>
-<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/sf-apex<span class="w"> </span>-type<span class="w"> </span>f<span class="w"> </span>-name<span class="w"> </span><span class="s2">&quot;*.md&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/sf-apex<span class="w"> </span>-type<span class="w"> </span>f<span class="w"> </span>-name<span class="w"> </span><span class="s2">"*.md"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-10-31) - re-check the security pages on skills.sh before production use:</p>

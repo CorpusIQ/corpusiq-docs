@@ -14570,8 +14570,8 @@ Pricing:       free 3 a month; pack of 10 for EUR 4.90 net; Pro unlimited for EU
 <p>A test invoice was built with two lines at two VAT rates: <strong>10 pieces at EUR 49.90 net at 19 percent</strong> and <strong>2 books at EUR 145.00 net at 7 percent</strong>.</p>
 <div class="highlight"><pre><span></span><code>create_e_invoice -&gt; HTTP 200
 validation.available: true
-validation.xrechnung: ok, scenario &quot;EN16931 XRechnung (UBL Invoice)&quot;, warnings 0
-validation.zugferd:   ok, scenario &quot;EN16931 (CII)&quot;, warnings 0
+validation.xrechnung: ok, scenario "EN16931 XRechnung (UBL Invoice)", warnings 0
+validation.zugferd:   ok, scenario "EN16931 (CII)", warnings 0
 totals: net 789.00, vat 115.11, gross 904.11, currency EUR
 remaining free invoices this month: 2
 links: pdf_url (ZUGFeRD) and xml_url (XRechnung), valid 30 minutes
@@ -14603,10 +14603,10 @@ links: pdf_url (ZUGFeRD) and xml_url (XRechnung), valid 30 minutes
 </code></pre></div>
 <p>Or in a JSON client:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;xrechnung-pro&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://xrechnung-pro.de/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"xrechnung-pro"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://xrechnung-pro.de/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

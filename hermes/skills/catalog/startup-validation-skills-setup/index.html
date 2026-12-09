@@ -14665,8 +14665,8 @@ cp<span class="w"> </span>-r<span class="w"> </span>startup-skill/startup-pitch<
 </code></pre></div>
 <p>The same check per skill, all four on the <code>main</code> branch:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>s<span class="w"> </span><span class="k">in</span><span class="w"> </span>startup-design<span class="w"> </span>startup-pitch<span class="w"> </span>startup-competitors<span class="w"> </span>startup-positioning<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$s</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/ferdinandobons/startup-skill/main/</span><span class="nv">$s</span><span class="s2">/SKILL.md&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$s</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/ferdinandobons/startup-skill/main/</span><span class="nv">$s</span><span class="s2">/SKILL.md"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>The references matter as much as the body, because the bodies are routers. The design skill's first hard dependency is the output contract it tells the agent to read once per session:</p>

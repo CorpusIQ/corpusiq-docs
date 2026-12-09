@@ -14569,7 +14569,7 @@
 <p>The repo also ships a .claude-plugin/plugin.json manifest; alternatively copy skills/captain-obvious/ into ~/.claude/skills/. Then run the scanners directly:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># report-only (add --json out.json to save)</span>
 node<span class="w">    </span>skills/captain-obvious/scripts/captain_obvious_ts.mjs<span class="w"> </span>--project<span class="w"> </span>&lt;repo&gt;
-python3<span class="w"> </span>skills/captain-obvious/scripts/captain_obvious_py.py<span class="w">  </span>--path<span class="w"> </span>&lt;repo&gt;<span class="w"> </span>--mypy<span class="w"> </span><span class="s2">&quot;uv run mypy&quot;</span>
+python3<span class="w"> </span>skills/captain-obvious/scripts/captain_obvious_py.py<span class="w">  </span>--path<span class="w"> </span>&lt;repo&gt;<span class="w"> </span>--mypy<span class="w"> </span><span class="s2">"uv run mypy"</span>
 
 <span class="c1"># delete proven findings (needs a clean git tree - review the diff after)</span>
 node<span class="w"> </span>skills/captain-obvious/scripts/captain_obvious_ts.mjs<span class="w"> </span>--project<span class="w"> </span>&lt;repo&gt;<span class="w"> </span>--fix

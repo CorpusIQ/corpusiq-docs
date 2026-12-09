@@ -14698,7 +14698,7 @@ bun<span class="w"> </span>run<span class="w"> </span>build
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe two SKILL.md files on the <code>main</code> branch before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/BankrBot/claude-plugins/main/bankr-agent/skills/bankr-transfers/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/BankrBot/claude-plugins/main/x402-sdk-dev/skills/sdk-balance-queries/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/BankrBot/claude-plugins/main/x402-sdk-dev/skills/sdk-balance-queries/SKILL.md
 </code></pre></div>
 <p>Each SKILL.md opens with a <code>name</code> and a <code>description</code> naming its trigger phrases. The 40 skills are split across <code>bankr-agent/skills/</code>, <code>bankr-agent-dev/skills/</code> and <code>x402-sdk-dev/skills/</code>, one directory per listing.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

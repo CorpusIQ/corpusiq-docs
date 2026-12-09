@@ -14597,15 +14597,15 @@ Price:       $79 per business per month after a 14-day trial
 </code></pre></div>
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> on <code>https://pointrover.com/mcp</code> answers <strong>401</strong> with a pointed error rather than a bare refusal:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="s2">&quot;invalid_token&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;error_description&quot;</span><span class="p">:</span><span class="s2">&quot;Sign in to PointRover in your MCP client to use this tool. This endpoint takes an OAuth 2.1 access token issued by https://pointrover.com. Discover how to obtain one at https://pointrover.com/.well-known/oauth-protected-resource/mcp&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"error"</span><span class="p">:</span><span class="s2">"invalid_token"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"error_description"</span><span class="p">:</span><span class="s2">"Sign in to PointRover in your MCP client to use this tool. This endpoint takes an OAuth 2.1 access token issued by https://pointrover.com. Discover how to obtain one at https://pointrover.com/.well-known/oauth-protected-resource/mcp"</span><span class="p">}</span>
 </code></pre></div>
 <p>That discovery document answers <strong>200</strong>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://pointrover.com/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://pointrover.com&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;read:tenant&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;jwks_uri&quot;</span><span class="p">:</span><span class="s2">&quot;https://pointrover.com/oauth/jwks&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://pointrover.com/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://pointrover.com"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"read:tenant"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"jwks_uri"</span><span class="p">:</span><span class="s2">"https://pointrover.com/oauth/jwks"</span><span class="p">}</span>
 </code></pre></div>
 <p>One scope, read-only, and the tenant is the unit. There is no write path to misuse and no catalogue-wide read: a connection is approved for one business, so an agency running ten clients approves ten connections rather than one credential that can see everything.</p>
 <h2 id="the-nine-tools">The nine tools<a class="headerlink" href="#the-nine-tools" title="Anchor link to this section">&para;</a></h2>

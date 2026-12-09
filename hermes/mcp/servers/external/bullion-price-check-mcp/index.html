@@ -14601,16 +14601,16 @@ rank 6  APMEX              63.16   +10.78  +20.59%
 <p>One ounce of the same silver round ranges from <strong>4.57 percent to 20.59 percent over melt</strong>, a spread of <strong>8.39 USD</strong> on a 52.38 USD item. The response states the payment basis as <code>check, ACH or wire</code>, which is the second half of the story: a card price sits on top of a ladder that is already 15 percent wide.</p>
 <p>The three <code>Partner</code> labels are the test of the product's central claim. The instruction string says a partner <strong>pays to list, never to rank</strong>, and the ladder proves it on live data: two partners sit at rank 4 and 5 behind two non-partners, and one sits at rank 2 on a premium barely above the leader. A paid label that does not move the ranking is a claim most comparison sites make and few can demonstrate.</p>
 <p>The dropped dealers are listed with the reason, and both reasons are operational rather than editorial:</p>
-<div class="highlight"><pre><span></span><code>Hero Bullion    out_of_stock      &quot;out of stock (dealer page)&quot;
-Kitco (Partner) unavailable       &quot;price is 471 min old (updated 08:01:59Z);
-                                   over the 60-min limit for this source&quot;
+<div class="highlight"><pre><span></span><code>Hero Bullion    out_of_stock      "out of stock (dealer page)"
+Kitco (Partner) unavailable       "price is 471 min old (updated 08:01:59Z);
+                                   over the 60-min limit for this source"
 </code></pre></div>
 <p>A dealer is excluded for being <strong>out of stock</strong> or for having a <strong>price older than that source's own freshness limit</strong>, not for being expensive, and the check time of each exclusion is printed. This is the difference between a comparison table and a market measurement.</p>
 <h3 id="what-the-dealer-ladder-does-not-include">What the dealer ladder does not include<a class="headerlink" href="#what-the-dealer-ladder-does-not-include" title="Anchor link to this section">&para;</a></h3>
 <p>Shipping and payment fees are <strong>not</strong> in the ladder prices. The response says <code>single-unit price before shipping</code>, so a 4.57 percent leader can lose to a 6.75 percent third place once a flat shipping charge and a card surcharge land on a small order. The server ships the tool that answers that question rather than leaving it to arithmetic: <code>true_cost</code> in <code>your_quote</code> mode took a 3,200 USD unit price, a quantity of 10, a 45 USD shipping charge and a 3.5 percent card fee, and returned <strong>33,165 USD delivered, 3,316.50 USD per unit</strong>, with the fee and the shipping as separate lines. On a ten-ounce order the card surcharge alone is <strong>1,120 USD</strong>, larger than most of the premium differences in the ladder.</p>
 <h2 id="premiums-move-which-is-why-the-history-exists">Premiums move, which is why the history exists<a class="headerlink" href="#premiums-move-which-is-why-the-history-exists" title="Anchor link to this section">&para;</a></h2>
 <p>The silver Premium Index at the same minute returned, per tracked product, the lowest premium, the dealer median, the number of dealers, and the seven-day context:</p>
-<div class="highlight"><pre><span></span><code>90% &quot;Junk&quot; Silver $1 face   low 1.98%  (Monument)  median 6.02%   6 dealers  173 snapshots/7d
+<div class="highlight"><pre><span></span><code>90% "Junk" Silver $1 face   low 1.98%  (Monument)  median 6.02%   6 dealers  173 snapshots/7d
 1 Kilo Silver Bar           low 2.30%  (MintBuilder) median 7.21% 7 dealers  173 snapshots/7d
 100 oz Silver Bar           low 2.87%  (Monument)  median 6.83%   7 dealers  173 snapshots/7d
 10 oz Silver Bar            low 3.63%  (MintBuilder) median 7.64% 6 dealers  173 snapshots/7d
@@ -14622,18 +14622,18 @@ Kitco (Partner) unavailable       &quot;price is 471 min old (updated 08:01:59Z)
 <p>Eleven of the twenty-seven tools are for the dealer rather than the buyer, and they are the reason this entry is business software instead of a quote page:</p>
 <p><code>inventory_aging_exposure</code> values stock lots into aging buckets with carry cost and melt exposure; <code>restock_plan</code> computes velocity, turnover and a reorder point from a sales window the caller supplies; <code>dealer_scrap_intake_quote</code> prices a counter scrap intake from karat or purity per lot; <code>buyback_compare</code> sets firm dealer bids against recorded bids and melt tiers; <code>dealer_competitor_position</code> places your own ask among today's tracked asks; <code>dealer_bid_spread</code> compares the lowest and median ask against published buyback; <code>dealer_price_opportunity</code> looks for unusual premiums and pricing gaps; <code>dealer_quote_scenarios</code> runs up to three buy or sell margin scenarios side by side; <code>dealer_market_report</code> assembles a morning briefing.</p>
 <p>Two of those descriptions are worth quoting because they describe restraint rather than capability. <code>buyback_compare</code> <strong>never invents bids and never applies a market-best label to a single dealer</strong>. <code>fair_offer_check</code> refuses input rather than approximating it: on a malformed request it returned</p>
-<div class="highlight"><pre><span></span><code>{&quot;ok&quot;: false, &quot;error&quot;: {&quot;code&quot;: &quot;INVALID_INPUT&quot;,
- &quot;message&quot;: &quot;Input failed validation. No partial numeric result was invented.&quot;,
- &quot;diagnostics&quot;: [{&quot;code&quot;: &quot;EXPECTED_OBJECT&quot;, &quot;field&quot;: &quot;product&quot;,
-                  &quot;blocks_validity&quot;: true, &quot;blocks_eligibility&quot;: true}]}}
+<div class="highlight"><pre><span></span><code>{"ok": false, "error": {"code": "INVALID_INPUT",
+ "message": "Input failed validation. No partial numeric result was invented.",
+ "diagnostics": [{"code": "EXPECTED_OBJECT", "field": "product",
+                  "blocks_validity": true, "blocks_eligibility": true}]}}
 </code></pre></div>
 <p>and that refusal is itself a measurement of a defect worth recording: the <code>product</code> field is advertised in the schema as a string or an object, and the implementation requires the object form, so a caller following the schema gets a rejection. The refusal is correct behaviour; the schema is looser than the server.</p>
 <h3 id="what-does-a-bullion-purchase-actually-cost-in-tax">What does a bullion purchase actually cost in tax?<a class="headerlink" href="#what-does-a-bullion-purchase-actually-cost-in-tax" title="Anchor link to this section">&para;</a></h3>
 <p><code>bullion_sales_tax</code> answers per state with the rule text rather than a bare flag. Arizona, a 2,500 USD gold coin purchase:</p>
 <div class="highlight"><pre><span></span><code>status: exempt    needs_verification: false    taxed: false
-explanation: &quot;Arizona does not charge state sales tax on a $2,500 purchase of gold coins.
-Rule: State transaction privilege tax doesn&#39;t apply to precious metal bullion or monetized
-bullion. City tax can apply to coins sold mainly for collector value.&quot;
+explanation: "Arizona does not charge state sales tax on a $2,500 purchase of gold coins.
+Rule: State transaction privilege tax doesn't apply to precious metal bullion or monetized
+bullion. City tax can apply to coins sold mainly for collector value."
 </code></pre></div>
 <p>and the response carries the whole map in <code>covered_states</code>, where the statuses are not binary: <strong>exempt</strong>, <strong>no_sales_tax</strong>, <strong>partial</strong> (California, Connecticut, Florida) and <strong>taxable</strong> (District of Columbia, Hawaii). A partial state is the case that costs an operator money, because the threshold or the product form decides it, and the tool takes the amount and the product type as arguments rather than assuming them.</p>
 <h2 id="verified-surface">Verified surface<a class="headerlink" href="#verified-surface" title="Anchor link to this section">&para;</a></h2>

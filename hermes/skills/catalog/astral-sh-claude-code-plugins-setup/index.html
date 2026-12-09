@@ -14650,7 +14650,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/astral-plugins/plugins/
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/astral-sh/claude-code-plugins/main/plugins/astral/skills/uv/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm three skills and read the frontmatter the runtime routes on:</p>
@@ -14661,7 +14661,7 @@ ls<span class="w"> </span>/tmp/astral-plugins/LICENSE-APACHE<span class="w"> </s
 </code></pre></div>
 <p>The count should print 3 and the header should show <code>name: uv</code> followed by the description. Both licence files should be listed; if either is missing, the licence claim in this guide no longer holds. On the installed copy:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/uv<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ruff<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ty
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;uv run&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/uv/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'uv run'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/uv/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
 </code></pre></div>
 <p>Each directory should hold one <code>SKILL.md</code>, and the grep should show the invocation guidance rather than an empty result.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

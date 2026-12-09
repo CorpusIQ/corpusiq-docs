@@ -14666,9 +14666,9 @@ cp<span class="w"> </span>-R<span class="w"> </span>plugins/chalk-plan-cache/ski
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The five raw paths below all returned 200 on branch main when this guide was written on 2026-11-26:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} accelerate\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} accelerate\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/chalk-ai/chalk-ai-plugins/main/plugins/chalk-accelerate/skills/accelerate-python-resolvers/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} benchmark\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} benchmark\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/chalk-ai/chalk-ai-plugins/main/plugins/chalk-benchmark-model/skills/benchmark-vllm-model/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. Read one before installing: the frontmatter description is the routing contract, listing the trigger phrases (for example, <code>benchmark-vllm-model</code> fires on dollar-per-token, tokens-per-second and GPU-sizing requests), and a copy with a trimmed description stops being selected for the requests it was written for.</p>

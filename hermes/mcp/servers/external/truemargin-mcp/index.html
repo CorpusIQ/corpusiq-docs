@@ -14560,7 +14560,7 @@ Source:        https://github.com/yixuanrobot/truemargin-mcp  (MIT)
 Server:        truemargin-1688-scout, version 1.0.0
 Protocol:      negotiated down to 2024-11-05 from a 2025-06-18 offer
 Tools:         2 (audit_crossborder_sku_margin, translate_1688_factory_query)
-Author&#39;s apps: https://truemargin.aitruelabs.com  (web calculator)
+Author's apps: https://truemargin.aitruelabs.com  (web calculator)
                https://apify.com/aitruelabs/truemargin-1688-profit-scout
 Listed on:     the mcp.so submission queue as #7589
 </code></pre></div>
@@ -14570,7 +14570,7 @@ Listed on:     the mcp.so submission queue as #7589
 <p>The protocol version is also worth recording: the server accepts a 2025-06-18 offer and answers with <strong>2024-11-05</strong>, the older of the two it supports. It works, and a client negotiating strictly could stall.</p>
 <h2 id="the-waterfall-and-it-reproduces-to-the-cent">The waterfall, and it reproduces to the cent<a class="headerlink" href="#the-waterfall-and-it-reproduces-to-the-cent" title="Anchor link to this section">&para;</a></h2>
 <p><code>audit_crossborder_sku_margin</code> takes a list of product strings, a sales channel, a shipping mode, an affiliate percentage, an expected refund rate and an ad CPA. Supplied with a real price and a real factory cost in its documented pipe form:</p>
-<div class="highlight"><pre><span></span><code>&quot;Magnetic POV Neck Phone Holder | 24.99 | 180g | ¥18&quot;
+<div class="highlight"><pre><span></span><code>"Magnetic POV Neck Phone Holder | 24.99 | 180g | ¥18"
 channel tiktok_shop_us   shipping direct_packet_3pl   cpa 3.50
 </code></pre></div>
 <p>the reply is a complete deduction chain:</p>
@@ -14590,7 +14590,7 @@ verdict                    GO
 </code></pre></div>
 <p>Recomputing that by hand from the published rate table gives <strong>8.22 landed, 7.12 net, 28.48% and 2.35</strong> - every figure to the cent. The billed weight is the parcel weight plus a 15% carton buffer, the freight uses 88 CNY/kg plus an 18 CNY registration fee for the battery-and-magnetic class, and a 6.5% customs buffer is applied to the declared factory value rather than the retail price. That last choice is the correct one and it is the one most spreadsheets get wrong.</p>
 <p>Feed it a bad unit and the verdict flips, which is the test that matters:</p>
-<div class="highlight"><pre><span></span><code>&quot;Silicone phone case | 6.99 | 60g | ¥9&quot;
+<div class="highlight"><pre><span></span><code>"Silicone phone case | 6.99 | 60g | ¥9"
 landed COGS 4.66 · net -44.85% · verdict KILL
 </code></pre></div>
 <p>The engine, then, is real. Two defects sit on either side of it.</p>
@@ -14649,13 +14649,13 @@ ladder1000Units   base cost x 0.84
 <p>None of this makes the server useless. It makes it a <strong>calculator</strong> rather than a research tool, and the difference is worth stating plainly: the freight tables, the channel fee rates and the returned waterfall are honest and reproducible, and the supplier names, scores and repurchase rates are decoration.</p>
 <h2 id="the-second-tool-is-real-and-narrower">The second tool is real and narrower<a class="headerlink" href="#the-second-tool-is-real-and-narrower" title="Anchor link to this section">&para;</a></h2>
 <p><code>translate_1688_factory_query</code> turns an English product title into a 1688 search query and a GBK-encoded URL, with the industrial belt named and a QC checklist attached:</p>
-<div class="highlight"><pre><span></span><code>&quot;wireless earbuds bluetooth 5.3 with charging case&quot;
+<div class="highlight"><pre><span></span><code>"wireless earbuds bluetooth 5.3 with charging case"
  -&gt; 无线 跨境专供 源头工厂 现货
     Shenzhen / Dongguan / Ningbo (Electronics &amp; Mold Cluster)
     BATTERY_MAGNETIC
     s.1688.com/selloffer/offer_search.htm?keywords=%CE%DE%CF%DF%20...
 
-&quot;scented soy candle glass jar&quot;
+"scented soy candle glass jar"
  -&gt; Guangzhou / Shantou (Daily Chemical OEM Cluster)  ... after keyword match
 </code></pre></div>
 <p>The GBK percent-encoding is the substantive part. 1688's search endpoint expects the older Chinese encoding, and a UTF-8 query returns noise or nothing - a real obstacle that most English-language guides skip. The belt routing is a keyword match against a fixed rule table, so it is a lookup with a documented fallback rather than a synthesis, and the QC checklist that comes with it is genuinely useful for a first factory order.</p>

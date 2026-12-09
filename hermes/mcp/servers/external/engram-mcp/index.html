@@ -14551,7 +14551,7 @@ It is not this server and does not expose these tools.</p>
 <p>Engram speaks HTTP at <code>POST /api/mcp</code> with a bearer token. Token scope decides what the agent sees: a
 <code>read</code> token never sees the write tools.</p>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>engram<span class="w"> </span>https://&lt;your-host&gt;/api/mcp<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--header<span class="w"> </span><span class="s2">&quot;Authorization: Bearer &lt;token&gt;&quot;</span>
+<span class="w">  </span>--header<span class="w"> </span><span class="s2">"Authorization: Bearer &lt;token&gt;"</span>
 </code></pre></div>
 <h2 id="key-tools">Key Tools<a class="headerlink" href="#key-tools" title="Anchor link to this section">&para;</a></h2>
 <p>15 tools, split by token scope. <code>brain_capture</code> appears only when the Curator is set to <code>full</code>.</p>

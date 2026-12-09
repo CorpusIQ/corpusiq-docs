@@ -14741,7 +14741,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe two skills on <code>main</code> before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/vinayaklatthe/microsoft-security-skills/main/skills/threat-modelling/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/vinayaklatthe/microsoft-security-skills/main/skills/sentinel/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/vinayaklatthe/microsoft-security-skills/main/skills/sentinel/SKILL.md
 </code></pre></div>
 <p>The README's own file check is a folder count after install, expecting around 88 directories with <code>defender-xdr</code>, <code>entra-id</code>, <code>sentinel</code>, <code>purview-dlp-policy</code> and <code>m365-oversharing</code> among them:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.agents/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l

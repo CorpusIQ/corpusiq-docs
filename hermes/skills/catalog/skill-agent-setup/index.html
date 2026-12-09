@@ -14573,7 +14573,7 @@ make<span class="w"> </span>dev
 <span class="c1"># or</span>
 uv<span class="w"> </span>run<span class="w"> </span>uvicorn<span class="w"> </span>omni_agent.main:app<span class="w"> </span>--reload<span class="w"> </span>--host<span class="w"> </span><span class="m">0</span>.0.0.0<span class="w"> </span>--port<span class="w"> </span><span class="m">8000</span>
 
-<span class="c1"># The framework&#39;s get_skill tool loads skills by name from src/omni_agent/skills/</span>
+<span class="c1"># The framework's get_skill tool loads skills by name from src/omni_agent/skills/</span>
 </code></pre></div>
 <p>The skills are built in to the framework rather than fetched through a package registry; there is no <code>npx skills add</code> path. The vendored <code>.claude-plugin/marketplace.json</code> names the set as an <code>anthropic-agent-skills</code> plugin marketplace, but it is a copy of Anthropic's manifest and does not list all 13 of this repo's skills.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

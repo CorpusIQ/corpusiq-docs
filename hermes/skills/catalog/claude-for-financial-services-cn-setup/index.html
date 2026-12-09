@@ -14693,7 +14693,7 @@ claude<span class="w"> </span>plugin<span class="w"> </span>install<span class="
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe a skill in each plugin before installing the set. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/jwangkun/claude-for-financial-services-cn/main/agent-plugins/china-earnings-reviewer/skills/china-market-data/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/jwangkun/claude-for-financial-services-cn/main/vertical-plugins/wealth-management/skills/china-financial-plan/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/jwangkun/claude-for-financial-services-cn/main/vertical-plugins/wealth-management/skills/china-financial-plan/SKILL.md
 </code></pre></div>
 <p>Confirm the plugin registered after installation:</p>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>plugin<span class="w"> </span>list<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>china-finance

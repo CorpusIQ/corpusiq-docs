@@ -14579,9 +14579,9 @@ Listed on:     the mcp.so submission queue as #7582
 <h2 id="the-search-takes-a-problem-description-not-keywords">The search takes a problem description, not keywords<a class="headerlink" href="#the-search-takes-a-problem-description-not-keywords" title="Anchor link to this section">&para;</a></h2>
 <p><code>search_cases</code> requires a <code>task</code> sentence and a <code>phrasings</code> array, with an optional <code>task_types</code> filter over a fixed vocabulary. The instruction is explicit that the input must be abstract - no company, no product, no internal numbers.</p>
 <p>A checkout test where the two arms contaminate each other:</p>
-<div class="highlight"><pre><span></span><code>task    &quot;measure whether a new checkout flow increased completed orders,
+<div class="highlight"><pre><span></span><code>task    "measure whether a new checkout flow increased completed orders,
          but test and control users share the same household and
-         promotions leak between them&quot;
+         promotions leak between them"
 types   design-experiment
 
 full_matches  104     candidates  365
@@ -14619,8 +14619,8 @@ search_id     a641c839dd6b      snapshot  e6945c5405c47d74
 </tbody>
 </table>
 <p>A different task type, a different result set, and the same snapshot identifier:</p>
-<div class="highlight"><pre><span></span><code>task    &quot;forecast weekly demand for a new market with only eight weeks
-         of history and a promotion calendar&quot;
+<div class="highlight"><pre><span></span><code>task    "forecast weekly demand for a new market with only eight weeks
+         of history and a promotion calendar"
 types   forecast
 
 full_matches  52      candidates  306
@@ -14637,9 +14637,9 @@ search_id     0e4da0bbc879      snapshot  e6945c5405c47d74
 <p>Each card also carries a <code>materials</code> block declaring what exists and whether it can be fetched. Lyft's original is marked <code>access: bot-blocked</code> with a note to ask the user to paste it; Apple's paper is marked <code>open</code>. That distinction is the difference between a citation and a dead end, and stating it up front saves the fetch.</p>
 <h2 id="the-refusal-is-a-success-envelope">The refusal is a success envelope<a class="headerlink" href="#the-refusal-is-a-success-envelope" title="Anchor link to this section">&para;</a></h2>
 <p>An invented slug came back like this:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;cards&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[{</span><span class="nt">&quot;slug&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;definitely-not-a-real-slug-xyz&quot;</span><span class="p">,</span>
-<span class="w">            </span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;unknown slug&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;materials&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{}}],</span>
-<span class="w"> </span><span class="nt">&quot;approx_tokens&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"cards"</span><span class="p">:</span><span class="w"> </span><span class="p">[{</span><span class="nt">"slug"</span><span class="p">:</span><span class="w"> </span><span class="s2">"definitely-not-a-real-slug-xyz"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"unknown slug"</span><span class="p">,</span><span class="w"> </span><span class="nt">"materials"</span><span class="p">:</span><span class="w"> </span><span class="p">{}}],</span>
+<span class="w"> </span><span class="nt">"approx_tokens"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">}</span>
 </code></pre></div>
 <p>HTTP 200, <code>isError</code> false, and the failure carried per card. A client that renders only the content block and not the inline error will show an empty result as if it were an answer. Callers should check each card object for an <code>error</code> key before treating the batch as complete.</p>
 <h2 id="where-it-fits">Where it fits<a class="headerlink" href="#where-it-fits" title="Anchor link to this section">&para;</a></h2>

@@ -14571,7 +14571,7 @@
 <h2 id="profile-timezone-not-utc">Profile timezone, not UTC<a class="headerlink" href="#profile-timezone-not-utc" title="Anchor link to this section">&para;</a></h2>
 <p>This is the single biggest source of confusion in cron scheduling. A job's schedule expression is read in <strong>your profile's timezone</strong> (<code>timezone:</code> in <code>config.yaml</code>), which defaults to the host's local time. If your dev box is in Arizona (GMT-7 year-round, no DST) and you write <code>0 13 * * *</code> expecting 1 PM UTC, the job fires at 1 PM Arizona time (20:00 UTC).</p>
 <p>Pin a zone per job when the profile zone is not the one you mean:</p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 9 * * 1-5&quot;</span><span class="w"> </span>--timezone<span class="w"> </span>America/New_York<span class="w"> </span><span class="s2">&quot;US market open brief&quot;</span>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 9 * * 1-5"</span><span class="w"> </span>--timezone<span class="w"> </span>America/New_York<span class="w"> </span><span class="s2">"US market open brief"</span>
 </code></pre></div>
 <p>The expression is then that zone's wall clock and stays put across that zone's DST changes. Confirm via <code>next_run_at</code> in the job's status output: it shows the resolved next-fire-time in UTC, so you can compare it against your intent.</p>
 <p>For a job that should fire at 9 AM Arizona / 16:00 UTC, write <code>0 9 * * *</code> and confirm <code>next_run_at</code> resolves to 16:00 UTC on the next day matching the day-of-week constraint.</p>
@@ -14595,11 +14595,11 @@ hermes<span class="w"> </span>gateway<span class="w"> </span>migrate<span class=
 <li>Build monitor: check CI, post to Slack on failure</li>
 </ul>
 <p>For these, create the job in no-agent mode. The cron daemon executes the script directly without spinning up an agent loop:</p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;every 5m&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"every 5m"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--no-agent<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--script<span class="w"> </span>memory-watchdog.sh<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--deliver<span class="w"> </span>telegram<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--name<span class="w"> </span><span class="s2">&quot;memory-watchdog&quot;</span>
+<span class="w">  </span>--name<span class="w"> </span><span class="s2">"memory-watchdog"</span>
 </code></pre></div>
 <ul>
 <li>Stdout from the script becomes the message body</li>
@@ -14621,7 +14621,7 @@ hermes<span class="w"> </span>gateway<span class="w"> </span>migrate<span class=
 <h2 id="reinstalling-the-gateway">Reinstalling the gateway<a class="headerlink" href="#reinstalling-the-gateway" title="Anchor link to this section">&para;</a></h2>
 <p>If a Hermes update or a moved <code>HERMES_HOME</code> leaves the host gateway broken, reinstall it rather than starting a second one:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Will prompt twice for confirmation</span>
-<span class="nb">printf</span><span class="w"> </span><span class="s2">&quot;Y\nY\n&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>hermes<span class="w"> </span>gateway<span class="w"> </span>install<span class="w"> </span>--system
+<span class="nb">printf</span><span class="w"> </span><span class="s2">"Y\nY\n"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>hermes<span class="w"> </span>gateway<span class="w"> </span>install<span class="w"> </span>--system
 </code></pre></div>
 <p><code>--system</code> installs a Linux system-level service that starts at boot; <code>--force</code> reinstalls over an existing unit, and <code>--force-unit-path</code> repoints a unit that still pins another <code>HERMES_HOME</code>. One host gateway serves every profile, so run this once - do not repeat it per profile.</p>
 <h2 id="status-discipline">Status discipline<a class="headerlink" href="#status-discipline" title="Anchor link to this section">&para;</a></h2>
@@ -14632,8 +14632,8 @@ hermes<span class="w"> </span>gateway<span class="w"> </span>migrate<span class=
 <p>For any job whose output has a known shape, write a tiny assertion at the end of the script:</p>
 <div class="highlight"><pre><span></span><code><span class="n">result</span> <span class="o">=</span> <span class="n">do_the_work</span><span class="p">()</span>
 <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span>
-<span class="k">assert</span> <span class="s2">&quot;summary&quot;</span> <span class="ow">in</span> <span class="n">result</span>
-<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="p">[</span><span class="s2">&quot;items&quot;</span><span class="p">])</span> <span class="o">&gt;</span> <span class="mi">0</span>  <span class="c1"># if you expect items every run</span>
+<span class="k">assert</span> <span class="s2">"summary"</span> <span class="ow">in</span> <span class="n">result</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">result</span><span class="p">[</span><span class="s2">"items"</span><span class="p">])</span> <span class="o">&gt;</span> <span class="mi">0</span>  <span class="c1"># if you expect items every run</span>
 </code></pre></div>
 <p>A failing assertion exits non-zero, the cron watchdog surfaces it, you get a real signal.</p>
 <h2 id="related">Related<a class="headerlink" href="#related" title="Anchor link to this section">&para;</a></h2>

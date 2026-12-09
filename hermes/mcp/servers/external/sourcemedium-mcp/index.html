@@ -14610,8 +14610,8 @@ Docs:         https://sourcemedium.com/docs/ai-analyst/connect-an-ai-assistant
 <h2 id="what-the-endpoint-answers-before-it-will-talk">What the endpoint answers before it will talk<a class="headerlink" href="#what-the-endpoint-answers-before-it-will-talk" title="Anchor link to this section">&para;</a></h2>
 <p>This is an authenticated surface, so the measurement is the refusal and the document behind it rather than a tool list. A <code>POST initialize</code> to <code>https://mcp.sourcemedium.com/mcp</code> returned <strong>HTTP 401</strong> with an empty JSON body and one useful header:</p>
 <div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=
-  &quot;https://mcp.sourcemedium.com/.well-known/oauth-protected-resource/mcp&quot;,
-  scope=&quot;openid profile email offline_access&quot;
+  "https://mcp.sourcemedium.com/.well-known/oauth-protected-resource/mcp",
+  scope="openid profile email offline_access"
 </code></pre></div>
 <p>Following that header rather than guessing the path returned <strong>200</strong> with a clean protected-resource document: the <code>resource</code> is the endpoint itself, the single <code>authorization_servers</code> entry is a hosted AuthKit tenant, <code>bearer_methods_supported</code> is <code>header</code>, <code>resource_name</code> is <strong>SourceMedium</strong>, and <code>resource_documentation</code> points at the same connection page a reader lands on below. That is a complete discovery chain: an agent that meets this server with no prior knowledge can find the issuer, the scopes and the documentation without a human reading a blog post. Nothing was driven past the handshake, because the session requires a workspace login, and this guide says so instead of implying a tool call happened.</p>
 <h2 id="the-nine-tools-and-why-the-split-matters">The nine tools, and why the split matters<a class="headerlink" href="#the-nine-tools-and-why-the-split-matters" title="Anchor link to this section">&para;</a></h2>
@@ -14620,9 +14620,9 @@ Docs:         https://sourcemedium.com/docs/ai-analyst/connect-an-ai-assistant
                       connected sources, the BigQuery project and datasets the
                       assistant may query, connected Shopify stores and Meta ad
                       accounts, server limits. No arguments.
-get_account_health    each connection&#39;s status, data freshness, open incidents,
+get_account_health    each connection's status, data freshness, open incidents,
                       and who owns the fix. No arguments.
-search_docs           SourceMedium&#39;s public documentation, for what a metric or
+search_docs           SourceMedium's public documentation, for what a metric or
                       table means. Never your numbers.
 search_data_catalog   tables, columns and named metric definitions, searched in
                       your own words; with no query it lists everything

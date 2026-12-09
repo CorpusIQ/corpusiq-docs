@@ -14565,17 +14565,17 @@
 <p>Using the suite requires a ScraperAPI account and API key, and every call the skills make is billed by the vendor. The README documents the data flow explicitly: the plugin sends only your API key plus the URLs, search queries and parameters you ask it to scrape to ScraperAPI's hosted MCP server and APIs, and the research-agent script additionally uploads scraped content to the Anthropic Files API.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README splits installation by runtime. Sign up at the ScraperAPI dashboard for an API key first, then export it and install the plugin on the runtime you use:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPERAPI_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key-here&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPERAPI_API_KEY</span><span class="o">=</span><span class="s2">"your-key-here"</span>
 </code></pre></div>
 <p>Claude Code installs from the community marketplace with slash commands:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add scraperapi/scraperapi-skills
 /plugin install scraperapi@scraperapi-skills
 </code></pre></div>
 <p>The Claude Plugin Hub and OpenClaw (ClawHub) installs are one-liners:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPERAPI_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key-here&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPERAPI_API_KEY</span><span class="o">=</span><span class="s2">"your-key-here"</span>
 npx<span class="w"> </span>claudepluginhub<span class="w"> </span>scraperapi/scraperapi-skills<span class="w"> </span>--plugin<span class="w"> </span>scraperapi
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPERAPI_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key-here&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPERAPI_API_KEY</span><span class="o">=</span><span class="s2">"your-key-here"</span>
 openclaw<span class="w"> </span>plugins<span class="w"> </span>install<span class="w"> </span>clawhub:@scraperapitech/scraperapi-skills
 </code></pre></div>
 <p>The plugin ships with ScraperAPI's hosted MCP server (<code>mcp.scraperapi.com</code>) so all 28 MCP tools become available to the agent. Once installed, the skills load automatically; start an agent session and use one of the Usage prompts below.</p>
@@ -14750,7 +14750,7 @@ openclaw<span class="w"> </span>plugins<span class="w"> </span>install<span clas
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-27:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/scraperapi/scraperapi-skills/main/plugin/skills/scraperapi-mcp/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the plugin layout and the in-tree skill count:</p>

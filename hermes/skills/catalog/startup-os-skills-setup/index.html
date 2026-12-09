@@ -14732,7 +14732,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/startup-os-skills/skill
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for <code>community-builder</code> returned HTTP 200 on branch main when this guide was written on 2026-11-01:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} community-builder\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} community-builder\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/ncklrs/startup-os-skills/main/skills/community-builder/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the clone, confirm that all 54 directories arrived and that each one carries a skill file:</p>

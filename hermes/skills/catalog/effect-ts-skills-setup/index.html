@@ -14648,7 +14648,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/Effect-TS/skills/main/skills/effect-ts/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-4
 </code></pre></div>
 <p>It should open with <code>name: effect-ts</code> and the single-line description about setting up a repository that uses Effect. Then confirm the one directory per skill landed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;effect-ts|effect-v3-to-v4&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'effect-ts|effect-v3-to-v4'</span>
 </code></pre></div>
 <p>Two directories should appear. For the setup skill to do anything useful, the package guidance it points at must exist:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>node_modules/effect/AGENTS.md

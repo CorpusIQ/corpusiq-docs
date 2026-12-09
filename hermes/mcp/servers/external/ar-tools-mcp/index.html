@@ -14723,7 +14723,7 @@ Language:      Spanish tool names, descriptions and results
 </code></pre></div>
 <p>The useful part is not the boolean. It is that <code>017</code> resolves to a named bank, so a payment record can be checked against the bank the customer said they used rather than trusted.</p>
 <p><strong>Phone numbers are the third quiet failure</strong>, because Argentine mobiles carry a <code>9</code> after the country code that landlines do not:</p>
-<div class="highlight"><pre><span></span><code>normalizar_telefono_ar  &quot;011 15 3456-7890&quot;
+<div class="highlight"><pre><span></span><code>normalizar_telefono_ar  "011 15 3456-7890"
   e164 +549****7890
   internacional +54 9 11 3456 7890
   nacional 011 15-3456-7890
@@ -14773,11 +14773,11 @@ tarjeta        1982.50 / 2047.50    updated 2026-11-17T18:00Z
 <p>It earns three stars because it was driven, every figure reconciles by hand, and the ceiling and the source resolution are dated rather than asserted. It is not four because five tools went undriven here, the outputs are Spanish-only (an English-language agent needs a translation step for every result), and the two argument-type mismatches found on the sibling API are the same author and the same framework.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;ar-tools&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://ar-tools-api-103907796853.us-east1.run.app/mcp&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer ${INDICES_AR_KEY}&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"ar-tools"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://ar-tools-api-103907796853.us-east1.run.app/mcp"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bearer ${INDICES_AR_KEY}"</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>

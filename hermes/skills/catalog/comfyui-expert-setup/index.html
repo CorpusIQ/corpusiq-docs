@@ -14570,11 +14570,11 @@
 video-agent.bat
 </code></pre></div>
 <p>The launcher writes <code>state/session.json</code>, then starts Claude Code, which auto-loads <code>CLAUDE.md</code>. Options set the active project and the ComfyUI URL:</p>
-<div class="highlight"><pre><span></span><code>video-agent.bat<span class="w"> </span>--project<span class="w"> </span><span class="s2">&quot;my-video&quot;</span>
-video-agent.bat<span class="w"> </span>--comfyui<span class="w"> </span><span class="s2">&quot;http://&lt;remote-ip&gt;:8188&quot;</span>
+<div class="highlight"><pre><span></span><code>video-agent.bat<span class="w"> </span>--project<span class="w"> </span><span class="s2">"my-video"</span>
+video-agent.bat<span class="w"> </span>--comfyui<span class="w"> </span><span class="s2">"http://&lt;remote-ip&gt;:8188"</span>
 </code></pre></div>
 <p>On first run (or after adding models), scan the ComfyUI installation so workflows can be validated against installed nodes:</p>
-<div class="highlight"><pre><span></span><code><span class="n">pwsh</span> <span class="o">-File</span> <span class="n">scripts</span><span class="p">/</span><span class="n">scan-inventory</span><span class="p">.</span><span class="n">ps1</span> <span class="n">-ComfyUIPath</span> <span class="s2">&quot;C:\ComfyUI&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="n">pwsh</span> <span class="o">-File</span> <span class="n">scripts</span><span class="p">/</span><span class="n">scan-inventory</span><span class="p">.</span><span class="n">ps1</span> <span class="n">-ComfyUIPath</span> <span class="s2">"C:\ComfyUI"</span>
 </code></pre></div>
 <p>To install all skills into the global Claude skills directory, use the sync script:</p>
 <div class="highlight"><pre><span></span><code><span class="n">pwsh</span> <span class="o">-File</span> <span class="n">scripts</span><span class="p">/</span><span class="nb">sync-skills</span><span class="p">.</span><span class="n">ps1</span>
@@ -14684,8 +14684,8 @@ video-agent.bat<span class="w"> </span>--comfyui<span class="w"> </span><span cl
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe skills on the <code>master</code> branch before installing. All return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/mckruz/comfyui-expert/master/skills/comfyui-workflow-builder/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/mckruz/comfyui-expert/master/skills/comfyui-api/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/mckruz/comfyui-expert/master/skills/comfyui-prompt-engineer/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/mckruz/comfyui-expert/master/skills/comfyui-api/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/mckruz/comfyui-expert/master/skills/comfyui-prompt-engineer/SKILL.md
 </code></pre></div>
 <p>Skills live at <code>skills/&lt;name&gt;/SKILL.md</code> on the <code>master</code> branch.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

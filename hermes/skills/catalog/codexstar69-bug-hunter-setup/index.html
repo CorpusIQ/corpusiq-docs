@@ -14683,8 +14683,8 @@ npm<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Confirm the skill landed in the agent directory</span>
-ls<span class="w"> </span>~/.claude/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;bug-hunter|hunter|referee&#39;</span>
-<span class="c1"># Run the installer&#39;s own doctor check</span>
+ls<span class="w"> </span>~/.claude/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'bug-hunter|hunter|referee'</span>
+<span class="c1"># Run the installer's own doctor check</span>
 bug-hunter<span class="w"> </span>doctor<span class="w"> </span>--agent<span class="w"> </span>claude-code
 <span class="c1"># Review the root orchestration contract before installing</span>
 curl<span class="w"> </span>-s<span class="w"> </span>https://raw.githubusercontent.com/codexstar69/bug-hunter/main/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">12</span>

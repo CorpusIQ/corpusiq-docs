@@ -14685,7 +14685,7 @@ codex<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> <
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/sentimony/agentic-workflow/main/skills/specify/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
 </code></pre></div>
 <p>It should open with <code>name: specify</code> and a description about triaging a request into a direct change, a short note or a full design. Each stage has the same shape, so spot-check <code>plan-craft</code>, <code>verify</code> and <code>cr-received</code> the same way. After a skills.sh install, confirm the directories landed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;specify|plan-craft|implement|verify&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'specify|plan-craft|implement|verify'</span>
 </code></pre></div>
 <p>Four entries should appear, and the remaining stages follow the same naming. A functional check is to ask for a spec on a small feature and confirm the response produces acceptance criteria that <code>verify</code> could later check, rather than jumping straight to code.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

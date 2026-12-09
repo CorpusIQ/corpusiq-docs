@@ -14552,18 +14552,18 @@ Pricing:       credits, 1,000 free at signup
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>POST https://agents.firmable.com/mcp</code> with a JSON-RPC <code>initialize</code> and no credential answered <strong>401</strong> in <strong>73 bytes</strong> with a complete challenge:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer error=&quot;invalid_token&quot;,
-  error_description=&quot;No authorization provided&quot;,
-  resource_metadata=&quot;https://agents.firmable.com/.well-known/oauth-protected-resource/mcp&quot;,
-  scope=&quot;email profile user:org:read public_metadata offline_access&quot;
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer error="invalid_token",
+  error_description="No authorization provided",
+  resource_metadata="https://agents.firmable.com/.well-known/oauth-protected-resource/mcp",
+  scope="email profile user:org:read public_metadata offline_access"
 x-clerk-auth-status: signed-out
 </code></pre></div>
 <p>The protected-resource document sits behind the <strong><code>/mcp</code> path suffix</strong> and answers <strong>200</strong> there, while the bare well-known route answers <strong>404</strong> with a Next.js error page. Its contents:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://agents.firmable.com&quot;</span><span class="p">,</span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="s2">&quot;Firmable&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://firmable.com&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://agents.firmable.com&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;email&quot;</span><span class="p">,</span><span class="s2">&quot;profile&quot;</span><span class="p">,</span><span class="s2">&quot;user:org:read&quot;</span><span class="p">,</span><span class="s2">&quot;public_metadata&quot;</span><span class="p">,</span><span class="s2">&quot;offline_access&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">]}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://agents.firmable.com"</span><span class="p">,</span><span class="nt">"resource_name"</span><span class="p">:</span><span class="s2">"Firmable"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="s2">"https://firmable.com"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://agents.firmable.com"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"email"</span><span class="p">,</span><span class="s2">"profile"</span><span class="p">,</span><span class="s2">"user:org:read"</span><span class="p">,</span><span class="s2">"public_metadata"</span><span class="p">,</span><span class="s2">"offline_access"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">]}</span>
 </code></pre></div>
 <p>So a client can discover the whole authorization path from an unauthenticated call, which is the standard every remote server here is measured against. The developer endpoint at <code>/developer/mcp</code> answered the same <strong>401</strong>, and the documentation page for it answers <strong>401</strong> as well, which confirms the gateway guards the path rather than one route.</p>
 <h2 id="what-the-documentation-publishes">What the documentation publishes<a class="headerlink" href="#what-the-documentation-publishes" title="Anchor link to this section">&para;</a></h2>
@@ -14621,10 +14621,10 @@ x-clerk-auth-status: signed-out
 <p>Which CRM does canva.com run; which of these 100 accounts use Salesforce; does linfox.com offer cold chain logistics; is this person a founder; how far has pgim.com adopted AI and in which of the five areas. What it cannot do: answer without an account, cover markets outside the published 13, or return a fact it does not hold, which it reports as <code>unknown</code> rather than no.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;firmable&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://agents.firmable.com/developer/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"firmable"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://agents.firmable.com/developer/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

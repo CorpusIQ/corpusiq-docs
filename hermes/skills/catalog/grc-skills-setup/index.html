@@ -14720,7 +14720,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>Claude-Skills-Governance-Ris
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/main/plugins/soc2/skills/soc2/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-6
 </code></pre></div>
 <p>It should open with frontmatter carrying the skill name and description, followed by the framework body. After install, confirm the skill count matches rather than sampling:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-cE<span class="w"> </span><span class="s1">&#39;^(iso27001|soc2|gdpr-compliance|fedramp|hipaa-compliance|pci-compliance)$&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-cE<span class="w"> </span><span class="s1">'^(iso27001|soc2|gdpr-compliance|fedramp|hipaa-compliance|pci-compliance)$'</span>
 </code></pre></div>
 <p>That should return 6 if you installed the subset installed above. For the full suite the count is 36, and a lower number means the copy or the plugin install did not complete.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -14692,7 +14692,7 @@ codex<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> <
 </code></pre></div>
 <p>It should open with frontmatter naming <code>phoenix-cli</code>, version 3.5.0, <code>license: Apache-2.0</code>, a compatibility line about Node and <code>@arizeai/phoenix-cli</code>, and <code>targets: "agents"</code>, followed by the invocation block showing <code>px &lt;resource&gt; &lt;action&gt;</code> and the <code>npx</code> equivalent.</p>
 <p>After install, check the server before trusting the skills:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>http://localhost:6006
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>http://localhost:6006
 npx<span class="w"> </span>@arizeai/phoenix-cli<span class="w"> </span>project<span class="w"> </span>list
 npx<span class="w"> </span>@arizeai/phoenix-cli<span class="w"> </span>trace<span class="w"> </span>list<span class="w"> </span>--format<span class="w"> </span>raw<span class="w"> </span>--no-progress
 </code></pre></div>

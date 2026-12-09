@@ -14620,7 +14620,7 @@ Limits:       ~60 requests a minute per connection; takes numbers, dates and a
 project_clicks_at_ctr          impressions x a CTR you choose (a what-if)
 impressions_needed_for_clicks  clicks / a CTR you choose (sizing a target)
 check_gsc_reporting_issues     the known Search Console notices overlapping
-                               your dates, with Google&#39;s own source link
+                               your dates, with Google's own source link
 </code></pre></div>
 <h2 id="the-calls-that-were-driven">The calls that were driven<a class="headerlink" href="#the-calls-that-were-driven" title="Anchor link to this section">&para;</a></h2>
 <p>Eleven calls against the endpoint. The comparison below used <strong>illustrative</strong> totals, not any site's data: a prior period of 3,000 clicks from 100,000 impressions and a current period of 3,150 clicks from 125,000 impressions, 28 days each and non-overlapping.</p>
@@ -14634,7 +14634,7 @@ clicksAtPriorCtr               3,750     modelled      what 125,000 impressions 
 gapToPriorCtrScenario          -600      modelled      clicks given up to the CTR change
 impressionsComponent           +750      calculated    clicks gained from more impressions
 ctrComponent                   -600      calculated    clicks lost to the CTR change
-warnings                       [&quot;NO_AI_CAUSATION&quot;]
+warnings                       ["NO_AI_CAUSATION"]
 versions                       server 1.0.0, engine 0.1.0, contract 0.2.0,
                                anomalyRegistry 2026-10-12
 </code></pre></div>
@@ -14646,7 +14646,7 @@ versions                       server 1.0.0, engine 0.1.0, contract 0.2.0,
 priorCtr, currentCtr, impressionDelta, ctrChangePp,
 relativeCtrChangePercent, clicksAtPriorCtr,
 gapToPriorCtrScenario, impressionsComponent, ctrComponent
-              value null, nullReason &quot;GSC_REPORTING_ANOMALY&quot;   (each one)
+              value null, nullReason "GSC_REPORTING_ANOMALY"   (each one)
 clickDelta    +200    observed   &lt;- clicks are still compared
 anomalies     [{ id: GSC_IMPRESSIONS_ANOMALY_2025_2026, ... }]
 </code></pre></div>
@@ -14654,10 +14654,10 @@ anomalies     [{ id: GSC_IMPRESSIONS_ANOMALY_2025_2026, ... }]
 <p><code>check_gsc_reporting_issues</code> with no arguments returns the registry the server is working from, <strong>two</strong> records at reading: <code>GSC_IMPRESSIONS_ANOMALY_2025_2026</code> (affects impressions, ctr and position; applies to all; effect <code>block_ctr_diagnostics</code>) and <code>GSC_BULK_EXPORT_MISSING_DAYS_2026</code> (2026-02-28 to 2026-03-01; affects rows; applies to bulk export; effect <code>warn</code>). Both carry <code>sourceUrl</code> <code>https://support.google.com/webmasters/answer/6211453</code> - Google's own notice - rather than a vendor claim.</p>
 <h2 id="the-refusals-and-one-defect">The refusals, and one defect<a class="headerlink" href="#the-refusals-and-one-defect" title="Anchor link to this section">&para;</a></h2>
 <p>Three bad inputs were tried and all three were refused with a machine-readable code and <code>isError: true</code>:</p>
-<div class="highlight"><pre><span></span><code>28 days vs 14 days        {&quot;errors&quot;: [{&quot;code&quot;: &quot;PERIOD_LENGTH_MISMATCH&quot;, &quot;field&quot;: &quot;periods&quot;}]}
-periods that overlap      {&quot;errors&quot;: [{&quot;code&quot;: &quot;PERIOD_OVERLAP&quot;, &quot;field&quot;: &quot;periods&quot;}]}
+<div class="highlight"><pre><span></span><code>28 days vs 14 days        {"errors": [{"code": "PERIOD_LENGTH_MISMATCH", "field": "periods"}]}
+periods that overlap      {"errors": [{"code": "PERIOD_OVERLAP", "field": "periods"}]}
 300,000 clicks on 100,000 impressions
-                          {&quot;errors&quot;: [{&quot;code&quot;: &quot;CLICKS_GT_IMPRESSIONS&quot;, &quot;field&quot;: &quot;prior.clicks&quot;}]}
+                          {"errors": [{"code": "CLICKS_GT_IMPRESSIONS", "field": "prior.clicks"}]}
 </code></pre></div>
 <p><strong>The defect, measured and recorded:</strong> those refusals arrive as HTTP <strong>200</strong> with <code>structuredContent.errors</code> and <strong>no <code>content</code> block at all</strong>. A client that renders only <code>content</code> - which is most of them - shows the operator an empty answer rather than "the two periods must be the same length". The same shape appears in the null path: <code>ctrPercent: 0</code> on <code>impressions_needed_for_clicks</code> returned <code>{"value": null, "nullReason": "ZERO_RATE"}</code> with <code>isError</code> <strong>absent</strong>, so a null is not an error, it is a value with a reason attached - correct in the data model, easy to drop in a chat window.</p>
 <p>A second, smaller artifact: two observed figures come back unrounded, <code>ctrChangePp</code> as <strong>-0.47999999999999987</strong> and <code>relativeCtrChangePercent</code> as <strong>-15.999999999999993</strong>. A formatter in the client hides it; nothing in the response does.</p>
@@ -14669,8 +14669,8 @@ Claude web/app  Settings -&gt; Connectors -&gt; add a custom connector named Cli
                 address https://clickdecay.com/mcp, no authentication
 ChatGPT         developer mode in the advanced connector settings, then a connector
                 with the same address and no authentication
-Cursor          {&quot;mcpServers&quot;: {&quot;clickdecay&quot;: {&quot;url&quot;: &quot;https://clickdecay.com/mcp&quot;}}} in .cursor/mcp.json
-VS Code         {&quot;servers&quot;: {&quot;clickdecay&quot;: {&quot;type&quot;: &quot;http&quot;, &quot;url&quot;: &quot;https://clickdecay.com/mcp&quot;}}} in .vscode/mcp.json
+Cursor          {"mcpServers": {"clickdecay": {"url": "https://clickdecay.com/mcp"}}} in .cursor/mcp.json
+VS Code         {"servers": {"clickdecay": {"type": "http", "url": "https://clickdecay.com/mcp"}}} in .vscode/mcp.json
 </code></pre></div>
 <p>If you run several data surfaces in one assistant, the practical order is: read the totals from your Search Console connector, hand the two period totals to Click Decay, and keep its labelled answer beside the reader's raw rows. The decomposition is arithmetic on published numbers, so the labelled calculation is the part you can quote to someone who will check it.</p>
 <h2 id="where-it-sits-in-this-catalog">Where it sits in this catalog<a class="headerlink" href="#where-it-sits-in-this-catalog" title="Anchor link to this section">&para;</a></h2>

@@ -14562,8 +14562,8 @@ Publisher:     Email Love (emaillove.com)
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> with no credential was refused cleanly: <strong>HTTP 401</strong>, a 108-byte body, and a <code>WWW-Authenticate</code> header that carries the whole discovery path:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm=&quot;https://chat.emaillove.com/mcp&quot;,
-  resource_metadata=&quot;https://chat.emaillove.com/.well-known/oauth-protected-resource&quot;
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm="https://chat.emaillove.com/mcp",
+  resource_metadata="https://chat.emaillove.com/.well-known/oauth-protected-resource"
 </code></pre></div>
 <p>The JSON body is a JSON-RPC error with <code>code: -32001</code> telling the caller to sign in at <code>/oauth/authorize</code> - a message a client can render, not an empty refusal.</p>
 <p>The <strong>protected-resource document</strong> answered <strong>200 at the bare route</strong> with <code>resource</code> set to the endpoint, <code>authorization_servers</code> set to the host, <code>scopes_supported: ["mcp"]</code> and <code>bearer_methods_supported: ["header"]</code>. The <code>/.well-known/oauth-protected-resource/mcp</code> form answered <strong>404</strong>, which is the reverse of the layout most servers use and worth recording because a client that only tries the suffixed route will not find the document.</p>

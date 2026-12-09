@@ -14566,7 +14566,7 @@
 <p><strong>The first construction-analytics surface in this catalog, and the first one where the chart an agent draws is the same chart the customer's dashboard draws.</strong> Projexion is a construction analytics platform and managed BI service for general contractors: it hooks Procore, Sage, P6 and payroll, and serves dashboards, risk briefings and AI answers on versioned, deterministic KPIs. Its MCP server exposes 23 tools over those numbers, an MCP App resource for the chart view, and a GraphQL escape hatch for anything the named tools do not cover.</p>
 <div class="highlight"><pre><span></span><code>Server type:   Remote, Streamable HTTP
 Endpoint:      https://api.projexion.io/api/mcp
-Auth:          OAuth 2.1 (authorization code + PKCE S256), scope &quot;mcp&quot;
+Auth:          OAuth 2.1 (authorization code + PKCE S256), scope "mcp"
 Discovery:     open - initialize, tools/list and resources/list answer with no credential
 Execution:     gated - every tools/call answers 401 Missing Authorization header
 Tools:         23
@@ -14577,9 +14577,9 @@ Publisher:     Projexion (projexion.io)
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> with no credential answered <strong>200</strong> as <code>projexion-mcp</code> version <strong>1.0.0</strong> on protocol <strong>2025-06-18</strong> with capabilities for tools, resources (with subscribe), prompts, logging and completions. Its instructions name the product's assistant: users call Projexion <strong>Iris</strong>, and a request addressed to Iris is the same request.</p>
 <p><code>tools/list</code> answered <strong>200</strong> with <strong>23</strong> tools. <code>resources/list</code> answered <strong>200</strong> with exactly <strong>one</strong>, and it is not a data resource:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;uri&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;ui://projexion/widget-view&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Projexion widget&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;mimeType&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;text/html;profile=mcp-app&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Draws a Projexion chart, table or value exactly as the Projexion web app draws it, or shows a saved html report with a Print button.&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"uri"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ui://projexion/widget-view"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Projexion widget"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"mimeType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"text/html;profile=mcp-app"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Draws a Projexion chart, table or value exactly as the Projexion web app draws it, or shows a saved html report with a Print button."</span><span class="p">}</span>
 </code></pre></div>
 <p>The first execution attempt, <code>tools/call</code> on <code>list_accounts</code> with an empty argument object, answered <strong>401</strong> with <code>Missing Authorization header</code>. So this is a discovery-open, execution-gated endpoint: an agent can read the whole capability surface before holding a credential, and cannot read a single project number without one.</p>
 <h2 id="the-23-tools-grouped-by-what-they-answer">The 23 tools, grouped by what they answer<a class="headerlink" href="#the-23-tools-grouped-by-what-they-answer" title="Anchor link to this section">&para;</a></h2>

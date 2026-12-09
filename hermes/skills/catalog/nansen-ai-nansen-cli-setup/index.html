@@ -14565,7 +14565,7 @@
 <p>The skills.sh index lists 74 listings, but the current tree carries 33 skill folders under skills/<name>/SKILL.md; the other 41 indexed listings have no matching directory. One of the eight most-installed listings, nansen-web-fetcher, is among those without a current SKILL.md.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>nansen-cli
-npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>nansen-ai/nansen-cli<span class="w"> </span>--skill<span class="w"> </span><span class="s2">&quot;*&quot;</span><span class="w"> </span>-y<span class="w">  </span><span class="c1"># install every agent skill, no prompts</span>
+npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>nansen-ai/nansen-cli<span class="w"> </span>--skill<span class="w"> </span><span class="s2">"*"</span><span class="w"> </span>-y<span class="w">  </span><span class="c1"># install every agent skill, no prompts</span>
 </code></pre></div>
 <p>Without <code>--skill "*" -y</code>, <code>skills add</code> opens a picker: space selects a skill, enter confirms. Authenticate with <code>nansen login</code> (browser approval and a saved session), or set <code>NANSEN_API_KEY</code> on a server, in a container, or in CI.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

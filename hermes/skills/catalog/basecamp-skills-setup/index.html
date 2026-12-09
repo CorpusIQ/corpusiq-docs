@@ -14638,7 +14638,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Read the Basecamp skill and confirm the CLI is authenticated:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/basecamp/skills/main/skills/basecamp/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/basecamp/skills/main/skills/basecamp-doctor/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/basecamp/skills/main/skills/basecamp-doctor/SKILL.md
 basecamp<span class="w"> </span>--version
 </code></pre></div>
 <p>Skill paths are flat under <code>skills/&lt;name&gt;/SKILL.md</code>. The CLI itself is what carries the behaviour, so a version mismatch shows up there before it shows up in the skill.</p>

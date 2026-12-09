@@ -14737,8 +14737,8 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <span class="w">         </span>skills/coralogix-docs/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/cx-alerts/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>.claude/skills/add-skill/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/coralogix/cx-cli/master/</span><span class="nv">$p</span><span class="s2">&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/coralogix/cx-cli/master/</span><span class="nv">$p</span><span class="s2">"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>Expect four <code>200</code> lines. Review a skill before install with the same URL, for example <code>https://raw.githubusercontent.com/coralogix/cx-cli/master/skills/cx-telemetry-querying/SKILL.md</code>: the frontmatter carries <code>name</code>, a description written as trigger phrases, and a <code>metadata.version</code>, and the body names the exact <code>cx</code> subcommands the agent is expected to run. Read those subcommand lists against <code>cx --help</code> on the installed binary, because the skill tells the agent to compose commands and a renamed subcommand fails at run time rather than at load time.</p>

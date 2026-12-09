@@ -14565,8 +14565,8 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>List the skills before installing, then copy all 32 for the selected agent from a project root:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--list
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>--copy<span class="w"> </span>--yes
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--copy<span class="w"> </span>--yes
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>--copy<span class="w"> </span>--yes
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--copy<span class="w"> </span>--yes
 </code></pre></div>
 <p>Project scope is the default; add <code>--global</code> to install into the agent's user-level skills directory instead. To copy a single skill, name it with <code>--skill</code>, for example:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--skill<span class="w"> </span>splunk-search<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--copy<span class="w"> </span>--yes
@@ -14646,7 +14646,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>List the available skills, then confirm the repository is reachable:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>splunk/splunk-agent-skills<span class="w"> </span>--list
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/splunk/splunk-agent-skills/main/skills/splunk-search/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/splunk/splunk-agent-skills/main/skills/splunk-search/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified Nov 18, 2026) - re-check the security pages on skills.sh before production use:</p>

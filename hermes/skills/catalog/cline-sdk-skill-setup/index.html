@@ -14642,19 +14642,19 @@ ln<span class="w"> </span>-s<span class="w"> </span>~/sdk-skill/skill/cline-sdk<
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-02, and so did the Agent reference it points at:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skill/cline-sdk/SKILL.md<span class="w"> </span>skill/cline-sdk/references/agent/REFERENCE.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/cline/sdk-skill/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/cline/sdk-skill/main/</span><span class="nv">$p</span><span class="s2">"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>After a clone, confirm the reference tree arrived whole. This is the check that matters, since <code>SKILL.md</code> is a set of pointers:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/cline/sdk-skill.git<span class="w"> </span>/tmp/cline-sdk-skill
-find<span class="w"> </span>/tmp/cline-sdk-skill/skill<span class="w"> </span>-name<span class="w"> </span><span class="s1">&#39;*.md&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+find<span class="w"> </span>/tmp/cline-sdk-skill/skill<span class="w"> </span>-name<span class="w"> </span><span class="s1">'*.md'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 ls<span class="w"> </span>/tmp/cline-sdk-skill/skill/cline-sdk/references
 head<span class="w"> </span>-4<span class="w"> </span>/tmp/cline-sdk-skill/skill/cline-sdk/SKILL.md
 </code></pre></div>
 <p>The file count should print 16, one manifest plus fifteen references, and the listing should show <code>agent</code>, <code>clinecore</code>, <code>events</code>, <code>multi-agent</code>, <code>plugins</code>, <code>production</code>, <code>providers</code>, <code>scheduling</code> and <code>tools</code>. On the installed copy:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/cline-sdk/references/agent
-grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;references/&#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/cline-sdk/SKILL.md
+grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'references/'</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/cline-sdk/SKILL.md
 </code></pre></div>
 <p>The agent folder should hold <code>REFERENCE.md</code>, <code>api.md</code>, <code>patterns.md</code> and <code>gotchas.md</code>, and the grep should return a non-zero count of pointers. A copy with the manifest alone loads and then answers questions with no detail behind them.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

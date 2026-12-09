@@ -14685,8 +14685,8 @@ curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubuserc
 </code></pre></div>
 <p>The first should open with frontmatter naming <code>angular-developer</code>, a <code>license: MIT</code> line, <code>metadata.author: Copyright 2026 Google LLC</code>, <code>version: '1.0'</code>, and a description that lists the trigger surface: reactivity, queries, forms, DI, routing, SSR, ARIA, styling, testing, naming and CLI. The second should open with <code>name: reference-core</code> and a description that scopes it to <code>packages/core</code> and says you must use it before working there.</p>
 <p>To confirm what the documented mirror actually ships, ask GitHub for the tree rather than trusting the README:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;https://api.github.com/repos/angular/skills/git/trees/main?recursive=1&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;SKILL.md&quot;</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span><span class="s2">"https://api.github.com/repos/angular/skills/git/trees/main?recursive=1"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s2">"SKILL.md"</span>
 </code></pre></div>
 <p>That returned 2 on 2026-11-08: <code>angular-developer/SKILL.md</code> and <code>angular-new-app/SKILL.md</code>. It is the mirror, not the framework repo, so five of the seven indexed skills are not in it.</p>
 <p>After copying into a harness, check that the reference files travelled with the skill (adjust the path to wherever your harness reads skills):</p>

@@ -14575,7 +14575,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 /plugin<span class="w"> </span>install<span class="w"> </span>cc-skills-golang@samber
 </code></pre></div>
 <p>Two other clients get their own plugin route. Gemini CLI installs the repository as an extension and updates with gemini extensions update. Codex installs a plugin from github:samber/cc-skills. Cursor, Copilot, OpenCode, Antigravity and Openclaw are handled by cloning the repository into each client's discovery directory, and the README gives the exact path per client, for example ~/.cursor/skills/cc-skills-golang or ~/.openclaw/skills/cc-skills-golang. The clone route is also the honest fallback when a client has no plugin system.</p>
-<p>The repository ships one extra routing file outside the skills tree. rules/golang-always.mdc sets alwaysApply to true for <strong>/*.go, </strong>/go.mod, <strong>/go.sum and </strong>/go.work, and embeds the same table that maps a task intent to a primary and a set of secondary skills. That is the file to copy if the client reads Cursor style rule files instead of skill directories.</p>
+<p>The repository ships one extra routing file outside the skills tree. rules/golang-always.mdc sets alwaysApply to true for **/*.go, **/go.mod, **/go.sum and **/go.work, and embeds the same table that maps a task intent to a primary and a set of secondary skills. That is the file to copy if the client reads Cursor style rule files instead of skill directories.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <p>The 24 listings at or above 40,928 installs are in the table below, with the remaining 22 described after it.</p>
 <table>

@@ -14585,9 +14585,9 @@ Tools:       10
 Site:        provecart.com
 </code></pre></div>
 <p>A keyless <code>initialize</code> answered <strong>HTTP 200</strong> as <code>provecart</code> <strong>1.0.2</strong> and <code>tools/list</code> returned all <strong>10</strong> tools, so the surface was driven rather than quoted. <strong>The evidence tier is stated rather than implied:</strong> the two tools that publish reference data were called live and returned real payloads (the scoreboard and the certification programme), and the three check tools answered with a refusal that names what they need, quoted verbatim below, so the check payload is schema-read and not measured.</p>
-<div class="highlight"><pre><span></span><code>{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;This tool requires an integrator API key:
+<div class="highlight"><pre><span></span><code>{"content":[{"type":"text","text":"This tool requires an integrator API key:
  send it in the X-API-Key header of the MCP request.
- Contact ProveCart (hello@provecart.com) for a key.&quot;}],&quot;isError&quot;:true}
+ Contact ProveCart (hello@provecart.com) for a key."}],"isError":true}
 </code></pre></div>
 <h2 id="the-verdict-is-three-valued-and-the-schema-says-why">The verdict is three-valued, and the schema says why<a class="headerlink" href="#the-verdict-is-three-valued-and-the-schema-says-why" title="Anchor link to this section">&para;</a></h2>
 <p><code>provecart_check_order</code>, <code>provecart_check_booking</code> and <code>provecart_check_reservation</code> each take a <strong>mandate</strong> (the customer's instruction) or a <code>mandate_id</code>, plus the cart, booking or reservation the agent assembled, and return one of three answers:</p>

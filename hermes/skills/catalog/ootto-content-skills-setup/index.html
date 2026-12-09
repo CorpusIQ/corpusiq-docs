@@ -14642,7 +14642,7 @@ bash<span class="w"> </span>claude-content-skills/install.sh
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe one skill on the <code>main</code> branch before installing. It returns 200:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/ootto-ai/claude-content-skills/main/skills/reel-analyzer/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/ootto-ai/claude-content-skills/main/skills/reel-analyzer/SKILL.md
 </code></pre></div>
 <p>Then install the whole set as a plugin or copy a single skill:</p>
 <div class="highlight"><pre><span></span><code>/plugin<span class="w"> </span>marketplace<span class="w"> </span>add<span class="w"> </span>Ootto-AI/claude-content-skills

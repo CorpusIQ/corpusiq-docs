@@ -14580,7 +14580,7 @@
 <li>An LLM API key for the agent itself.</li>
 </ul>
 <p>The endpoint can also be created without the skills, from the Context app in the dashboard or from the CLI, which prints the MCP URL:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>sanity@latest<span class="w"> </span>context<span class="w"> </span>mcp<span class="w"> </span>create<span class="w"> </span>&lt;name&gt;<span class="w"> </span>--title<span class="w"> </span><span class="s2">&quot;&lt;title&gt;&quot;</span><span class="w"> </span>--organization<span class="w"> </span>&lt;organizationId&gt;<span class="w"> </span>--project<span class="w"> </span>&lt;projectId&gt;<span class="w"> </span>--dataset<span class="w"> </span>&lt;dataset&gt;
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>sanity@latest<span class="w"> </span>context<span class="w"> </span>mcp<span class="w"> </span>create<span class="w"> </span>&lt;name&gt;<span class="w"> </span>--title<span class="w"> </span><span class="s2">"&lt;title&gt;"</span><span class="w"> </span>--organization<span class="w"> </span>&lt;organizationId&gt;<span class="w"> </span>--project<span class="w"> </span>&lt;projectId&gt;<span class="w"> </span>--dataset<span class="w"> </span>&lt;dataset&gt;
 </code></pre></div>
 <p>That URL has the shape <code>https://api.sanity.io/v2026-11-03/context/organizations/:organizationId/mcp/:endpointName</code>. Any MCP-compatible framework can connect to it with an <code>Authorization: Bearer</code> header carrying the organization token; the README shows the Vercel AI SDK version and tells you to keep the token server-side. The Studio plugin that older guides describe was removed in 3.0.0, and the README links a migration guide for anyone still on it.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14667,10 +14667,10 @@
 </code></pre></div>
 <p>The endpoint itself is verifiable without the skills. The README's troubleshooting section gives the check, and a tool list in the response means the token and URL are both good:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>https://api.sanity.io/v2026-11-03/context/organizations/:organizationId/mcp/:endpointName<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Authorization: Bearer </span><span class="nv">$SANITY_ORG_TOKEN</span><span class="s2">&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Accept: application/json, text/event-stream&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Content-Type: application/json&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-d<span class="w"> </span><span class="s1">&#39;{&quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;method&quot;: &quot;tools/list&quot;, &quot;id&quot;: 1}&#39;</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$SANITY_ORG_TOKEN</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Accept: application/json, text/event-stream"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Content-Type: application/json"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-d<span class="w"> </span><span class="s1">'{"jsonrpc": "2.0", "method": "tools/list", "id": 1}'</span>
 </code></pre></div>
 <p>A 401 means the token is missing, malformed, or from a different organization. A 403 with JSON-RPC code <code>-32007</code> and <code>contextGrantRequired</code> means the token is a project token rather than an organization token with Context permissions.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

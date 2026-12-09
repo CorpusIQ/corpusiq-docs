@@ -14569,8 +14569,8 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>gokapso/agent-skills
 </code></pre></div>
 <p>Set the two environment variables before the skills are used, per the README's environment section:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">KAPSO_API_BASE_URL</span><span class="o">=</span><span class="s2">&quot;https://api.kapso.ai&quot;</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">KAPSO_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-api-key&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">KAPSO_API_BASE_URL</span><span class="o">=</span><span class="s2">"https://api.kapso.ai"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">KAPSO_API_KEY</span><span class="o">=</span><span class="s2">"your-api-key"</span>
 </code></pre></div>
 <p>The key comes from the Kapso web app at <code>app.kapso.ai</code>, and the README is explicit that the base URL is the host only, with no <code>/platform/v1</code> suffix. If the CLI route is the one you want, the README says to start with <code>kapso login</code> and <code>kapso status</code>; the CLI itself is installed from npm as <code>npm install -g @kapso/cli</code>, a line that appears in the <code>automate-whatsapp</code> skill rather than in the README.</p>
 <p>Hermes is not a target the skills CLI writes to, so the durable route for this profile is a directory copy from a clone into <code>~/.hermes/profiles/corpusiq/skills/&lt;name&gt;/</code>. Copy the whole directory and not the markdown alone: <code>integrate-whatsapp</code> needs its <code>scripts/</code> and <code>references/</code>, and <code>integrate-whatsapp-calling</code> is almost entirely <code>references/calling-api.md</code>, <code>references/providers.md</code> and <code>references/native-artifacts.md</code>. The three script-bearing skills also expect their npm dependencies, installed once inside the skill directory with the <code>npm i</code> line each one documents, and <code>automate-whatsapp</code> additionally documents <code>npm install --save-dev @kapso/workflows</code> for local workflow source.</p>
@@ -14653,11 +14653,11 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>All three raw paths below returned 200 on branch master when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} integrate\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} integrate\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/gokapso/agent-skills/master/skills/integrate-whatsapp/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} observe\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} observe\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/gokapso/agent-skills/master/skills/observe-whatsapp/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} calling\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} calling\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/gokapso/agent-skills/master/skills/integrate-whatsapp-calling/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> three times. Read the <code>SKILL.md</code> before installing, because the frontmatter <code>description</code> is the whole routing contract, and note that the branch is <code>master</code> here, not <code>main</code>: a URL rewritten to <code>main</code> returns 404.</p>

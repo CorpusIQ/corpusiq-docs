@@ -14666,8 +14666,8 @@ cp<span class="w"> </span>-R<span class="w"> </span>custom-plugin-java/skills/*<
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/java-spring-boot/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/java-testing/SKILL.md<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/java-jpa-hibernate/SKILL.md<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/pluginagentmarketplace/custom-plugin-java/main/</span><span class="nv">$p</span><span class="s2">&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/pluginagentmarketplace/custom-plugin-java/main/</span><span class="nv">$p</span><span class="s2">"</span>
 <span class="k">done</span>
 </code></pre></div>
 <ul>
@@ -14675,7 +14675,7 @@ cp<span class="w"> </span>-R<span class="w"> </span>custom-plugin-java/skills/*<
 <li>https://raw.githubusercontent.com/pluginagentmarketplace/custom-plugin-java/main/skills/java-testing/SKILL.md</li>
 </ul>
 <p>The frontmatter is the cheap sanity check: <code>name</code> should match the directory, <code>sasmp_version</code> should read 1.3.0, and <code>bond_type</code> should say PRIMARY_BOND for the eight primary skills. After the copy route, confirm what actually landed:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;^java-&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-c<span class="w"> </span><span class="s1">'^java-'</span>
 head<span class="w"> </span>-6<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/java-spring-boot/SKILL.md
 </code></pre></div>
 <p>A count of 12 is the expected result, one directory per indexed listing. If you installed the Claude Code plugin instead, restart the editor and check that the eight <code>java-development-assistant:</code> agents appear in the agent list.</p>

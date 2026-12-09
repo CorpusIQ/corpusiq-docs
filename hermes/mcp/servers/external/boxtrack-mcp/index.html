@@ -14550,7 +14550,7 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Endpoint:    https://box-track.com/mcp
 Server name: boxtrack 1.0.0
-Auth:        OAuth against a Supabase authorization server, scope &quot;email&quot;
+Auth:        OAuth against a Supabase authorization server, scope "email"
 Tools:       7 - two keyless, five that require a connected account
 Pricing:     free demo, then $1.58 to $8.25 a month billed yearly
 </code></pre></div>
@@ -14558,7 +14558,7 @@ Pricing:     free demo, then $1.58 to $8.25 a month billed yearly
 <p><code>initialize</code> and <code>tools/list</code> answer <strong>200</strong> with no credential, and the tool inventory is public:</p>
 <div class="highlight"><pre><span></span><code>show_home_inventory        entry count, pieces, totals, a per-room breakdown, a widget
 home_inventory_checklist   the room-by-room list of what to photograph and record
-find_my_stuff              account - &quot;where are my passports?&quot;
+find_my_stuff              account - "where are my passports?"
 show_my_box                account - what is in one box
 my_boxes                   account - the box list
 my_inventory_value         account - what the stuff is worth
@@ -14596,26 +14596,26 @@ list_my_items              account - items by tag, fragile, shipping, sell
 <p>Every figure reproduces by hand: 1,400 + 1,300 + (120 x 8 = 960) = 3,660; (12 x 6 = 72) + 320 = 392; and 3,660 + 392 = 4,052, with pieces 1 + 1 + 120 + 12 + 1 = 135. <strong><code>value</code> is a per-unit price multiplied by <code>quantity</code>, not a line total</strong>, which is the single thing to know before handing it a list: 120 books at $8 is $960, not $8. The prose answer also carries the hedge the product requires, <em>"The values are estimates"</em>, and the response ships a <code>link</code> with its own UTM parameters and a standing instruction for the model to offer the free account.</p>
 <h2 id="the-refusal-this-catalogue-will-copy">The refusal this catalogue will copy<a class="headerlink" href="#the-refusal-this-catalogue-will-copy" title="Anchor link to this section">&para;</a></h2>
 <p>Every account tool answers <strong>HTTP 200</strong> with <code>isError: true</code> and a payload built to be acted on rather than parsed as a failure:</p>
-<div class="highlight"><pre><span></span><code><span class="nt">&quot;structuredContent&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;view&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;connect&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;signup&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://box-track.com/?try&amp;utm_source=ai_app...&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;app&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://box-track.com/?utm_source=ai_app...&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;season&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;holiday&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;label&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Holiday season&quot;</span><span class="p">,</span>
-<span class="w">             </span><span class="nt">&quot;line&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Year-end is the best time to update your home inventory for insurance.&quot;</span><span class="p">,</span>
-<span class="w">             </span><span class="nt">&quot;search&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;holiday decorations&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="nt">"structuredContent"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"view"</span><span class="p">:</span><span class="w"> </span><span class="s2">"connect"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"signup"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://box-track.com/?try&amp;utm_source=ai_app..."</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"app"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://box-track.com/?utm_source=ai_app..."</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"season"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"holiday"</span><span class="p">,</span><span class="w"> </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Holiday season"</span><span class="p">,</span>
+<span class="w">             </span><span class="nt">"line"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Year-end is the best time to update your home inventory for insurance."</span><span class="p">,</span>
+<span class="w">             </span><span class="nt">"search"</span><span class="p">:</span><span class="w"> </span><span class="s2">"holiday decorations"</span><span class="p">}</span>
 <span class="p">},</span>
-<span class="nt">&quot;_meta&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;mcp/www_authenticate&quot;</span><span class="p">:</span>
-<span class="w">  </span><span class="p">[</span><span class="s2">&quot;Bearer resource_metadata=\&quot;https://box-track.com/.well-known/oauth-protected-resource/mcp\&quot;,</span>
-<span class="s2">    error=\&quot;insufficient_scope\&quot;,</span>
-<span class="s2">    error_description=\&quot;Connect your BoxTrack account to see your own boxes\&quot;&quot;</span><span class="p">]}</span>
+<span class="nt">"_meta"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"mcp/www_authenticate"</span><span class="p">:</span>
+<span class="w">  </span><span class="p">[</span><span class="s2">"Bearer resource_metadata=\"https://box-track.com/.well-known/oauth-protected-resource/mcp\",</span>
+<span class="s2">    error=\"insufficient_scope\",</span>
+<span class="s2">    error_description=\"Connect your BoxTrack account to see your own boxes\""</span><span class="p">]}</span>
 </code></pre></div>
 <p>Four details are worth taking from it. The refusal is <strong>in band at the tool level</strong>, not a transport error, so the conversation continues and the person is told what to do. It carries the <strong>spec-shaped auth hint</strong> in <code>_meta</code> with the protected-resource URL, the <code>insufficient_scope</code> error and a sentence in plain English. It carries a <strong>machine-readable next step</strong> (<code>view</code>, <code>signup</code>, <code>app</code>), which is what lets a client render a Connect button instead of a paragraph. And it is <strong>seasonally personalised</strong>: during this pass the payload offered a holiday-season line and a suggested search, which means the refusal text is a marketing surface the vendor can change without shipping a new tool.</p>
 <p>The protected-resource document is one line and it is honest about what it grants:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://box-track.com/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://fvxliyrbicskvrbejgtb.supabase.co/auth/v1&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;email&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="s2">&quot;BoxTrack&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://box-track.com/chatgpt&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://box-track.com/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://fvxliyrbicskvrbejgtb.supabase.co/auth/v1"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"email"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="s2">"BoxTrack"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="s2">"https://box-track.com/chatgpt"</span><span class="p">}</span>
 </code></pre></div>
 <p><code>email</code> is the only scope. There is no <code>inventory:read</code>, so as with Utleio in this catalogue, the token establishes identity and the authorisation boundary is the connection itself. An operator auditing what an assistant can reach here has to look at the app's own account model, not the token.</p>
 <h2 id="mcp-apps-actually-shipped">MCP Apps, actually shipped<a class="headerlink" href="#mcp-apps-actually-shipped" title="Anchor link to this section">&para;</a></h2>

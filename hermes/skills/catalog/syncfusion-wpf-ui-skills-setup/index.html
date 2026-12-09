@@ -14746,7 +14746,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe two components on the <code>master</code> branch. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/syncfusion/wpf-ui-components-skills/master/skills/syncfusion-wpf-datagrid/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-10
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/syncfusion/wpf-ui-components-skills/master/skills/syncfusion-wpf-theming/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/syncfusion/wpf-ui-components-skills/master/skills/syncfusion-wpf-theming/SKILL.md
 </code></pre></div>
 <p>After installation, confirm 96 folders under <code>skills/</code>, each with a <code>SKILL.md</code>, and check that the ones you care about also carry a <code>references/</code> directory. The repository holds 792 files across those 96 skills, so most carry several reference files behind the entry point.</p>
 <p>There is no build step and no dependency in the install path, so a missing folder is a copy problem.</p>

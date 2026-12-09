@@ -14652,7 +14652,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Two skill files on <code>main</code>, both returning 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/wispbit-ai/skills/main/skills/python-expert-best-practices-code-review/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/wispbit-ai/skills/main/skills/sqlalchemy-alembic-expert-best-practices-code-review/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/wispbit-ai/skills/main/skills/sqlalchemy-alembic-expert-best-practices-code-review/SKILL.md
 </code></pre></div>
 <p>After installation, confirm 5 folders with one <code>SKILL.md</code> each. Because the repository documents no install command, verify the count rather than trusting the command: a partial install that silently picked up three of five skills will look fine until a review misses the migration entirely.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

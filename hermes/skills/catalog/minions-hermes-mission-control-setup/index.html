@@ -14698,7 +14698,7 @@
 <span class="w">    </span><span class="nt">max_tasks</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">5</span>
 
 <span class="nt">notifications</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">telegram_topic</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;CorpusIQ</span><span class="nv"> </span><span class="s">Team/2&quot;</span>
+<span class="w">  </span><span class="nt">telegram_topic</span><span class="p">:</span><span class="w"> </span><span class="s">"CorpusIQ</span><span class="nv"> </span><span class="s">Team/2"</span>
 <span class="w">  </span><span class="nt">on_complete</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 <span class="w">  </span><span class="nt">on_error</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </code></pre></div>
@@ -14707,7 +14707,7 @@
 <p>The mission control skill runs as a slash command inside a session; the flags below are passed to the agent as instruction text. Scheduled dispatches use the Hermes cron CLI.</p>
 <h3 id="dispatch-a-swarm-task">Dispatch a Swarm Task<a class="headerlink" href="#dispatch-a-swarm-task" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/minions-hermes-mission-control \
-  --dispatch &quot;Research top 5 AI agent trends for Q3 2026&quot; \
+  --dispatch "Research top 5 AI agent trends for Q3 2026" \
   --agents corpusiq-growth,corpusiq-research \
   --board trends-research
 </code></pre></div>
@@ -14772,24 +14772,24 @@
 </ul>
 <h3 id="example-overnight-content-sweep">Example: Overnight Content Sweep<a class="headerlink" href="#example-overnight-content-sweep" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/minions-hermes-mission-control \
-  --dispatch &quot;Full overnight sweep: skills.sh + social mining + email check&quot; \
+  --dispatch "Full overnight sweep: skills.sh + social mining + email check" \
   --agents corpusiq-growth,corpusiq-research \
   --strategy scatter \
   --board overnight-sweep
 </code></pre></div>
 <p>To repeat it nightly, schedule the dispatch with the Hermes cron CLI:</p>
-<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;0 2 * * *&quot;</span><span class="w"> </span><span class="s2">&quot;full overnight sweep: skills.sh + social mining + email check&quot;</span><span class="w"> </span>--skill<span class="w"> </span>minions-hermes-mission-control
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"0 2 * * *"</span><span class="w"> </span><span class="s2">"full overnight sweep: skills.sh + social mining + email check"</span><span class="w"> </span>--skill<span class="w"> </span>minions-hermes-mission-control
 </code></pre></div>
 <hr />
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># List active boards</span>
-hermes<span class="w"> </span>-s<span class="w"> </span>minions-hermes-mission-control<span class="w"> </span>-z<span class="w"> </span><span class="s2">&quot;--boards&quot;</span>
+hermes<span class="w"> </span>-s<span class="w"> </span>minions-hermes-mission-control<span class="w"> </span>-z<span class="w"> </span><span class="s2">"--boards"</span>
 
 <span class="c1"># Test with a simple dispatch</span>
-hermes<span class="w"> </span>-s<span class="w"> </span>minions-hermes-mission-control<span class="w"> </span>-z<span class="w"> </span><span class="s1">&#39;--dispatch &quot;Self-test: echo hello and return&quot; --agents corpusiq-growth --board test-board&#39;</span>
+hermes<span class="w"> </span>-s<span class="w"> </span>minions-hermes-mission-control<span class="w"> </span>-z<span class="w"> </span><span class="s1">'--dispatch "Self-test: echo hello and return" --agents corpusiq-growth --board test-board'</span>
 
 <span class="c1"># Check result</span>
-hermes<span class="w"> </span>-s<span class="w"> </span>minions-hermes-mission-control<span class="w"> </span>-z<span class="w"> </span><span class="s2">&quot;--board test-board --aggregate&quot;</span>
+hermes<span class="w"> </span>-s<span class="w"> </span>minions-hermes-mission-control<span class="w"> </span>-z<span class="w"> </span><span class="s2">"--board test-board --aggregate"</span>
 </code></pre></div>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Anchor link to this section">&para;</a></h2>

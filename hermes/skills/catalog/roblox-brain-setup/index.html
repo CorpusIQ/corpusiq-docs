@@ -14789,8 +14789,8 @@
 <p>Confirm the raw entry point is reachable on main before you install, using paths from the repository tree. All four below returned 200 when this guide was written:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>p<span class="w"> </span><span class="k">in</span><span class="w"> </span>skills/core/roblox-architecture<span class="w"> </span>skills/core/roblox-security<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>skills/tools/roblox-publish-checklist<span class="w"> </span>skills/gameplay/roblox-gui<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} </span><span class="nv">$p</span><span class="s2">\n&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span><span class="s2">&quot;https://raw.githubusercontent.com/TabooHarmony/roblox-brain/main/</span><span class="nv">$p</span><span class="s2">/SKILL.md&quot;</span>
+<span class="w">  </span>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} </span><span class="nv">$p</span><span class="s2">\n"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span><span class="s2">"https://raw.githubusercontent.com/TabooHarmony/roblox-brain/main/</span><span class="nv">$p</span><span class="s2">/SKILL.md"</span>
 <span class="k">done</span>
 </code></pre></div>
 <p>That loop doubles as the drift check the Limitations section describes. Swap in an indexed name that has no directory, such as <code>skills/core/roblox-testing</code>, and the same URL returns 404, which is how you separate a live skill from a stale listing.</p>

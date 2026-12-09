@@ -14533,17 +14533,17 @@ Pricing:     $99 per venue per month billed yearly ($1,188 a year), 30-day trial
 </code></pre></div>
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> with no credential answers <strong>401</strong>, and the refusal is a bearer challenge that names its own documentation:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer error=&quot;invalid_token&quot;,
-  error_description=&quot;Authentication required&quot;,
-  resource_metadata=&quot;https://mcp.spacestack.io/.well-known/oauth-protected-resource/mcp&quot;
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer error="invalid_token",
+  error_description="Authentication required",
+  resource_metadata="https://mcp.spacestack.io/.well-known/oauth-protected-resource/mcp"
 </code></pre></div>
 <p>The protected-resource document at that exact path answers <strong>200</strong>:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="s2">&quot;https://mcp.spacestack.io/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:[</span><span class="s2">&quot;https://mcp.spacestack.io&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;spacestack:read&quot;</span><span class="p">,</span><span class="s2">&quot;spacestack:write&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="s2">&quot;Spacestack&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="s2">&quot;https://www.spacestack.io/help-center/ai-assistants&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="s2">"https://mcp.spacestack.io/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:[</span><span class="s2">"https://mcp.spacestack.io"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:[</span><span class="s2">"spacestack:read"</span><span class="p">,</span><span class="s2">"spacestack:write"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:[</span><span class="s2">"header"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="s2">"Spacestack"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="s2">"https://www.spacestack.io/help-center/ai-assistants"</span><span class="p">}</span>
 </code></pre></div>
 <p>Two scopes, and the split is the one that matters to an operator: read means read, write means create and update. The authorization server is the MCP host itself, and its RFC 8414 document answers <strong>200</strong> with authorization code and refresh grants, a dynamic registration endpoint, and <code>none</code>, <code>client_secret_post</code> and <code>client_secret_basic</code> as token endpoint methods, so a desktop client can register itself without a manual key. That is four measured hops and no hand-written client secret anywhere in the chain, which is the cleanest outcome for a client that supports remote OAuth and a dead end for one that does not: this endpoint has no API-key path published.</p>
 <p>The bare well-known route without the <code>/mcp</code> suffix answers <strong>404</strong>, so a client that trims the suffix will fail at the discovery step rather than at the token step. Worth knowing before blaming the vendor for a credential problem.</p>

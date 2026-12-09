@@ -14518,7 +14518,7 @@
 <div class="highlight"><pre><span></span><code>Server type:   Remote, Streamable HTTP
 Endpoint:      https://mcp.pagaconquickpay.com/mcp
 Auth:          OAuth (sign in with the merchant email, authorise in the browser);
-               an x-switch-key &quot;&lt;merchant&gt;:&lt;api_key&gt;&quot; header is the alternative
+               an x-switch-key "&lt;merchant&gt;:&lt;api_key&gt;" header is the alternative
 Scope:         cobros - one scope, declared by the protected-resource document
 Tools:         33, Spanish names and Spanish titles
 Modes:         test by default; production only on an approved merchant account
@@ -14526,8 +14526,8 @@ Moves money:   never - no send, pay, transfer or refund tool exists
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>POST https://mcp.pagaconquickpay.com/mcp</code> with a JSON-RPC <code>initialize</code> and no credential answered <strong>401</strong>, and the body is the most useful refusal message in this week's sweep:</p>
-<div class="highlight"><pre><span></span><code>{&quot;error&quot;:&quot;unauthorized&quot;,&quot;detalle&quot;:&quot;Conecta QuickPay con OAuth (tu IA abre la
- autorización) o manda x-switch-key \&quot;&lt;comercio&gt;:&lt;api_key&gt;\&quot;.&quot;}
+<div class="highlight"><pre><span></span><code>{"error":"unauthorized","detalle":"Conecta QuickPay con OAuth (tu IA abre la
+ autorización) o manda x-switch-key \"&lt;comercio&gt;:&lt;api_key&gt;\"."}
 </code></pre></div>
 <p>So the endpoint states its own two paths in Spanish, at the transport, before any tool list. The protected-resource document at <code>/.well-known/oauth-protected-resource/mcp</code> answered <strong>200</strong> and named the resource, the authorisation server on the same host, exactly <strong>one</strong> scope (<code>cobros</code>), <code>bearer_methods_supported: ["header"]</code>, the resource name <code>QuickPay</code> and the documentation URL. A client that follows the OAuth discovery flow can build the whole authorisation from that document; a client that cannot still has the merchant-key header as a documented fallback.</p>
 <p>The authorisation itself is email-based rather than a password form: the client opens a QuickPay page, the operator types the merchant email, a single-use link arrives that expires in <strong>15 minutes</strong> and must be opened in the same browser, then the operator reviews what the AI may do, picks the merchant if there are several, picks test or production, and authorises. Production is only offered when the account is approved <strong>and</strong> the client is one of the known applications (Claude, ChatGPT, Cursor, or a command-line client such as Claude Code); an unrecognised application can connect in test mode only, and the page says why.</p>
@@ -14604,10 +14604,10 @@ Moves money:   never - no send, pay, transfer or refund tool exists
 <div class="highlight"><pre><span></span><code>claude mcp add --transport http quickpay https://mcp.pagaconquickpay.com/mcp
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;quickpay&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.pagaconquickpay.com/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"quickpay"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.pagaconquickpay.com/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

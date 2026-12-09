@@ -14565,8 +14565,8 @@
 <p>The single indexed ccc skill teaches an agent to run ccc init, ccc index, and ccc search on its own, keeping the index fresh as the code changes. The same repository is a Claude Code and Grok plugin marketplace plus an MCP server (ccc mcp), and the CLI also works standalone. The repo is Apache-2.0, actively maintained, and advertises roughly 70% token savings.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the CLI. The <code>[full]</code> extra bundles local sentence-transformers embeddings (no API key); the slim package uses LiteLLM cloud embeddings and needs an API key.</p>
-<div class="highlight"><pre><span></span><code>pipx<span class="w"> </span>install<span class="w"> </span><span class="s1">&#39;cocoindex-code[full]&#39;</span><span class="w">          </span><span class="c1"># batteries included (local embeddings)</span>
-uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span><span class="s1">&#39;cocoindex-code[full]&#39;</span>
+<div class="highlight"><pre><span></span><code>pipx<span class="w"> </span>install<span class="w"> </span><span class="s1">'cocoindex-code[full]'</span><span class="w">          </span><span class="c1"># batteries included (local embeddings)</span>
+uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span><span class="s1">'cocoindex-code[full]'</span>
 </code></pre></div>
 <p>Install the ccc skill so your agent runs indexing and search on its own:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>cocoindex-io/cocoindex-code
@@ -14578,7 +14578,7 @@ uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </
 <p>The CLI also serves MCP directly (<code>ccc mcp</code>), or works standalone:</p>
 <div class="highlight"><pre><span></span><code>ccc<span class="w"> </span>init
 ccc<span class="w"> </span>index
-ccc<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;authentication logic&quot;</span>
+ccc<span class="w"> </span>search<span class="w"> </span><span class="s2">"authentication logic"</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -14645,7 +14645,7 @@ ccc<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;
 <p>Confirm the index and health:</p>
 <div class="highlight"><pre><span></span><code>ccc<span class="w"> </span>init
 ccc<span class="w"> </span>index
-ccc<span class="w"> </span>search<span class="w"> </span><span class="s2">&quot;authentication logic&quot;</span>
+ccc<span class="w"> </span>search<span class="w"> </span><span class="s2">"authentication logic"</span>
 ccc<span class="w"> </span>doctor
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

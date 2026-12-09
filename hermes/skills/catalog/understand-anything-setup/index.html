@@ -14684,20 +14684,20 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/ua/understand-anything-
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw paths below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/understand-anything-plugin/skills/understand/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.sh
 </code></pre></div>
 <p>After a clone, confirm the nine skills and read the frontmatter the runtime routes on:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/Egonex-AI/Understand-Anything.git<span class="w"> </span>/tmp/ua
 ls<span class="w"> </span>-d<span class="w"> </span>/tmp/ua/understand-anything-plugin/skills/*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 head<span class="w"> </span>-4<span class="w"> </span>/tmp/ua/understand-anything-plugin/skills/understand/SKILL.md
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">&#39;understand-dashboard\|\.ua/knowledge-graph&#39;</span><span class="w"> </span>/tmp/ua/README.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-5
+grep<span class="w"> </span>-n<span class="w"> </span><span class="s1">'understand-dashboard\|\.ua/knowledge-graph'</span><span class="w"> </span>/tmp/ua/README.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-5
 </code></pre></div>
 <p>The count should print 9, and <code>head</code> should show <code>name: understand</code> with an <code>argument-hint</code> listing the path and flag options. Once installed, the real check is the artefact:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>.ua/knowledge-graph.json
-python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;import json;d=json.load(open(&#39;.ua/knowledge-graph.json&#39;));print(list(d)[:6])&quot;</span>
+python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import json;d=json.load(open('.ua/knowledge-graph.json'));print(list(d)[:6])"</span>
 </code></pre></div>
 <p>A graph file that parses and carries nodes and edges is the proof the pipeline ran. If <code>/understand</code> reports success and no file appears, check the data directory name, because a pre-existing <code>.understand-anything/</code> directory takes precedence over <code>.ua/</code>.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

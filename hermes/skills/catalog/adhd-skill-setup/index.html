@@ -14569,16 +14569,16 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>UditAkhourii/adhd
 </code></pre></div>
 <p>Then invoke it explicitly, or let it trigger on ideation intents:</p>
-<div class="highlight"><pre><span></span><code>/adhd &quot;your problem&quot;
+<div class="highlight"><pre><span></span><code>/adhd "your problem"
 </code></pre></div>
 <p>The same loop exists as a standalone tool for use outside a skill-aware harness, or in batch. It needs Node 18 or newer:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>adhd-agent
-adhd<span class="w"> </span><span class="s2">&quot;design a rate limiter that survives a leader election&quot;</span>
+adhd<span class="w"> </span><span class="s2">"design a rate limiter that survives a leader election"</span>
 </code></pre></div>
 <p>As a library, the loop is importable and returns structured results rather than prose:</p>
-<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">run</span><span class="p">,</span><span class="w"> </span><span class="nx">renderText</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;adhd-agent&quot;</span><span class="p">;</span>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">run</span><span class="p">,</span><span class="w"> </span><span class="nx">renderText</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"adhd-agent"</span><span class="p">;</span>
 
-<span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">run</span><span class="p">({</span><span class="w"> </span><span class="nx">problem</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;How should we shard this queue under bursty load?&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">framesPerRun</span><span class="o">:</span><span class="w"> </span><span class="kt">5</span><span class="p">,</span><span class="w"> </span><span class="nx">topK</span><span class="o">:</span><span class="w"> </span><span class="kt">3</span><span class="w"> </span><span class="p">});</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">run</span><span class="p">({</span><span class="w"> </span><span class="nx">problem</span><span class="o">:</span><span class="w"> </span><span class="s2">"How should we shard this queue under bursty load?"</span><span class="p">,</span><span class="w"> </span><span class="nx">framesPerRun</span><span class="o">:</span><span class="w"> </span><span class="kt">5</span><span class="p">,</span><span class="w"> </span><span class="nx">topK</span><span class="o">:</span><span class="w"> </span><span class="kt">3</span><span class="w"> </span><span class="p">});</span>
 <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">renderText</span><span class="p">(</span><span class="nx">result</span><span class="p">));</span>
 </code></pre></div>
 <p>The result carries <code>shortlist</code>, <code>nonObviousPick</code>, <code>traps</code>, <code>deepened</code> and <code>clusters</code> as separate fields, which is the difference between a brainstorm you can wire into a pipeline and a wall of text you have to re-parse.</p>
@@ -14656,7 +14656,7 @@ adhd<span class="w"> </span><span class="s2">&quot;design a rate limiter that su
 <p>After install, confirm the skill landed and, if you took the CLI route, that Node is new enough:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills/adhd
 node<span class="w"> </span>--version
-adhd<span class="w"> </span><span class="s2">&quot;name this function&quot;</span>
+adhd<span class="w"> </span><span class="s2">"name this function"</span>
 </code></pre></div>
 <p>The directory should hold <code>SKILL.md</code>. <code>node --version</code> should print 18 or higher, which is the floor the repository declares. The last command is a cheap end-to-end check: it should return a shortlist rather than a single answer, and if it returns one answer, the frames or the parallelism are not working.</p>
 <p>For a stricter check of the packaged implementation, the repository ships a test suite and a bench directory with recorded results, so <code>npm test</code> in a clone is a fair way to confirm the loop behaves as documented before you trust it in a pipeline.</p>

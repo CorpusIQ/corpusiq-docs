@@ -14607,8 +14607,8 @@ FAIL WooCommerce detected: We found no WooCommerce markers and no Store API at
      /wp-json/wc/store/v1; this may not be a WooCommerce store.
 FAIL Cart page: Cart returned 404 Not Found.
 FAIL Checkout page: Checkout returned 404 Not Found.
-FAIL Payment methods on checkout: We couldn&#39;t look for payment methods because
-     checkout didn&#39;t load properly.
+FAIL Payment methods on checkout: We couldn't look for payment methods because
+     checkout didn't load properly.
 </code></pre></div>
 <p>Two things in that output matter more than the verdict. First, the finding identifiers are stable (<code>reachable</code>, <code>https</code>, <code>redirects</code>, <code>woocommerce</code>, <code>cart</code>, <code>checkout</code>, <code>payment</code>), which means an agent can diff two audits of the same store over time instead of re-reading prose. Second, the checkout and payment findings are <strong>causal</strong>: payment markers were not checked because checkout did not load, and the tool says so rather than reporting a payment failure it never observed.</p>
 <p>The typed output schema carries <code>status</code> (<code>checked</code>, <code>invalid_url</code>, <code>rate_limited</code>), <code>overall</code> (<code>pass</code>, <code>warn</code>, <code>fail</code>), a <code>summary</code>, the <code>findings</code> array and a <code>reportUrl</code>. The report is encoded in the link itself, so a shareable read-only page exists without anything being stored server-side.</p>

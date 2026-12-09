@@ -14589,7 +14589,7 @@
 <p>Markan puts the assumption where it can be read. It is Steam data on roughly 200,000 games and DLC, and the part worth a page is that its most consequential tool publishes its own formula, so the estimate can be checked instead of believed.</p>
 <div class="highlight"><pre><span></span><code>Server type:   remote Streamable HTTP (hosted)
 Endpoint:      https://api.markan.games/mcp
-Server:        markan, title &quot;Markan: Steam market data&quot;
+Server:        markan, title "Markan: Steam market data"
 Protocol:      2025-06-18
 Auth:          none
 Tools:         4 (find_games, search_games, get_games, estimate_sales)
@@ -14632,8 +14632,8 @@ Listed on:     the mcp.so submission queue as #7511
 </tbody>
 </table>
 <p>The filter set on <code>find_games</code> is the useful part for research. This call asked for every game tagged both Cozy and Farming Sim, released since 2022, priced between 10 and 25 dollars, with at least 100 reviews:</p>
-<div class="highlight"><pre><span></span><code>find_games(tags=[&quot;Cozy&quot;,&quot;Farming Sim&quot;], released_after=&quot;2022-01-01&quot;,
-           min_price_usd=10, max_price_usd=25, min_reviews=100, sort=&quot;price&quot;)
+<div class="highlight"><pre><span></span><code>find_games(tags=["Cozy","Farming Sim"], released_after="2022-01-01",
+           min_price_usd=10, max_price_usd=25, min_reviews=100, sort="price")
 total_matches: 55, returned: 50
 first prices:  10.46, 10.77, 10.99, 11.40, 11.99, 11.99, 11.99, 12.99 ...
 </code></pre></div>

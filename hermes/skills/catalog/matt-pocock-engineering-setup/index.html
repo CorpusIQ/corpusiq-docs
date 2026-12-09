@@ -14734,7 +14734,7 @@
 <h3 id="step-2-configure-your-repo">Step 2: Configure your repo<a class="headerlink" href="#step-2-configure-your-repo" title="Anchor link to this section">&para;</a></h3>
 <p>Run the setup skill to configure your project's issue tracker, label vocabulary, and domain document layout. Invoke it from your agent session (it is a skill, not a shell workflow):</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Ask your agent, from the project directory:</span>
-<span class="c1"># &quot;run setup-matt-pocock-skills&quot;</span>
+<span class="c1"># "run setup-matt-pocock-skills"</span>
 
 <span class="c1"># Or generate the prompt for the skill without installing it</span>
 npx<span class="w"> </span>skills<span class="w"> </span>use<span class="w"> </span>mattpocock/skills@setup-matt-pocock-skills
@@ -14751,7 +14751,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mattpocock/skills@improve-codebase-architecture
 </code></pre></div>
 <h3 id="step-4-verify-installation">Step 4: Verify installation<a class="headerlink" href="#step-4-verify-installation" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">&quot;grilling|to-prd|to-issues|improve-codebase|setup-matt&quot;</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">"grilling|to-prd|to-issues|improve-codebase|setup-matt"</span>
 </code></pre></div>
 <p>All five should appear with their install counts.</p>
 <hr />

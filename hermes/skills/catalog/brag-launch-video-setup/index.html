@@ -14579,7 +14579,7 @@ codex<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> <
 /plugin<span class="w"> </span>install<span class="w"> </span>brag@brag
 </code></pre></div>
 <p>If there is no installer at hand, the README's fallback is a copy into the agent's skill directory:</p>
-<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>-a<span class="w"> </span>--exclude<span class="w"> </span><span class="s1">&#39;.DS_Store&#39;</span><span class="w"> </span>skills/brag/<span class="w"> </span>~/.claude/skills/brag/
+<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>-a<span class="w"> </span>--exclude<span class="w"> </span><span class="s1">'.DS_Store'</span><span class="w"> </span>skills/brag/<span class="w"> </span>~/.claude/skills/brag/
 </code></pre></div>
 <p>The requirements are listed plainly and they are not optional: Node.js 22 or newer, FFmpeg on <code>PATH</code>, and the Hyperframes CLI reachable through <code>npx hyperframes</code>. Check the last one before blaming the skill for a failed render:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>hyperframes<span class="w"> </span>doctor

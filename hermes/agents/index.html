@@ -14737,7 +14737,7 @@
 <p>Before an agent can work, its MCP connectors need to be authenticated. Run <code>hermes mcp add</code> to connect each server (discovery-first install), then <code>hermes mcp list</code> to confirm what is wired up. If a server uses OAuth, <code>hermes mcp login</code> forces re-authentication; <code>hermes mcp test</code> checks the connection. You only need to connect the services you actually use - skip connectors for platforms you don't have.</p>
 <h3 id="3-customize-the-cron-schedule">3. Customize the Cron Schedule<a class="headerlink" href="#3-customize-the-cron-schedule" title="Anchor link to this section">&para;</a></h3>
 <p>The sample cron schedules are sensible defaults but should be tuned to your timezone, working hours, and operational cadence. Edit them in your agent's profile configuration:</p>
-<div class="highlight"><pre><span></span><code><span class="c1"># edit a specific profile&#39;s config</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># edit a specific profile's config</span>
 hermes<span class="w"> </span>-p<span class="w"> </span>sales<span class="w"> </span>config<span class="w"> </span>edit
 
 <span class="c1"># or make it sticky, then edit</span>

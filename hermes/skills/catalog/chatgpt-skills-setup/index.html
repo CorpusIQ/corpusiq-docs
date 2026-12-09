@@ -14575,7 +14575,7 @@ python3<span class="w"> </span>verify_docs.py
 <span class="k">for</span><span class="w"> </span>d<span class="w"> </span><span class="k">in</span><span class="w"> </span>crypto-ta-analyzer<span class="w"> </span>data-storyteller<span class="w"> </span>document-converter-suite<span class="w"> </span>financial-calculator<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>geo-toolkit<span class="w"> </span>image-enhancement-suite<span class="w"> </span>mcp-builder<span class="w"> </span>media-toolkit<span class="w"> </span><span class="se">\</span>
 <span class="w">         </span>ocr-document-processor<span class="w"> </span>qr-code-generator<span class="w"> </span>skill-creator<span class="w"> </span>svg-precision-skill<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">  </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">&quot;/tmp/chatgpt-skills/</span><span class="nv">$d</span><span class="s2">&quot;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/
+<span class="w">  </span>cp<span class="w"> </span>-r<span class="w"> </span><span class="s2">"/tmp/chatgpt-skills/</span><span class="nv">$d</span><span class="s2">"</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/
 <span class="k">done</span>
 </code></pre></div>
 <p>Name the directories rather than copying the root with a wildcard. The repository also holds <code>public/</code>, <code>tests/</code>, three zipped archives and a handful of loose markdown files, none of which are skills, and a wildcard copy puts all of it where the loader will try to read it. Keep each directory's internal structure intact, because the skill bodies call their helpers by relative path such as <code>scripts/ocr_processor.py</code>.</p>
@@ -14749,7 +14749,7 @@ python3<span class="w"> </span>verify_docs.py
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the OCR suite returned HTTP 200 on branch main when this guide was written on 2026-11-01:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} ocr\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} ocr\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/dkyazzentwatwa/chatgpt-skills/main/ocr-document-processor/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the clone, count the real skills rather than trusting the index, and confirm the helpers arrived:</p>

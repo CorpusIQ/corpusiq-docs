@@ -14653,7 +14653,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>codex-claude-academic-skills
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm both top-level skills are reachable on the branch before installing. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/zlanqing/codex-claude-academic-skills/main/research-writing-skill/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/zlanqing/codex-claude-academic-skills/main/scientific-toolkit-skill/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/zlanqing/codex-claude-academic-skills/main/scientific-toolkit-skill/SKILL.md
 </code></pre></div>
 <p>Check the nested references survived the copy, since the toolkit expects them under <code>references/scientific-skills/</code>:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills/scientific-toolkit-skill/references/scientific-skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>head

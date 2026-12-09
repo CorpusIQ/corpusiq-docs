@@ -14745,13 +14745,13 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/gdas/skills/godot-maste
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-03:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/thedivergentai/Game-Dev-Agentic-Skills/main/skills/godot-master/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the tree and the index agree and that the hub skill really is the orchestrator:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>--depth<span class="w"> </span><span class="m">1</span><span class="w"> </span>https://github.com/thedivergentai/game-dev-agentic-skills.git<span class="w"> </span>/tmp/gdas
 ls<span class="w"> </span>-d<span class="w"> </span>/tmp/gdas/skills/*/<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
-python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;import json;print(len(json.load(open(&#39;/tmp/gdas/skills_index.json&#39;))))&quot;</span>
+python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import json;print(len(json.load(open('/tmp/gdas/skills_index.json'))))"</span>
 head<span class="w"> </span>-4<span class="w"> </span>/tmp/gdas/skills/godot-master/SKILL.md
 </code></pre></div>
 <p>Both counts should print 184. The <code>head</code> output should show <code>name: godot-master</code> and a description that names itself the primary entry point for Godot development tasks, with the Godot 4.7 keyword list. Then check that an installed copy kept its references and scripts:</p>

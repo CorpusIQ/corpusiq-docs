@@ -14583,16 +14583,16 @@ Category: Business Operations / Delivery
 <p>When a call hits a plan limit the result names what to ask the user and which upgrade tool starts the free trial, which is the right shape for an agent running on someone else's account.</p>
 <h2 id="measured-authentication-gate">Measured Authentication Gate<a class="headerlink" href="#measured-authentication-gate" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> on <code>https://hushdrop.dev/mcp</code> answers <strong>HTTP 401</strong> with a scope in the challenge and a JSON-RPC error a client can act on:</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=&quot;https://hushdrop.dev/.well-known/oauth-protected-resource/mcp&quot;, scope=&quot;drops&quot;
-{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;error&quot;:{&quot;code&quot;:-32001,&quot;message&quot;:&quot;Sign in to Hushdrop to use this server. It&#39;s free: connect again and your app opens the sign-in page.&quot;},&quot;id&quot;:null}
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata="https://hushdrop.dev/.well-known/oauth-protected-resource/mcp", scope="drops"
+{"jsonrpc":"2.0","error":{"code":-32001,"message":"Sign in to Hushdrop to use this server. It's free: connect again and your app opens the sign-in page."},"id":null}
 </code></pre></div>
 <p>The protected-resource document answers <strong>200</strong> at the suffixed path:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;resource&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://hushdrop.dev/mcp&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;authorization_servers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;https://hushdrop.dev&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;scopes_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;drops&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;bearer_methods_supported&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;header&quot;</span><span class="p">],</span>
-<span class="w"> </span><span class="nt">&quot;resource_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Hushdrop&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;resource_documentation&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://hushdrop.dev/docs#remote-mcp&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"resource"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://hushdrop.dev/mcp"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"authorization_servers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"https://hushdrop.dev"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"scopes_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"drops"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"bearer_methods_supported"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"header"</span><span class="p">],</span>
+<span class="w"> </span><span class="nt">"resource_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Hushdrop"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"resource_documentation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://hushdrop.dev/docs#remote-mcp"</span><span class="p">}</span>
 </code></pre></div>
 <p>Note the path: this server publishes the document under <code>/mcp</code>, where Logo.dev publishes at the bare route and 404s with the suffix. Read the <code>WWW-Authenticate</code> header rather than guessing. <strong>No tool was called</strong>; publishing a link would put a real page on a real account, which a documentation pass has no business doing.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
@@ -14607,9 +14607,9 @@ codex<span class="w"> </span>mcp<span class="w"> </span>login<span class="w"> </
 npx<span class="w"> </span>-y<span class="w"> </span>hushdrop-mcp
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;hushdrop&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://hushdrop.dev/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"hushdrop"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://hushdrop.dev/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

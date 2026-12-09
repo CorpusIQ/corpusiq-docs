@@ -14580,14 +14580,14 @@ safe, gnosis, gitcoin, shutter, usdc, eurc, cbbtc, pyusd
 <div class="highlight"><pre><span></span><code>aave, 30 days     active_proposals 3, proposals_in_window 11,
                   contract_upgrades_in_window 2, admin_changes_in_window 0,
                   watched_contracts 2
-                  verdict: &quot;Changed: 3 governance votes open now, 11 proposals
-                  in the last 30 days, 2 contract upgrades.&quot;
+                  verdict: "Changed: 3 governance votes open now, 11 proposals
+                  in the last 30 days, 2 contract upgrades."
 
 uniswap, 90 days  active_proposals 3, proposals_in_window 5,
                   contract_upgrades_in_window 0, admin_changes_in_window 0,
                   watched_contracts 0
-                  verdict: &quot;Changed: 3 governance votes open now, 5 proposals
-                  in the last 90 days.&quot;
+                  verdict: "Changed: 3 governance votes open now, 5 proposals
+                  in the last 90 days."
 </code></pre></div>
 <p>The <code>days</code> argument is honoured: the same protocol answered 11 proposals at 30 days and a different count at 90 days, and the verdict sentence changes with it. The window is capped at 90 in the schema, so a question about the last year has to be asked twice. The tool description also states its own free ceiling, about 20 calls a minute per client, which is the honest way to publish a limit.</p>
 <p>The verdict string is the design decision worth noting. It is written for a model to repeat rather than for a dashboard to parse, so an agent can answer "did Aave change?" without composing the sentence itself, and the counts stay available for anything that needs them.</p>
@@ -14595,9 +14595,9 @@ uniswap, 90 days  active_proposals 3, proposals_in_window 5,
 <p><code>protocol_changes</code> is the full report: proposal titles, live vote tallies, quorum, end times, links, the upgrade and admin-change transactions, and the current implementation and admin of each watched contract. It costs <strong>0.005 USDC</strong>, and the refusal is a complete machine-readable offer rather than an error message:</p>
 <div class="highlight"><pre><span></span><code>isError: true
 x402Version: 2
-error: &quot;Payment required to access this tool&quot;
-accepts[0]: scheme &quot;exact&quot; · network &quot;eip155:8453&quot; (Base)
-            amount &quot;5000&quot; · asset 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+error: "Payment required to access this tool"
+accepts[0]: scheme "exact" · network "eip155:8453" (Base)
+            amount "5000" · asset 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
             payTo 0xb2BFA671B14fEaFf42bA098B3a09B296D8efB303
             maxTimeoutSeconds 300
 </code></pre></div>
@@ -14605,7 +14605,7 @@ accepts[0]: scheme &quot;exact&quot; · network &quot;eip155:8453&quot; (Base)
 <p>Whether an agent should hold a wallet is a policy question for whoever runs it, not a property of this server. What the server does is make the price and the terms legible at the moment of refusal, which is the minimum for a paid tool in an agent loop.</p>
 <h2 id="what-it-refuses">What it refuses<a class="headerlink" href="#what-it-refuses" title="Anchor link to this section">&para;</a></h2>
 <p>An invented protocol returned a structured name-and-hint rather than a paragraph:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;unknown_protocol&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;protocol&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;nope&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;hint&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;See /v1/protocols&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"unknown_protocol"</span><span class="p">,</span><span class="w"> </span><span class="nt">"protocol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"nope"</span><span class="p">,</span><span class="w"> </span><span class="nt">"hint"</span><span class="p">:</span><span class="w"> </span><span class="s2">"See /v1/protocols"</span><span class="p">}</span>
 </code></pre></div>
 <p>The same document is reachable over plain HTTP as <code>GET /v1/changes?protocol=&lt;id&gt;&amp;days=&lt;n&gt;</code>, which the free tool points at directly. Anything that needs a dashboard or a cron can skip MCP entirely, and the two surfaces share one protocol id space.</p>
 <h3 id="is-this-governance-data-or-price-data">Is this governance data or price data?<a class="headerlink" href="#is-this-governance-data-or-price-data" title="Anchor link to this section">&para;</a></h3>

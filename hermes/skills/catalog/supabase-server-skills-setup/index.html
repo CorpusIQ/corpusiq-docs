@@ -14572,7 +14572,7 @@
 pnpm<span class="w"> </span>add<span class="w"> </span>@supabase/server
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="c1">// Deno / Supabase Edge Functions</span>
-<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">withSupabase</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;npm:@supabase/server@1&quot;</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">withSupabase</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"npm:@supabase/server@1"</span><span class="p">;</span>
 </code></pre></div>
 <p>Copying the folder by hand is not equivalent to installing the package. If you clone the repository and drop <code>skills/supabase-server/</code> into a profile, you get a 481-line <code>SKILL.md</code> whose documentation table resolves to nothing, because the <code>docs/</code> directory it references is a sibling of <code>skills/</code>, not a child of it. Either install the npm package alongside the skill so the docs land in <code>node_modules</code>, or clone the repository and keep the tree intact.</p>
 <p>What the skill actually needs in order to be useful is the package under an agent's hands. It targets TypeScript server code running under Node 22 or later, since the package's <code>engines</code> field requires <code>&gt;=22</code>, and the Hono bridge is documented as needing Node 22 as well. It also assumes <code>supabase/</code> Edge Functions with a <code>config.toml</code> in reach, because one of its first warnings is that non-user auth modes need <code>verify_jwt = false</code> on the function or the platform rejects the request before the handler sees it.</p>
@@ -14642,7 +14642,7 @@ pnpm<span class="w"> </span>add<span class="w"> </span>@supabase/server
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-02:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/supabase/server/main/skills/supabase-server/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the skill is a single file and that the docs it points at are present beside it:</p>

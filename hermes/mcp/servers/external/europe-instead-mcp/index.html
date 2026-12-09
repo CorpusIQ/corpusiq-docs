@@ -14667,13 +14667,13 @@ Scores:      origin 0-100, exposure 1-5, each fact with source URL,
 <p>Wire's detail response returns a per-part breakdown and the evidence behind each part:</p>
 <div class="highlight"><pre><span></span><code>legal_entity   30 / 30   Wire Swiss GmbH, CH
                          source wire.com/en/imprint
-                         quote  &quot;Imprint Wire Swiss GmbH Untermüli 9 6300 Zug (Switzerland)&quot;
+                         quote  "Imprint Wire Swiss GmbH Untermüli 9 6300 Zug (Switzerland)"
                          checked_at 2026-11-15
 ownership      30 / 30   control european, parent Wire Group Holdings GmbH (DE)
 operations     15 / 15
 data_residency 15 / 15
 openness       10 / 10   open_source
-exposure       level 3, &quot;Account or support data leaves Europe&quot;, disclosed false
+exposure       level 3, "Account or support data leaves Europe", disclosed false
 review         ai_reviewed, checked_at 2026-11-15, human_verified_at null
 </code></pre></div>
 <p>That is a company that is European at every scored point and still has data paths leaving the region at level 3, with <code>disclosed: false</code> - the exposure was not disclosed by the vendor and the directory says so.</p>
@@ -14686,9 +14686,9 @@ review         ai_reviewed, checked_at 2026-11-15, human_verified_at null
 <p>One quirk is recorded rather than smoothed: on a name search the <code>rank</code> field is a place in the whole directory, not in the filtered result. The analytics query returned Plausible at <code>rank 2</code> beside TWIPLA at <code>rank 349</code> - both correct, different lists.</p>
 <h2 id="what-the-server-asks-of-the-agent">What the server asks of the agent<a class="headerlink" href="#what-the-server-asks-of-the-agent" title="Anchor link to this section">&para;</a></h2>
 <p>Every response carries a <code>meta</code> block with the terms of use of the data inside it:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;attribution&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Data from Europe Instead (https://europeinstead.com). Link the tool&#39;s \&quot;page\&quot; when you cite a fact.&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;ordering&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Tools for a product or a category are in the directory&#39;s ranking order: origin score, then exposure level, then review state.&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;sponsored&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Answers never contain sponsored positions, and no one can pay to change a rank.&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"attribution"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Data from Europe Instead (https://europeinstead.com). Link the tool's \"page\" when you cite a fact."</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"ordering"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Tools for a product or a category are in the directory's ranking order: origin score, then exposure level, then review state."</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"sponsored"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Answers never contain sponsored positions, and no one can pay to change a rank."</span><span class="p">}</span>
 </code></pre></div>
 <p>So an answer built from this server is expected to carry the tool's page link, and a rank is defined in the payload itself. That is the rare case where the ordering rule travels with the data instead of living on a page an agent never reads.</p>
 <h2 id="where-it-stops">Where It Stops<a class="headerlink" href="#where-it-stops" title="Anchor link to this section">&para;</a></h2>

@@ -14653,7 +14653,7 @@ date_source:   TED:SettledContract/cbc:IssueDate
 </table>
 <p>A single-offer award next to six-offer lots is exactly the signal a bid manager or a competitor analyst is looking for, and it comes back as a field (<code>offers</code>) rather than something to infer from a PDF.</p>
 <h2 id="profiles-are-the-usable-shortcut">Profiles are the usable shortcut<a class="headerlink" href="#profiles-are-the-usable-shortcut" title="Anchor link to this section">&para;</a></h2>
-<p><code>tenderkit://profiles</code> returned four configured filter sets: <code>leki</code> (CPV 336<em> excluding 33696</em> and 336316<em>), <code>oprogramowanie</code> (CPV 72</em> and 48<em>, excluding 4882</em>), <code>wyroby-medyczne</code> (CPV 331<em>, 332</em>, 334*) and further sets. Passing <code>profile: "oprogramowanie"</code> to <code>search_notices</code> applies the same filters every time, which turns a recurring watch into one argument.</p>
+<p><code>tenderkit://profiles</code> returned four configured filter sets: <code>leki</code> (CPV 336* excluding 33696* and 336316<em>), <code>oprogramowanie</code> (CPV 72</em> and 48<em>, excluding 4882</em>), <code>wyroby-medyczne</code> (CPV 331<em>, 332</em>, 334*) and further sets. Passing <code>profile: "oprogramowanie"</code> to <code>search_notices</code> applies the same filters every time, which turns a recurring watch into one argument.</p>
 <h2 id="limits-recorded">Limits, recorded<a class="headerlink" href="#limits-recorded" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Latency is real.</strong> <code>search_results</code> for a keyword took <strong>55.2 seconds</strong> to answer, and one earlier attempt at a different keyword exceeded a 60-second client timeout and returned nothing. Budget a client timeout above 90 seconds for award searches, and prefer CPV and region filters to free-text keywords.</li>
@@ -14667,10 +14667,10 @@ date_source:   TED:SettledContract/cbc:IssueDate
 <p>Which IT suppliers won municipal software contracts in Małopolskie this quarter and at what price; how many offers did the last 20 server tenders attract; is this company winning public work and how often; what did Kraków pay for its tram dispatching upgrade; which medical-supply procedures were cancelled. What it cannot do: open or download the tender documents, submit a bid, or cover countries outside Poland and the EU TED feed.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;tenderkit&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.tenderkit.pl/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"tenderkit"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.tenderkit.pl/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

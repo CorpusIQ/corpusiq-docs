@@ -14526,7 +14526,7 @@
 <h1 id="dead-letter-mcp">dead-letter MCP<a class="headerlink" href="#dead-letter-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>The largest corpus most businesses own is a mail archive nobody can query, and the reason is not the mail client. It is the format.</strong> An <code>.eml</code> file is MIME: multipart boundaries, duplicated HTML and plain bodies, base64 attachments, tracking pixels and a signature table, all of it noise before a single sentence of business information. dead-letter converts that into Markdown with YAML front matter, locally, one file or ten thousand, and exposes the same conversion as five MCP tools so an assistant can do it without shelling out.</p>
 <div class="highlight"><pre><span></span><code>Server type:  stdio, local Python process
-Install:      uvx --python 3.12 --from &quot;dead-letter[mcp]&quot; dead-letter-mcp
+Install:      uvx --python 3.12 --from "dead-letter[mcp]" dead-letter-mcp
 Server:       dead-letter 0.4.10 (serverInfo), protocol 2025-06-18
 Registry:     io.github.BigCactusLabs/dead-letter 0.4.10
 Licence:      PolyForm Noncommercial 1.0.0   (read the section below before planning)
@@ -14549,9 +14549,9 @@ get_diagnostics        13 inputs   inspect structure and quality, writes nothing
 <p>Default conversion, 868 bytes in, 465 bytes out:</p>
 <div class="highlight"><pre><span></span><code>---
 source: q3-invoice-discrepancy.eml
-subject: &#39;RE: Q3 invoice discrepancy&#39;
+subject: 'RE: Q3 invoice discrepancy'
 sender: dana@northfield-supply.com
-date: &#39;2026-11-09T19:22:10+00:00&#39;
+date: '2026-11-09T19:22:10+00:00'
 <span class="gu">attachments: []</span>
 <span class="gu">---</span>
 

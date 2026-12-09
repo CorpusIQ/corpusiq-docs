@@ -14518,7 +14518,7 @@
 <div class="highlight"><pre><span></span><code>Server type:   Remote, Streamable HTTP
 Endpoint:      https://mcp.playsignage.com
 Auth:          OAuth 2.1, authorization code with PKCE S256, dynamic registration,
-               public client (token_endpoint_auth_methods: [&quot;none&quot;])
+               public client (token_endpoint_auth_methods: ["none"])
 Issuer:        https://login.playsignage.com
 Scopes:        mcp:read, mcp:write, mcp:publish, mcp:billing (plus offline_access)
 Account:       a Play account; the connector works on every plan
@@ -14601,10 +14601,10 @@ Account:       a Play account; the connector works on every plan
 <div class="highlight"><pre><span></span><code>claude mcp add --transport http play-digital-signage https://mcp.playsignage.com
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;play-digital-signage&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.playsignage.com&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"play-digital-signage"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.playsignage.com"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

@@ -14537,7 +14537,7 @@
 <h1 id="semlayer-mcp">semlayer MCP<a class="headerlink" href="#semlayer-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Two assistants answer the same revenue question with two different numbers, and neither one is lying.</strong> One summed <code>tot_amt</code> over every order ever written; the other summed the same column with the cancelled ones dropped. Nobody chose either rule, so nobody can defend either number, and the mistake is silent: the query runs, the chart draws, the total is 36 percent too high. semlayer attacks that at the root by reading the warehouse itself, inferring what each table and column <em>means</em>, and handing every agent the same definitions with a confidence and a provenance trail attached to each one.</p>
 <div class="highlight"><pre><span></span><code>Server type: Local, stdio (also runnable from a checkout)
-Package:     semlayer 0.7.0b2 on PyPI, `uvx --with &quot;semlayer[warehouses]&quot; semlayer mcp layer.yaml`
+Package:     semlayer 0.7.0b2 on PyPI, `uvx --with "semlayer[warehouses]" semlayer mcp layer.yaml`
 Registry:    dev.semlayer/mcp 0.7.0b2, published 2026-11-05T02:24:10Z
 Warehouses:  DuckDB, PostgreSQL, Snowflake, BigQuery, Iceberg on S3 via the DuckDB bridge
 LLM:         optional. `--no-llm` is fully deterministic; otherwise Anthropic API, escalation only
@@ -14546,7 +14546,7 @@ Licence:     Fair Source FSL-1.1-ALv2 - free for any internal use including prod
              Every release converts to Apache-2.0 two years after publication; the format
              spec and its JSON Schemas are Apache-2.0 from the start
 Cost:        the tool is free; the money is your own model spend, ~$0.70 per 100 tables by
-             the vendor&#39;s measured cost model (about 80 percent of columns resolve from
+             the vendor's measured cost model (about 80 percent of columns resolve from
              statistics alone)
 Tools:       21 over MCP
 </code></pre></div>
@@ -14599,7 +14599,7 @@ Tools:       21 over MCP
 <p>The compiled metric and the naive query were both run against the same fixture.</p>
 <div class="highlight"><pre><span></span><code>compile_metric total_tot_amt_completed
   -&gt; SELECT SUM(ord_hdr.tot_amt) AS total_tot_amt_completed
-     FROM raw.ord_hdr AS ord_hdr WHERE (sts_cd = &#39;C&#39;)            -&gt; 240,857.05
+     FROM raw.ord_hdr AS ord_hdr WHERE (sts_cd = 'C')            -&gt; 240,857.05
 
 compile_metric total_tot_amt            (the unfiltered twin)
   -&gt; SELECT SUM(ord_hdr.tot_amt) AS total_tot_amt
@@ -14608,12 +14608,12 @@ compile_metric total_tot_amt            (the unfiltered twin)
 <p><strong>138,024.76 apart, on 300 orders of which 188 are completed.</strong> The aggregate table in the fixture sums to <strong>240,857.05</strong>, matching the filtered metric exactly - which is how the status rule is confirmed rather than guessed. An agent handed the raw schema has no way to know which of the two numbers the business means; an agent handed this layer is told, and told why.</p>
 <h2 id="the-linter-is-the-part-that-catches-the-silent-error">The linter is the part that catches the silent error<a class="headerlink" href="#the-linter-is-the-part-that-catches-the-silent-error" title="Anchor link to this section">&para;</a></h2>
 <p><code>check_sql</code> (and <code>semlayer lint</code> on the CLI) is deterministic - no model in the path. Fed a query that joins the line table and then sums a header measure, it refuses with the reason and the fix:</p>
-<div class="highlight"><pre><span></span><code>{&quot;ok&quot;: false, &quot;errors&quot;: 1,
- &quot;findings&quot;: [{&quot;rule&quot;: &quot;fanout_aggregate&quot;, &quot;severity&quot;: &quot;error&quot;,
-   &quot;message&quot;: &quot;SUM(ord_hdr.tot_amt) in a block that joins ord_lin (many rows per ord_hdr)
-               multiplies ord_hdr&#39;s values&quot;,
-   &quot;fix&quot;: &quot;aggregate ord_lin in a subquery first, or restrict ord_hdr with EXISTS/IN
-           (SELECT ... FROM ord_lin) instead of joining it&quot;}]}
+<div class="highlight"><pre><span></span><code>{"ok": false, "errors": 1,
+ "findings": [{"rule": "fanout_aggregate", "severity": "error",
+   "message": "SUM(ord_hdr.tot_amt) in a block that joins ord_lin (many rows per ord_hdr)
+               multiplies ord_hdr's values",
+   "fix": "aggregate ord_lin in a subquery first, or restrict ord_hdr with EXISTS/IN
+           (SELECT ... FROM ord_lin) instead of joining it"}]}
 </code></pre></div>
 <p>The same query without the join returns <code>{"ok": true, "findings": []}</code>. The documented rule set covers missing required filters, fan-out sums, deprecated tables, SCD2 read without a validity window, hallucinated columns and vacuous correlated subqueries. In the deterministic run the fan-out rule fired correctly; the "missing required filter" rule needs the business rule to have been inferred into the layer first, and on this fixture that rule was not inferred without a model - a real limit of <code>--no-llm</code>, recorded here rather than papered over.</p>
 <h2 id="what-the-rest-of-the-surface-does">What the rest of the surface does<a class="headerlink" href="#what-the-rest-of-the-surface-does" title="Anchor link to this section">&para;</a></h2>

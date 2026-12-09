@@ -14580,7 +14580,7 @@ ls<span class="w"> </span>~/.claude/skills/elite-powerpoint-designer/
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>.claude/skills
 cp<span class="w"> </span>-r<span class="w"> </span>/path/to/claude-code-skills/skills/elite-powerpoint-designer<span class="w"> </span>.claude/skills/
 git<span class="w"> </span>add<span class="w"> </span>.claude/skills/elite-powerpoint-designer
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add elite PowerPoint designer skill&quot;</span>
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add elite PowerPoint designer skill"</span>
 </code></pre></div>
 <p>The deck generation dependencies come from the skill's own README:</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>python-pptx<span class="w"> </span>pillow<span class="w"> </span>pyyaml
@@ -14653,7 +14653,7 @@ git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </sp
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-R<span class="w"> </span>~/.claude/skills/elite-powerpoint-designer
 </code></pre></div>
 <p>Expected at the top level: <code>SKILL.md</code>, <code>README.md</code>, <code>scripts/</code>, <code>templates/</code> and <code>examples/</code>. <code>scripts/</code> should contain <code>analyze_content.py</code>, and <code>templates/</code> should contain <code>ANIMATION_GUIDE.md</code> and <code>brand-styles.json</code>. Then confirm the Python dependencies import before generating a deck:</p>
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;import pptx, PIL, yaml; print(&#39;deps ok&#39;)&quot;</span>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import pptx, PIL, yaml; print('deps ok')"</span>
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-11-05) - re-check the security pages on skills.sh before production use:</p>

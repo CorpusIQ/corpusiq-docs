@@ -14577,7 +14577,7 @@ elite-memory<span class="w"> </span><span class="nb">help</span>
 </code></pre></div>
 <p>The Mem0 auto-extraction path is recommended in the README and needs its own install and key:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>mem0ai
-<span class="nb">export</span><span class="w"> </span><span class="nv">MEM0_API_KEY</span><span class="o">=</span><span class="s2">&quot;***&quot;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">MEM0_API_KEY</span><span class="o">=</span><span class="s2">"***"</span>
 </code></pre></div>
 <p>For Clawdbot/Moltbot users the README shows a <code>memorySearch</code> block to add to <code>~/.clawdbot/clawdbot.json</code>. The README is thin on install detail: it does not document a skills.sh or Hermes-specific command, so install the npm package and load SKILL.md as the skill.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -14637,7 +14637,7 @@ elite-memory<span class="w"> </span><span class="nb">help</span>
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-27:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/nextfrontierbuilds/elite-longterm-memory/main/SKILL.md
 </code></pre></div>
 <p>Confirm the package wiring, which maps the elite-memory bin to bin/elite-memory.js and lists mem0ai as an optional dependency:</p>

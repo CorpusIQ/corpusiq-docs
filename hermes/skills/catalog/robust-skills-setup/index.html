@@ -14575,7 +14575,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 cp<span class="w"> </span>-r<span class="w"> </span>/tmp/robust-skills/skills/clean-ddd-hexagonal<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/
 </code></pre></div>
 <p>That clone and copy is our route, not the project's; the README only documents the CLI. If you want to run the repository's own checks after cloning, the README asks for Python 3.10 or newer and one dependency:</p>
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s1">&#39;PyYAML&gt;=6,&lt;7&#39;</span>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s1">'PyYAML&gt;=6,&lt;7'</span>
 python3<span class="w"> </span>scripts/validate_skills.py
 </code></pre></div>
 <p>The validator checks metadata, local resource links and evaluation coverage. It does not measure whether a skill activates on the right request or whether its technical advice is correct, which is what the evaluation cases are for.</p>
@@ -14698,7 +14698,7 @@ python3<span class="w"> </span>scripts/validate_skills.py
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the architecture skill returned HTTP 200 on branch main when this guide was written on 2026-11-01:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} clean-ddd-hexagonal\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} clean-ddd-hexagonal\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/ccheney/robust-skills/main/skills/clean-ddd-hexagonal/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the clone, confirm that the tree holds eleven skills and that each one carries the references its entrypoint promises:</p>

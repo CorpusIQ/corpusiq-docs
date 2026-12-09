@@ -14576,7 +14576,7 @@ codex<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> <
 </code></pre></div>
 <p>OpenCode V2 takes a plugin entry instead, with V1 1.18.29 and newer using <code>plugin</code> rather than <code>plugins</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;plugins&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;chrisbanes-skills@git+https://github.com/chrisbanes/skills.git&quot;</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">"plugins"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"chrisbanes-skills@git+https://github.com/chrisbanes/skills.git"</span><span class="p">]</span>
 <span class="p">}</span>
 </code></pre></div>
 <p>None of those routes knows about Hermes, so the durable install for this profile is a directory copy. The layout is flat, <code>skills/&lt;name&gt;/SKILL.md</code> with no language nesting, and the frontmatter <code>name</code> must match the directory name, so copy the directories rather than the files:</p>
@@ -14745,7 +14745,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/chrisbanes-skills/skill
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the highest-install live skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} compose-ui-testing-patterns\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} compose-ui-testing-patterns\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/chrisbanes/skills/main/skills/compose-ui-testing-patterns/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm the count, the frontmatter and that the reference folders came along:</p>

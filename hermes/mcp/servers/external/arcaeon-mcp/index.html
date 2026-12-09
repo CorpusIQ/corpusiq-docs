@@ -14537,7 +14537,7 @@
 <h1 id="arcaeon-mcp">Arcaeon MCP<a class="headerlink" href="#arcaeon-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>An agent can be told to keep a record, and an agent that keeps its own record can also edit its own record.</strong> Arcaeon's answer is not a policy but a data structure: every row an agent writes is hash-chained to the row before it, so an edited row, a deleted row or two swapped rows break the chain and a check names the line. What the chain cannot catch on its own is a log cut short at the end, which is why the same package ships a pin to a hosted witness, a source grader for MCP servers, a two-sided tape for a purchase, and an evidence pack built toward the EU AI Act logging duty.</p>
 <div class="highlight"><pre><span></span><code>Server type:  stdio, local Python process
-Install:      uvx --from arcaeon --with &quot;mcp&gt;=2.0.0,&lt;3&quot; arcaeon mcp
+Install:      uvx --from arcaeon --with "mcp&gt;=2.0.0,&lt;3" arcaeon mcp
 Server:       arcaeon 0.10.0 (serverInfo), protocol 2025-06-18
 Components:   arcaeon-ledger 0.8.0, mcp-vet 0.0.17, arcaeon-connector 0.10.0
 Registry:     io.arcaeon/arcaeon 0.10.0, published 2026-11-11T17:16:40Z
@@ -14559,14 +14559,14 @@ Paid     witness_pin  witness_renew           (ARCAEON_KEY)
 <h2 id="the-chain-driven-rather-than-described">The chain, driven rather than described<a class="headerlink" href="#the-chain-driven-rather-than-described" title="Anchor link to this section">&para;</a></h2>
 <p>Two records were appended over MCP in the session: <code>{"tool": "search", "query": "weather"}</code> returning chain <code>40907eee6abc75a7726c7edf7eca6ce4</code>, then <code>{"tool": "send_email", "to": "ops"}</code> returning <code>a827c5af8a1a0e8495ea84d6c127bc02</code>. <code>ledger_verify</code> answered:</p>
 <div class="highlight"><pre><span></span><code>ok: true   rows: 2   chained: 2   prechain: 0   first_break: null
-breaks: 0  verified_scope: &quot;full&quot;  declared_breaks: 0
+breaks: 0  verified_scope: "full"  declared_breaks: 0
 calls_record: { ok: true, rows: 3, chained: 3, breaks: 0 }
 </code></pre></div>
 <p>That <code>calls_record</code> block is the detail worth noticing. The server keeps its own second ledger of the MCP calls it served, hash-chained the same way, at <code>arcaeon.calls.jsonl</code> beside the data ledger, with a later <code>vet_audit_verify</code> reading a third one at <code>~/.mcp_vet/audit.jsonl</code> that recorded the grading call with <code>rows: 1</code> and <code>chain intact</code>. An agent therefore has to break two chains to hide a call that was served.</p>
 <p>One word was then changed in the first row, <code>weather</code> to <code>sunshine</code>, with the file edited outside the server:</p>
 <div class="highlight"><pre><span></span><code>ok: false   rows: 2   chained: 2
-first_break: &quot;line 1: chain mismatch&quot;
-breaks: 1   verified_scope: &quot;full&quot;
+first_break: "line 1: chain mismatch"
+breaks: 1   verified_scope: "full"
 </code></pre></div>
 <p>Restoring the original bytes returned <code>ok: true</code> with <code>breaks: 0</code>, so the check reads the file rather than a cached verdict. This is the whole product in three calls, and the three-valued verdict is the second half of it: <code>ok: true</code> means every row verified, <code>ok: null</code> is COULD NOT LOOK, and the CLI maps those to exit <code>0</code>, <code>2</code> and <code>3</code>, with <code>1</code> for a bad finding. The README states the consequence plainly: <strong>exit 3 is never a pass</strong>, and any summary the tool prints over many logs shows how many were VERIFIED, how many BROKEN and how many COULD NOT LOOK, never one rate, because "98 percent verified" hides whether the other 2 were broken or simply never read.</p>
 <h2 id="it-grades-an-mcp-server-by-reading-it-and-said-something-unflattering-about-ours">It grades an MCP server by reading it, and said something unflattering about ours<a class="headerlink" href="#it-grades-an-mcp-server-by-reading-it-and-said-something-unflattering-about-ours" title="Anchor link to this section">&para;</a></h2>

@@ -14655,11 +14655,11 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/agent-skill/ast-grep/sk
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path for the main skill returned HTTP 200 on branch main when this guide was written on 2026-10-31:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} ast-grep\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} ast-grep\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/ast-grep/agent-skill/main/ast-grep/skills/ast-grep/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code>. After the copy lands, confirm both directories arrived and that the reference file came with the main skill, then check the binary, because a skill without the CLI can only talk about searches it cannot run:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;^(ast-grep|outline)$&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'^(ast-grep|outline)$'</span>
 ls<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ast-grep/references
 ast-grep<span class="w"> </span>--version
 head<span class="w"> </span>-4<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/outline/SKILL.md

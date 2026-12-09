@@ -14566,7 +14566,7 @@
 <p>The split inside the collection is the useful part. Three skills produce images and stop: <code>imagegen-frontend-web</code>, <code>imagegen-frontend-mobile</code>, <code>brandkit</code>. The fourth, <code>image-to-code</code>, is a pipeline that generates the design images, analyses them, then implements the page to match. That one needs an agent that can both generate images and write code. The other three work with any image generator, and the frames get handed to a coding agent afterwards.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README's install takes one skill at a time by install name:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/Leonxlnx/imagegen-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s2">&quot;imagegen-frontend-web&quot;</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/Leonxlnx/imagegen-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s2">"imagegen-frontend-web"</span>
 </code></pre></div>
 <p>Swap in <code>imagegen-frontend-mobile</code>, <code>brandkit</code> or <code>image-to-code</code>, or drop <code>--skill</code> entirely to install all four. For Claude Code the README also documents the plugin marketplace route:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add Leonxlnx/imagegen-skills

@@ -14600,7 +14600,7 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP), stateless; 11 read-only data tools plus buy_credits, at https://mcp.zip-codes.com/mcp
 Auth: none for the shared demo (deeper fields withheld); free API key gives 2,500 credits a day
 Live check: POST initialize returned HTTP 200 (serverInfo zip-codes 1.0.0); a keyless tools/list on 2026-11-02 returned 12 tools; a keyless tools/call zip_lookup code 90210 returned Beverly Hills CA, Los Angeles County (FIPS 06037), 3,516 ZIP+4 records and 10,643 active delivery points
-Tools: 12 (zip_lookup, validate_address, quick_zip, radius_search, distance, suggest_places, zip_facts, about_data, city_name_rules, county_reference, metro_area_reference, buy_credits; buy_credits lets an agent with an MPP wallet buy a prepaid API key, and the wallet&#39;s owner approves each payment)
+Tools: 12 (zip_lookup, validate_address, quick_zip, radius_search, distance, suggest_places, zip_facts, about_data, city_name_rules, county_reference, metro_area_reference, buy_credits; buy_credits lets an agent with an MPP wallet buy a prepaid API key, and the wallet's owner approves each payment)
 Pricing: free key at 2,500 credits a day; Developer $49/mo (100,000 credits), Professional $149/mo, higher tiers on request
 Vendor: Zip-Codes.com
 </code></pre></div>
@@ -14619,11 +14619,11 @@ Vendor: Zip-Codes.com
 <p>The shared demo answers without a key, with deeper values withheld and demo codes returning full depth. A free key removes the withholding.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;zipcodes&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.zip-codes.com/mcp&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer &lt;key&gt;&quot;</span><span class="p">}</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"zipcodes"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.zip-codes.com/mcp"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"Authorization"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Bearer &lt;key&gt;"</span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

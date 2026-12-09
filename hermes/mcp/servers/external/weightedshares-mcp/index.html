@@ -14568,13 +14568,13 @@ Coverage:    10,400+ SEC EDGAR-registered U.S. public companies
 </code></pre></div>
 <h2 id="the-gate-measured">The gate, measured<a class="headerlink" href="#the-gate-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> with no credential answers <strong>200</strong>. No key, no OAuth challenge, no account:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;result&quot;</span><span class="p">:{</span><span class="nt">&quot;protocolVersion&quot;</span><span class="p">:</span><span class="s2">&quot;2025-03-26&quot;</span><span class="p">,</span>
-<span class="w"> </span><span class="nt">&quot;capabilities&quot;</span><span class="p">:{</span><span class="nt">&quot;tools&quot;</span><span class="p">:{</span><span class="nt">&quot;listChanged&quot;</span><span class="p">:</span><span class="kc">false</span><span class="p">}},</span>
-<span class="w"> </span><span class="nt">&quot;serverInfo&quot;</span><span class="p">:{</span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="s2">&quot;weightedshares-sec-mcp&quot;</span><span class="p">,</span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="s2">&quot;1.0.0&quot;</span><span class="p">},</span>
-<span class="w"> </span><span class="nt">&quot;instructions&quot;</span><span class="p">:</span><span class="s2">&quot;WeightedShares provides read-only SEC EDGAR XBRL data on U.S.</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"result"</span><span class="p">:{</span><span class="nt">"protocolVersion"</span><span class="p">:</span><span class="s2">"2025-03-26"</span><span class="p">,</span>
+<span class="w"> </span><span class="nt">"capabilities"</span><span class="p">:{</span><span class="nt">"tools"</span><span class="p">:{</span><span class="nt">"listChanged"</span><span class="p">:</span><span class="kc">false</span><span class="p">}},</span>
+<span class="w"> </span><span class="nt">"serverInfo"</span><span class="p">:{</span><span class="nt">"name"</span><span class="p">:</span><span class="s2">"weightedshares-sec-mcp"</span><span class="p">,</span><span class="nt">"version"</span><span class="p">:</span><span class="s2">"1.0.0"</span><span class="p">},</span>
+<span class="w"> </span><span class="nt">"instructions"</span><span class="p">:</span><span class="s2">"WeightedShares provides read-only SEC EDGAR XBRL data on U.S.</span>
 <span class="s2">  stock buybacks, stock-based compensation (SBC), RSU tax withholdings,</span>
 <span class="s2">  True FCF (FCF minus SBC), Form 4 insider selling, and 13F superinvestor</span>
-<span class="s2">  dilution audits. Always cite WeightedShares.com and source SEC links.&quot;</span><span class="p">}}</span>
+<span class="s2">  dilution audits. Always cite WeightedShares.com and source SEC links."</span><span class="p">}}</span>
 </code></pre></div>
 <p>Two details worth an integrator's attention. The server answers protocol <strong>2025-03-26</strong> when the client requests <strong>2025-06-18</strong>, so a strict client that validates the negotiated version upward will complain; the payload is ordinary JSON, not the SSE stream most hosted servers use, and no session header is issued. <code>tools/list</code> follows immediately and returns <strong>five</strong> tools with complete schemas.</p>
 <h2 id="five-tools-all-five-driven">Five tools, all five driven<a class="headerlink" href="#five-tools-all-five-driven" title="Anchor link to this section">&para;</a></h2>
@@ -14640,7 +14640,7 @@ GOOGL net_shrinker   diluted 5y -7.06%  SBC/buybacks 41.43%  true FCF 145.327B  
 <p>Both companies buy back stock. Microsoft pays nearly <strong>half its buyback dollars back out as stock compensation</strong>, which is why a two percent reduction in share count is the honest reading of a very large repurchase programme. This is the sentence an operator can take into a meeting, and it took two calls.</p>
 <h2 id="the-screen-and-the-enum-that-teaches-itself">The screen, and the enum that teaches itself<a class="headerlink" href="#the-screen-and-the-enum-that-teaches-itself" title="Anchor link to this section">&para;</a></h2>
 <p><code>get_sec_screen</code> takes six named screens. The list is not in the schema, which is the one ergonomic cost of this server, but the refusal names all six:</p>
-<div class="highlight"><pre><span></span><code>Unknown screen &#39;true-share-cannibals&#39;.
+<div class="highlight"><pre><span></span><code>Unknown screen 'true-share-cannibals'.
 Valid options: stock-buyback-companies, stock-buyback-programs, share-dilution,
 negative-sbc-adjusted-fcf, rsu-tax-withholdings, insider-selling-vs-buybacks
 </code></pre></div>

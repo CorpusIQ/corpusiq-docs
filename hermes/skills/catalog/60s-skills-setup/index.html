@@ -14670,7 +14670,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>60s-skills/skills/weather-qu
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Probe the two skills that carry the installs. Both return 200:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/vikiboss/60s-skills/main/skills/hot-topics/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-8
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/vikiboss/60s-skills/main/skills/weather-query/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/vikiboss/60s-skills/main/skills/weather-query/SKILL.md
 </code></pre></div>
 <p>Then call the underlying endpoint once before trusting the skill in a workflow, since the skills are worth exactly as much as the API behind them:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-s<span class="w"> </span>-m<span class="w"> </span><span class="m">15</span><span class="w"> </span>https://60s.viki.moe/v2/weibo<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-c<span class="w"> </span><span class="m">400</span>

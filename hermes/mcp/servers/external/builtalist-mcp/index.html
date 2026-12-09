@@ -14578,7 +14578,7 @@
 <p>Builtalist answers that with 32,000 works from antiquity to the present, ranked so that the ones that justify a journey come first, and it adds two surfaces the vendor description does not advertise: competitions and exhibitions that are open this week.</p>
 <div class="highlight"><pre><span></span><code>Server type:   remote Streamable HTTP (hosted)
 Endpoint:      https://builtalist.com/mcp
-Server:        builtalist, title &quot;Builtalist&quot;, version 1.0.0
+Server:        builtalist, title "Builtalist", version 1.0.0
 Protocol:      2025-06-18
 Auth:          none
 Tools:         5 (buscar_obras, ver_obras, buscar_historias,
@@ -14641,7 +14641,7 @@ arquitecto=Gaudí                 23 works
 <p><code>buscar_exposiciones</code> answered with the current date in the answer itself: <em>Exhibitions open in Madrid on 17 November 2026 (62)</em>. Each row carried the venue with a street address and postcode, the closing date, the price (including the reduced rate and what it is included in), and a two-sentence description. Six weeks of expiry is the difference between a list of museums and a plan for the afternoon.</p>
 <h2 id="provenance-on-the-detail-record">Provenance on the detail record<a class="headerlink" href="#provenance-on-the-detail-record" title="Anchor link to this section">&para;</a></h2>
 <p><code>ver_obras</code> is the page a suspicious reader should open first, because it shows its work:</p>
-<div class="highlight"><pre><span></span><code>- Why it is essential in Builtalist: Gaudí&#39;s remodelling with an undulating
+<div class="highlight"><pre><span></span><code>- Why it is essential in Builtalist: Gaudí's remodelling with an undulating
   façade and dragon roof, a UNESCO World Heritage Site
 - Cited by 3 sources
 - Materials and features: renovation, World Heritage Site, museum,
@@ -14654,9 +14654,9 @@ arquitecto=Gaudí                 23 works
 <h2 id="the-defect-that-made-the-filter-test-worth-running">The defect that made the filter test worth running<a class="headerlink" href="#the-defect-that-made-the-filter-test-worth-running" title="Anchor link to this section">&para;</a></h2>
 <p>The <code>buscar_obras</code> schema advertises <code>visitable</code>. It does not filter:</p>
 <div class="highlight"><pre><span></span><code>ciudad=Barcelona                    -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
-ciudad=Barcelona, visitable=&quot;si&quot;    -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
-ciudad=Barcelona, visitable=&quot;no&quot;    -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
-ciudad=Barcelona, visitable=&quot;maybe&quot; -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
+ciudad=Barcelona, visitable="si"    -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
+ciudad=Barcelona, visitable="no"    -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
+ciudad=Barcelona, visitable="maybe" -&gt; 518 works, ids bt-6wgi33n, bt-1ce0f9d8ab, ...
 </code></pre></div>
 <p>Four calls, one count, one identical ID list in one identical order. Two separate faults are recorded here. The filter accepts its three values and changes nothing, and an out-of-enum value (<code>maybe</code>) is accepted silently instead of being refused the way <code>ciudad=Atlantisville</code> is. An agent that asks for places it can actually go inside will be given the whole city and no indication that the constraint was dropped.</p>
 <p>This is the kind of defect that only appears when a filter is driven twice with opposite values. It is written down here rather than glossed because every other tool in the surface behaves correctly, and a reader should know which one does not.</p>

@@ -14758,15 +14758,15 @@ cp<span class="w"> </span>-r<span class="w"> </span>claude-code-skills/plugins/i
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Both raw paths below returned 200 on branch master when this guide was written on 2026-10-30:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} baseline\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} baseline\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/levnikolaevich/claude-code-skills/master/plugins/architecture-suite/skills/ln-21-system-design-baseline-builder/SKILL.md
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code} documenter\n&quot;</span><span class="w"> </span><span class="se">\</span>
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code} documenter\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/levnikolaevich/claude-code-skills/master/plugins/architecture-suite/skills/ln-22-current-architecture-documenter/SKILL.md
 </code></pre></div>
 <p>Expect <code>200</code> twice. The branch name is <code>master</code>, not <code>main</code>, and a <code>main</code> URL fails, which is the most common way to conclude wrongly that a repository is empty.</p>
 <p>After the copy, confirm the frontmatter is what the loader expects:</p>
 <div class="highlight"><pre><span></span><code>head<span class="w"> </span>-4<span class="w"> </span>~/.hermes/profiles/corpusiq/skills/ln-41-surgical-change-implementer/SKILL.md
-grep<span class="w"> </span>-l<span class="w"> </span><span class="s1">&#39;^name: &#39;</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/*/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
+grep<span class="w"> </span>-l<span class="w"> </span><span class="s1">'^name: '</span><span class="w"> </span>~/.hermes/profiles/corpusiq/skills/*/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>wc<span class="w"> </span>-l
 </code></pre></div>
 <p>A good copy shows <code>name:</code> and a single-line <code>description:</code> with no other frontmatter keys, since that is all these skills declare. <code>find</code> over the profile also confirms the count: 41 for the full repository, or however many suites you chose to copy.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

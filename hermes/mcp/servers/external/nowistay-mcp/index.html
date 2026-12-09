@@ -14597,7 +14597,7 @@ Docs:        nowistay.com
 <h2 id="what-the-endpoint-says-about-itself">What the endpoint says about itself<a class="headerlink" href="#what-the-endpoint-says-about-itself" title="Anchor link to this section">&para;</a></h2>
 <p>This entry is gated rather than open, and the gate is the most informative thing about it. A keyless <code>initialize</code> returns <code>401</code> with a plain JSON body rather than a JSON-RPC error:</p>
 <div class="highlight"><pre><span></span><code>POST https://api.nowistay.com/mcp
-{&quot;detail&quot;:&quot;Missing bearer token&quot;}
+{"detail":"Missing bearer token"}
 </code></pre></div>
 <p>The protected-resource document then describes the permission surface precisely, and it is the reason this server is worth cataloguing at all. Fourteen scopes, in seven pairs:</p>
 <div class="highlight"><pre><span></span><code>properties.read    properties.write

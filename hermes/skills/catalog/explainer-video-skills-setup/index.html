@@ -14662,7 +14662,7 @@
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/iart-ai/explainer-video-skills/main/skills/explainer-video/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-4
 </code></pre></div>
 <p>It should open with <code>name: explainer-video</code> and a description naming explainer, storyboard and narration. After installing, check that one directory landed per skill:</p>
-<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;explainer-video|wrapped-video|diagram-animation|whiteboard-animation|isometric-animation&#39;</span>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">'explainer-video|wrapped-video|diagram-animation|whiteboard-animation|isometric-animation'</span>
 </code></pre></div>
 <p>Five directories should appear. If you plan to use the verify-loop scripts, confirm the two runtime dependencies first, since <code>seek-shot.sh</code> needs Playwright Chromium and the other two need ffmpeg:</p>
 <div class="highlight"><pre><span></span><code>ffprobe<span class="w"> </span>-version<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-1

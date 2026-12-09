@@ -14571,7 +14571,7 @@ npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </sp
 <p><code>--global</code> puts the skills in the user directory so they survive across repos in a container; <code>--yes</code> is required in a non-interactive <code>postCreateCommand</code>. The repo is public, so neither line needs a token.</p>
 <p>Later:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>update<span class="w"> </span>--global<span class="w"> </span>--yes<span class="w">   </span><span class="c1"># pull the latest</span>
-npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w">                    </span><span class="c1"># what&#39;s installed, and from where</span>
+npx<span class="w"> </span>skills<span class="w"> </span>list<span class="w">                    </span><span class="c1"># what's installed, and from where</span>
 </code></pre></div>
 <p><code>--global</code> is not optional on update: the skills were installed with <code>--global</code>, and a bare <code>npx skills update</code> only considers project skills, so it prints "No project skills to update" and changes nothing.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

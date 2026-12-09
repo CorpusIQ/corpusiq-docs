@@ -14578,13 +14578,13 @@
 </code></pre></div>
 <p>That route installs the skill but not the plugin's MCP configuration, so the tools in <code>plugins/coss/.mcp.json</code> have to be registered by hand if you want them:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;coss&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;coss-mcp&quot;</span><span class="p">],</span>
-<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;COSS_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;${user_config.api_key}&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">&quot;COSS_MCP_TOOLSETS&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;${user_config.toolsets}&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"coss"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"npx"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-y"</span><span class="p">,</span><span class="w"> </span><span class="s2">"coss-mcp"</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"COSS_API_KEY"</span><span class="p">:</span><span class="w"> </span><span class="s2">"${user_config.api_key}"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"COSS_MCP_TOOLSETS"</span><span class="p">:</span><span class="w"> </span><span class="s2">"${user_config.toolsets}"</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>

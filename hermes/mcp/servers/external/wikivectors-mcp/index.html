@@ -14625,10 +14625,10 @@ Tools:        5
 <p>The pricing is per unit and published, which is rare among knowledge servers: <strong>1,000</strong> searches a month free with no card, then <strong>$2 per 1,000</strong> from prepaid credits bought at <strong>$10</strong> that never expire and are spent only after the free allowance, with a <strong>$1 per 1,000</strong> volume rate above a million a month. An <code>answer_question</code> costs <strong>5</strong> units and a <strong>watch is free</strong>, so monitoring a page is cheaper than asking about it.</p>
 <h2 id="what-a-result-carries">What a result carries<a class="headerlink" href="#what-a-result-carries" title="Anchor link to this section">&para;</a></h2>
 <p>The vendor's own captured example for a search on the northern lights returns an object per hit with <code>title</code>, <code>section</code>, <code>text</code>, <code>url</code>, <code>permalink</code>, <code>license</code>, <code>description</code>, and then the envelope fields <code>mode: "hybrid"</code>, <code>index_synced_at</code> and a <code>request_id</code>:</p>
-<div class="highlight"><pre><span></span><code>&quot;url&quot;:       &quot;https://en.wikipedia.org/wiki/Aurora&quot;
-&quot;permalink&quot;: &quot;https://en.wikipedia.org/w/index.php?oldid=1382287719&quot;
-&quot;license&quot;:   &quot;CC BY-SA 4.0&quot;
-&quot;index_synced_at&quot;: &quot;2026-11-26T00:19:12Z&quot;
+<div class="highlight"><pre><span></span><code>"url":       "https://en.wikipedia.org/wiki/Aurora"
+"permalink": "https://en.wikipedia.org/w/index.php?oldid=1382287719"
+"license":   "CC BY-SA 4.0"
+"index_synced_at": "2026-11-26T00:19:12Z"
 </code></pre></div>
 <p><strong>The <code>permalink</code> with an <code>oldid</code> is the field that matters.</strong> It pins the paragraph to a revision, so a citation stays checkable after the page moves on, and the <code>license</code> line travels with the text instead of being a footer an assistant forgets. A client that quotes <code>index_synced_at</code> as the page date is quoting the index batch time rather than the revision, which is why the permalink is the datum to cite.</p>
 <h2 id="what-this-pass-could-and-could-not-drive">What this pass could and could not drive<a class="headerlink" href="#what-this-pass-could-and-could-not-drive" title="Anchor link to this section">&para;</a></h2>

@@ -14569,11 +14569,11 @@
 </code></pre></div>
 <p>That is the agent side. The application still depends on the crate, which is the same version the skills document:</p>
 <div class="highlight"><pre><span></span><code><span class="k">[dependencies]</span>
-<span class="n">gpui-kit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;0.7&quot;</span>
+<span class="n">gpui-kit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"0.7"</span>
 </code></pre></div>
 <p>Enable the optional fast core by naming the feature:</p>
 <div class="highlight"><pre><span></span><code><span class="k">[dependencies]</span>
-<span class="n">gpui-kit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">&quot;0.7&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;gpui-fast&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="n">gpui-kit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">version</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"0.7"</span><span class="p">,</span><span class="w"> </span><span class="n">features</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"gpui-fast"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 <p>The README's own entry example shows the shape a generated app takes: <code>gpui_kit::application().run(...)</code>, <code>gpui_kit::init(cx)</code> before any component use, then <code>gpui_kit::open_window(WindowOptions::default(), cx, ...)</code> mounting a Base <code>Root</code>. The default <code>assets</code> feature bundles the Lucide icon set and is passed in with <code>gpui_kit::application().with_assets(gpui_kit::assets::Assets)</code>.</p>
 <p>The repository also builds a component gallery, so you can read the components running rather than only described:</p>

@@ -14570,7 +14570,7 @@
 ls<span class="w"> </span>turso/.claude/skills/
 </code></pre></div>
 <p>The database and its CLI install separately through the scripted installer the README documents:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>--proto<span class="w"> </span><span class="s1">&#39;=https&#39;</span><span class="w"> </span>--tlsv1.2<span class="w"> </span>-LsSf<span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>--proto<span class="w"> </span><span class="s1">'=https'</span><span class="w"> </span>--tlsv1.2<span class="w"> </span>-LsSf<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://github.com/tursodatabase/turso/releases/latest/download/turso_cli-installer.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
 </code></pre></div>
 <p>The CLI also runs as an MCP server so an agent can query a database directly:</p>
@@ -14683,7 +14683,7 @@ ls<span class="w"> </span>turso/.claude/skills/
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>The raw path below returned 200 on branch main on 2026-11-27:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>https://raw.githubusercontent.com/tursodatabase/turso/main/.claude/skills/debugging/SKILL.md
 </code></pre></div>
 <p>After a clone, confirm the skill directories are present and that nine exist:</p>

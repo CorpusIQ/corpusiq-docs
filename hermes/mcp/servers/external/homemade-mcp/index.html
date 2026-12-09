@@ -14564,7 +14564,7 @@ Server name:   Homemade
 Auth:          OAuth 2.0 (authorization code with PKCE S256, dynamic registration)
                or a Bearer API key created in the account
 Tool surface:  one tool per public API operation
-API shape:     OpenAPI 3.1.0, &quot;Homemade API 1.0.0&quot;, 28 paths, 41 operations
+API shape:     OpenAPI 3.1.0, "Homemade API 1.0.0", 28 paths, 41 operations
 Registry:      no record under any Homemade search (see Name collision, below)
 Vendor:        https://homemade.dev, docs at https://docs.homemade.dev
 </code></pre></div>
@@ -14628,11 +14628,11 @@ Vendor:        https://homemade.dev, docs at https://docs.homemade.dev
 <p>The three columns reconcile: <strong>28</strong> paths and <strong>41</strong> operations, and the VM family is the one that carries the product, because <code>execVm</code> and <code>sendToAgent</code> are what let an agent act inside the machine rather than only manage it. A <code>path</code> can carry more than one method (the API-key paths take GET and POST on one, DELETE and PATCH on another), which is why the operation count is the larger number.</p>
 <h2 id="authentication-measured">Authentication, measured<a class="headerlink" href="#authentication-measured" title="Anchor link to this section">&para;</a></h2>
 <p>An anonymous <code>initialize</code> answers <strong>401</strong> with a complete challenge:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata=&quot;https://api.homemade.dev/.well-known/oauth-protected-resource/mcp&quot;,
-                  scope=&quot;api offline_access&quot;
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata="https://api.homemade.dev/.well-known/oauth-protected-resource/mcp",
+                  scope="api offline_access"
 </code></pre></div>
 <p>The body names the two accepted paths rather than a generic refusal:</p>
-<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">&quot;error&quot;</span><span class="p">:</span><span class="s2">&quot;unauthorized&quot;</span><span class="p">,</span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="s2">&quot;Sign in with OAuth, or send a Homemade API key as a Bearer token.&quot;</span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="nt">"error"</span><span class="p">:</span><span class="s2">"unauthorized"</span><span class="p">,</span><span class="nt">"message"</span><span class="p">:</span><span class="s2">"Sign in with OAuth, or send a Homemade API key as a Bearer token."</span><span class="p">}</span>
 </code></pre></div>
 <p>Both protected-resource routes answer <strong>200</strong> and agree: <code>resource</code> is <code>https://api.homemade.dev/mcp</code>, <code>resource_name</code> is <em>Homemade</em>, <code>bearer_methods_supported</code> is <code>["header"]</code>, and <code>scopes_supported</code> is <code>["api","offline_access"]</code>. The same document is served at the apex with <code>resource</code> set to <code>https://www.homemade.dev</code>, which is the address the docs give for browser-bound clients.</p>
 <p>The issuer document at <code>/.well-known/oauth-authorization-server</code> (identical to <code>/.well-known/openid-configuration</code>) is complete enough for a client to register itself:</p>
@@ -14712,9 +14712,9 @@ dpop algs               EdDSA, ES256, ES512, PS256, RS256
 <p>The catalog already carries a sandbox entry, superserve-sandbox, catalogued in the June sweep as a Firecracker microVM you run one command in. Homemade is a different object: persistent <strong>projects</strong> with branches and PR previews, a <strong>coding agent signed in</strong> inside the machine, chat sessions against that agent, and sleep/wake as a first-class cost control. The distinct slice is the hosted coding agent plus the preview URL, not the sandbox primitive.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;homemade&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.homemade.dev/mcp&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"homemade"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://api.homemade.dev/mcp"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

@@ -14573,8 +14573,8 @@
 </code></pre></div>
 <p>A first run looks like this, with the session id chosen by the CLI:</p>
 <div class="highlight"><pre><span></span><code>playwriter<span class="w"> </span>session<span class="w"> </span>new
-playwriter<span class="w"> </span>-s<span class="w"> </span><span class="m">1</span><span class="w"> </span>-e<span class="w"> </span><span class="s1">&#39;state.page = await context.newPage(); await state.page.goto(&quot;https://example.com&quot;)&#39;</span>
-playwriter<span class="w"> </span>-s<span class="w"> </span><span class="m">1</span><span class="w"> </span>-e<span class="w"> </span><span class="s1">&#39;console.log(await snapshot({ page: state.page }))&#39;</span>
+playwriter<span class="w"> </span>-s<span class="w"> </span><span class="m">1</span><span class="w"> </span>-e<span class="w"> </span><span class="s1">'state.page = await context.newPage(); await state.page.goto("https://example.com")'</span>
+playwriter<span class="w"> </span>-s<span class="w"> </span><span class="m">1</span><span class="w"> </span>-e<span class="w"> </span><span class="s1">'console.log(await snapshot({ page: state.page }))'</span>
 </code></pre></div>
 <p>For clients that speak MCP rather than shell, the README points at <code>MCP.md</code>, which configures a server through <code>npx</code> and can be auto-installed:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>@playwriter/install-mcp<span class="w"> </span>playwriter@latest

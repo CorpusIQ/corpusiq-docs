@@ -14930,7 +14930,7 @@ docker<span class="w"> </span>run<span class="w"> </span>-it<span class="w"> </s
 <span class="w">    </span><span class="nt">container_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">hermes</span>
 <span class="w">    </span><span class="nt">restart</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">unless-stopped</span>
 
-<span class="w">    </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">&quot;gateway&quot;</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">&quot;run&quot;</span><span class="p p-Indicator">]</span>
+<span class="w">    </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"gateway"</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">"run"</span><span class="p p-Indicator">]</span>
 
 <span class="w">    </span><span class="nt">volumes</span><span class="p">:</span>
 <span class="w">      </span><span class="c1"># All mutable state lives here: config, .env, skills, sessions, crons.</span>
@@ -14943,14 +14943,14 @@ docker<span class="w"> </span>run<span class="w"> </span>-it<span class="w"> </s
 <span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">TZ=${TZ:-UTC}</span>
 
 <span class="w">    </span><span class="nt">ports</span><span class="p">:</span>
-<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&quot;127.0.0.1:8642:8642&quot;</span><span class="w">   </span><span class="c1"># OpenAI-compatible API server (optional)</span>
-<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&quot;127.0.0.1:9119:9119&quot;</span><span class="w">   </span><span class="c1"># dashboard (only with HERMES_DASHBOARD=1)</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">"127.0.0.1:8642:8642"</span><span class="w">   </span><span class="c1"># OpenAI-compatible API server (optional)</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">"127.0.0.1:9119:9119"</span><span class="w">   </span><span class="c1"># dashboard (only with HERMES_DASHBOARD=1)</span>
 
 <span class="w">    </span><span class="nt">healthcheck</span><span class="p">:</span>
 <span class="w">      </span><span class="c1"># Liveness only. `hermes doctor` exits non-zero on advisories such as</span>
 <span class="w">      </span><span class="c1"># npm vulnerability notices, so it would mark a working container</span>
 <span class="w">      </span><span class="c1"># unhealthy. Use it interactively, not as a healthcheck.</span>
-<span class="w">      </span><span class="nt">test</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">&quot;CMD&quot;</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">&quot;hermes&quot;</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">&quot;--version&quot;</span><span class="p p-Indicator">]</span>
+<span class="w">      </span><span class="nt">test</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"CMD"</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">"hermes"</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">"--version"</span><span class="p p-Indicator">]</span>
 <span class="w">      </span><span class="nt">interval</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">60s</span>
 <span class="w">      </span><span class="nt">timeout</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10s</span>
 <span class="w">      </span><span class="nt">retries</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">3</span>
@@ -14966,7 +14966,7 @@ docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">ex
 </code></pre></div>
 <p>The model is a config value, not an environment variable. Set it inside the container:</p>
 <div class="highlight"><pre><span></span><code>docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>model<span class="w">          </span><span class="c1"># interactive picker</span>
-docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>model.default<span class="w"> </span><span class="s2">&quot;anthropic/claude-sonnet-4.6&quot;</span>
+docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>config<span class="w"> </span><span class="nb">set</span><span class="w"> </span>model.default<span class="w"> </span><span class="s2">"anthropic/claude-sonnet-4.6"</span>
 </code></pre></div>
 <h2 id="adding-mcp-servers">Adding MCP Servers<a class="headerlink" href="#adding-mcp-servers" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Remote HTTP/SSE server</span>
@@ -14975,7 +14975,7 @@ docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">ex
 <span class="c1"># Remote server that needs a bearer token (prompts for the key, saves it to /opt/data/.env)</span>
 docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>honcho<span class="w"> </span>--url<span class="w"> </span>https://mcp.honcho.dev<span class="w"> </span>--auth<span class="w"> </span>header
 
-<span class="c1"># GitHub&#39;s official remote server (the @modelcontextprotocol/server-github npm</span>
+<span class="c1"># GitHub's official remote server (the @modelcontextprotocol/server-github npm</span>
 <span class="c1"># package is archived and unmaintained); --auth header prompts for the token</span>
 docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>github<span class="w"> </span>--url<span class="w"> </span>https://api.githubcopilot.com/mcp/<span class="w"> </span>--auth<span class="w"> </span>header
 
@@ -14985,8 +14985,8 @@ docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">ex
 <p>Verify with <code>docker compose exec hermes hermes mcp test corpusiq</code>. See the <a href="https://www.corpusiq.io/docs/hermes/mcp">MCP Integration Guide</a> for all available servers.</p>
 <h2 id="crons-and-persistence">Crons and Persistence<a class="headerlink" href="#crons-and-persistence" title="Anchor link to this section">&para;</a></h2>
 <p>The schedule and the prompt are positional arguments; <code>--name</code> and <code>--deliver</code> are flags:</p>
-<div class="highlight"><pre><span></span><code>docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">&quot;*/15 * * * *&quot;</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;Check inbox. Summarize unread.&quot;</span><span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>hermes<span class="w"> </span>hermes<span class="w"> </span>cron<span class="w"> </span>create<span class="w"> </span><span class="s2">"*/15 * * * *"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s2">"Check inbox. Summarize unread."</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--name<span class="w"> </span>email-watch<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--deliver<span class="w"> </span><span class="nb">local</span>
 </code></pre></div>
@@ -14998,14 +14998,14 @@ docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">ex
 <span class="c1">#     resources:</span>
 <span class="c1">#       limits:</span>
 <span class="c1">#         memory: 2G</span>
-<span class="c1">#         cpus: &quot;2&quot;</span>
+<span class="c1">#         cpus: "2"</span>
 
 <span class="c1"># 2. Log rotation</span>
 <span class="c1">#   logging:</span>
-<span class="c1">#     driver: &quot;json-file&quot;</span>
+<span class="c1">#     driver: "json-file"</span>
 <span class="c1">#     options:</span>
-<span class="c1">#       max-size: &quot;10m&quot;</span>
-<span class="c1">#       max-file: &quot;3&quot;</span>
+<span class="c1">#       max-size: "10m"</span>
+<span class="c1">#       max-file: "3"</span>
 
 <span class="c1"># 3. Monitor health</span>
 docker<span class="w"> </span>compose<span class="w"> </span>ps
