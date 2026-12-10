@@ -3301,6 +3301,10 @@
          <lastmod>2026-11-06</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/basko-mcp</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/beamtrace-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -3459,6 +3463,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/byondr-receipts-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/caibaoct-mcp</loc>
+         <lastmod>2026-12-10</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calcbloc-mcp</loc>
@@ -8543,6 +8551,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december1-2026-night</loc>
          <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december10-2026-midday-supplement</loc>
+         <lastmod>2026-12-10</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december10-2026-night</loc>
