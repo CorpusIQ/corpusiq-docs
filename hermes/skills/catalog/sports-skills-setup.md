@@ -38,7 +38,7 @@ The espn-api skill is prompt-only and installs separately:
 npx skills add machina-sports/sports-skills@espn-api
 ```
 
-After installing, restart the agent session or reload skills (for example Hermes /reload-skills).
+After installing, restart the agent session or reload skills (for example Hermes /reload skills).
 
 ## What It Provides
 

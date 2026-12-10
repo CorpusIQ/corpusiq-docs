@@ -16,10 +16,8 @@ Pull your Mailchimp campaign performance into the same conversation as your stor
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Mailchimp in the list and click Connect.
-<!-- screenshot: CorpusIQ connections page with Mailchimp row highlighted -->
 3. You'll be redirected to Mailchimp. Log in if prompted.
 4. Click Allow on the Mailchimp authorization screen.
-<!-- screenshot: Mailchimp "Allow access" consent screen -->
 5. You'll land back in CorpusIQ.
 
 You'll see Mailchimp change from gray to green in your CorpusIQ dashboard.

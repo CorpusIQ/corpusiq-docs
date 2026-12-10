@@ -16,8 +16,7 @@ Your calendar tells one story; your booking link tells another. Calendly knows w
 1. In CorpusIQ, open Dashboard → Connectors and find Calendly.
 2. Click Connect.
 3. Sign in to Calendly when the consent screen appears.
-4. <!-- screenshot: Calendly OAuth consent screen -->
-5. Approve read access and you'll be returned to CorpusIQ.
+4. Approve read access and you'll be returned to CorpusIQ.
 
 You'll see Calendly change from gray to green in your CorpusIQ dashboard.
 

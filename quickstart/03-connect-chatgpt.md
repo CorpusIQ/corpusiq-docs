@@ -19,8 +19,6 @@ If you have ChatGPT Plus, Pro, Team, or Enterprise:
 3. After auth, ask ChatGPT business questions and it will use your connected
    CorpusIQ sources.
 
-<!-- screenshot: CorpusIQ listing in the ChatGPT plugin directory -->
-<!-- screenshot: OAuth approval prompt -->
 
 ## Option B - ChatGPT MCP connector (Enterprise / direct)
 
@@ -33,7 +31,6 @@ tool source:
 3. Paste the URL and token. Save.
 4. In a new chat, click the tools icon and confirm "CorpusIQ" is listed.
 
-<!-- screenshot: ChatGPT Connectors settings -->
 
 ## If you previously used a Custom GPT
 

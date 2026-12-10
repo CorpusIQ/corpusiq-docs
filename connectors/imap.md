@@ -16,9 +16,8 @@ Not every mailbox is Gmail or Outlook. If you run email on Fastmail, ProtonMail 
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find IMAP Email.
 2. Click Configure.
-3. <!-- screenshot: IMAP credential form in CorpusIQ -->
-4. Enter your IMAP host (e.g. `imap.fastmail.com`), port (usually 993), email address, and app password.
-5. Click Save. CorpusIQ verifies the connection by listing your folders.
+3. Enter your IMAP host (e.g. `imap.fastmail.com`), port (usually 993), email address, and app password.
+4. Click Save. CorpusIQ verifies the connection by listing your folders.
 
 You'll see IMAP change from gray to green in your CorpusIQ dashboard.
 

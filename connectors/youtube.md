@@ -16,10 +16,8 @@ Bring your YouTube channel analytics into conversation alongside your other mark
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find YouTube and click Connect.
-<!-- screenshot: YouTube card on the connections page -->
 3. Sign into your Google account.
 4. Pick the channel you want to connect (important if you manage Brand Accounts).
-<!-- screenshot: Google account/channel picker -->
 5. Click Allow on the consent screen.
 
 You'll see YouTube change from gray to green in your CorpusIQ dashboard.

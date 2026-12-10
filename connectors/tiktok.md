@@ -15,10 +15,8 @@ Bring your TikTok account analytics into the same view as your other channels. A
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find TikTok and click Connect.
-<!-- screenshot: TikTok card on the connections page -->
 3. Log into TikTok if you aren't already.
 4. Review the requested scopes (profile, video list, video analytics) and click Authorize.
-<!-- screenshot: TikTok OAuth authorization screen -->
 
 You'll see TikTok change from gray to green in your CorpusIQ dashboard.
 

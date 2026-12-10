@@ -16,8 +16,7 @@ For eBay sellers, the financial truth sits inside Seller Hub - orders, transacti
 1. In CorpusIQ, open Dashboard → Connectors and find eBay.
 2. Click Connect.
 3. Sign in to eBay when the consent screen appears.
-4. <!-- screenshot: eBay OAuth consent screen -->
-5. Approve the requested seller scopes and you'll be returned to CorpusIQ.
+4. Approve the requested seller scopes and you'll be returned to CorpusIQ.
 
 You'll see eBay change from gray to green in your CorpusIQ dashboard.
 

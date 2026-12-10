@@ -24,7 +24,7 @@ npx skills add https://github.com/nexu-io/open-design --skill html-ppt-hermes-cy
 ```
 
 After install, reload skills:
-- Hermes CLI: `/reload-skills` or restart session
+- Hermes CLI: `/reload skills` or restart session
 - Hermes gateway: `/restart` or `hermes gateway restart`
 
 ## Prerequisites
@@ -63,7 +63,7 @@ The skill is invoked through Hermes Agent prompts, not standalone CLI. Once inst
 
 | Issue | Likely Cause | Resolution |
 |-------|-------------|------------|
-| Skill not found | Install not reloaded | Run `/reload-skills` or restart |
+| Skill not found | Install not reloaded | Run `/reload skills` or restart |
 | HTML output empty | Prompt too vague | Provide specific topic and style guidance |
 | PPTX generation fails | Missing dependencies | Ensure open-design runtime deps are installed |
 | Terminal styling broken | CSS theme mismatch | Try specifying "dark terminal theme" in prompt |

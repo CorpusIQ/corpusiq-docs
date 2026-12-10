@@ -16,8 +16,7 @@ A lot of operating context - contracts, past board updates, vendor invoices, des
 1. In CorpusIQ, open Dashboard → Connectors and find Dropbox.
 2. Click Connect.
 3. Sign in to Dropbox when the consent screen appears.
-4. <!-- screenshot: Dropbox OAuth consent screen -->
-5. Approve read access and you'll be returned to CorpusIQ.
+4. Approve read access and you'll be returned to CorpusIQ.
 
 You'll see Dropbox change from gray to green in your CorpusIQ dashboard.
 

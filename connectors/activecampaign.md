@@ -16,10 +16,9 @@ ActiveCampaign holds your email contacts, automations, and pipeline deals - the 
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find ActiveCampaign.
 2. Click Connect.
-3. <!-- screenshot: ActiveCampaign credential form in CorpusIQ -->
-4. In a second tab, sign in to ActiveCampaign and go to Settings → Developer.
-5. Copy your API URL and API key.
-6. Paste both into the CorpusIQ form and click Save.
+3. In a second tab, sign in to ActiveCampaign and go to Settings → Developer.
+4. Copy your API URL and API key.
+5. Paste both into the CorpusIQ form and click Save.
 
 You'll see ActiveCampaign change from gray to green in your CorpusIQ dashboard.
 

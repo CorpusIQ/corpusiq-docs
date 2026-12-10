@@ -17,9 +17,8 @@ Cosmos DB is often where the unglamorous-but-critical data lives: event logs, te
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find Azure Cosmos DB.
 2. Click Configure.
-3. <!-- screenshot: Cosmos DB connection form in CorpusIQ -->
-4. Enter your endpoint (e.g. `https://yourdb.documents.azure.com:443/`), database name, and container name.
-5. Choose your auth method:
+3. Enter your endpoint (e.g. `https://yourdb.documents.azure.com:443/`), database name, and container name.
+4. Choose your auth method:
    - **Key** - paste the primary key from the Azure portal → Keys.
    - **AAD** - paste the user principal and tenant ID; the service account must have the Cosmos DB Data Reader role on the database.
 6. Click Save.

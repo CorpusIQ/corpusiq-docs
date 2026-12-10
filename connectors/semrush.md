@@ -15,11 +15,9 @@ Bring SEO and competitive search data into the conversation. Ask which keywords 
 
 ## How to connect
 1. In Semrush, navigate to your profile → Subscription info → API units, and copy your API key.
-<!-- screenshot: Semrush API key page -->
 2. Open your CorpusIQ dashboard and click Connections.
 3. Find Semrush and click Connect.
 4. Paste the API key and save.
-<!-- screenshot: CorpusIQ Semrush API key form -->
 
 You'll see Semrush change from gray to green in your CorpusIQ dashboard.
 

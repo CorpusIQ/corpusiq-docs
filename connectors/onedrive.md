@@ -15,10 +15,8 @@ Let CorpusIQ read your OneDrive files when answering questions - contracts, spre
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find OneDrive (or Microsoft 365) and click Connect.
-<!-- screenshot: Microsoft connection card in CorpusIQ -->
 3. Sign in with your Microsoft account.
 4. Review the permissions and click Accept.
-<!-- screenshot: Microsoft consent screen listing OneDrive scope -->
 5. You'll return to CorpusIQ.
 
 You'll see OneDrive change from gray to green in your CorpusIQ dashboard.

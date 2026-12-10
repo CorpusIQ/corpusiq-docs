@@ -16,14 +16,11 @@ Notion holds a surprising amount of business data that lives outside your SaaS t
 ## How to connect
 1. Go to [notion.so/my-integrations](https://www.notion.so/my-integrations) and click **New integration**.
 2. Name it something recognizable (e.g. `CorpusIQ read-only`) and select the workspace you want to connect.
-3. <!-- screenshot: Notion integration creation screen -->
-4. Copy the Internal Integration Token - Notion shows it once.
-5. For each database or page you want CorpusIQ to read, open it in Notion, click the ••• menu, go to Connections, and add your new integration.
-6. <!-- screenshot: Notion connections menu -->
-7. Open your CorpusIQ dashboard and click Connections.
-8. Find Notion and click Connect.
-9. Paste the Internal Integration Token and save.
-<!-- screenshot: CorpusIQ Notion token form -->
+3. Copy the Internal Integration Token - Notion shows it once.
+4. For each database or page you want CorpusIQ to read, open it in Notion, click the ••• menu, go to Connections, and add your new integration.
+5. Open your CorpusIQ dashboard and click Connections.
+6. Find Notion and click Connect.
+7. Paste the Internal Integration Token and save.
 
 You'll see Notion change from gray to green in your CorpusIQ dashboard.
 

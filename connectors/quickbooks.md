@@ -21,10 +21,8 @@ Make your books answerable in plain English. Cash position, P&L, overdue invoice
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find QuickBooks and click Connect.
-<!-- screenshot: QuickBooks card on CorpusIQ connections page -->
 3. Sign into Intuit if prompted.
 4. Choose the QuickBooks company file you want to connect.
-<!-- screenshot: Intuit "Choose a company" picker -->
 5. Click Connect on the consent screen.
 
 You'll see QuickBooks change from gray to green in your CorpusIQ dashboard.

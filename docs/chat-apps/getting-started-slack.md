@@ -27,7 +27,6 @@ Slack identity to your CorpusIQ account.
 4. The app messages you the moment you're connected. The code is good for about
    15 minutes; if it expires, just run `/corpusiq-login` again.
 
-<!-- screenshot: the /corpusiq-login DM showing the link and the confirmation code -->
 
 You only do this once. The app remembers you until you sign out.
 
@@ -46,7 +45,6 @@ You add the key once, in the CorpusIQ dashboard (not in Slack):
 2. Go to your AI key settings.
 3. Paste in a key from OpenAI, Anthropic, or Azure OpenAI and save.
 
-<!-- screenshot: the dashboard AI key setting with a provider selected -->
 
 Until a key is set, the app will tell you it needs one rather than answering
 with someone else's - so if your first question comes back asking for a key,
@@ -75,7 +73,6 @@ answer to, so you can see the shape of a reply:
 The answer comes back in the thread, formatted - key numbers as tiles, not a
 paragraph you have to read twice.
 
-<!-- screenshot: a CorpusIQ answer in a Slack thread showing KPI tiles -->
 
 If the answer needs a tool you haven't connected, the app says so and gives you
 a button or link to connect it. Connect it once in the dashboard, ask again,

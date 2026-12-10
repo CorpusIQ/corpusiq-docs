@@ -16,9 +16,8 @@ Google Workspace is where most founders actually run their day - email, meetings
 1. In CorpusIQ, open Dashboard → Connectors and find Google Workspace.
 2. Click Connect.
 3. Sign in with the Google account you use for work.
-4. <!-- screenshot: Google Workspace OAuth consent screen - scope list -->
-5. Approve read access for Gmail, Calendar, and Drive when prompted.
-6. You'll be redirected back to CorpusIQ.
+4. Approve read access for Gmail, Calendar, and Drive when prompted.
+5. You'll be redirected back to CorpusIQ.
 
 You'll see Google Workspace change from gray to green in your CorpusIQ dashboard.
 

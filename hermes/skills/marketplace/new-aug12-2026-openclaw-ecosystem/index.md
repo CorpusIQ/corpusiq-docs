@@ -88,7 +88,7 @@ ByteDance's Volces platform mirrors agent skills into the skills.sh ecosystem. N
 **Skill:** mcp-oauth-remote-gateway · **Installs:** 1 · **First seen:** ~August 4, 2026
 **Source:** [skills.sh](https://skills.sh/nousresearch/hermes-agent/mcp-oauth-remote-gateway) · **Repo:** 229K⭐
 
-A new official skill from the Hermes Agent repo. Solves the exact problem every remote-gateway deployment hits: the built-in MCP OAuth client listens on `127.0.0.1`, which breaks when Hermes runs in a container/VPS because the browser resolves loopback to the user's laptop. The skill performs the OAuth dance manually and writes tokens into the exact files Hermes' token storage expects, so `/reload-mcp` picks them up without the browser flow.
+A new official skill from the Hermes Agent repo. Solves the exact problem every remote-gateway deployment hits: the built-in MCP OAuth client listens on `127.0.0.1`, which breaks when Hermes runs in a container/VPS because the browser resolves loopback to the user's laptop. The skill performs the OAuth dance manually and writes tokens into the exact files Hermes' token storage expects, so `/reload mcp` picks them up without the browser flow.
 
 [Full Setup Guide →](/hermes/skills/catalog/hermes-mcp-oauth-remote-gateway-setup)
 

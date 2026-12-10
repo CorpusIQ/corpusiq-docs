@@ -16,10 +16,9 @@ For ecommerce brands, Klaviyo is where email and SMS revenue actually gets attri
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find Klaviyo.
 2. Click Connect.
-3. <!-- screenshot: Klaviyo API key form in CorpusIQ -->
-4. In a second tab, go to Klaviyo → Account → Settings → API keys and create a private API key with read scopes on Campaigns, Flows, Lists, Segments, Profiles, Metrics, Forms, and Events.
-5. Copy the key and paste it into the CorpusIQ form.
-6. Click Save.
+3. In a second tab, go to Klaviyo → Account → Settings → API keys and create a private API key with read scopes on Campaigns, Flows, Lists, Segments, Profiles, Metrics, Forms, and Events.
+4. Copy the key and paste it into the CorpusIQ form.
+5. Click Save.
 
 You'll see Klaviyo change from gray to green in your CorpusIQ dashboard.
 

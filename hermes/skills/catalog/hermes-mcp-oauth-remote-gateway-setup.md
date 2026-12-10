@@ -18,7 +18,7 @@ tags: ["hermes skill", "agent skill", "skill setup"]
 
 The official Hermes Agent skill for the most common MCP OAuth failure mode in production deployments. Hermes' built-in MCP OAuth client runs a one-shot HTTP listener on `127.0.0.1:<port>` inside the Hermes process and registers that loopback address as the OAuth `redirect_uri`. That works on a local CLI. It breaks completely on a remote gateway (container, VPS, messaging bot), because the user's browser resolves `127.0.0.1` to their own laptop - the authorization code never reaches Hermes.
 
-This skill performs the OAuth dance by hand and writes the resulting tokens into the exact files Hermes' token storage expects, so a subsequent `/reload-mcp` finds cached tokens and skips the browser flow entirely.
+This skill performs the OAuth dance by hand and writes the resulting tokens into the exact files Hermes' token storage expects, so a subsequent `/reload mcp` finds cached tokens and skips the browser flow entirely.
 
 ---
 
@@ -51,7 +51,7 @@ cp -r /tmp/hermes-agent/skills/infrastructure/mcp-oauth-remote-gateway ~/.hermes
 1. The skill performs the OAuth authorization-code flow manually - outside the Hermes process
 2. The redirect URI is registered as a public/remote endpoint (or handled via manual code paste)
 3. The exchanged tokens are written into the exact files Hermes' token storage reads
-4. `/reload-mcp` is issued; Hermes finds cached tokens and skips the browser flow
+4. `/reload mcp` is issued; Hermes finds cached tokens and skips the browser flow
 
 The result is identical to a successful local OAuth, but the token files are populated out-of-band.
 
@@ -83,7 +83,7 @@ The result is identical to a successful local OAuth, but the token files are pop
 
 - Manual flow requires comfort with OAuth 2.0 authorization-code mechanics
 - Skill is brand new (first seen early August 2026) - pin the install and re-check on Hermes upgrades
-- Verify: after placing tokens and running `/reload-mcp`, confirm the MCP server shows as connected with `hermes mcp list` or the in-session MCP status view
+- Verify: after placing tokens and running `/reload mcp`, confirm the MCP server shows as connected with `hermes mcp list` or the in-session MCP status view
 
 ---
 

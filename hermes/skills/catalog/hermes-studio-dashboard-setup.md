@@ -23,7 +23,7 @@ npx skills add reason-machines/hermes-skills --skill hermes-studio-dashboard
 ```
 
 After install, reload skills:
-- Hermes CLI: `/reload-skills` or restart session
+- Hermes CLI: `/reload skills` or restart session
 - Hermes gateway: `/restart` or `hermes gateway restart`
 
 ## Prerequisites

@@ -16,8 +16,7 @@ If Constant Contact is where your email lives, this connector pulls campaign per
 1. In CorpusIQ, open Dashboard → Connectors and find Constant Contact.
 2. Click Connect.
 3. Sign in to Constant Contact when the consent screen appears.
-4. <!-- screenshot: Constant Contact OAuth consent screen -->
-5. Approve read access and you'll be redirected back to CorpusIQ.
+4. Approve read access and you'll be redirected back to CorpusIQ.
 
 You'll see Constant Contact change from gray to green in your CorpusIQ dashboard.
 

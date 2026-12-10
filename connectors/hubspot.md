@@ -21,9 +21,8 @@ HubSpot is where your sales pipeline, customer relationships, and deal history l
 1. In CorpusIQ, open Dashboard → Connectors and find HubSpot.
 2. Click Connect.
 3. Sign in to HubSpot when the consent screen appears.
-4. <!-- screenshot: HubSpot OAuth scope approval screen -->
-5. Choose the HubSpot account (portal) you want to authorize and approve read access.
-6. You'll be returned to CorpusIQ.
+4. Choose the HubSpot account (portal) you want to authorize and approve read access.
+5. You'll be returned to CorpusIQ.
 
 You'll see HubSpot change from gray to green in your CorpusIQ dashboard.
 

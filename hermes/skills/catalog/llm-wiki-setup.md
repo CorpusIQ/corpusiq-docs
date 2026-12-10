@@ -23,7 +23,7 @@ npx skills add https://github.com/nousresearch/hermes-agent --skill llm-wiki
 ```
 
 After install, reload skills:
-- Hermes CLI: `/reload-skills` or restart session
+- Hermes CLI: `/reload skills` or restart session
 - Hermes gateway: `/restart` or `hermes gateway restart`
 
 ## Prerequisites

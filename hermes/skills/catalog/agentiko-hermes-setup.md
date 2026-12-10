@@ -23,7 +23,7 @@ npx skills add https://github.com/uphiago/recon-skills --skill agentiko-hermes
 ```
 
 After install, reload skills:
-- Hermes CLI: `/reload-skills` or restart session
+- Hermes CLI: `/reload skills` or restart session
 - Hermes gateway: `/restart` or `hermes gateway restart`
 
 ## Prerequisites
@@ -53,7 +53,7 @@ The skill provides a reference guide. Key patterns documented:
 - **Delegation:** `delegate_task(goal="...", context="...")`
 - **Memory:** `memory(action="add", target="memory", content="...")` 
 - **YOLO mode:** Configuration for autonomous execution without confirmation gates
-- **Slash commands:** `/reload-skills`, `/restart`, `/status`, `/help`
+- **Slash commands:** `/reload skills`, `/restart`, `/status`, `/help`
 
 ## CorpusIQ Use Cases
 
