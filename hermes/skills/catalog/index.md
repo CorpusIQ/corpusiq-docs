@@ -178,6 +178,20 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 9, 2026 Evening Sweep (12 publisher guides)
+- [uni-helper Skills - uni-app and Vue Tooling Setup](/hermes/skills/catalog/uni-helper-skills-setup) - uni-helper/skills, 7.9K combined, 9 listings, 112 stars, MIT, nine uni-app and Vue tooling skills generated from official docs and synced from upstream repos, covering the framework, Pinia, Vite, UnoCSS and VueUse.
+- [Game Developer Plugin - 21 Game Dev Skills Setup](/hermes/skills/catalog/custom-plugin-game-developer-setup) - pluginagentmarketplace/custom-plugin-game-developer, 6.0K combined, 21 listings, 63 stars, NOASSERTION, a roadmap plugin covering design theory, levels, mechanics, engines, audio, shaders and shipping, with a helper script next to every skill.
+- [Android Agent Skills - Kotlin and Compose Setup](/hermes/skills/catalog/krutikjain-android-agent-skills-setup) - krutikjain/android-agent-skills, 5.8K combined, 34 listings, 15 stars, MIT, 34 Android skills covering Hilt, Compose, Gradle build logic, unit testing, CI and release work.
+- [Brad Frost Skills - Design Systems and Limits Setup](/hermes/skills/catalog/bradfrost-skills-setup) - bradfrost/skills, 4.5K combined, 16 listings, 196 stars, MIT, design-system and product inspections that produce a graded report and work order, plus AI limits skills that set quiet hours and session ceilings.
+- [Kotlin Footguns - Agent Skills for KMP and Desktop JVM](/hermes/skills/catalog/kotlin-footguns-setup) - maxrave-dev/kotlin-footguns, 3.6K combined, 96 listings, 3,173 stars, GPL-3.0, a mined trap library for Kotlin, Compose Multiplatform and the desktop JVM, indexed per area with a scanner skill.
+- [SGDS Web Components - Singapore Government Design System](/hermes/skills/catalog/sgds-web-component-setup) - govtechsg/sgds-web-component, 3.5K combined, 75 listings, 19 stars, MIT, twelve skills for the Singapore Government Design System, built on Lit 3 web components.
+- [Pippit Skills - AI Video Generation and Social Publishing](/hermes/skills/catalog/pippit-dev-pippit-skills-setup) - pippit-dev/pippit-skills, 3.5K combined, 3 listings, 6 stars, MIT, an end-to-end skill for the Pippit creative platform: AI generation, media editing and scheduled social publishing.
+- [Novel to Game - Agent Skills for Story-Driven Games](/hermes/skills/catalog/novel-to-game-setup) - zenstory-ai/novel-to-game, 3.1K combined, 8 listings, 1,374 stars, MIT, a staged pipeline that reads a novel, designs gameplay and art, builds the game locally and blind-playtests it.
+- [Custom Plugin Node.js - 12 Skills for Claude Code](/hermes/skills/catalog/custom-plugin-nodejs-setup) - pluginagentmarketplace/custom-plugin-nodejs, 2.9K combined, 12 listings, 2 stars, NOASSERTION, twelve Node.js skills led by Express REST APIs, Mongoose data access, Docker deployment and JWT authentication.
+- [shadcn-lar - Shadcn UI Admin Dashboard for Laravel](/hermes/skills/catalog/shadcn-lar-setup) - binjuhor/shadcn-lar, 2.9K combined, 60 listings, 108 stars, no LICENSE file, a Laravel admin built on shadcn/ui that doubles as a large bundled agent skill collection.
+- [fpasquet Skills - Spec to Design System Workflow](/hermes/skills/catalog/fpasquet-skills-setup) - fpasquet/skills, 2.8K combined, 5 listings, 0 stars, no LICENSE file, five spec-first skills covering requirements documents, design systems, UI specs and UI prototypes.
+- [Efecto Plugin - AI Design Skills and MCP Tools](/hermes/skills/catalog/efecto-plugin-setup) - pablostanley/efecto-plugin, 2.3K combined, 3 listings, 25 stars, no LICENSE file, three design skills for graphic, web and social media work, shipped with 46 MCP tools.
+
 ### New - December 9, 2026 Morning Sweep (8 publisher guides)
 
 - [Mobile Taste Skills - Anti-Slop React Native Design](/hermes/skills/catalog/mobile-taste-skill-setup) - draftbit/mobile-taste-skill, 1.2K combined, 6 listings, 48 stars, NOASSERTION, anti-slop design taste for React Native and Expo apps that commits to an App Read and Nav Read before writing any code.
