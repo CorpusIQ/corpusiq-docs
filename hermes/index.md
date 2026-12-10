@@ -14,8 +14,13 @@ The largest structured collection of Hermes Agent tools, skills, MCP servers, ag
 
 **Current release:** Hermes Agent v1.0.0 (released December 8, 2026). [Changelog](changelog/index.md).
 
+## Running Hermes unattended?
+
+The [Hermes production playbook](https://github.com/CorpusIQ/hermes-production-playbook) is the operator edition of this collection: 1,368 ecosystem repositories, 2,096 skill pages, 1,566 MCP server pages, an eight part playbook on the parts that break in production, and a copy-in kit of portable skills and three tested scripts. Start there if the agent runs on a schedule.
+
 ## Quick Links
 
+- [Production Playbook](https://github.com/CorpusIQ/hermes-production-playbook) - Memory caps, cron overlap, guardrails, approval gates, cost ceilings, observability, and the twelve failure modes
 - [Ecosystem Map](ecosystem) - 1380+ repos across 18 categories
 - [Agent Library](agents/index.md) - 9 production agent configurations
 - [Case Studies](outputs/index.md) - 13 industry case studies
