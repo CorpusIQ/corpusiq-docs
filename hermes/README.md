@@ -30,6 +30,13 @@ robots: "index,follow"
   <a href="https://github.com/CorpusIQ/corpusiq-docs"><img src="https://img.shields.io/badge/Star_us-Contribute-gold" alt="Star"></a>
 </p>
 
+<p align="center">
+  <b>The operator's edition of this directory is public.</b><br>
+  <a href="https://github.com/CorpusIQ/hermes-production-playbook"><img src="https://img.shields.io/badge/Hermes_Production_Playbook-1,399_repos_%C2%B7_2,096_skills-%C2%B7_kit-0aa.svg" alt="Hermes Production Playbook"></a>
+</p>
+
+> **Running Hermes on a schedule?** The playbook repository carries this directory plus 2,096 skill pages, 1,566 MCP server pages, an eight-part production playbook and a copy-in kit of skills and tested scripts. Start there: [CorpusIQ/hermes-production-playbook](https://github.com/CorpusIQ/hermes-production-playbook)
+
 ---
 
 ## Directory
