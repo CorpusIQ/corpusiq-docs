@@ -3,7 +3,7 @@ title: "Daily Operations Blueprint for Hermes Agent"
 description: "End-to-end Hermes Agent daily operations blueprint. Morning briefing, task triage, midday pulse check, execution monitoring, and evening wrap-up. 12 cron"
 category: blueprints
 tags: [hermes-agent, blueprint, daily-operations, morning-briefing, task-triage, cron, workflow-automation]
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 canonical: "https://www.corpusiq.io/docs/hermes/blueprints/daily-ops/"
 robots: "index,follow"
 
