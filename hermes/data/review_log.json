@@ -27130,5 +27130,124 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-09T11:35:46.622061+00:00"
+  },
+  {
+    "repo": "almang45/jidoka",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796212+00:00"
+  },
+  {
+    "repo": "IVRZ-da/agentiker-fts5-memory",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796216+00:00"
+  },
+  {
+    "repo": "Parzival-Moksha/uploader",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796219+00:00"
+  },
+  {
+    "repo": "LuuKhoaHoc/seamseal",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796221+00:00"
+  },
+  {
+    "repo": "cai-ibm/tm-agent",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796223+00:00"
+  },
+  {
+    "repo": "iglm/gembridge-adapters",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796224+00:00"
+  },
+  {
+    "repo": "EschatiaLabs/reevesagents",
+    "score": 78,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-10T11:35:55.796227+00:00"
+  },
+  {
+    "repo": "sudipnext/hermes-chrome-control",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796229+00:00"
+  },
+  {
+    "repo": "colibrishin/hermes-session-mailbox",
+    "score": 37,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796231+00:00"
+  },
+  {
+    "repo": "BuildsbyMatt/mentionagent-claude-skill",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796233+00:00"
+  },
+  {
+    "repo": "Clensh/variantgate-agent",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796234+00:00"
+  },
+  {
+    "repo": "dinhlinh86/Telestick-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796236+00:00"
+  },
+  {
+    "repo": "1nc0gn30/hermes-creatorplaybooks",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796238+00:00"
+  },
+  {
+    "repo": "1nc0gn30/grok-bot-zoth-plugins",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796240+00:00"
+  },
+  {
+    "repo": "pravets/hermes-docker",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796242+00:00"
+  },
+  {
+    "repo": "goup98/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796244+00:00"
+  },
+  {
+    "repo": "zapabob/hermes-agent-windows",
+    "score": 69,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-10T11:35:55.796246+00:00"
   }
 ]
