@@ -8,7 +8,7 @@ tags:
   - competitive-analysis
   - literature-review
   - ai-research-assistant
-last_updated: 2026-12-09
+last_updated: 2026-12-10
 canonical: "https://www.corpusiq.io/docs/hermes/agents/research-agent/"
 robots: "index,follow"
 

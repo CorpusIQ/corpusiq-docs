@@ -124,9 +124,9 @@ plus revenue total.
 
 **What this does:** Amazon Seller orders for the recent window.
 **Connectors used:** Amazon Seller.
-**Behind the scenes:** `get_amazon_seller_orders`.
+**Behind the scenes:** `list_amazon_orders`.
 **Sample answer shape:** Recent order list and revenue total. Note:
-Amazon's API exposes a smaller surface than Shopify or eBay - this is a
+Amazon Seller exposes a narrower surface than Shopify - this is a
 high-level view, not a deep dive.
 
 *From the [Hermes Prompt Collection](https://github.com/CorpusIQ/corpusiq-docs/tree/main/hermes/prompts) - production prompts for AI agents. Powered by [CorpusIQ](https://www.corpusiq.io).*

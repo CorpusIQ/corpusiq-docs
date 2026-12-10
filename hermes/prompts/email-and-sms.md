@@ -11,7 +11,8 @@ tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 # Email and SMS marketing prompts
 
 For Klaviyo, Mailchimp, Constant Contact, ActiveCampaign, and PostScript.
-Klaviyo gets the most coverage because it has by far the richest API.
+Klaviyo gets the most coverage here because its API spans the full
+lifecycle - campaigns, flows, segments, predictive analytics, and SMS.
 
 ---
 
