@@ -3,7 +3,7 @@ title: "Hermes Skills Catalog - Quality-Tiered Directory"
 description: "Curated directory of community-validated Hermes agent skills. Quality tiers (Production/Beta/Community), starter pack, evaluation guide, and installation"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/"
 robots: "index,follow"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -177,6 +177,23 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 
 ## All Skills Catalog Pages
+
+### New - December 10, 2026 Morning Sweep (15 publisher guides)
+- [Storybook Skills - Component Docs and UI Review Setup](/hermes/skills/catalog/storybookjs-skills-setup) - storybookjs/skills, 19.8K combined, 7 listings, 5 stars, no LICENSE file, official Storybook skills for setup, upgrades, stories, component docs, rendered UI review and story tests.
+- [OpenAlgo Indicator Skills - Trading Analysis Setup](/hermes/skills/catalog/marketcalls-openalgo-indicator-skills-setup) - marketcalls/openalgo-indicator-skills, 4.7K combined, 7 listings, 23 stars, no LICENSE file, seven skills for OpenAlgo indicator authoring, Plotly charting, scanners, Dash dashboards and live WebSocket feeds.
+- [dancorreia-swe Skills - Autonomous PR Workflow Setup](/hermes/skills/catalog/dancorreia-swe-skills-setup) - dancorreia-swe/skills, 4.5K combined, 13 listings, 3 stars, no LICENSE file, autonomous ticket-to-PR workflow skills for Claude Code and Codex, led by full-send, autopilot and review-loop.
+- [VictoriaMetrics Skills - Observability and Query Setup](/hermes/skills/catalog/victoriametrics-skills-setup) - victoriametrics/skills, 3.8K combined, 16 listings, 64 stars, Apache-2.0, official VictoriaMetrics skills for metrics, logs and traces queries, diagnostics, cardinality analysis and vmanomaly.
+- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup) - dicklesworthstone/coding_agent_session_search, 3.5K combined, 1 listings, 1,336 stars, NOASSERTION, cass, a Rust CLI and TUI that indexes and searches local coding agent session history in one timeline.
+- [Serverpod Skills Registry - Riverpod and shadcn/ui Setup](/hermes/skills/catalog/serverpod-skills-registry-setup) - serverpod/skills-registry, 3.0K combined, 61 listings, 10 stars, BSD-3-Clause, Riverpod and flutter-shadcn-ui skills for Dart and Flutter agents, organised one directory per package.
+- [Moshi Skill - Remote Coding Setup](/hermes/skills/catalog/rjyo-moshi-skill-setup) - rjyo/moshi-skill, 2.9K combined, 2 listings, 33 stars, no LICENSE file, Moshi remote-coding host setup and tmux multiplexing, plus a Google Play console skill.
+- [libukai Awesome Agent Skills - Config Skills Setup](/hermes/skills/catalog/libukai-awesome-agent-skills-setup) - libukai/awesome-agent-skills, 2.6K combined, 7 listings, 5,244 stars, no LICENSE file, VS Code, Obsidian and MCP configuration skills from a curated agent-skills guide.
+- [Liuchiawei Agent Skills - Frontend and 3D Craft Setup](/hermes/skills/catalog/liuchiawei-agent-skills-setup) - liuchiawei/agent-skills, 2.3K combined, 40 listings, 3 stars, no LICENSE file, frontend, 3D, design and code-quality skill bundles for React, Next.js, Three.js and review work.
+- [JoySafeter Skills - Offensive Security Agent Platform Setup](/hermes/skills/catalog/joysafeter-setup) - jd-opensource/joysafeter, 1.9K combined, 32 listings, 318 stars, Apache-2.0, pentest, document and planning skills from the JoySafeter enterprise agent platform.
+- [SwiftUI Design Skill - Anti-AI Slop Design Setup](/hermes/skills/catalog/wholiver-swiftui-design-skill-setup) - wholiver/swiftui-design-skill, 1.4K combined, 1 listings, 223 stars, MIT, SwiftUI design rules that keep agent-built interfaces from looking AI-generated.
+- [OpenMAIC Skills - Multi-Agent Interactive Classroom Setup](/hermes/skills/catalog/openmaic-setup) - thu-maic/openmaic, 1.3K combined, 38 listings, 46,637 stars, MIT, teaching-style skills from the Open Multi-Agent Interactive Classroom platform.
+- [Game Design Document Skill - Setup Guide](/hermes/skills/catalog/ityes22-game-design-document-setup) - ityes22/game-design-document, 1.3K combined, 1 listings, 7 stars, NOASSERTION, generates a publisher-grade game design document in docx, pdf and pptx formats.
+- [drawio-ai-kit - Draw.io Diagrams for Agents Setup](/hermes/skills/catalog/sparklabx-drawio-ai-kit-setup) - sparklabx/drawio-ai-kit, 1.2K combined, 7 listings, 669 stars, MIT, draw.io diagram authoring with a stencil catalog, design rules and an XML validator.
+- [Flutter Claude Skills - Testing and Security Setup](/hermes/skills/catalog/harishwarrior-flutter-claude-skills-setup) - harishwarrior/flutter-claude-skills, 1.1K combined, 3 listings, 72 stars, MIT, Flutter testing and OWASP mobile security skills backed by Python scanners.
 
 ### New - December 9, 2026 Evening Sweep (12 publisher guides)
 - [uni-helper Skills - uni-app and Vue Tooling Setup](/hermes/skills/catalog/uni-helper-skills-setup) - uni-helper/skills, 7.9K combined, 9 listings, 112 stars, MIT, nine uni-app and Vue tooling skills generated from official docs and synced from upstream repos, covering the framework, Pinia, Vite, UnoCSS and VueUse.
