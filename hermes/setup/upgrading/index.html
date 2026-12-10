@@ -111,8 +111,8 @@
     "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.",
     "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading",
     
-    "datePublished": "2026-12-02",
-    "dateModified": "2026-12-02",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-12-02">
+  <meta name="last-updated" content="2026-12-10">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-02", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-10", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Setup", "item": "https://www.corpusiq.io/docs/hermes/setup"}, {"@type": "ListItem", "position": 4, "name": "Upgrading Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}]}</script>
 </head>
   
@@ -12323,6 +12323,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#breaking-changes-in-v100-december-8-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breaking changes in v1.0.0 (December 8, 2026)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Breaking changes in v1.0.0 (December 8, 2026)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-did-my-webhook-start-returning-401" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did my webhook start returning 401?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-slash-command-replaced-reload-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which slash command replaced /reload-mcp?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#patch-windows-after-v0230" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14739,6 +14778,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#breaking-changes-in-v100-december-8-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breaking changes in v1.0.0 (December 8, 2026)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Breaking changes in v1.0.0 (December 8, 2026)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-did-my-webhook-start-returning-401" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did my webhook start returning 401?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-slash-command-replaced-reload-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which slash command replaced /reload-mcp?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#patch-windows-after-v0230" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15039,8 +15117,75 @@
 </code></pre></div>
 <p>Anything the old tools exposed through a protocol command is still available through raw CDP: <code>cdp("Accessibility.getFullAXTree")</code> returns every element's role and name, and <code>cdp("DOM.getBoxModel", backendNodeId=n)</code> returns the coordinates to click.</p>
 <p>One caveat on the name: the removal applies to Hermes' own built-in tools. A third-party MCP server can still publish its own tools called <code>browser_navigate</code> or <code>browser_click</code> under its server namespace, so check where a tool comes from before you assume it survived or disappeared.</p>
+<h2 id="breaking-changes-in-v100-december-8-2026">Breaking changes in v1.0.0 (December 8, 2026)<a class="headerlink" href="#breaking-changes-in-v100-december-8-2026" title="Anchor link to this section">&para;</a></h2>
+<p>v1.0.0 is the Olympus release and it rolls up every v0.23.1 to v0.23.6 patch tag. Most of the release is additive - the Desktop app and Webapp were redesigned, prompt caching now manages its own lifecycle, and MCP servers are steered from one screen - so the table below is only what changes for an install you already run.</p>
+<table>
+<thead>
+<tr>
+<th>Change</th>
+<th>What stops working</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Webhook signature header</td>
+<td>A body-only <code>X-Webhook-Signature</code> is rejected with a 401, even from loopback</td>
+<td>Send <code>X-Webhook-Signature-V2</code> plus <code>X-Webhook-Timestamp</code>; GitHub and Linear signature headers are unchanged</td>
+</tr>
+<tr>
+<td>Six messaging platforms left core</td>
+<td>Feishu/Lark, Weixin, QQ Bot, DingTalk, WeCom and Yuanbao are plugins now</td>
+<td>Nothing on a home that already used them, since the plugin installs with the same settings; a new install runs <code>hermes plugins install feishu</code>, <code>dingtalk</code> or <code>wecom</code></td>
+</tr>
+<tr>
+<td>ByteRover and RetainDB memory</td>
+<td>Both moved to Hermes Labs plugins</td>
+<td>Existing users are switched over with a one-time notice; a new install runs <code>hermes plugins install byterover</code> or <code>retaindb</code></td>
+</tr>
+<tr>
+<td>Slash commands consolidated</td>
+<td><code>/reload-mcp</code>, <code>/reload-skills</code> and <code>/heartbeat</code> are retired names</td>
+<td><code>/reload mcp</code>, <code>/reload skills</code> and <code>/loop</code>; a retired name replies with the new spelling rather than failing</td>
+</tr>
+<tr>
+<td>Dashboard and <code>hermes serve</code> chats</td>
+<td>They run inside the profile's gateway when <code>dashboard.sessions</code> is unset</td>
+<td>Set <code>dashboard.sessions: legacy</code> to keep the old behaviour</td>
+</tr>
+<tr>
+<td>Subagent step cap</td>
+<td>Subagents no longer stop at a fixed step count</td>
+<td><code>delegation.max_iterations</code> brings a cap back</td>
+</tr>
+<tr>
+<td>Chromium bundling</td>
+<td>Desktop no longer ships Chromium, so Desktop downloads are about 200 MiB smaller</td>
+<td>The first browser task downloads it, which takes a few minutes on a slow link</td>
+</tr>
+<tr>
+<td>Scheduled-job delivery</td>
+<td>Jobs you create from a Desktop or Web chat deliver to the new Inbox instead of posting into that chat</td>
+<td>Nothing to change; reply from the Inbox to continue the thread</td>
+</tr>
+<tr>
+<td>Plugin authoring</td>
+<td><code>SessionDB</code> and the <code>hermes_state</code> modules are gone</td>
+<td>A stand-in warns once and is removed in v0.27.0, so move the plugin to the current API</td>
+</tr>
+<tr>
+<td>Startup behaviour</td>
+<td>New installs start Hermes at login, so bots, routines and the phone connection survive a reboot</td>
+<td>Opt out in setup or under Settings, System, Startup; CI, Docker and Nix installs are unchanged</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-did-my-webhook-start-returning-401">Why did my webhook start returning 401?<a class="headerlink" href="#why-did-my-webhook-start-returning-401" title="Anchor link to this section">&para;</a></h3>
+<p>The older signature scheme covered the request body only, so a captured body could be replayed. v1.0.0 requires <code>X-Webhook-Signature-V2</code> and <code>X-Webhook-Timestamp</code> together and rejects the body-only header with a 401, loopback included. Generic webhook senders need the two new headers; GitHub and Linear keep their own signature headers and need nothing.</p>
+<h3 id="which-slash-command-replaced-reload-mcp">Which slash command replaced /reload-mcp?<a class="headerlink" href="#which-slash-command-replaced-reload-mcp" title="Anchor link to this section">&para;</a></h3>
+<p><code>/reload mcp</code>. The same consolidation turned <code>/reload-skills</code> into <code>/reload skills</code> and folded <code>/heartbeat</code> into <code>/loop</code>, and <code>/reload</code> on its own reloads both MCP servers and skills. A retired spelling still works: it replies with the new form rather than raising an error, which is why a stale script can look healthy while teaching a command that no longer appears in help.</p>
 <h2 id="patch-windows-after-v0230">Patch windows after v0.23.0<a class="headerlink" href="#patch-windows-after-v0230" title="Anchor link to this section">&para;</a></h2>
-<p>Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached.</p>
+<p>Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached. All of them are included in v1.0.0, so a machine moving from v0.22 or v0.23 to 1.0 takes this table and the v1.0.0 section together.</p>
 <table>
 <thead>
 <tr>

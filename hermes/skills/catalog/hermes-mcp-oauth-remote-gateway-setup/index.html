@@ -14540,7 +14540,7 @@
 <strong>Category:</strong> MCP / Authentication / Infrastructure
 <strong>Security:</strong> Gen Agent Trust Hub Pass · Socket Pass · Snyk Pass</p>
 <p>The official Hermes Agent skill for the most common MCP OAuth failure mode in production deployments. Hermes' built-in MCP OAuth client runs a one-shot HTTP listener on <code>127.0.0.1:&lt;port&gt;</code> inside the Hermes process and registers that loopback address as the OAuth <code>redirect_uri</code>. That works on a local CLI. It breaks completely on a remote gateway (container, VPS, messaging bot), because the user's browser resolves <code>127.0.0.1</code> to their own laptop - the authorization code never reaches Hermes.</p>
-<p>This skill performs the OAuth dance by hand and writes the resulting tokens into the exact files Hermes' token storage expects, so a subsequent <code>/reload-mcp</code> finds cached tokens and skips the browser flow entirely.</p>
+<p>This skill performs the OAuth dance by hand and writes the resulting tokens into the exact files Hermes' token storage expects, so a subsequent <code>/reload mcp</code> finds cached tokens and skips the browser flow entirely.</p>
 <hr />
 <h2 id="when-to-use">When to Use<a class="headerlink" href="#when-to-use" title="Anchor link to this section">&para;</a></h2>
 <p>Use this skill when <strong>all</strong> of the following are true:</p>
@@ -14565,7 +14565,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>/tmp/hermes-agent/skills/inf
 <li>The skill performs the OAuth authorization-code flow manually - outside the Hermes process</li>
 <li>The redirect URI is registered as a public/remote endpoint (or handled via manual code paste)</li>
 <li>The exchanged tokens are written into the exact files Hermes' token storage reads</li>
-<li><code>/reload-mcp</code> is issued; Hermes finds cached tokens and skips the browser flow</li>
+<li><code>/reload mcp</code> is issued; Hermes finds cached tokens and skips the browser flow</li>
 </ol>
 <p>The result is identical to a successful local OAuth, but the token files are populated out-of-band.</p>
 <hr />
@@ -14639,7 +14639,7 @@ this one can be combined with a company's own business data in a single answer.<
 <ul>
 <li>Manual flow requires comfort with OAuth 2.0 authorization-code mechanics</li>
 <li>Skill is brand new (first seen early August 2026) - pin the install and re-check on Hermes upgrades</li>
-<li>Verify: after placing tokens and running <code>/reload-mcp</code>, confirm the MCP server shows as connected with <code>hermes mcp list</code> or the in-session MCP status view</li>
+<li>Verify: after placing tokens and running <code>/reload mcp</code>, confirm the MCP server shows as connected with <code>hermes mcp list</code> or the in-session MCP status view</li>
 </ul>
 <hr />
 <h2 id="related">Related<a class="headerlink" href="#related" title="Anchor link to this section">&para;</a></h2>

@@ -14683,9 +14683,6 @@
 <li>Pick the account and mode (test or live) you want CorpusIQ to read.</li>
 <li>Navigate to <strong>Developers → API keys</strong>.</li>
 <li>Scroll to the <strong>Restricted keys</strong> section and click <strong>Create restricted key</strong>.</li>
-</ol>
-<!-- screenshot: Stripe restricted-key creation -->
-<ol>
 <li>Name it something recognizable (e.g. <code>CorpusIQ read-only</code>).</li>
 <li>Set permissions to <strong>None</strong> by default, then flip exactly these rows to <strong>Read</strong>:</li>
 <li><strong>Charges</strong> → Read</li>
@@ -14697,15 +14694,10 @@
 <li><strong>Refunds</strong> → Read</li>
 <li><strong>Disputes</strong> → Read</li>
 <li>Click <strong>Create key</strong>. Stripe shows the key once - copy it now (it starts with <code>rk_live_…</code> in live mode or <code>rk_test_…</code> in test mode).</li>
-</ol>
-<!-- screenshot: Stripe key reveal screen -->
-<ol>
 <li>Open your CorpusIQ dashboard and click <strong>Connections</strong>.</li>
 <li>Find Stripe and click <strong>Connect</strong>.</li>
 <li>Paste the restricted key and save.</li>
 </ol>
-<!-- screenshot: CorpusIQ Stripe API key form -->
-
 <p>You'll see Stripe change from gray to green in your CorpusIQ dashboard.</p>
 <blockquote>
 <p><strong>Already connected under an older key?</strong> If you set up Stripe before May 2026, your restricted key probably only has Charges, Customers, and Accounts checked. The new reconciliation questions need five additional Read scopes. Edit the existing key in the Stripe dashboard and add Balance, Balance transactions, Payouts, Refunds, and Disputes - or create a fresh key with the full list above. Either path works; no CorpusIQ-side change required.</p>

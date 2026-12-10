@@ -5053,7 +5053,6 @@ Slack identity to your CorpusIQ account.
 4. The app messages you the moment you're connected. The code is good for about
    15 minutes; if it expires, just run `/corpusiq-login` again.
 
-<!-- screenshot: the /corpusiq-login DM showing the link and the confirmation code -->
 
 You only do this once. The app remembers you until you sign out.
 
@@ -5072,7 +5071,6 @@ You add the key once, in the CorpusIQ dashboard (not in Slack):
 2. Go to your AI key settings.
 3. Paste in a key from OpenAI, Anthropic, or Azure OpenAI and save.
 
-<!-- screenshot: the dashboard AI key setting with a provider selected -->
 
 Until a key is set, the app will tell you it needs one rather than answering
 with someone else's - so if your first question comes back asking for a key,
@@ -5101,7 +5099,6 @@ answer to, so you can see the shape of a reply:
 The answer comes back in the thread, formatted - key numbers as tiles, not a
 paragraph you have to read twice.
 
-<!-- screenshot: a CorpusIQ answer in a Slack thread showing KPI tiles -->
 
 If the answer needs a tool you haven't connected, the app says so and gives you
 a button or link to connect it. Connect it once in the dashboard, ask again,
@@ -38336,10 +38333,9 @@ ActiveCampaign holds your email contacts, automations, and pipeline deals - the 
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find ActiveCampaign.
 2. Click Connect.
-3. <!-- screenshot: ActiveCampaign credential form in CorpusIQ -->
-4. In a second tab, sign in to ActiveCampaign and go to Settings → Developer.
-5. Copy your API URL and API key.
-6. Paste both into the CorpusIQ form and click Save.
+3. In a second tab, sign in to ActiveCampaign and go to Settings → Developer.
+4. Copy your API URL and API key.
+5. Paste both into the CorpusIQ form and click Save.
 
 You'll see ActiveCampaign change from gray to green in your CorpusIQ dashboard.
 
@@ -38454,11 +38450,9 @@ Ahrefs is one of the most trusted platforms for backlink analysis and domain aut
 
 ## How to connect
 1. In Ahrefs, navigate to Settings → API and copy your API token.
-<!-- screenshot: Ahrefs API token page -->
 2. Open your CorpusIQ dashboard and click Connections.
 3. Find Ahrefs and click Connect.
 4. Paste the API token and save.
-<!-- screenshot: CorpusIQ Ahrefs API key form -->
 
 You'll see Ahrefs change from gray to green in your CorpusIQ dashboard.
 
@@ -38565,8 +38559,7 @@ Airtable is where a lot of operating data lives that never made it into a "real"
 2. Click Connect.
 3. In a second tab, go to airtable.com/create/tokens and create a personal access token.
 4. Give it the scopes `data.records:read` and `schema.bases:read`, and grant access to the specific bases you want CorpusIQ to see.
-5. <!-- screenshot: Airtable token scope selection screen -->
-6. Copy the token and paste it into the CorpusIQ form, then click Save.
+5. Copy the token and paste it into the CorpusIQ form, then click Save.
 
 You'll see Airtable change from gray to green in your CorpusIQ dashboard.
 
@@ -38620,8 +38613,7 @@ If you sell on Amazon, your real revenue picture is split across Shopify (your o
 1. In CorpusIQ, open Dashboard → Connectors and find Amazon Seller.
 2. Click Connect.
 3. Sign in to Seller Central when prompted and follow the standard Amazon SP-API authorization flow.
-4. <!-- screenshot: Amazon Seller authorization consent screen -->
-5. Approve read access to orders and inventory and you'll be redirected back to CorpusIQ.
+4. Approve read access to orders and inventory and you'll be redirected back to CorpusIQ.
 
 You'll see Amazon Seller change from gray to green in your CorpusIQ dashboard.
 
@@ -38739,8 +38731,7 @@ Your calendar tells one story; your booking link tells another. Calendly knows w
 1. In CorpusIQ, open Dashboard → Connectors and find Calendly.
 2. Click Connect.
 3. Sign in to Calendly when the consent screen appears.
-4. <!-- screenshot: Calendly OAuth consent screen -->
-5. Approve read access and you'll be returned to CorpusIQ.
+4. Approve read access and you'll be returned to CorpusIQ.
 
 You'll see Calendly change from gray to green in your CorpusIQ dashboard.
 
@@ -38851,11 +38842,9 @@ Close is where your outbound sales motion lives - leads, opportunities, and the 
 
 ## How to connect
 1. In Close, navigate to Settings → API Keys and generate a new API key (or copy an existing one).
-2. <!-- screenshot: Close API key generation page -->
-3. Open your CorpusIQ dashboard and click Connections.
-4. Find Close and click Connect.
-5. Paste the API key and save.
-<!-- screenshot: CorpusIQ Close API key form -->
+2. Open your CorpusIQ dashboard and click Connections.
+3. Find Close and click Connect.
+4. Paste the API key and save.
 
 You'll see Close change from gray to green in your CorpusIQ dashboard.
 
@@ -39663,8 +39652,7 @@ If Constant Contact is where your email lives, this connector pulls campaign per
 1. In CorpusIQ, open Dashboard → Connectors and find Constant Contact.
 2. Click Connect.
 3. Sign in to Constant Contact when the consent screen appears.
-4. <!-- screenshot: Constant Contact OAuth consent screen -->
-5. Approve read access and you'll be redirected back to CorpusIQ.
+4. Approve read access and you'll be redirected back to CorpusIQ.
 
 You'll see Constant Contact change from gray to green in your CorpusIQ dashboard.
 
@@ -39710,9 +39698,8 @@ Cosmos DB is often where the unglamorous-but-critical data lives: event logs, te
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find Azure Cosmos DB.
 2. Click Configure.
-3. <!-- screenshot: Cosmos DB connection form in CorpusIQ -->
-4. Enter your endpoint (e.g. `https://yourdb.documents.azure.com:443/`), database name, and container name.
-5. Choose your auth method:
+3. Enter your endpoint (e.g. `https://yourdb.documents.azure.com:443/`), database name, and container name.
+4. Choose your auth method:
    - **Key** - paste the primary key from the Azure portal → Keys.
    - **AAD** - paste the user principal and tenant ID; the service account must have the Cosmos DB Data Reader role on the database.
 6. Click Save.
@@ -39768,8 +39755,7 @@ A lot of operating context - contracts, past board updates, vendor invoices, des
 1. In CorpusIQ, open Dashboard → Connectors and find Dropbox.
 2. Click Connect.
 3. Sign in to Dropbox when the consent screen appears.
-4. <!-- screenshot: Dropbox OAuth consent screen -->
-5. Approve read access and you'll be returned to CorpusIQ.
+4. Approve read access and you'll be returned to CorpusIQ.
 
 You'll see Dropbox change from gray to green in your CorpusIQ dashboard.
 
@@ -39821,8 +39807,7 @@ For eBay sellers, the financial truth sits inside Seller Hub - orders, transacti
 1. In CorpusIQ, open Dashboard → Connectors and find eBay.
 2. Click Connect.
 3. Sign in to eBay when the consent screen appears.
-4. <!-- screenshot: eBay OAuth consent screen -->
-5. Approve the requested seller scopes and you'll be returned to CorpusIQ.
+4. Approve the requested seller scopes and you'll be returned to CorpusIQ.
 
 You'll see eBay change from gray to green in your CorpusIQ dashboard.
 
@@ -39994,9 +39979,8 @@ With it, CorpusIQ can pull spend, impressions, clicks, and platform-reported con
 1. In CorpusIQ, open Dashboard → Connectors and find Meta.
 2. Click Connect.
 3. Sign in to Facebook when the consent screen appears.
-4. <!-- screenshot: Meta OAuth consent - ad account selector -->
-5. Choose which ad accounts CorpusIQ may read and approve `ads_read` access.
-6. You'll be returned to CorpusIQ.
+4. Choose which ad accounts CorpusIQ may read and approve `ads_read` access.
+5. You'll be returned to CorpusIQ.
 
 You'll see Meta change from gray to green in your CorpusIQ dashboard.
 
@@ -40176,9 +40160,8 @@ If you run an agency or service business on GoHighLevel, this is where contacts,
 1. In CorpusIQ, open Dashboard → Connectors and find GoHighLevel.
 2. Click Connect.
 3. Follow the standard GoHighLevel OAuth flow when prompted and sign in.
-4. <!-- screenshot: GoHighLevel location selection during OAuth -->
-5. Pick the sub-account (location) you want CorpusIQ to read and approve access.
-6. You'll be returned to CorpusIQ.
+4. Pick the sub-account (location) you want CorpusIQ to read and approve access.
+5. You'll be returned to CorpusIQ.
 
 You'll see GoHighLevel change from gray to green in your CorpusIQ dashboard.
 
@@ -40384,8 +40367,7 @@ Google Ads is part of the Google Workspace connector, not a separate connector.
 1. In CorpusIQ, open Dashboard → Connectors and find Google Workspace.
 2. Click Connect.
 3. Sign in with the Google account that has access to your Ads account.
-4. <!-- screenshot: Google Workspace OAuth consent screen -->
-5. Approve read access and you'll be returned to CorpusIQ. Google Ads data comes through the same connection.
+4. Approve read access and you'll be returned to CorpusIQ. Google Ads data comes through the same connection.
 
 You'll see Google Ads change from gray to green in your CorpusIQ dashboard.
 
@@ -40439,9 +40421,8 @@ Google Workspace is where most founders actually run their day - email, meetings
 1. In CorpusIQ, open Dashboard → Connectors and find Google Workspace.
 2. Click Connect.
 3. Sign in with the Google account you use for work.
-4. <!-- screenshot: Google Workspace OAuth consent screen - scope list -->
-5. Approve read access for Gmail, Calendar, and Drive when prompted.
-6. You'll be redirected back to CorpusIQ.
+4. Approve read access for Gmail, Calendar, and Drive when prompted.
+5. You'll be redirected back to CorpusIQ.
 
 You'll see Google Workspace change from gray to green in your CorpusIQ dashboard.
 
@@ -40517,9 +40498,8 @@ GunBroker is the primary marketplace for firearms sellers, and its data - active
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find GunBroker.
 2. Click Connect.
-3. <!-- screenshot: GunBroker credential setup form in CorpusIQ -->
-4. Enter your GunBroker username and password in the secure form.
-5. Click Save. CorpusIQ exchanges the credentials for an API token and discards the password.
+3. Enter your GunBroker username and password in the secure form.
+4. Click Save. CorpusIQ exchanges the credentials for an API token and discards the password.
 
 You'll see GunBroker change from gray to green in your CorpusIQ dashboard.
 
@@ -40578,9 +40558,8 @@ HubSpot is where your sales pipeline, customer relationships, and deal history l
 1. In CorpusIQ, open Dashboard → Connectors and find HubSpot.
 2. Click Connect.
 3. Sign in to HubSpot when the consent screen appears.
-4. <!-- screenshot: HubSpot OAuth scope approval screen -->
-5. Choose the HubSpot account (portal) you want to authorize and approve read access.
-6. You'll be returned to CorpusIQ.
+4. Choose the HubSpot account (portal) you want to authorize and approve read access.
+5. You'll be returned to CorpusIQ.
 
 You'll see HubSpot change from gray to green in your CorpusIQ dashboard.
 
@@ -40662,9 +40641,8 @@ Not every mailbox is Gmail or Outlook. If you run email on Fastmail, ProtonMail 
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find IMAP Email.
 2. Click Configure.
-3. <!-- screenshot: IMAP credential form in CorpusIQ -->
-4. Enter your IMAP host (e.g. `imap.fastmail.com`), port (usually 993), email address, and app password.
-5. Click Save. CorpusIQ verifies the connection by listing your folders.
+3. Enter your IMAP host (e.g. `imap.fastmail.com`), port (usually 993), email address, and app password.
+4. Click Save. CorpusIQ verifies the connection by listing your folders.
 
 You'll see IMAP change from gray to green in your CorpusIQ dashboard.
 
@@ -40921,10 +40899,9 @@ For ecommerce brands, Klaviyo is where email and SMS revenue actually gets attri
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find Klaviyo.
 2. Click Connect.
-3. <!-- screenshot: Klaviyo API key form in CorpusIQ -->
-4. In a second tab, go to Klaviyo → Account → Settings → API keys and create a private API key with read scopes on Campaigns, Flows, Lists, Segments, Profiles, Metrics, Forms, and Events.
-5. Copy the key and paste it into the CorpusIQ form.
-6. Click Save.
+3. In a second tab, go to Klaviyo → Account → Settings → API keys and create a private API key with read scopes on Campaigns, Flows, Lists, Segments, Profiles, Metrics, Forms, and Events.
+4. Copy the key and paste it into the CorpusIQ form.
+5. Click Save.
 
 You'll see Klaviyo change from gray to green in your CorpusIQ dashboard.
 
@@ -40985,9 +40962,8 @@ LinkedIn Ads is the primary paid-acquisition channel for B2B. Connecting it lets
 1. In CorpusIQ, open Dashboard → Connectors and find LinkedIn Ads.
 2. Click Connect.
 3. Sign in to LinkedIn when the consent screen appears.
-4. <!-- screenshot: LinkedIn Ads OAuth consent screen -->
-5. Approve read access and select the ad accounts you want CorpusIQ to see.
-6. You'll be returned to CorpusIQ.
+4. Approve read access and select the ad accounts you want CorpusIQ to see.
+5. You'll be returned to CorpusIQ.
 
 You'll see LinkedIn Ads change from gray to green in your CorpusIQ dashboard.
 
@@ -41041,10 +41017,8 @@ Pull your Mailchimp campaign performance into the same conversation as your stor
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Mailchimp in the list and click Connect.
-<!-- screenshot: CorpusIQ connections page with Mailchimp row highlighted -->
 3. You'll be redirected to Mailchimp. Log in if prompted.
 4. Click Allow on the Mailchimp authorization screen.
-<!-- screenshot: Mailchimp "Allow access" consent screen -->
 5. You'll land back in CorpusIQ.
 
 You'll see Mailchimp change from gray to green in your CorpusIQ dashboard.
@@ -41128,10 +41102,8 @@ Bring your Monday.com boards into conversations about how the business is actual
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Monday.com in the list and click Connect.
-<!-- screenshot: Connections page with Monday.com row -->
 3. Log into Monday.com if you aren't already.
 4. Click Authorize on the consent screen.
-<!-- screenshot: Monday.com OAuth authorize screen -->
 5. You'll return to CorpusIQ.
 
 You'll see Monday.com change from gray to green in your CorpusIQ dashboard.
@@ -41224,7 +41196,6 @@ This is not an OAuth flow. You configure MSSQL directly.
 
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find MSSQL and click Connect.
-<!-- screenshot: MSSQL configuration form -->
 3. Enter host, port (default 1433), database name, username, and password.
 4. Optionally toggle encryption and certificate trust to match your server's setup.
 5. Save.
@@ -41276,14 +41247,11 @@ Notion holds a surprising amount of business data that lives outside your SaaS t
 ## How to connect
 1. Go to [notion.so/my-integrations](https://www.notion.so/my-integrations) and click **New integration**.
 2. Name it something recognizable (e.g. `CorpusIQ read-only`) and select the workspace you want to connect.
-3. <!-- screenshot: Notion integration creation screen -->
-4. Copy the Internal Integration Token - Notion shows it once.
-5. For each database or page you want CorpusIQ to read, open it in Notion, click the ••• menu, go to Connections, and add your new integration.
-6. <!-- screenshot: Notion connections menu -->
-7. Open your CorpusIQ dashboard and click Connections.
-8. Find Notion and click Connect.
-9. Paste the Internal Integration Token and save.
-<!-- screenshot: CorpusIQ Notion token form -->
+3. Copy the Internal Integration Token - Notion shows it once.
+4. For each database or page you want CorpusIQ to read, open it in Notion, click the ••• menu, go to Connections, and add your new integration.
+5. Open your CorpusIQ dashboard and click Connections.
+6. Find Notion and click Connect.
+7. Paste the Internal Integration Token and save.
 
 You'll see Notion change from gray to green in your CorpusIQ dashboard.
 
@@ -41338,7 +41306,6 @@ Pull your Odoo ERP into conversation - sales orders, invoices, CRM pipeline, inv
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Odoo and click Connect.
-<!-- screenshot: Odoo configuration form -->
 3. Enter your Odoo URL (e.g., https://yourcompany.odoo.com), database name, login, and API key.
 4. Save. CorpusIQ verifies the connection.
 
@@ -41393,10 +41360,8 @@ Let CorpusIQ read your OneDrive files when answering questions - contracts, spre
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find OneDrive (or Microsoft 365) and click Connect.
-<!-- screenshot: Microsoft connection card in CorpusIQ -->
 3. Sign in with your Microsoft account.
 4. Review the permissions and click Accept.
-<!-- screenshot: Microsoft consent screen listing OneDrive scope -->
 5. You'll return to CorpusIQ.
 
 You'll see OneDrive change from gray to green in your CorpusIQ dashboard.
@@ -41447,10 +41412,8 @@ Pull your Outlook inbox and calendar into the conversation. Ask what's on your p
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Outlook (or Microsoft 365) and click Connect.
-<!-- screenshot: Microsoft connection card -->
 3. Sign in with your Microsoft account.
 4. Review the requested permissions (Mail.Read, Calendars.Read) and click Accept.
-<!-- screenshot: Microsoft permission consent screen -->
 5. You'll return to CorpusIQ.
 
 You'll see Outlook change from gray to green in your CorpusIQ dashboard.
@@ -41544,7 +41507,6 @@ This is not an OAuth flow. You configure Postgres directly.
 
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find PostgreSQL and click Connect.
-<!-- screenshot: Postgres connection form in CorpusIQ -->
 3. Paste your connection string, or fill in host, port (default 5432), database, user, and password individually.
 4. Save. CorpusIQ tests the connection.
 
@@ -41661,11 +41623,9 @@ Bring your Postscript SMS marketing data into conversation with the rest of your
 
 ## How to connect
 1. In Postscript, go to Settings → API and create a new API key (or copy an existing one).
-<!-- screenshot: Postscript API key settings page -->
 2. Open your CorpusIQ dashboard and click Connections.
 3. Find Postscript and click Connect.
 4. Paste the API key into the field and save.
-<!-- screenshot: CorpusIQ Postscript API key form -->
 
 You'll see Postscript change from gray to green in your CorpusIQ dashboard.
 
@@ -41714,10 +41674,8 @@ Make your books answerable in plain English. Cash position, P&L, overdue invoice
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find QuickBooks and click Connect.
-<!-- screenshot: QuickBooks card on CorpusIQ connections page -->
 3. Sign into Intuit if prompted.
 4. Choose the QuickBooks company file you want to connect.
-<!-- screenshot: Intuit "Choose a company" picker -->
 5. Click Connect on the consent screen.
 
 You'll see QuickBooks change from gray to green in your CorpusIQ dashboard.
@@ -41806,8 +41764,7 @@ Search Console is part of the Google Workspace connector, not a separate connect
 1. In CorpusIQ, open Dashboard → Connectors and find Google Workspace.
 2. Click Connect.
 3. Sign in with the Google account that manages your Search Console properties.
-4. <!-- screenshot: Google Workspace OAuth consent screen -->
-5. Approve read access and you'll be returned to CorpusIQ. Search Console data comes through the same connection.
+4. Approve read access and you'll be returned to CorpusIQ. Search Console data comes through the same connection.
 
 You'll see Google Search Console change from gray to green in your CorpusIQ dashboard.
 
@@ -41858,11 +41815,9 @@ Bring SEO and competitive search data into the conversation. Ask which keywords 
 
 ## How to connect
 1. In Semrush, navigate to your profile → Subscription info → API units, and copy your API key.
-<!-- screenshot: Semrush API key page -->
 2. Open your CorpusIQ dashboard and click Connections.
 3. Find Semrush and click Connect.
 4. Paste the API key and save.
-<!-- screenshot: CorpusIQ Semrush API key form -->
 
 You'll see Semrush change from gray to green in your CorpusIQ dashboard.
 
@@ -41921,11 +41876,9 @@ Make your store answerable in plain English. Revenue, orders, AOV, top products,
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Shopify and click Connect.
-<!-- screenshot: Shopify card on the CorpusIQ connections page -->
 3. Enter your store's myshopify.com domain (e.g., yourstore.myshopify.com).
 4. You'll be redirected to Shopify. Sign in if prompted.
 5. Review the requested scopes and click Install App.
-<!-- screenshot: Shopify "Install app" approval screen -->
 
 You'll see Shopify change from gray to green in your CorpusIQ dashboard.
 
@@ -42066,10 +42019,8 @@ Pull Slack conversations into the answer. Ask what your team discussed about a c
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Slack and click Connect.
-<!-- screenshot: Slack card on CorpusIQ connections page -->
 3. Choose your Slack workspace if you have more than one.
 4. Review the requested scopes and click Allow.
-<!-- screenshot: Slack OAuth approval screen showing scopes -->
 
 You'll see Slack change from gray to green in your CorpusIQ dashboard.
 
@@ -42124,7 +42075,6 @@ If you keep your books in QuickBooks, CorpusIQ can now reconcile Stripe payouts 
 2. Pick the account and mode (test or live) you want CorpusIQ to read.
 3. Navigate to **Developers → API keys**.
 4. Scroll to the **Restricted keys** section and click **Create restricted key**.
-<!-- screenshot: Stripe restricted-key creation -->
 5. Name it something recognizable (e.g. `CorpusIQ read-only`).
 6. Set permissions to **None** by default, then flip exactly these rows to **Read**:
    - **Charges** → Read
@@ -42136,11 +42086,9 @@ If you keep your books in QuickBooks, CorpusIQ can now reconcile Stripe payouts 
    - **Refunds** → Read
    - **Disputes** → Read
 7. Click **Create key**. Stripe shows the key once - copy it now (it starts with `rk_live_…` in live mode or `rk_test_…` in test mode).
-<!-- screenshot: Stripe key reveal screen -->
 8. Open your CorpusIQ dashboard and click **Connections**.
 9. Find Stripe and click **Connect**.
 10. Paste the restricted key and save.
-<!-- screenshot: CorpusIQ Stripe API key form -->
 
 You'll see Stripe change from gray to green in your CorpusIQ dashboard.
 
@@ -42270,10 +42218,8 @@ Bring your TikTok account analytics into the same view as your other channels. A
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find TikTok and click Connect.
-<!-- screenshot: TikTok card on the connections page -->
 3. Log into TikTok if you aren't already.
 4. Review the requested scopes (profile, video list, video analytics) and click Authorize.
-<!-- screenshot: TikTok OAuth authorization screen -->
 
 You'll see TikTok change from gray to green in your CorpusIQ dashboard.
 
@@ -42364,10 +42310,8 @@ Bring your YouTube channel analytics into conversation alongside your other mark
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find YouTube and click Connect.
-<!-- screenshot: YouTube card on the connections page -->
 3. Sign into your Google account.
 4. Pick the channel you want to connect (important if you manage Brand Accounts).
-<!-- screenshot: Google account/channel picker -->
 5. Click Allow on the consent screen.
 
 You'll see YouTube change from gray to green in your CorpusIQ dashboard.
@@ -44410,9 +44354,6 @@ two minutes.
 5. Reopen Claude. You should see a small plug/tools icon near the message box
    indicating MCP tools are available.
 
-<!-- screenshot: CorpusIQ Integrations panel showing Claude config block -->
-<!-- screenshot: Claude Desktop Developer settings -->
-<!-- screenshot: Claude conversation with the MCP tools indicator -->
 
 ## Verify it's working
 
@@ -44458,8 +44399,6 @@ If you have ChatGPT Plus, Pro, Team, or Enterprise:
 3. After auth, ask ChatGPT business questions and it will use your connected
    CorpusIQ sources.
 
-<!-- screenshot: CorpusIQ listing in the ChatGPT plugin directory -->
-<!-- screenshot: OAuth approval prompt -->
 
 ## Option B - ChatGPT MCP connector (Enterprise / direct)
 
@@ -44472,7 +44411,6 @@ tool source:
 3. Paste the URL and token. Save.
 4. In a new chat, click the tools icon and confirm "CorpusIQ" is listed.
 
-<!-- screenshot: ChatGPT Connectors settings -->
 
 ## If you previously used a Custom GPT
 
