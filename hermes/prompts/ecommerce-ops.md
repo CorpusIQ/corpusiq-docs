@@ -3,7 +3,7 @@ title: "Ecommerce and Marketplace Prompts for Hermes Agent"
 description: "Ecommerce and marketplace prompts for Shopify, eBay, Amazon Seller, and GunBroker: sales, inventory, customers, and pricing."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/ecommerce-ops/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-10"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
