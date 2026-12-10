@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 9, 2026 (Evening)"
-description: "Ten hours that added 337 keys to the directory without adding products, and five feed cards that held three shippable business surfaces: Amazon monitoring, a team Ads gate and a personal WhatsApp with limits."
+description: "Ten hours added 337 directory keys and no products; five feed cards held three shippable surfaces: Amazon monitoring, a team Ads gate, WhatsApp."
 category: "Research"
 added: 2026-12-09
 source: "mcpservers.org /sitemap.xml and its seventeen server-bearing maps read 2026-12-10 at 04:00Z and diffed against the 2026-12-07T21:02Z canonical on disk; mcp.so /feed read 2026-12-10 at 04:00Z with card stamps windowed against the 2026-12-09T18:01:37Z cutoff; POST initialize against https://mcp.insightleap.com/mcp, https://mcp.eu.loopthink.ai/chatgpt/google-ads, https://mcp.kaptionai.com/mcp, https://hq-mcp.hq.computer/mcp and https://mcp.socialprofiler.com/mcp; protected-resource and authorization-server documents for InsightLeap, Kaption, HQ and Socialprofiler read at 200; vendor pages insightleap.com/mcp.md and /pricing, loopthink.ai/connect/google-ads and /pricing, kaptionai.com/mcp/ and /whatsapp-mcp-safety/ and /pricing/, docs.hq.computer, dashboard.socialprofiler.com/docs/guides/mcp/"
