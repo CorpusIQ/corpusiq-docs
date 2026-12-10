@@ -3,13 +3,17 @@ title: "External MCP Server Catalog - Sweep Log"
 description: "Discovery pass history for the external MCP server catalog: directory movement, measured candidates, and every hold decision"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/changelog/"
 robots: "noindex,follow"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 tags: ["mcp server", "model context protocol", "sweep log"]
 ---
 
 # External MCP Server Catalog - Sweep Log
 
 Every discovery pass behind the [external MCP server catalog](/hermes/mcp/servers/external/), newest first. Each entry records what the mcpservers.org and mcp.so surfaces returned, which candidates were measured, and what was held and why.
+
+## 🆕 December 10, 2026 - Night (0 Directory Additions, 0 Removals, 3 Feed Arrivals, 3 Guides)
+
+Fired on the **03:00 MST** tick six hours after the evening capture at **04:02Z**. All **17** server-bearing maps answered **200**, the shards summing to **43,217** `<loc>` with priority at **258** and remote at **15** for **43,490** against **43,489** - a rise of one row - and the locale-stripped key set read **28,777** on both sides with the same normaliser applied: **0 additions and 0 removals**. One row in the seventeen maps carried a `lastmod` at or after **04:00Z**, **2026-12-10T05:12:55Z** on `/servers/akzar1el/mcp-trendpulse`, which is catalogued here already. `/sitemap.xml` names **19** documents; the two non-server maps (`static.xml` **814**, `skills.xml` **13,124**) were excluded on the standing rule. The feed answered **200** at **157,133 bytes** with **30** cards over **30** distinct slugs, three in and three out: `openclips`, `versus` and `dulypost` arrived and `sherpa`, `signay` and `snaptrade-trading` left. Queue **#9358-#9420**, **63** filings with **15** bodies read, one of them a pull request (`#9367`). Guides: [Tokentide MCP - AI Inference Priced by the Daily Tide](/hermes/mcp/servers/external/tokentide-mcp/), **18** tools with the pricing surface keyless, `get_market` returning epoch **2026-12-10** at Standard **0.703804×** and Low Tide **0.492663×** with a hashed hourly tide table, and `estimate_cost` pricing **1M** in and **250k** out on `gemini-4-carbon` at **$11.25** list, **$7.91766** Standard, **$5.542358** Low Tide and **$8.10** at tomorrow's open; [Post-Quantum Ready MCP - TLS Grading for the 2027 Deadline](/hermes/mcp/servers/external/post-quantum-ready-mcp/), **6** keyless tools with `check_domain` scoring **corpusiq.io 90/100 (A)** in a **1,369 ms** handshake on **X25519MLKEM768** with an **RSA-2048** leaf and **DNSSEC not signed**, plus `get_pq_deadlines` returning nine dated milestones with sources; and [World in Layers Atlas MCP - Any Place, Forty Layers](/hermes/mcp/servers/external/world-in-layers-atlas-mcp/), **10** keyless tools to **300** units a day with `atlas_status` over **15** upstreams, FMI SILAM air quality flagged stale, and `atlas_get_point_values` returning cited values for Scottsdale and Marseille. Held: Cannonball prices (7 tools, keyless list, `tools/call` **401**), Ante and Fundify (OAuth 2.1), the five-server Horizun AEC fleet (#9399-#9403), qshift and pqcheckup on crypto scanning, Dulypost (endpoint not published on its page), and the queue remainder on its recorded shelves.
 
 ## 🆕 December 9, 2026 - Evening (337 Key Additions, 0 New Products, 5 Feed Arrivals, 3 Guides)
 
