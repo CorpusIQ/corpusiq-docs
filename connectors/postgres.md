@@ -19,7 +19,6 @@ This is not an OAuth flow. You configure Postgres directly.
 
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find PostgreSQL and click Connect.
-<!-- screenshot: Postgres connection form in CorpusIQ -->
 3. Paste your connection string, or fill in host, port (default 5432), database, user, and password individually.
 4. Save. CorpusIQ tests the connection.
 

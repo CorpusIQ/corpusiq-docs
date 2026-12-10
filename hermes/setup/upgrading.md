@@ -3,7 +3,7 @@ title: "Upgrading Hermes Agent - Breaking Changes and Migration"
 description: "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step."
 category: setup
 tags: [hermes-agent, upgrade, migration, breaking-changes, release-notes, browser-tools]
-last_updated: 2026-12-02
+last_updated: 2026-12-10
 canonical: "https://www.corpusiq.io/docs/hermes/setup/upgrading/"
 robots: "index,follow"
 
@@ -76,9 +76,34 @@ Anything the old tools exposed through a protocol command is still available thr
 
 One caveat on the name: the removal applies to Hermes' own built-in tools. A third-party MCP server can still publish its own tools called `browser_navigate` or `browser_click` under its server namespace, so check where a tool comes from before you assume it survived or disappeared.
 
+## Breaking changes in v1.0.0 (December 8, 2026)
+
+v1.0.0 is the Olympus release and it rolls up every v0.23.1 to v0.23.6 patch tag. Most of the release is additive - the Desktop app and Webapp were redesigned, prompt caching now manages its own lifecycle, and MCP servers are steered from one screen - so the table below is only what changes for an install you already run.
+
+| Change | What stops working | Fix |
+|---|---|---|
+| Webhook signature header | A body-only `X-Webhook-Signature` is rejected with a 401, even from loopback | Send `X-Webhook-Signature-V2` plus `X-Webhook-Timestamp`; GitHub and Linear signature headers are unchanged |
+| Six messaging platforms left core | Feishu/Lark, Weixin, QQ Bot, DingTalk, WeCom and Yuanbao are plugins now | Nothing on a home that already used them, since the plugin installs with the same settings; a new install runs `hermes plugins install feishu`, `dingtalk` or `wecom` |
+| ByteRover and RetainDB memory | Both moved to Hermes Labs plugins | Existing users are switched over with a one-time notice; a new install runs `hermes plugins install byterover` or `retaindb` |
+| Slash commands consolidated | `/reload-mcp`, `/reload-skills` and `/heartbeat` are retired names | `/reload mcp`, `/reload skills` and `/loop`; a retired name replies with the new spelling rather than failing |
+| Dashboard and `hermes serve` chats | They run inside the profile's gateway when `dashboard.sessions` is unset | Set `dashboard.sessions: legacy` to keep the old behaviour |
+| Subagent step cap | Subagents no longer stop at a fixed step count | `delegation.max_iterations` brings a cap back |
+| Chromium bundling | Desktop no longer ships Chromium, so Desktop downloads are about 200 MiB smaller | The first browser task downloads it, which takes a few minutes on a slow link |
+| Scheduled-job delivery | Jobs you create from a Desktop or Web chat deliver to the new Inbox instead of posting into that chat | Nothing to change; reply from the Inbox to continue the thread |
+| Plugin authoring | `SessionDB` and the `hermes_state` modules are gone | A stand-in warns once and is removed in v0.27.0, so move the plugin to the current API |
+| Startup behaviour | New installs start Hermes at login, so bots, routines and the phone connection survive a reboot | Opt out in setup or under Settings, System, Startup; CI, Docker and Nix installs are unchanged |
+
+### Why did my webhook start returning 401?
+
+The older signature scheme covered the request body only, so a captured body could be replayed. v1.0.0 requires `X-Webhook-Signature-V2` and `X-Webhook-Timestamp` together and rejects the body-only header with a 401, loopback included. Generic webhook senders need the two new headers; GitHub and Linear keep their own signature headers and need nothing.
+
+### Which slash command replaced /reload-mcp?
+
+`/reload mcp`. The same consolidation turned `/reload-skills` into `/reload skills` and folded `/heartbeat` into `/loop`, and `/reload` on its own reloads both MCP servers and skills. A retired spelling still works: it replies with the new form rather than raising an error, which is why a stale script can look healthy while teaching a command that no longer appears in help.
+
 ## Patch windows after v0.23.0
 
-Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached.
+Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached. All of them are included in v1.0.0, so a machine moving from v0.22 or v0.23 to 1.0 takes this table and the v1.0.0 section together.
 
 | Release | What it changes for an install you already run | What to do |
 |---|---|---|

@@ -60,7 +60,7 @@ mkdir -p ~/.hermes/profiles/$PROFILE/skills/hermes-bible
 cp -r SKILL.md references ~/.hermes/profiles/$PROFILE/skills/hermes-bible/
 ```
 
-Restart Hermes or run `/reload-skills` in an interactive surface.
+Restart Hermes or run `/reload skills` in an interactive surface.
 
 ### Light Install: SKILL.md Only
 
@@ -127,7 +127,7 @@ cp -r hermes-bible-skill/SKILL.md hermes-bible-skill/references ~/.hermes/profil
 
 | Symptom | Likely Cause | Fix |
 |---------|-------------|-----|
-| Skill not loading | Hermes didn't scan the new directory | Restart Hermes or `/reload-skills` |
+| Skill not loading | Hermes didn't scan the new directory | Restart Hermes or `/reload skills` |
 | References 404 | Light install - references/ not copied | Reinstall with clone+copy method |
 | Conflicting with hermes-agent | Both skills loaded, Bible is secondary | Bible defers to official docs by design |
 | Outdated content | Community KB ages | Bible links to live `llms.txt` for freshness |

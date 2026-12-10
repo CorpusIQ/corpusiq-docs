@@ -27,7 +27,7 @@ npx skills add https://github.com/nexu-io/open-design --skill design-review
 ```
 
 After install, reload skills:
-- Hermes CLI: `/reload-skills` or restart session
+- Hermes CLI: `/reload skills` or restart session
 - Hermes gateway: `/restart` or `hermes gateway restart`
 
 ## Prerequisites
@@ -72,7 +72,7 @@ The skill follows the OpenDesign agent-native loop: discover the brief, lock the
 
 | Issue | Cause | Fix |
 |-------|-------|-----|
-| Skill not found after install | Skills not reloaded | `/reload-skills` or restart session |
+| Skill not found after install | Skills not reloaded | `/reload skills` or restart session |
 | Screenshots missing | No browser/renderer configured | Install a headless browser or use local renderer |
 | Atomic commits fail | Target not a git repo | `git init` the target directory first |
 | ACP connection errors | Agent not ACP-enabled | Verify Hermes Agent is running with ACP support |

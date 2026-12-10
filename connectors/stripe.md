@@ -20,7 +20,6 @@ If you keep your books in QuickBooks, CorpusIQ can now reconcile Stripe payouts 
 2. Pick the account and mode (test or live) you want CorpusIQ to read.
 3. Navigate to **Developers → API keys**.
 4. Scroll to the **Restricted keys** section and click **Create restricted key**.
-<!-- screenshot: Stripe restricted-key creation -->
 5. Name it something recognizable (e.g. `CorpusIQ read-only`).
 6. Set permissions to **None** by default, then flip exactly these rows to **Read**:
    - **Charges** → Read
@@ -32,11 +31,9 @@ If you keep your books in QuickBooks, CorpusIQ can now reconcile Stripe payouts 
    - **Refunds** → Read
    - **Disputes** → Read
 7. Click **Create key**. Stripe shows the key once - copy it now (it starts with `rk_live_…` in live mode or `rk_test_…` in test mode).
-<!-- screenshot: Stripe key reveal screen -->
 8. Open your CorpusIQ dashboard and click **Connections**.
 9. Find Stripe and click **Connect**.
 10. Paste the restricted key and save.
-<!-- screenshot: CorpusIQ Stripe API key form -->
 
 You'll see Stripe change from gray to green in your CorpusIQ dashboard.
 

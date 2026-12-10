@@ -16,10 +16,8 @@ Pull Slack conversations into the answer. Ask what your team discussed about a c
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Slack and click Connect.
-<!-- screenshot: Slack card on CorpusIQ connections page -->
 3. Choose your Slack workspace if you have more than one.
 4. Review the requested scopes and click Allow.
-<!-- screenshot: Slack OAuth approval screen showing scopes -->
 
 You'll see Slack change from gray to green in your CorpusIQ dashboard.
 

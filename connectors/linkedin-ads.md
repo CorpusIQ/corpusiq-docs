@@ -17,9 +17,8 @@ LinkedIn Ads is the primary paid-acquisition channel for B2B. Connecting it lets
 1. In CorpusIQ, open Dashboard → Connectors and find LinkedIn Ads.
 2. Click Connect.
 3. Sign in to LinkedIn when the consent screen appears.
-4. <!-- screenshot: LinkedIn Ads OAuth consent screen -->
-5. Approve read access and select the ad accounts you want CorpusIQ to see.
-6. You'll be returned to CorpusIQ.
+4. Approve read access and select the ad accounts you want CorpusIQ to see.
+5. You'll be returned to CorpusIQ.
 
 You'll see LinkedIn Ads change from gray to green in your CorpusIQ dashboard.
 

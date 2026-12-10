@@ -15,10 +15,8 @@ Bring your Monday.com boards into conversations about how the business is actual
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Monday.com in the list and click Connect.
-<!-- screenshot: Connections page with Monday.com row -->
 3. Log into Monday.com if you aren't already.
 4. Click Authorize on the consent screen.
-<!-- screenshot: Monday.com OAuth authorize screen -->
 5. You'll return to CorpusIQ.
 
 You'll see Monday.com change from gray to green in your CorpusIQ dashboard.

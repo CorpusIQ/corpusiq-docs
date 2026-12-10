@@ -17,7 +17,6 @@ Pull your Odoo ERP into conversation - sales orders, invoices, CRM pipeline, inv
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Odoo and click Connect.
-<!-- screenshot: Odoo configuration form -->
 3. Enter your Odoo URL (e.g., https://yourcompany.odoo.com), database name, login, and API key.
 4. Save. CorpusIQ verifies the connection.
 

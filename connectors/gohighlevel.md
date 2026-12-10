@@ -16,9 +16,8 @@ If you run an agency or service business on GoHighLevel, this is where contacts,
 1. In CorpusIQ, open Dashboard → Connectors and find GoHighLevel.
 2. Click Connect.
 3. Follow the standard GoHighLevel OAuth flow when prompted and sign in.
-4. <!-- screenshot: GoHighLevel location selection during OAuth -->
-5. Pick the sub-account (location) you want CorpusIQ to read and approve access.
-6. You'll be returned to CorpusIQ.
+4. Pick the sub-account (location) you want CorpusIQ to read and approve access.
+5. You'll be returned to CorpusIQ.
 
 You'll see GoHighLevel change from gray to green in your CorpusIQ dashboard.
 

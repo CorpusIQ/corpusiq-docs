@@ -15,10 +15,8 @@ Pull your Outlook inbox and calendar into the conversation. Ask what's on your p
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Outlook (or Microsoft 365) and click Connect.
-<!-- screenshot: Microsoft connection card -->
 3. Sign in with your Microsoft account.
 4. Review the requested permissions (Mail.Read, Calendars.Read) and click Accept.
-<!-- screenshot: Microsoft permission consent screen -->
 5. You'll return to CorpusIQ.
 
 You'll see Outlook change from gray to green in your CorpusIQ dashboard.

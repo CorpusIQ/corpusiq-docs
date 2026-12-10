@@ -14,11 +14,9 @@ Close is where your outbound sales motion lives - leads, opportunities, and the 
 
 ## How to connect
 1. In Close, navigate to Settings → API Keys and generate a new API key (or copy an existing one).
-2. <!-- screenshot: Close API key generation page -->
-3. Open your CorpusIQ dashboard and click Connections.
-4. Find Close and click Connect.
-5. Paste the API key and save.
-<!-- screenshot: CorpusIQ Close API key form -->
+2. Open your CorpusIQ dashboard and click Connections.
+3. Find Close and click Connect.
+4. Paste the API key and save.
 
 You'll see Close change from gray to green in your CorpusIQ dashboard.
 

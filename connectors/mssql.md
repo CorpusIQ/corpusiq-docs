@@ -19,7 +19,6 @@ This is not an OAuth flow. You configure MSSQL directly.
 
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find MSSQL and click Connect.
-<!-- screenshot: MSSQL configuration form -->
 3. Enter host, port (default 1433), database name, username, and password.
 4. Optionally toggle encryption and certificate trust to match your server's setup.
 5. Save.

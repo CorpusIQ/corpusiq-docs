@@ -21,9 +21,8 @@ With it, CorpusIQ can pull spend, impressions, clicks, and platform-reported con
 1. In CorpusIQ, open Dashboard → Connectors and find Meta.
 2. Click Connect.
 3. Sign in to Facebook when the consent screen appears.
-4. <!-- screenshot: Meta OAuth consent - ad account selector -->
-5. Choose which ad accounts CorpusIQ may read and approve `ads_read` access.
-6. You'll be returned to CorpusIQ.
+4. Choose which ad accounts CorpusIQ may read and approve `ads_read` access.
+5. You'll be returned to CorpusIQ.
 
 You'll see Meta change from gray to green in your CorpusIQ dashboard.
 

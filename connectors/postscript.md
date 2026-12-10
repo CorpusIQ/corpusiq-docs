@@ -15,11 +15,9 @@ Bring your Postscript SMS marketing data into conversation with the rest of your
 
 ## How to connect
 1. In Postscript, go to Settings → API and create a new API key (or copy an existing one).
-<!-- screenshot: Postscript API key settings page -->
 2. Open your CorpusIQ dashboard and click Connections.
 3. Find Postscript and click Connect.
 4. Paste the API key into the field and save.
-<!-- screenshot: CorpusIQ Postscript API key form -->
 
 You'll see Postscript change from gray to green in your CorpusIQ dashboard.
 

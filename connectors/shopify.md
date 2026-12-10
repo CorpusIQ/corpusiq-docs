@@ -21,11 +21,9 @@ Make your store answerable in plain English. Revenue, orders, AOV, top products,
 ## How to connect
 1. Open your CorpusIQ dashboard and click Connections.
 2. Find Shopify and click Connect.
-<!-- screenshot: Shopify card on the CorpusIQ connections page -->
 3. Enter your store's myshopify.com domain (e.g., yourstore.myshopify.com).
 4. You'll be redirected to Shopify. Sign in if prompted.
 5. Review the requested scopes and click Install App.
-<!-- screenshot: Shopify "Install app" approval screen -->
 
 You'll see Shopify change from gray to green in your CorpusIQ dashboard.
 

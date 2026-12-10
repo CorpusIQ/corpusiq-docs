@@ -30,9 +30,6 @@ two minutes.
 5. Reopen Claude. You should see a small plug/tools icon near the message box
    indicating MCP tools are available.
 
-<!-- screenshot: CorpusIQ Integrations panel showing Claude config block -->
-<!-- screenshot: Claude Desktop Developer settings -->
-<!-- screenshot: Claude conversation with the MCP tools indicator -->
 
 ## Verify it's working
 

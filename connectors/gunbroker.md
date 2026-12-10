@@ -16,9 +16,8 @@ GunBroker is the primary marketplace for firearms sellers, and its data - active
 ## How to connect
 1. In CorpusIQ, open Dashboard → Connectors and find GunBroker.
 2. Click Connect.
-3. <!-- screenshot: GunBroker credential setup form in CorpusIQ -->
-4. Enter your GunBroker username and password in the secure form.
-5. Click Save. CorpusIQ exchanges the credentials for an API token and discards the password.
+3. Enter your GunBroker username and password in the secure form.
+4. Click Save. CorpusIQ exchanges the credentials for an API token and discards the password.
 
 You'll see GunBroker change from gray to green in your CorpusIQ dashboard.
 

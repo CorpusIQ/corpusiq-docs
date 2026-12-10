@@ -19,8 +19,7 @@ Airtable is where a lot of operating data lives that never made it into a "real"
 2. Click Connect.
 3. In a second tab, go to airtable.com/create/tokens and create a personal access token.
 4. Give it the scopes `data.records:read` and `schema.bases:read`, and grant access to the specific bases you want CorpusIQ to see.
-5. <!-- screenshot: Airtable token scope selection screen -->
-6. Copy the token and paste it into the CorpusIQ form, then click Save.
+5. Copy the token and paste it into the CorpusIQ form, then click Save.
 
 You'll see Airtable change from gray to green in your CorpusIQ dashboard.
 

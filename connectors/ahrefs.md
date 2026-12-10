@@ -15,11 +15,9 @@ Ahrefs is one of the most trusted platforms for backlink analysis and domain aut
 
 ## How to connect
 1. In Ahrefs, navigate to Settings → API and copy your API token.
-<!-- screenshot: Ahrefs API token page -->
 2. Open your CorpusIQ dashboard and click Connections.
 3. Find Ahrefs and click Connect.
 4. Paste the API token and save.
-<!-- screenshot: CorpusIQ Ahrefs API key form -->
 
 You'll see Ahrefs change from gray to green in your CorpusIQ dashboard.
 

@@ -17,8 +17,7 @@ If you sell on Amazon, your real revenue picture is split across Shopify (your o
 1. In CorpusIQ, open Dashboard → Connectors and find Amazon Seller.
 2. Click Connect.
 3. Sign in to Seller Central when prompted and follow the standard Amazon SP-API authorization flow.
-4. <!-- screenshot: Amazon Seller authorization consent screen -->
-5. Approve read access to orders and inventory and you'll be redirected back to CorpusIQ.
+4. Approve read access to orders and inventory and you'll be redirected back to CorpusIQ.
 
 You'll see Amazon Seller change from gray to green in your CorpusIQ dashboard.
 
