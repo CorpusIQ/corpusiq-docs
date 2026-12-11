@@ -1,7 +1,7 @@
 ---
 title: "HubSpot - CorpusIQ Docs"
 description: "HubSpot is where your sales pipeline, customer relationships, and deal history live."
-last_updated: "2026-11-01"
+last_updated: "2026-12-10"
 ---
 # HubSpot
 

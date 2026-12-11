@@ -5,7 +5,7 @@ description: >-
   question.
 canonical: "https://www.corpusiq.io/docs/chat-apps/getting-started-slack/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-10"
 title: "Getting started in Slack - CorpusIQ Docs"
 tags: ["hermes agent", "ai agent", "documentation"]
 
