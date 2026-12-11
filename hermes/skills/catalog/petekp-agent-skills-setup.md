@@ -102,10 +102,10 @@ skills.sh verdicts for sampled skills (verified December 11, 2026) - re-check th
 
 ## Related
 
-- [Good CSS - Opinionated Modern CSS Skill Setup](/hermes/skills/catalog/vojtaholik-good-css-setup/)
-- [Craft - Design Engineering Concepts](/hermes/skills/catalog/craft-setup/)
-- [Apple Design Skill - HIG Review Across Frameworks](/hermes/skills/catalog/apple-design-skill-setup/)
-- [Kinetic Typography Skills - Animated Text for Agents](/hermes/skills/catalog/kinetic-typography-skills-setup/)
+- [Good CSS - Opinionated Modern CSS Skill Setup](/hermes/skills/catalog/vojtaholik-good-css-setup)
+- [Craft - Design Engineering Concepts](/hermes/skills/catalog/craft-setup)
+- [Apple Design Skill - HIG Review Across Frameworks](/hermes/skills/catalog/apple-design-skill-setup)
+- [Kinetic Typography Skills - Animated Text for Agents](/hermes/skills/catalog/kinetic-typography-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

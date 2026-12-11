@@ -83,10 +83,10 @@ One of one listing sampled carries a real verdict. Gen Agent Trust Hub and Socke
 
 ## Related
 
-- [Moshi Skill - Remote Coding Setup](/hermes/skills/catalog/rjyo-moshi-skill-setup/)
-- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup/)
-- [Pro Workflow - Developer Workflow Suite Setup](/hermes/skills/catalog/pro-workflow-setup/)
-- [CoWork OS - Local-First AI Desktop Setup](/hermes/skills/catalog/cowork-os-setup/)
+- [Moshi Skill - Remote Coding Setup](/hermes/skills/catalog/rjyo-moshi-skill-setup)
+- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup)
+- [Pro Workflow - Developer Workflow Suite Setup](/hermes/skills/catalog/pro-workflow-setup)
+- [CoWork OS - Local-First AI Desktop Setup](/hermes/skills/catalog/cowork-os-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

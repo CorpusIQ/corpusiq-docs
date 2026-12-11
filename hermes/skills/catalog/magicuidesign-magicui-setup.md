@@ -83,10 +83,10 @@ One of one listings sampled carries a real verdict. Gen Agent Trust Hub and Sock
 
 ## Related
 
-- [shadcn/ui - Component Library Setup](/hermes/skills/catalog/shadcn-ui-setup/)
-- [21st.dev Skills - Registry and UI Build Setup](/hermes/skills/catalog/21st-dev-skill-setup/)
-- [Gluestack Agent Skills - UI Component Styling Setup](/hermes/skills/catalog/gluestack-agent-skills-setup/)
-- [Material UI Skills - React Component Library Setup](/hermes/skills/catalog/material-ui-setup/)
+- [shadcn/ui - Component Library Setup](/hermes/skills/catalog/shadcn-ui-setup)
+- [21st.dev Skills - Registry and UI Build Setup](/hermes/skills/catalog/21st-dev-skill-setup)
+- [Gluestack Agent Skills - UI Component Styling Setup](/hermes/skills/catalog/gluestack-agent-skills-setup)
+- [Material UI Skills - React Component Library Setup](/hermes/skills/catalog/material-ui-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

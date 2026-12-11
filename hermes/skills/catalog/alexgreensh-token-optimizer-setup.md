@@ -99,9 +99,9 @@ All six listings carry a verdict. Three Snyk Fail cells (token-optimizer, token-
 
 ## Related
 
-- [Allen Eubank Claude Code - Best-Practices Skills Setup](/hermes/skills/catalog/alleneubank-claude-code-setup/)
-- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup/)
-- [Context7 Skill - Live Library Docs for Agents](/hermes/skills/catalog/lufox-digital-context7-skill-setup/)
+- [Allen Eubank Claude Code - Best-Practices Skills Setup](/hermes/skills/catalog/alleneubank-claude-code-setup)
+- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup)
+- [Context7 Skill - Live Library Docs for Agents](/hermes/skills/catalog/lufox-digital-context7-skill-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

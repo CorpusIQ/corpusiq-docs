@@ -102,10 +102,10 @@ All 10 sampled listings carry real verdicts (10 of 10 sampled). The single Fail 
 
 ## Related
 
-- [Coding Agent Session Search - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup/)
-- [Dev Agent Skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup/)
-- [React Doctor - React Codebase Diagnostics Setup](/hermes/skills/catalog/react-doctor-setup/)
-- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup/)
+- [Coding Agent Session Search - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup)
+- [Dev Agent Skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup)
+- [React Doctor - React Codebase Diagnostics Setup](/hermes/skills/catalog/react-doctor-setup)
+- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

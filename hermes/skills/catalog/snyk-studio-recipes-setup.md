@@ -100,9 +100,9 @@ Eight of nine listings were sampled; snyk-findings-export carries no verdict. Th
 
 ## Related
 
-- [Claude Cybersecurity Skills - Security Operations Setup](/hermes/skills/catalog/claude-cybersecurity-skills-setup/)
-- [Arcjet - Edge Security Skills Setup](/hermes/skills/catalog/arcjet-skills-setup/)
-- [Bug Bounty Agent Skills - Offensive Security Suite Setup](/hermes/skills/catalog/bug-bounty-agent-skills-setup/)
+- [Claude Cybersecurity Skills - Security Operations Setup](/hermes/skills/catalog/claude-cybersecurity-skills-setup)
+- [Arcjet - Edge Security Skills Setup](/hermes/skills/catalog/arcjet-skills-setup)
+- [Bug Bounty Agent Skills - Offensive Security Suite Setup](/hermes/skills/catalog/bug-bounty-agent-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

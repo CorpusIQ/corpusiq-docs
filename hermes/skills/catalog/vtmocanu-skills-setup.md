@@ -110,10 +110,10 @@ All 10 sampled listings carry real verdicts (10 of 28 sampled). No Fail cells ap
 
 ## Related
 
-- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup/)
-- [dev-agent-skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup/)
-- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup/)
-- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup/)
+- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup)
+- [dev-agent-skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup)
+- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup)
+- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

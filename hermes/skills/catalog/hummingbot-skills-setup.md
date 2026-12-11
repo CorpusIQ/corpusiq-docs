@@ -104,9 +104,9 @@ Ten of fifteen listings were sampled; five carry no verdict. The two Gen Agent T
 
 ## Related
 
-- [Crypto.com Agent Trading - Exchange API Setup](/hermes/skills/catalog/crypto-com-agent-trading-setup/)
-- [Kukapay Crypto Skills - Blockchain Operations Setup](/hermes/skills/catalog/crypto-skills-setup/)
-- [OpenAlgo Indicator Skills - Trading Analysis Setup](/hermes/skills/catalog/marketcalls-openalgo-indicator-skills-setup/)
+- [Crypto.com Agent Trading - Exchange API Setup](/hermes/skills/catalog/crypto-com-agent-trading-setup)
+- [Kukapay Crypto Skills - Blockchain Operations Setup](/hermes/skills/catalog/crypto-skills-setup)
+- [OpenAlgo Indicator Skills - Trading Analysis Setup](/hermes/skills/catalog/marketcalls-openalgo-indicator-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

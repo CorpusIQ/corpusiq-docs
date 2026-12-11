@@ -80,10 +80,10 @@ One of one listings sampled carries a real verdict. Snyk reports Warn; Gen Agent
 
 ## Related
 
-- [Hermes WhatsApp Secretary - Setup Guide](/hermes/skills/catalog/hermes-whatsapp-secretary-setup/)
-- [AgentMail Skills - Agent-Native Email Setup](/hermes/skills/catalog/agentmail-skills-setup/)
-- [Agent Slack Skills - Slack API for Agent Setup](/hermes/skills/catalog/agent-slack-skills-setup/)
-- [iMessage - Agent Messaging Setup](/hermes/skills/catalog/imessage-setup/)
+- [Hermes WhatsApp Secretary - Setup Guide](/hermes/skills/catalog/hermes-whatsapp-secretary-setup)
+- [AgentMail Skills - Agent-Native Email Setup](/hermes/skills/catalog/agentmail-skills-setup)
+- [Agent Slack Skills - Slack API for Agent Setup](/hermes/skills/catalog/agent-slack-skills-setup)
+- [iMessage - Agent Messaging Setup](/hermes/skills/catalog/imessage-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

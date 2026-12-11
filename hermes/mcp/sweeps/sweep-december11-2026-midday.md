@@ -76,7 +76,7 @@ Issues **#9527** through **#9555** were filed inside the window, against **#9526
 | mcp.so | `/servers/corpusiq-docs` | **200** at **858,387 bytes**, 9 name hits; filing **#3537** still open since 2026-08-12, nothing refiled |
 | Glama connector | `/mcp/connectors/io.corpusiq/multi-source-mcp` | **200** at **549,531 bytes** |
 | Glama repository page | `/mcp/servers/CorpusIQ/corpusiq-docs` | **200** at **189,812 bytes**, 13 name hits |
-| Smithery | `registry.smithery.ai/servers/benoit-p%2FCprusiq` | registry record **200** at **214,127 bytes**; the search API answered **500** at a 40-byte body; the public pages have been gone since the 2026-10-31 replatform |
+| Smithery | `registry.smithery.ai/servers/<publisher>/Cprusiq` | registry record **200** at **214,127 bytes**; the search API answered **500** at a 40-byte body; the public pages have been gone since the 2026-10-31 replatform |
 | Official MCP Registry | `io.corpusiq/multi-source-mcp` | **1.0.3** `isLatest: true`, **active**, carrying the **40+** description |
 | Anthropic Connectors Directory | `scripts/anthropic_directory_watch.py` | exit **0**, **1,299** pages scanned, **0** hits, `listed=False` |
 
