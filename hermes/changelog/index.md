@@ -3,7 +3,7 @@ title: "Hermes Agent Changelog - CorpusIQ Docs"
 description: "Version history and release notes for NousResearch Hermes Agent. Track new features, breaking changes, and upgrades"
 canonical: "https://www.corpusiq.io/docs/hermes/changelog/"
 robots: "index,follow"
-last_updated: "2026-12-10"
+last_updated: "2026-12-11"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -16,6 +16,7 @@ Track every Hermes Agent release. New versions are auto-detected and documented 
 
 | Version | Date | Name | Highlights |
 |---------|------|------|------------|
+| [v1.0.2](/hermes/changelog/v1.0.2) | December 10, 2026 | Patch Release | Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the CLI. |
 | [v1.0.1](/hermes/changelog/v1.0.1) | December 10, 2026 | Patch Release | Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
 | [v1.0.0](/hermes/changelog/v1.0.0) | December 8, 2026 | Patch Release | [!NOTE] |
 | [v0.23.6](/hermes/changelog/v0.23.6) | December 1, 2026 | Patch Release | Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0. |
