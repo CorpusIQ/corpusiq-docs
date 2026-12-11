@@ -588,7 +588,7 @@ December 8, 2026
 
 ---
 
-*← [v0.23.6 - Patch Release](/hermes/changelog/v0.23.6) | [Changelog Home](/hermes/changelog) →*
+*← [v0.23.6 - Patch Release](/hermes/changelog/v0.23.6) | [v1.0.1 - Patch Release](/hermes/changelog/v1.0.1) →*
 
 *↑ [Changelog Home](/hermes/changelog)*
 
