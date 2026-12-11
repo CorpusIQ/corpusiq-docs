@@ -4,7 +4,7 @@ description: "Thirteen keyless tools over Brazil's IBS and CBS reform, with cCla
 category: "Finance & Accounting"
 stars: "n/a (hosted; free, no account)"
 added: 2026-12-11
-source: "chatmcp/mcpso filing #9542; POST initialize, tools/list and six tools/call requests on https://calculaimpostos.com.br/mcp read 2026-12-11 at 17:01Z"
+source: "chatmcp/mcpso filing #9542; POST initialize, tools/list and eleven tools/call requests on https://calculaimpostos.com.br/mcp read 2026-12-11 at 17:01Z"
 relevance: "★★☆"
 tags: [mcp, discovery, sweep, midday, finance, tax, brazil, ibs, cbs, lc214, keyless, remote-mcp]
 last_updated: "2026-12-11"
