@@ -178,6 +178,14 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 10, 2026 Evening Sweep (6 publisher guides)
+- [Allen Eubank Claude Code - Best-Practices Skills Setup](/hermes/skills/catalog/alleneubank-claude-code-setup) - alleneubank/claude-code, 16.1K combined, 40 listings, 49 stars, Apache-2.0, a per-language best-practices suite (TypeScript, React, Python, Go, Zig and more) plus commands and four subagents for Claude Code.
+- [Ads Skills - Meta, Google and Multi-Platform Ad Ops Setup](/hermes/skills/catalog/adkit-ads-skills-setup) - adkit/ads-skills, 2.6K combined, 12 listings, 52 stars, MIT, strategy playbooks and AdKit MCP connector skills to plan, draft and run ads on eight platforms, draft first.
+- [DonnFelker Plugin Marketplace - Dev Workflow Skills Setup](/hermes/skills/catalog/donnfelker-plugin-marketplace-setup) - donnfelker/donnfelker-plugin-marketplace, 2.5K combined, 10 listings, 4 stars, MIT, dev-productivity skills for codebase analysis, session recall and release notes, one plugin per skill.
+- [Magic UI - Animated React Component Skill Setup](/hermes/skills/catalog/magicuidesign-magicui-setup) - magicuidesign/magicui, 2.0K combined, 1 listings, 24,158 stars, MIT, adds and customizes Magic UI animated React components through the shadcn @magicui registry.
+- [WhatsApp Cloud API - Messaging Integration Skill Setup](/hermes/skills/catalog/bellopushon-whatsapp-cloud-api-setup) - bellopushon/whatsapp-cloud-api, 0.8K combined, 1 listings, 15 stars, MIT, a complete WhatsApp Cloud API reference skill for messages, webhooks, templates and media.
+- [SwiftUI Skills - Apple Xcode Guidance for Agents Setup](/hermes/skills/catalog/ameyalambat-swiftui-skills-setup) - ameyalambat/swiftui-skills, 0.8K combined, 1 listings, 127 stars, MIT, Apple-authored SwiftUI and platform guidance extracted from Xcode to cut agent hallucinations.
+
 ### New - December 10, 2026 Morning Sweep (15 publisher guides)
 - [Storybook Skills - Component Docs and UI Review Setup](/hermes/skills/catalog/storybookjs-skills-setup) - storybookjs/skills, 19.8K combined, 7 listings, 5 stars, no LICENSE file, official Storybook skills for setup, upgrades, stories, component docs, rendered UI review and story tests.
 - [OpenAlgo Indicator Skills - Trading Analysis Setup](/hermes/skills/catalog/marketcalls-openalgo-indicator-skills-setup) - marketcalls/openalgo-indicator-skills, 4.7K combined, 7 listings, 23 stars, no LICENSE file, seven skills for OpenAlgo indicator authoring, Plotly charting, scanners, Dash dashboards and live WebSocket feeds.
