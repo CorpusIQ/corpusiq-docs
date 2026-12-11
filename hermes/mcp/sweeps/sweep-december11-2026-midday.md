@@ -3,7 +3,7 @@ title: "MCP Server Discovery - December 11, 2026 (Midday)"
 description: "A directory flat to the key set for seven hours, five feed cards out, and three keyless servers: a CNC part priced, Brazil 2027 tax, a SEPA file checked."
 category: "Research"
 added: 2026-12-11
-source: "mcpservers.org /sitemap.xml and its fifteen server-bearing shards plus priority-servers.xml and remote-mcp-servers.xml read 2026-12-11 at 17:00Z and diffed against the 28,776-key canonical written at 10:04Z; mcp.so /feed read at 17:00Z at 156,555 bytes and diffed against the 10:04Z capture; chatmcp/mcpso issues #9527-#9555 listed at 17:01Z with all twenty-nine bodies read; POST initialize, tools/list and seventeen tools/call requests against https://calculaimpostos.com.br/mcp, https://get.kineticad.ai/mcp, https://checksepa.com/mcp, https://checkxrechnung.com/mcp, https://safetocall.xyz/mcp, https://quiteafew.com/api/mcp and https://edmedprices.com/api/mcp"
+source: "mcpservers.org /sitemap.xml and its fifteen server-bearing shards plus priority-servers.xml and remote-mcp-servers.xml read 2026-12-11 at 17:00Z and diffed against the 28,776-key canonical written at 10:04Z; mcp.so /feed read at 17:00Z at 156,555 bytes and diffed against the 10:04Z capture; chatmcp/mcpso issues #9527-#9555 listed at 17:01Z with all twenty-nine bodies read; POST initialize, tools/list and twenty-one tools/call requests against https://calculaimpostos.com.br/mcp, https://get.kineticad.ai/mcp, https://checksepa.com/mcp, https://checkxrechnung.com/mcp, https://safetocall.xyz/mcp, https://quiteafew.com/api/mcp and https://edmedprices.com/api/mcp"
 tags: [mcp, discovery, sweep, midday, geo, finance, manufacturing, tax, sepa, invoicing, keyless]
 last_updated: "2026-12-11"
 ---
