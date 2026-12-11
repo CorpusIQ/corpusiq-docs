@@ -11,7 +11,13 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 11, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 11, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 11, 2026 - Midday Supplement (1 Directory Addition Held, 0 Removals, 0 Feed Arrivals, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the 10:00 midday sweep. All **17** server-bearing documents answered **200** for **43,230** raw `<loc>`, and the locale- and fragment-normalised key set came back at **28,777 against 28,776**: exactly one addition and zero removals, the single new entry `remote-mcp-servers/clockwise`, which is held because its published endpoint does not resolve. The feed was byte-flat against the 10:00 capture, and the queue ran **#9556** to **#9568** with 13 fresh filings. One of them answers without an account.
+
+- [EU/FR B2B Compliance MCP - SIREN, VAT and Factur-X](/hermes/mcp/servers/external/eu-b2b-compliance-mcp/) - **twelve keyless tools over a live INSEE SIRENE read, VIES VAT, Factur-X EN16931 validation and the French 2026 fiscal engine, with a SHA-256 receipt on every answer.** Measured and driven on eight tools: SIREN **552032534** resolved to **DANONE** live (NAF **70.10Z**, derived VAT **FR27552032534**); a wrong French VAT key returned `valid: false` with `Clé FR attendue 27 (reçu 40)`, reproducing the `(12 + 3 * (SIREN mod 97)) mod 97` arithmetic; a SEPA IBAN passed; EUR **100,000** of turnover returned a micro-BNC net of **72,000** beside a capitalised SASU retaining **76,640** under LFSS 2026; the combined KYB gate returned `REJECT` with a risk score of **45** on the bad VAT key; and a minimal Factur-X invoice failed nine named EN16931 clauses with `audit_facturx_2026` grading it **20** and `NON_COMPLIANT`.
 
 ## 🆕 December 11, 2026 - Midday (0 Directory Additions, 0 Removals, 5 Feed Arrivals, 3 Guides)
 
