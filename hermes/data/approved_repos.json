@@ -41714,7 +41714,7 @@
   {
     "name": "kfchow-ai/kfchow-llm-value-router",
     "url": "https://github.com/kfchow-ai/kfchow-llm-value-router",
-    "description": "Jev-driven per-turn model routing for Hermes Agent. Rungs resolved from the KFChow AI Lab value leaderboard (kfchow.com/llm) - never hardcoded. Hermes plugin + Skills Hub tap. Dev: KFChow <hotline@kfchow.com>",
+    "description": "Jev-driven per-turn model routing for Hermes Agent. Rungs resolved from the KFChow AI Lab value leaderboard (kfchow.com/llm) - never hardcoded. Hermes plugin + Skills Hub tap. Dev: KFChow",
     "stars": 2,
     "forks": 0,
     "language": "Python",
