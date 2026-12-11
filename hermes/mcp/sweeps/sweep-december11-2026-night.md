@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 11, 2026 (Night)"
-description: "A directory that fell two keys and gained nothing, four feed cards, and four servers that answer without an account: an AI-visibility grader, an agent job service, a sats-priced task catalog and an EU e-invoice validator."
+description: "Two entries gone and none added, four feed cards, and four servers that answer without an account: AI visibility, EU e-invoices, agent jobs, sats-priced tasks."
 category: "Research"
 added: 2026-12-11
 source: "mcpservers.org /sitemap.xml and its fifteen server-bearing shards plus priority-servers.xml and remote-mcp-servers.xml read 2026-12-11 at 10:04Z and diffed against the 28,777-key canonical written at 04:15Z; mcp.so /feed read at 10:04Z at 158,050 bytes and diffed against the 21:00 MST capture; chatmcp/mcpso issues #9504-#9526 listed at 10:06Z with three bodies read; POST initialize, tools/list and sixteen tools/call requests against https://claude-mcp.website-auditor.io/mcp, https://agentcoffeebreak.com/mcp, https://api.arknode.ai/mcp and https://facturnorm.com/api/mcp"
