@@ -27249,5 +27249,131 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-10T11:35:55.796246+00:00"
+  },
+  {
+    "repo": "Marco-Lu2508/primecortex",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247749+00:00"
+  },
+  {
+    "repo": "reiki99088/hermes-lark-streaming",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247762+00:00"
+  },
+  {
+    "repo": "zakirudwan/ares",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247765+00:00"
+  },
+  {
+    "repo": "mmriz16/rostido-agent-plugins",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247767+00:00"
+  },
+  {
+    "repo": "Ost-in-Edhil/dm-lite",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247769+00:00"
+  },
+  {
+    "repo": "xxxloveitxxx/hermes-game",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247771+00:00"
+  },
+  {
+    "repo": "naveenkvk/relay-agent-hub",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247773+00:00"
+  },
+  {
+    "repo": "Talvan-App/talvan-connect-hermes",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247775+00:00"
+  },
+  {
+    "repo": "grikomsn/hermes-render-box",
+    "score": 56,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247777+00:00"
+  },
+  {
+    "repo": "CorpusIQ/hermes-production-playbook",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247779+00:00"
+  },
+  {
+    "repo": "isyuricunha/hermes-gifgrep",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247781+00:00"
+  },
+  {
+    "repo": "1nc0gn30/hermes-zoth",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247783+00:00"
+  },
+  {
+    "repo": "hfm77788/hermes-agent",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247784+00:00"
+  },
+  {
+    "repo": "udify-hq/unslop-channel",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247786+00:00"
+  },
+  {
+    "repo": "fathah/hermes-agent",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247788+00:00"
+  },
+  {
+    "repo": "paazuuu/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247789+00:00"
+  },
+  {
+    "repo": "mnjhs666/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247791+00:00"
+  },
+  {
+    "repo": "robertlmann02/nextcloud-talk-hermes-bridge",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-11T11:37:03.247793+00:00"
   }
 ]
