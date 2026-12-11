@@ -127,6 +127,27 @@ class AbsolutizeInternalLinksTests(unittest.TestCase):
         self.assertIn("security/index.html", text)
         self.assertIn("../does-not-exist", text)
 
+    def test_entity_encoded_mailto_is_skipped_not_resolved(self):
+        # MkDocs renders `<hotline@kfchow.com>` as an entity-encoded mailto href;
+        # it must be treated as an external scheme, not a relative link.
+        self._mkdir("hermes/ecosystem")
+        self._write(
+            "hermes/ecosystem/index.html",
+            '<html><body>'
+            '<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;hotline@kfchow.com">mail</a>'
+            '<a href="./sibling">ok</a>'
+            '</body></html>',
+        )
+        self._mkdir("hermes/ecosystem/sibling")
+
+        summary = ail.absolutize_internal_links(self.site, check=False)
+        html_text = (self.site / "hermes" / "ecosystem" / "index.html").read_text(encoding="utf-8")
+
+        # The encoded mailto is left exactly as-is (not rewritten, not fatal).
+        self.assertIn('href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;hotline@kfchow.com"', html_text)
+        # The real relative link is still absolutized.
+        self.assertIn('href="/docs/hermes/ecosystem/sibling"', html_text)
+
     def test_repairs_authored_site_root_links_only_when_the_page_exists(self):
         self._mkdir("security")
         self._mkdir("hermes/data")
