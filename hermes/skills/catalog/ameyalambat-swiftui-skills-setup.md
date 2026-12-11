@@ -81,9 +81,9 @@ One of one listings sampled carries a real verdict. Gen Agent Trust Hub and Snyk
 
 ## Related
 
-- [SwiftUI Agent Skill - AvdLee Setup Guide](/hermes/skills/catalog/avdlee-swiftui-agent-skill-setup/)
-- [SwiftUI Pro - TwoStraws Setup Guide](/hermes/skills/catalog/twostraws-swiftui-pro-setup/)
-- [Wholiver SwiftUI Design Skill - Setup Guide](/hermes/skills/catalog/wholiver-swiftui-design-skill-setup/)
+- [SwiftUI Agent Skill - AvdLee Setup Guide](/hermes/skills/catalog/avdlee-swiftui-agent-skill-setup)
+- [SwiftUI Pro - TwoStraws Setup Guide](/hermes/skills/catalog/twostraws-swiftui-pro-setup)
+- [Wholiver SwiftUI Design Skill - Setup Guide](/hermes/skills/catalog/wholiver-swiftui-design-skill-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

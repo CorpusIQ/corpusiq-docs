@@ -91,10 +91,10 @@ All 4 sampled listings carry real verdicts. worktrunk and wt-switch-create carry
 
 ## Related
 
-- [Pro Workflow - Developer Workflow Suite Setup](/hermes/skills/catalog/pro-workflow-setup/)
-- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup/)
-- [Dev Agent Skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup/)
-- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup/)
+- [Pro Workflow - Developer Workflow Suite Setup](/hermes/skills/catalog/pro-workflow-setup)
+- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup)
+- [Dev Agent Skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup)
+- [Coding Agent Session Search (cass) - Setup Guide](/hermes/skills/catalog/coding-agent-session-search-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

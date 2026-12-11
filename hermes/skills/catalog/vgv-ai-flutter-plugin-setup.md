@@ -98,10 +98,10 @@ skills.sh verdicts for sampled skills (verified December 11, 2026) - re-check th
 
 ## Related
 
-- [Flutter Skills - Complete Flutter and Dart Delivery Setup](/hermes/skills/catalog/thienqo-flutter-skills-setup/)
-- [Flutter Claude Skills - Testing and Security Setup](/hermes/skills/catalog/harishwarrior-flutter-claude-skills-setup/)
-- [Dart Language Skills Setup Guide for Hermes Agents](/hermes/skills/catalog/dart-lang-skills-setup/)
-- [Flutter and Dart Skills - Architecture and Testing](/hermes/skills/catalog/dhruvanbhalara-skills-setup/)
+- [Flutter Skills - Complete Flutter and Dart Delivery Setup](/hermes/skills/catalog/thienqo-flutter-skills-setup)
+- [Flutter Claude Skills - Testing and Security Setup](/hermes/skills/catalog/harishwarrior-flutter-claude-skills-setup)
+- [Dart Language Skills Setup Guide for Hermes Agents](/hermes/skills/catalog/dart-lang-skills-setup)
+- [Flutter and Dart Skills - Architecture and Testing](/hermes/skills/catalog/dhruvanbhalara-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

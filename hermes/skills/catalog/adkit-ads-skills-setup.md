@@ -107,10 +107,10 @@ All 12 sampled listings carry real verdicts (12 of 12 sampled). The three Snyk F
 
 ## Related
 
-- [Claude Ads - Paid Acquisition Skills Setup](/hermes/skills/catalog/claude-ads-setup/)
-- [Google Ads Skills - Campaign Management Setup](/hermes/skills/catalog/google-ads-skills-setup/)
-- [Claude Code Marketing Skills - SEO and Ads Suite Setup](/hermes/skills/catalog/claude-code-marketing-skills-setup/)
-- [Elias Stravik GTM Skills - Go-to-Market Playbook Setup](/hermes/skills/catalog/eliasstravik-gtm-skills-setup/)
+- [Claude Ads - Paid Acquisition Skills Setup](/hermes/skills/catalog/claude-ads-setup)
+- [Google Ads Skills - Campaign Management Setup](/hermes/skills/catalog/google-ads-skills-setup)
+- [Claude Code Marketing Skills - SEO and Ads Suite Setup](/hermes/skills/catalog/claude-code-marketing-skills-setup)
+- [Elias Stravik GTM Skills - Go-to-Market Playbook Setup](/hermes/skills/catalog/eliasstravik-gtm-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

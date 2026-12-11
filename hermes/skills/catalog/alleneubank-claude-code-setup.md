@@ -133,11 +133,11 @@ All 20 sampled listings carry real verdicts (20 of 40 sampled). The single Fail 
 
 ## Related
 
-- [Dev Agent Skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup/)
-- [Python Skills - Engineering Standards Suite Setup](/hermes/skills/catalog/wdm-python-skills-setup/)
-- [Golang Skills - Engineering Patterns Setup](/hermes/skills/catalog/cxuu-golang-skills-setup/)
-- [Playwright Skill - Browser Automation for Agents](/hermes/skills/catalog/playwright-skill-setup/)
-- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup/)
+- [Dev Agent Skills - Git, GitHub and Skill Authoring Setup](/hermes/skills/catalog/fvadicamo-dev-agent-skills-setup)
+- [Python Skills - Engineering Standards Suite Setup](/hermes/skills/catalog/wdm-python-skills-setup)
+- [Golang Skills - Engineering Patterns Setup](/hermes/skills/catalog/cxuu-golang-skills-setup)
+- [Playwright Skill - Browser Automation for Agents](/hermes/skills/catalog/playwright-skill-setup)
+- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

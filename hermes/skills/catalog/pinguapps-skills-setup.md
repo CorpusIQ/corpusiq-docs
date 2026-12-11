@@ -96,10 +96,10 @@ All 8 sampled listings carry real verdicts (8 of 13 sampled). The single Fail is
 
 ## Related
 
-- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup/)
-- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup/)
-- [dancorreia-swe Skills - Autonomous PR Workflow Setup](/hermes/skills/catalog/dancorreia-swe-skills-setup/)
-- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup/)
+- [Blueprint - Senior Engineering Habits Setup](/hermes/skills/catalog/blueprint-setup)
+- [Cadence - PR Review and Issue Triage Setup](/hermes/skills/catalog/cadence-setup)
+- [dancorreia-swe Skills - Autonomous PR Workflow Setup](/hermes/skills/catalog/dancorreia-swe-skills-setup)
+- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

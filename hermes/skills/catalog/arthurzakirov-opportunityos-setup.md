@@ -107,10 +107,10 @@ All 8 sampled listings carry real verdicts (8 of 10 sampled). No Fail cells appe
 
 ## Related
 
-- [Dev Browser - Browser Automation for Coding Agents Setup](/hermes/skills/catalog/sawyerhood-dev-browser-setup/)
-- [Mini Browser - Agent-First Browser CLI Setup](/hermes/skills/catalog/mini-browser-setup/)
-- [AutoCLI Skill - Social and Web CLI Automation](/hermes/skills/catalog/autocli-skill-setup/)
-- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup/)
+- [Dev Browser - Browser Automation for Coding Agents Setup](/hermes/skills/catalog/sawyerhood-dev-browser-setup)
+- [Mini Browser - Agent-First Browser CLI Setup](/hermes/skills/catalog/mini-browser-setup)
+- [AutoCLI Skill - Social and Web CLI Automation](/hermes/skills/catalog/autocli-skill-setup)
+- [Agent Skills Workflow - Scoped Change Delivery Setup](/hermes/skills/catalog/b-mendoza-agent-skills-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips

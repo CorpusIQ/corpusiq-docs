@@ -114,10 +114,10 @@ Ten of 38 listings were sampled. The two Snyk Fails are rigs and openrig-herdr; 
 
 ## Related
 
-- [Allen Eubank Claude Code - Best-Practices Skills Setup](/hermes/skills/catalog/alleneubank-claude-code-setup/)
-- [OpenMAIC Skills - Multi-Agent Interactive Classroom Setup](/hermes/skills/catalog/openmaic-setup/)
-- [Alethe Orchestrate - Multi-Agent Orchestration Skill Setup](/hermes/skills/catalog/alethe-orchestrate-skill-setup/)
-- [SuperClaude Skills - Claude Code Persona Suite Setup](/hermes/skills/catalog/tony363-superclaude-setup/)
+- [Allen Eubank Claude Code - Best-Practices Skills Setup](/hermes/skills/catalog/alleneubank-claude-code-setup)
+- [OpenMAIC Skills - Multi-Agent Interactive Classroom Setup](/hermes/skills/catalog/openmaic-setup)
+- [Alethe Orchestrate - Multi-Agent Orchestration Skill Setup](/hermes/skills/catalog/alethe-orchestrate-skill-setup)
+- [SuperClaude Skills - Claude Code Persona Suite Setup](/hermes/skills/catalog/tony363-superclaude-setup)
 - [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
 ## Pro Tips
