@@ -3,7 +3,7 @@ title: "LangGraph + Hermes Integration"
 description: "Stateful graph-based agent workflows - conditional routing, persistence, and production patterns with LangGraph and Hermes"
 canonical: "https://www.corpusiq.io/docs/hermes/orchestration/langgraph/"
 robots: "index,follow"
-last_updated: 2026-11-11
+last_updated: 2026-12-11
 tags: ["hermes orchestration", "multi-agent", "agent workflow"]
 
 ---
@@ -243,13 +243,15 @@ State saved to SQLite after every node transition. Survives process restarts.
 ```python
 from langgraph.checkpoint.sqlite import SqliteSaver
 
-# Requires the separate langgraph-checkpoint-sqlite package
-checkpointer = SqliteSaver.from_conn_string("hermes_langgraph.db")
-workflow = graph.compile(checkpointer=checkpointer)
+# Requires the separate langgraph-checkpoint-sqlite package.
+# from_conn_string() is a context manager in current releases: keep the
+# block open for as long as the workflow needs the saver.
+with SqliteSaver.from_conn_string("hermes_langgraph.db") as checkpointer:
+    workflow = graph.compile(checkpointer=checkpointer)
 
-# Resume from a previous checkpoint
-config = {"configurable": {"thread_id": "thread_123"}}
-workflow.invoke(initial_state, config)
+    # Resume from a previous checkpoint
+    config = {"configurable": {"thread_id": "thread_123"}}
+    workflow.invoke(initial_state, config)
 ```
 
 **When to use:** Production deployments where workflows may run for minutes or hours, and you need recovery from crashes or the ability to inspect execution history.
@@ -261,10 +263,10 @@ For multi-node deployments where multiple Hermes instances share state:
 ```python
 from langgraph.checkpoint.postgres import PostgresSaver
 
-checkpointer = PostgresSaver.from_conn_string(
+with PostgresSaver.from_conn_string(
     "postgresql://user@worker-node.local:5432/hermes_state"
-)
-workflow = graph.compile(checkpointer=checkpointer)
+) as checkpointer:
+    workflow = graph.compile(checkpointer=checkpointer)
 ```
 
 ### Thread Management
@@ -354,7 +356,11 @@ graph.add_node("process_task", process_task)
 graph.add_node("fan_in", fan_in)
 
 graph.set_entry_point("fan_out")
-# Send class enables parallel execution
+# True parallel fan-out needs Send, registered as a routing function:
+#   from langgraph.types import Send
+#   return [Send("process_task", {"task": t}) for t in tasks]
+#   graph.add_conditional_edges("fan_out", fan_out, ["process_task"])
+# Plain edges like the ones below run the chain once per invocation.
 graph.add_edge("fan_out", "process_task")
 graph.add_edge("process_task", "fan_in")
 graph.add_edge("fan_in", END)
