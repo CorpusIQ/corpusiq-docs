@@ -6826,7 +6826,7 @@ Agent skill platform: portable skill contract, plugin pack builder for Claude Co
 ### kfchow-ai/kfchow-llm-value-router
 ⭐ **2** · `Python` · [github.com/kfchow-ai/kfchow-llm-value-router](https://github.com/kfchow-ai/kfchow-llm-value-router)
 
-Jev-driven per-turn model routing for Hermes Agent. Rungs resolved from the KFChow AI Lab value leaderboard (kfchow.com/llm) - never hardcoded. Hermes plugin + Skills Hub tap. Dev: KFChow <hotline@kfchow.com>
+Jev-driven per-turn model routing for Hermes Agent. Rungs resolved from the KFChow AI Lab value leaderboard (kfchow.com/llm) - never hardcoded. Hermes plugin + Skills Hub tap. Dev: KFChow
 
 **Key capabilities:** Jev-driven per-turn model routing for Hermes Agent. Rungs resolved from the KFChow AI Lab value leaderboard (kfchow.com/
 
