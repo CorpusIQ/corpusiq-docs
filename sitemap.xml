@@ -3497,6 +3497,10 @@
          <lastmod>2026-11-13</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calculaimpostos-mcp</loc>
+         <lastmod>2026-12-11</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/caldav-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -5243,6 +5247,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kd-scout-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kineticad-mcp</loc>
+         <lastmod>2026-12-11</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kirah-local-services-mcp</loc>
@@ -7073,6 +7081,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/sepa-validator-mcp</loc>
+         <lastmod>2026-12-11</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/sequel-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8603,6 +8615,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december10-2026-night</loc>
          <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december11-2026-midday</loc>
+         <lastmod>2026-12-11</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december11-2026-night</loc>
