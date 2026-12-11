@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 from dataclasses import dataclass
 from pathlib import Path
+import html
 import posixpath
 import re
 import sys
@@ -86,12 +87,19 @@ def _is_skipped_value(reference: str) -> bool:
     links like "/hermes" or "/api/overview", which on the docs deployment sit one
     level below the real page and 404. Those are repaired in replace_attr when the
     target exists in the build.
+
+    MkDocs renders autolinks (notably email addresses, and some URLs) as
+    HTML-entity-encoded values such as ``&#109;&#97;&#105;&#108;&#116;&#111;&#58;...``
+    which decode to ``mailto:...``. Classification must run on the decoded value,
+    otherwise an encoded mailto is mistaken for a relative link and resolved
+    against the page base, which fails the build on a missing target.
     """
-    if reference.startswith("/") and not reference.startswith("//"):
+    decoded = html.unescape(reference)
+    if decoded.startswith("/") and not decoded.startswith("//"):
         return False
-    if reference.startswith("//"):
+    if decoded.startswith("//"):
         return True
-    lowered = reference.lower()
+    lowered = decoded.lower()
     return lowered.startswith(SKIP_VALUE_PREFIXES)
 
 
