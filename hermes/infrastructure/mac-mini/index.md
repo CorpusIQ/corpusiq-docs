@@ -3,7 +3,7 @@ title: "Mac Mini M4 - Worker Node Pattern"
 description: "Apple Mac Mini M4 as a dedicated worker node for browser automation, content operations, and GitHub management in a multi-machine agent setup"
 canonical: "https://www.corpusiq.io/docs/hermes/infrastructure/mac-mini/"
 robots: "index,follow"
-last_updated: "2026-11-11"
+last_updated: "2026-12-11"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -29,7 +29,7 @@ Authenticated via a personal access token. Manages repository creation, push ope
 Coordinates with video-generation APIs for UGC video creation. Scripts and review workflows staged here before distribution.
 
 ## Software
-- macOS with zsh. Stable releases build the desktop bundle and the `Hermes-Setup.dmg` installer for Apple Silicon only. Intel Macs are Tier 2: install the CLI and run `hermes desktop`, or use a `darwin-x64` bundle from a release cut with `--with macos-intel`.
+- macOS with zsh. Stable releases build the desktop bundle (`Hermes Agent.app`, macOS 13 Ventura or later) for Apple Silicon only, and the legacy `Hermes-Setup.dmg` bootstrap installer is Apple Silicon only as well. No release builds or tests an Intel macOS bundle and the macOS update feed is arm64-only, so Intel Macs (and macOS 12 Monterey or earlier) use the source installer, `curl -fsSL https://hermesagent.com/install.sh | bash`, then run `hermes desktop` for the app.
 - Git for version control
 - Python 3 - current first-party Hermes installs run on Python 3.14
 - Node.js, npm, pnpm, ripgrep and FFmpeg, supplied and pinned by Hermes' own package manager (PM) rather than adopted from the system install
