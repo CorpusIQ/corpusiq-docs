@@ -1,6 +1,6 @@
 ---
 title: "Skills Marketplace - CorpusIQ Docs"
-description: "Discover and install community skills from skills.sh - 2,281+ curated skills across 22 categories. Browse by category, check trending skills, submit"
+description: "Discover and install community skills from skills.sh - 2,287+ curated skills across 22 categories. Browse by category, check trending skills, submit"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/marketplace/"
 robots: "index,follow"
 last_updated: "2026-12-10"
@@ -12,9 +12,11 @@ tags: ["hermes skill", "skill marketplace", "skills.sh"]
 
 The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. Every skill listed here is a production-ready, executable workflow from [skills.sh](https://skills.sh) - install with a single command and use immediately.
 
-**2,281+ curated skill repos across 22 categories.** Updated weekly as new skills are published.
+**2,287+ curated skill repos across 22 categories.** Updated weekly as new skills are published.
 
 ## Recent Sweeps
+
+- [December 10, 2026 (Evening) - Allen Eubank Claude Code - Best-Practices Skills Setup (alleneubank/claude-code, 16.1K combined, 40 listings, 49 stars, Apache-2.0), Ads Skills - Meta, Google and Multi-Platform Ad Ops Setup (adkit/ads-skills, 2.6K combined, 12 listings, 52 stars, MIT), DonnFelker Plugin Marketplace - Dev Workflow Skills Setup (donnfelker/donnfelker-plugin-marketplace, 2.5K combined, 10 listings, 4 stars, MIT), Magic UI - Animated React Component Skill Setup (magicuidesign/magicui, 2.0K combined, 1 listings, 24,158 stars, MIT), WhatsApp Cloud API - Messaging Integration Skill Setup (bellopushon/whatsapp-cloud-api, 0.8K combined, 1 listings, 15 stars, MIT), SwiftUI Skills - Apple Xcode Guidance for Agents Setup (ameyalambat/swiftui-skills, 0.8K combined, 1 listings, 127 stars, MIT)](/hermes/skills/marketplace/new-dec10-2026-evening-skills) - a re-run of the standing 20-query window (891 unique listings, 69 new, 187 partial, 0 failed) plus a cross-reference of the December 10 morning pooled probe (7,452 distinct listings across 3,846 sources) against the current tree, leaving 3,271 sources without a catalog page; 18 repository-shaped candidates owner-token checked and exact-sized via the skills.sh API, 7 exact-source packs, 1 dropped on a Gen Agent Trust Hub Fail, 6 publisher clusters, 65 listings, 6 setup guides, 24,751 combined installs.
 
 - [December 10, 2026 (Morning) - Storybook Skills - Component Docs and UI Review Setup (storybookjs/skills, 19.8K combined, 7 listings, 5 stars, no LICENSE file), OpenAlgo Indicator Skills - Trading Analysis Setup (marketcalls/openalgo-indicator-skills, 4.7K combined, 7 listings, 23 stars, no LICENSE file), dancorreia-swe Skills - Autonomous PR Workflow Setup (dancorreia-swe/skills, 4.5K combined, 13 listings, 3 stars, no LICENSE file), VictoriaMetrics Skills - Observability and Query Setup (victoriametrics/skills, 3.8K combined, 16 listings, 64 stars, Apache-2.0), Coding Agent Session Search (cass) - Setup Guide (dicklesworthstone/coding_agent_session_search, 3.5K combined, 1 listings, 1,336 stars, NOASSERTION), Serverpod Skills Registry - Riverpod and shadcn/ui Setup (serverpod/skills-registry, 3.0K combined, 61 listings, 10 stars, BSD-3-Clause), Moshi Skill - Remote Coding Setup (rjyo/moshi-skill, 2.9K combined, 2 listings, 33 stars, no LICENSE file), libukai Awesome Agent Skills - Config Skills Setup (libukai/awesome-agent-skills, 2.6K combined, 7 listings, 5,244 stars, no LICENSE file), Liuchiawei Agent Skills - Frontend and 3D Craft Setup (liuchiawei/agent-skills, 2.3K combined, 40 listings, 3 stars, no LICENSE file), JoySafeter Skills - Offensive Security Agent Platform Setup (jd-opensource/joysafeter, 1.9K combined, 32 listings, 318 stars, Apache-2.0), SwiftUI Design Skill - Anti-AI Slop Design Setup (wholiver/swiftui-design-skill, 1.4K combined, 1 listings, 223 stars, MIT), OpenMAIC Skills - Multi-Agent Interactive Classroom Setup (thu-maic/openmaic, 1.3K combined, 38 listings, 46,637 stars, MIT), Game Design Document Skill - Setup Guide (ityes22/game-design-document, 1.3K combined, 1 listings, 7 stars, NOASSERTION), drawio-ai-kit - Draw.io Diagrams for Agents Setup (sparklabx/drawio-ai-kit, 1.2K combined, 7 listings, 669 stars, MIT), Flutter Claude Skills - Testing and Security Setup (harishwarrior/flutter-claude-skills, 1.1K combined, 3 listings, 72 stars, MIT)](/hermes/skills/marketplace/new-dec10-2026-morning-skills) - a re-run of the standing 20-query window (891 unique listings, 69 new, 187 partial, 0 failed) whose uncovered remainder sits below 17 installs apart from one host page, so a 220-lane probe on AI coding CLIs, MCP tooling, agent frameworks, data and observability stacks, e-commerce, HR and finance platforms, vertical trades and task phrases carried the fire: 7,452 probe rows across 3,846 sources cross-referenced against the current tree, 26 probe candidates and 45 pool candidates exact-sized via the skills.sh API, 34 exact-source packs built, 15 publisher clusters, 236 listings, 15 setup guides, 55,189 combined installs
 
@@ -425,7 +427,7 @@ New skills are discovered weekly through automated sweeps of skills.sh. Each dis
 
 ---
 
-**Total: 2,281+ curated skill repos across 22 categories.** Install any with `npx skills add <owner/repo@skill>`. Updated as new skills are published.
+**Total: 2,287+ curated skill repos across 22 categories.** Install any with `npx skills add <owner/repo@skill>`. Updated as new skills are published.
 
 *← [Skills Home](/hermes/skills) | [Skills Catalog](/hermes/skills/catalog) | [Latest Discoveries →](/hermes/skills/marketplace/new-june29-2026)*
 
@@ -511,7 +513,7 @@ New skills are discovered weekly through automated sweeps of skills.sh. Each dis
 
 ### What is the Hermes Skills Marketplace?
 
-The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,281+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command.
+The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,287+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command.
 
 ### How do I install a skill from the marketplace?
 
@@ -531,7 +533,7 @@ Weekly, with recent sweep pages published as new publisher clusters and skills a
       "name": "What is the Hermes Skills Marketplace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,281+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command."
+        "text": "The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,287+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command."
       }
     },
     {
