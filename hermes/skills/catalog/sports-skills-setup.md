@@ -3,7 +3,7 @@ title: "Sports Skills - Sports Data and Prediction Markets Setup"
 description: "machina-sports/sports-skills: 22.5K combined installs. Agent skills and a Python SDK for live sports data and prediction markets, zero API keys."
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/sports-skills-setup/"
 robots: "index,follow"
-last_updated: "2026-11-29"
+last_updated: "2026-12-10"
 tags: ["hermes skill", "agent skill", "skill setup", "sports data", "prediction markets", "betting"]
 ---
 
