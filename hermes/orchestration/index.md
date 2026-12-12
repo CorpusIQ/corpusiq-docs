@@ -3,7 +3,7 @@ title: "Agent Orchestration - CorpusIQ Docs"
 description: How agents are structured, coordinated, and improved. Hermes execution kernel, CrewAI multi-agent coordination, LangGraph workflows, Reflexion self-improvement.
 canonical: "https://www.corpusiq.io/docs/hermes/orchestration/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-12"
 tags: ["hermes orchestration", "multi-agent", "agent workflow"]
 
 ---
@@ -17,7 +17,7 @@ Layer 1: Hermes Agent      →  Execution kernel (tool loop, skills, session mgm
 Layer 2: CrewAI            →  Multi-agent coordination (delegate, parallel work)
 Layer 3: LangGraph         →  Stateful workflows (checkpoints, conditional routing)
 Layer 4: Reflexion         →  Self-improvement loops (evaluate, reflect, retry)
-Layer 5: Cron + Scheduling →  Persistent operations (140+ recurring jobs)
+Layer 5: Cron + Scheduling →  Persistent operations (200+ recurring jobs)
 Layer 6: Governance        →  Safety rules, monitoring, drift detection
 ```
 
