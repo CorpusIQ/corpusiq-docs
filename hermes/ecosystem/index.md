@@ -10,9 +10,9 @@ tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 1602 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 1603 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-**Last updated:** December 12, 2026 · **Repos indexed:** 1602 · **Categories:** 18
+**Last updated:** December 12, 2026 · **Repos indexed:** 1603 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -28,7 +28,7 @@ The most comprehensive directory of Hermes Agent resources in existence. 1602 re
 | [UI & Dashboards](#ui-dashboards) | 156 | [↓](#ui-dashboards) |
 | [Memory & Knowledge](#memory-knowledge) | 136 | [↓](#memory-knowledge) |
 | [MCP & Integrations](#mcp-integrations) | 338 | [↓](#mcp-integrations) |
-| [Skills & Plugins](#skills-plugins) | 308 | [↓](#skills-plugins) |
+| [Skills & Plugins](#skills-plugins) | 309 | [↓](#skills-plugins) |
 | [Tools & Utilities](#tools-utilities) | 244 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
 | [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 101 | [↓](#orchestration-multi-agent-swarms) |
@@ -15546,7 +15546,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **1602 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **1603 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 
