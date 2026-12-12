@@ -27375,5 +27375,82 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-11T11:37:03.247793+00:00"
+  },
+  {
+    "repo": "xiaoyaner0201/hermes-graphiti-memory",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731612+00:00"
+  },
+  {
+    "repo": "oldtecky/sift",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731622+00:00"
+  },
+  {
+    "repo": "growthmora/gtmworks",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731623+00:00"
+  },
+  {
+    "repo": "qkkk8402/hermes-agent-local",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731624+00:00"
+  },
+  {
+    "repo": "klingai-developer/kling-ai-hermes-plugin",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731626+00:00"
+  },
+  {
+    "repo": "hartlco/hermes-codex-plugin-bridge",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731627+00:00"
+  },
+  {
+    "repo": "chaoGoogle/NodeBridge",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731628+00:00"
+  },
+  {
+    "repo": "gary3207/00.Jev_Router",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731629+00:00"
+  },
+  {
+    "repo": "specivo/hermes-agent-specivo",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731630+00:00"
+  },
+  {
+    "repo": "amardeeplakshkar/awesome-long-running-ai-agents",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731631+00:00"
+  },
+  {
+    "repo": "container631/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-12T11:37:34.731632+00:00"
   }
 ]
