@@ -3,13 +3,17 @@ title: "External MCP Server Catalog - Sweep Log"
 description: "Discovery pass history for the external MCP server catalog: directory movement, measured candidates, and every hold decision"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/changelog/"
 robots: "noindex,follow"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 tags: ["mcp server", "model context protocol", "sweep log"]
 ---
 
 # External MCP Server Catalog - Sweep Log
 
 Every discovery pass behind the [external MCP server catalog](/hermes/mcp/servers/external/), newest first. Each entry records what the mcpservers.org and mcp.so surfaces returned, which candidates were measured, and what was held and why.
+
+## 🆕 December 12, 2026 - Night (0 Directory Additions, 0 Removals, 1 Feed Arrival, 2 Guides)
+
+Fired on the **03:00 MST** tick six hours after the evening capture closed at **04:01Z**. Fifteen server-bearing maps answered **200** for **42,960** raw `<loc>` (shards **42,960**, priority **244**, remote **15**), and the locale- and fragment-normalised key set read **28,776 on both sides**: **0 additions and 0 removals** against the evening canonical. `lastmod` coverage fell from **62.9%** to **42.8%** of shard rows (**18,412** of **42,960**) because re-served rows stopped carrying stamps, so the set diff is the arrival signal and the **3** stamped rows at or after the cutoff - `/servers/derrors/iphone-control` **04:54Z**, `/servers/hjma29/proliant-mcp` **04:55Z**, `/servers/synter-media-ai/mcp-server` **05:38Z** - are page edits. The feed answered **200** at **154,843 bytes** with **37** anchors over **37** distinct slugs and **30** stamps, one in (`blackstar-router`, **05:25Z**) and one out (`kaption-whatsapp-mcp`). Queue **#9599-#9614**, **16** filings, eight bodies read. Guides: [Veto MCP - A Gate Before the Install](/hermes/mcp/servers/external/veto-mcp/), **seven** tools with **six** answering keylessly as **veto 1.1.0** in **157 ms** - `lodash` `ALLOW (risk 5/100)` at **4.18.1**, `event-stream` **3.3.6** `SUBSTITUTE (risk 45/100)` with `Safe pin: 4.0.0`, `reqeusts` `WATCHLIST` with `registry_http_404`, CVE-2021-44228 at `KEV=true, CVSS=10, EPSS=0.99999`, both manifest tools answering **402** at one cent - and three defects recorded, including Apache-2.0 classified `WEAK_COPYLEFT`; and [MF Gyan MCP - An Indian Fund, Priced by Its Own History](/hermes/mcp/servers/external/mfgyan-mcp/), **three** keyless tools over AMFI daily NAVs with `get_fund` on **118989** returning **3,184** one-year start dates at a **16.58%** median and a **-3.68%** worst tenth, a **39.5%** fall recovered in **35** weeks, and a NAV cross-checked to AMFI one publication day later. Held: `blackstar-router` (KiCad autorouter, EDA niche), `iphone-control` (local device daemon), `proliant-mcp` (HPE iLO and OneView, no endpoint to measure), `synter` (**401** with a browser OAuth reconnect), Genesis (**20** onboarding tools behind an email-code sign-in), Kubova (five tools listed, `tools/call` **401**), the GGL, SponSpy, CastPitch and pact0 API-key fleet, the Identik e-signature pair, and the local-only builds.
 
 ## 🆕 December 10, 2026 - Night (0 Directory Additions, 0 Removals, 3 Feed Arrivals, 3 Guides)
 
