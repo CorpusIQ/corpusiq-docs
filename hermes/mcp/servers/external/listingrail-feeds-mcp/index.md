@@ -1,6 +1,6 @@
 ---
 title: "Listingrail Feeds MCP - A Property Diff, Already Computed"
-description: "Seven tools over 24 property portals in 13 countries: four answer without a key, including a live 06:20 UTC change feed that separates new, removed and repriced listings."
+description: "Seven tools over 24 property portals in 13 countries: four answer keyless, including a live 06:20 UTC diff of new, removed and repriced listings."
 category: "Data"
 stars: "n/a (hosted; four keyless tools, three behind an API key)"
 added: 2026-12-12

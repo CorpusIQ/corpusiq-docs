@@ -1,6 +1,6 @@
 ---
 title: "SaveYourClicks MCP - Google Ads, GA4 and Search Console"
-description: "Four hosted Google connectors with 155 tools across three services and 200 filings once Search Console ships twice, all behind OAuth 2.1 with dynamic client registration and no keyless surface."
+description: "Four hosted Google connectors, 155 tools across three services, behind OAuth 2.1 with dynamic client registration and no keyless list."
 category: "Marketing"
 stars: "n/a (hosted; OAuth only, no keyless tool list)"
 added: 2026-12-12

@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 12, 2026 (Midday)"
-description: "The directory's largest key-set expansion in the log: 765 new pages, 471 vendor names the canonical had never carried, one removal, and three servers catalogued."
+description: "The directory's largest key-set expansion in the log: 765 new pages, 471 vendor names never seen before, one removal, and three servers catalogued."
 category: "Research"
 added: 2026-12-12
 source: "mcpservers.org /sitemap.xml and its fifteen server-bearing shards plus priority-servers.xml and remote-mcp-servers.xml read 2026-12-12 from 17:34Z and diffed against the 28,776-key canonical written at 11:33Z; mcp.so /feed read at 17:36Z at 155,132 bytes and diffed against the 03:00 MST capture on disk; chatmcp/mcpso issues #9615-#9638 listed at 17:38Z with four bodies read in full; POST initialize, tools/list and fourteen tools/call requests against api.stockdatum.com, listingrail.com and four saveyourclicks.com endpoints; an EDGAR accession and a rightmove listing cross-checked live"

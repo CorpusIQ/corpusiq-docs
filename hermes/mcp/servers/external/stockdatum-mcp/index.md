@@ -1,6 +1,6 @@
 ---
 title: "StockDatum MCP - SEC Filings, Free to Sample, Half a Cent"
-description: "Eight SEC tools over 629,816 filing rows: two free lanes that return the newest samples, and per-call USDC pricing from half a cent with the invoice carried inside a 200."
+description: "Eight SEC tools over 629,816 filing rows: two free sample lanes and per-call USDC pricing from half a cent, with the invoice inside a 200."
 category: "Finance"
 stars: "n/a (hosted; two keyless tools, six priced per call)"
 added: 2026-12-12
