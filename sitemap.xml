@@ -5457,6 +5457,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/listingrail-feeds-mcp</loc>
+         <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/listings-api-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -6969,6 +6973,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/saveyourclicks-google-mcp</loc>
+         <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/scalix-mcp</loc>
          <lastmod>2026-11-12</lastmod>
     </url>
@@ -7475,6 +7483,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stock-market-mcp-server</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stockdatum-mcp</loc>
+         <lastmod>2026-12-12</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stocks-team-mcp</loc>
@@ -8659,6 +8671,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december11-2026-night</loc>
          <lastmod>2026-12-11</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december12-2026-midday</loc>
+         <lastmod>2026-12-12</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december12-2026-night</loc>
