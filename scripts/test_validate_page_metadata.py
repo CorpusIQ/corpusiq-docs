@@ -139,6 +139,37 @@ class ScanScopeTest(unittest.TestCase):
     def test_empty_tree_fails_instead_of_certifying_nothing(self):
         self.assertEqual(self.run_gate(self.tmp), 1)
 
+    def test_blockquote_alert_marker_is_a_defect(self):
+        text = ('---\ntitle: "Release Notes for a Patch Release"\n---\n\n'
+                '# Release\n\n> [!NOTE]\n> Published with waived test.\n')
+        path = self.write('note.md', text)
+        self.assertEqual(self.run_gate(path), 1)
+
+    def test_bare_alert_marker_is_a_defect(self):
+        text = ('---\ntitle: "Release Notes for a Patch Release"\n---\n\n'
+                '# Release\n\n[!NOTE]\n\n### What changed?\n')
+        path = self.write('bare.md', text)
+        self.assertEqual(self.run_gate(path), 1)
+
+    def test_marker_in_inline_code_is_prose_not_a_defect(self):
+        text = ('---\ntitle: "Release Notes for a Patch Release"\n---\n\n'
+                '# Release\n\nThat should print the `[!IMPORTANT]` block first.\n')
+        path = self.write('prose.md', text)
+        self.assertEqual(self.run_gate(path), 0)
+
+    def test_marker_inside_a_fence_is_not_a_defect(self):
+        text = ('---\ntitle: "Release Notes for a Patch Release"\n---\n\n'
+                '# Release\n\n```\n> [!NOTE]\nquoted upstream output\n```\n')
+        path = self.write('fenced.md', text)
+        self.assertEqual(self.run_gate(path), 0)
+
+    def test_converted_admonition_passes(self):
+        text = ('---\ntitle: "Release Notes for a Patch Release"\n---\n\n'
+                '# Release\n\n!!! note "Release verification"\n'
+                '    Published with waived test.\n')
+        path = self.write('admon.md', text)
+        self.assertEqual(self.run_gate(path), 0)
+
 
 if __name__ == '__main__':
     unittest.main()

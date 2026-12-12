@@ -9,6 +9,10 @@ Two defect classes each shipped to live pages because nothing checked them:
 2. DANGLING TITLES. ``docs_perfection.compact()`` cut titles at 60 characters
    and left the last word a connective ("...Native Web Workspace for"), which
    became the <title> tag: the SERP headline read as broken text.
+3. LEAKED GITHUB ALERT MARKERS. Release bodies fetched from upstream open with
+   `> [!NOTE]`, which MkDocs Material has no syntax for: the marker rendered as
+   literal text on v1.0.0 and v1.0.2 and became the changelog index Highlights
+   cell for v1.0.0 (2026-12-12).
 
 Warnings (reported, not fatal -- the render hook caps description length):
 
@@ -58,6 +62,35 @@ DROPPED_PREP = re.compile(
 SKIP_DIRS = {'.git', 'site', 'node_modules', '.cache', '__pycache__'}
 MAX_DESC = 160
 MAX_TITLE = 60
+
+# 2026-12-12: GITHUB ALERT MARKERS LEAKED TO LIVE PAGES. Upstream release bodies
+# open with a GitHub-flavoured alert (`> [!NOTE]`), and MkDocs Material has no
+# syntax for it: the marker rendered as literal text at the top of v1.0.0 and
+# v1.0.2, the v1.0.0 FAQ answer was the marker alone, and the changelog index
+# Highlights cell for v1.0.0 read "[!NOTE]". Only a BLOCKQUOTE marker, or a
+# marker alone on its line, is a defect: the same token inside inline code is
+# legitimate prose ("that should print the `[!IMPORTANT]` block").
+ALERT_MARKER = re.compile(r'^\[!(?:NOTE|IMPORTANT|WARNING|TIP|CAUTION)\]$')
+
+
+def alert_leaks(text):
+    """Line numbers carrying a leaked GitHub alert marker (blockquote or bare).
+
+    Fence-aware: a marker shown inside a fenced code block is quoted output,
+    not a rendering defect.
+    """
+    hits, fenced = [], False
+    for i, ln in enumerate(text.split('\n'), 1):
+        s = ln.strip()
+        if s.startswith('```') or s.startswith('~~~'):
+            fenced = not fenced
+            continue
+        if fenced:
+            continue
+        s = re.sub(r'^(?:>\s*)+', '', s)
+        if ALERT_MARKER.match(s):
+            hits.append(i)
+    return hits
 
 # 2026-11-12: DESCRIPTION TAIL TRUNCATION. A bulk writer (2026-11-01) and the
 # freshness lane (2026-11-12, two pages) shortened `description:` values in
@@ -278,6 +311,7 @@ def main(argv):
 
     dup_footer, bad_title, long_desc, open_desc, fixed = [], [], 0, 0, []
     rebranded = []
+    alert = []
     scanned = 0
     for p in pages(root):
         scanned += 1
@@ -294,6 +328,10 @@ def main(argv):
                     and len(ln) >= 40 and 'This Hermes repo' not in ln):
                 dup_footer.append(rel)
                 break
+
+        leaks = alert_leaks(text)
+        if leaks:
+            alert.append((rel, leaks[:3]))
 
         fm = frontmatter(text)
         if not fm:
@@ -339,11 +377,12 @@ def main(argv):
             elif not re.search(r'[.!?"\')\]]\s*$', desc):
                 open_desc += 1
 
-    total = len(dup_footer) + len(bad_title)
+    total = len(dup_footer) + len(bad_title) + len(alert)
     print('page-metadata gate: %s' % os.path.relpath(root))
     print('  pages scanned            : %d' % scanned)
     print('  duplicate footer lines   : %d' % len(dup_footer))
     print('  dangling/invalid titles  : %d' % len(bad_title))
+    print('  leaked alert markers     : %d' % len(alert))
     print('  titles repaired from H1  : %d' % len(fixed))
     print('  titles with single brand : %d' % len(rebranded))
     print('  (warn) descriptions >160 : %d' % long_desc)
@@ -352,6 +391,8 @@ def main(argv):
         print('   [dup-footer] %s' % rel)
     for rel, t in bad_title[:20]:
         print('   [title] %s | %s' % (rel, t))
+    for rel, lns in alert[:20]:
+        print('   [alert] %s lines %s' % (rel, lns))
     for rel, old, new in fixed[:20]:
         print('   [fixed] %s | %s -> %s' % (rel, old, new))
     for rel, old, new in rebranded[:20]:
