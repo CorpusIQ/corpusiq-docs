@@ -1062,9 +1062,9 @@ Kanban-driven pentest pipeline for Hermes Agent - CLI + dashboard plugin + SOUL.
 ### aaaaadrien/hermes-php
 ⭐ **2** · [github.com/aaaaadrien/hermes-php](https://github.com/aaaaadrien/hermes-php)
 
-Personal chatbot with support for related tools. (This has no connection to the Hermes Agent from nousresearch.) -- PHP version of https://github.com/aaaaadrien/hermes
+Personal chatbot with support for related tools. (This has no connection to the Hermes Agent from nousresearch.) - PHP version of https://github.com/aaaaadrien/hermes
 
-**Key capabilities:** Personal chatbot with support for related tools. (This has no connection to the Hermes Agent from nousresearch.) -- PHP 
+**Key capabilities:** Personal chatbot with support for related tools. (This has no connection to the Hermes Agent from nousresearch.) - PHP 
 
 ---
 
