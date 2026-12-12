@@ -12,9 +12,9 @@ tags: ["hermes agent", "ai agent", "nous research"]
 
 **Release Date:** 2026-12-08
 
-> [!NOTE]
-> Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)
-> Published with waived test: `Windows signed-package acceptance (x64, https://hermes-assets.nousresearch.com/releases/tag/rc.3-... / packaged bundle (open-app-update)` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)
+!!! note "Release verification"
+    Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)
+    Published with waived test: `Windows signed-package acceptance (x64, https://hermes-assets.nousresearch.com/releases/tag/rc.3-... / packaged bundle (open-app-update)` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)
 
 
 **Release Date:** December 8, 2026
@@ -579,7 +579,7 @@ Also: Adrian Martén, Alexander Shiryaev, Ambuj Agrawal, Bakti Aditya, Bunny Fu,
 
 ### What changed in Hermes Agent v1.0.0?
 
-[!NOTE]
+The Olympus Release. v1.0.0 rolls up and fully documents the v0.23.1 to v0.23.6 patch tags, and ships a redesigned Desktop and Webapp, Hermes Cloud machines that appear on their own after sign-in, background running from login, MCP from one screen, subagents that resume after a crash, and a plugin catalog that grew from 1,051 to 2,918 entries.
 
 ### When was Hermes Agent v1.0.0 released?
 
