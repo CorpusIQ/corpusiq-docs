@@ -5725,5 +5725,141 @@
   "rejected_at": "2026-12-11",
   "rejection_reason": "repo page not live (404)",
   "rejection_class": "dead"
+ },
+ {
+  "name": "cYoren/hermes-exoself",
+  "url": "https://github.com/cYoren/hermes-exoself",
+  "description": "A drawn temperament for a Hermes agent: one 32-byte seed, expanded deterministically into a system prompt section, grown only by turns actually lived.",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-11-11T04:00:22Z",
+  "category": "core",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-11-11T04:00:49.184174+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-12",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "bradlishman/hermes-plugin-converter",
+  "url": "https://github.com/bradlishman/hermes-plugin-converter",
+  "description": "Convert Claude, Pi, DSH, Agent Plugins, and skill packages into Hermes plugins. Hermes Agent Plugin Hackathon entry.",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-11-11T00:12:57Z",
+  "category": "skills",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-11-11T04:01:04.971771+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-12",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "Loo1015/hermes-memory-kit",
+  "url": "https://github.com/Loo1015/hermes-memory-kit",
+  "description": "Memory toolkit for Hermes Agent: memory-review write-gate plugin + cleanup/discipline skills. MIT.",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [
+   "agent-memory",
+   "hermes",
+   "hermes-agent",
+   "memory-management"
+  ],
+  "updated_at": "2026-11-12T09:41:46Z",
+  "category": "skills",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-11-12T10:01:09.929988+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-12",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "contactaurawealth-lab/hermes-mobile",
+  "url": "https://github.com/contactaurawealth-lab/hermes-mobile",
+  "description": "Complete Native Android AI Agent Platform powered by the original NousResearch Hermes Agent engine",
+  "stars": 0,
+  "forks": 0,
+  "language": "Kotlin",
+  "topics": [],
+  "updated_at": "2026-11-20T08:20:41Z",
+  "category": "core",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [
+   "mudrii/hermes-agent-docs",
+   "mrbooboo1987-creator/hermes-grok-trading-system"
+  ],
+  "discovered_at": "2026-11-20T11:33:25.229029+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-12",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "darrenhaken/midgar-agent",
+  "url": "https://github.com/darrenhaken/midgar-agent",
+  "description": "Darren's personal Hermes agent setup: profiles, skills, cron jobs and MCP config for the midgar homelab. Secrets and memory excluded.",
+  "stars": 0,
+  "forks": 0,
+  "language": null,
+  "topics": [],
+  "updated_at": "2026-11-30T09:40:14Z",
+  "category": "mcp",
+  "score": 52,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [
+   "Sibyl-Labs/Sibyl-Memory",
+   "itechmeat/open-second-brain",
+   "ZeroPointRepo/awesome-hermes-skills",
+   "ksimback/hermes-atlas-mcp",
+   "pyrate-llama/hermes-ui",
+   "MemTensor/memmy-agent",
+   "EternalNight996/memory-eternal"
+  ],
+  "discovered_at": "2026-11-30T11:31:16.471972+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-12",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
  }
 ]
