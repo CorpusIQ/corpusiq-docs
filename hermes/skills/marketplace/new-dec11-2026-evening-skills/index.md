@@ -33,20 +33,20 @@ Superpowers ZH - Chinese AI Coding Skills Setup (jnmetacode/superpowers-zh, 21.7
 
 ## The Guides
 
-- [Superpowers ZH - Chinese AI Coding Skills Setup](/hermes/skills/catalog/jnmetacode-superpowers-zh) - jnmetacode/superpowers-zh, 21.7K combined, 21 listings, 8,705 stars, MIT
-- [Watch Skill - Video Evidence and Verification Setup](/hermes/skills/catalog/oxbshw-watch-skill) - oxbshw/watch-skill, 11.0K combined, 10 listings, 660 stars, MIT
-- [jwh3times Skills - PR and Session Workflow Setup](/hermes/skills/catalog/jwh3times-skills) - jwh3times/skills, 10.2K combined, 13 listings, 1 stars, MIT
-- [Bklit UI - React Charts Skill Suite Setup](/hermes/skills/catalog/bklit-bklit-ui) - bklit/bklit-ui, 10.1K combined, 16 listings, 2,141 stars, MIT
-- [Superlog Skills - OpenTelemetry Instrumentation Setup](/hermes/skills/catalog/superloglabs-skills) - superloglabs/skills, 4.4K combined, 12 listings, 13 stars, Apache-2.0
-- [Payload Skills - Headless CMS and Next.js Setup](/hermes/skills/catalog/payloadcms-payload) - payloadcms/payload, 4.3K combined, 10 listings, 46,230 stars, MIT
-- [Venice AI Skills - API Integration Setup](/hermes/skills/catalog/veniceai-skills) - veniceai/skills, 3.7K combined, 29 listings, 187 stars, MIT
-- [PinMe Skills - One-Command Frontend Deploy Setup](/hermes/skills/catalog/glitternetwork-pinme) - glitternetwork/pinme, 3.1K combined, 8 listings, 3,764 stars, MIT
-- [AgentDesk - Agent-Ready Workstation Setup](/hermes/skills/catalog/arthurzakirov-agentdesk) - arthurzakirov/agentdesk, 3.1K combined, 21 listings, 1 stars, MIT
-- [oRPC Skills - Typesafe API Setup](/hermes/skills/catalog/middleapi-orpc) - middleapi/orpc, 2.0K combined, 4 listings, 5,825 stars, MIT
-- [Storybook React Native - Story Authoring and Setup](/hermes/skills/catalog/storybookjs-react-native) - storybookjs/react-native, 1.7K combined, 5 listings, 1,332 stars, MIT
-- [GEO Skills - AI Visibility Audit and Fix Suite Setup](/hermes/skills/catalog/cognitic-labs-geoskills) - cognitic-labs/geoskills, 1.4K combined, 8 listings, 36 stars, Apache-2.0
-- [Agents Best Practices - Harness Design Skill Setup](/hermes/skills/catalog/denissergeevitch-agents-best-practices) - denissergeevitch/agents-best-practices, 1.2K combined, 1 listings, 2,459 stars, MIT
-- [Crawl4AI Skill - Web Crawling and Scraping Setup](/hermes/skills/catalog/lancelin111-crawl4ai-skill) - lancelin111/crawl4ai-skill, 1.0K combined, 1 listings, 17 stars, MIT
+- [Superpowers ZH - Chinese AI Coding Skills Setup](/hermes/skills/catalog/jnmetacode-superpowers-zh-setup) - jnmetacode/superpowers-zh, 21.7K combined, 21 listings, 8,705 stars, MIT
+- [Watch Skill - Video Evidence and Verification Setup](/hermes/skills/catalog/oxbshw-watch-skill-setup) - oxbshw/watch-skill, 11.0K combined, 10 listings, 660 stars, MIT
+- [jwh3times Skills - PR and Session Workflow Setup](/hermes/skills/catalog/jwh3times-skills-setup) - jwh3times/skills, 10.2K combined, 13 listings, 1 stars, MIT
+- [Bklit UI - React Charts Skill Suite Setup](/hermes/skills/catalog/bklit-bklit-ui-setup) - bklit/bklit-ui, 10.1K combined, 16 listings, 2,141 stars, MIT
+- [Superlog Skills - OpenTelemetry Instrumentation Setup](/hermes/skills/catalog/superloglabs-skills-setup) - superloglabs/skills, 4.4K combined, 12 listings, 13 stars, Apache-2.0
+- [Payload Skills - Headless CMS and Next.js Setup](/hermes/skills/catalog/payloadcms-payload-setup) - payloadcms/payload, 4.3K combined, 10 listings, 46,230 stars, MIT
+- [Venice AI Skills - API Integration Setup](/hermes/skills/catalog/veniceai-skills-setup) - veniceai/skills, 3.7K combined, 29 listings, 187 stars, MIT
+- [PinMe Skills - One-Command Frontend Deploy Setup](/hermes/skills/catalog/glitternetwork-pinme-setup) - glitternetwork/pinme, 3.1K combined, 8 listings, 3,764 stars, MIT
+- [AgentDesk - Agent-Ready Workstation Setup](/hermes/skills/catalog/arthurzakirov-agentdesk-setup) - arthurzakirov/agentdesk, 3.1K combined, 21 listings, 1 stars, MIT
+- [oRPC Skills - Typesafe API Setup](/hermes/skills/catalog/middleapi-orpc-setup) - middleapi/orpc, 2.0K combined, 4 listings, 5,825 stars, MIT
+- [Storybook React Native - Story Authoring and Setup](/hermes/skills/catalog/storybookjs-react-native-setup) - storybookjs/react-native, 1.7K combined, 5 listings, 1,332 stars, MIT
+- [GEO Skills - AI Visibility Audit and Fix Suite Setup](/hermes/skills/catalog/cognitic-labs-geoskills-setup) - cognitic-labs/geoskills, 1.4K combined, 8 listings, 36 stars, Apache-2.0
+- [Agents Best Practices - Harness Design Skill Setup](/hermes/skills/catalog/denissergeevitch-agents-best-practices-setup) - denissergeevitch/agents-best-practices, 1.2K combined, 1 listings, 2,459 stars, MIT
+- [Crawl4AI Skill - Web Crawling and Scraping Setup](/hermes/skills/catalog/lancelin111-crawl4ai-skill-setup) - lancelin111/crawl4ai-skill, 1.0K combined, 1 listings, 17 stars, MIT
 
 ## Method
 
