@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 11, 2026 (Evening)"
-description: "Seventeen feed cards rotated through, thirty queue filings, and four servers catalogued: a 120-tool cross-agency public-records engine, 26 exact text tools, a priced appliance catalogue and the clearest pay-per-call contract in the tree."
+description: "Seventeen feed cards, thirty queue filings, four servers catalogued: a cross-agency records engine, exact text tools, a priced catalogue."
 category: "Research"
 added: 2026-12-11
 source: "mcpservers.org /sitemap.xml and its fifteen server-bearing shards plus priority-servers.xml and remote-mcp-servers.xml read 2026-12-11 at 23:15Z and diffed against the 28,776-key canonical written at 10:04Z; mcp.so /feed read at 23:18Z at 154,782 bytes and diffed against the 03:00 MST capture; chatmcp/mcpso issues #9569-#9598 listed at 23:30Z with ten bodies read; POST initialize, tools/list and twenty-one tools/call requests against https://meridian.mountainwave.ai/mcp, https://textkit.tech/mcp, https://compare.ac/api/mcp and https://vanbornlabs.com/mcp"

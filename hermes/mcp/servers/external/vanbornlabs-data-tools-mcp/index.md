@@ -1,6 +1,6 @@
 ---
 title: "Van Born Labs Data Tools MCP: 51 Tools Priced Per Call"
-description: "Web, SEO, market and crypto data behind one keyless endpoint where the only free call is the price list, and every data call returns an x402 payment challenge naming its amount in USDC."
+description: "51 data tools behind one keyless endpoint: one free call returns the prices, and every data call refuses with a machine-readable x402 invoice."
 category: "Commerce & Product Data"
 stars: "n/a (hosted; keyless discovery, pay-per-call)"
 added: 2026-12-11

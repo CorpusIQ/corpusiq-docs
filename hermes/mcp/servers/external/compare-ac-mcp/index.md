@@ -1,6 +1,6 @@
 ---
 title: "compare.ac MCP: Retail Prices That Carry the Day They Were"
-description: "13 keyless tools over US air conditioners, heat pumps, heaters, purifiers and dehumidifiers, where every price names its store and the date it was checked, and the sizing and tax-credit maths come attached."
+description: "13 keyless tools over US climate appliances where every price names its store and check date, with room sizing and tax-credit status attached."
 category: "Commerce & Product Data"
 stars: "n/a (hosted; keyless, read-only)"
 added: 2026-12-11

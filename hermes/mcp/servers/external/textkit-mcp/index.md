@@ -1,6 +1,6 @@
 ---
 title: "TextKit MCP: Counting What a Language Model Only Guesses"
-description: "26 keyless read-only text tools where every count is returned by code, not estimated by the model: exact tokens, platform limits, hidden characters, em dashes, AI-heavy words and spam triggers."
+description: "26 keyless text tools where code, not the model, returns the count: exact tokens, six platform limits, hidden Unicode, em dashes and spam triggers."
 category: "Developer Tools"
 stars: "n/a (hosted; keyless, read-only)"
 added: 2026-12-11

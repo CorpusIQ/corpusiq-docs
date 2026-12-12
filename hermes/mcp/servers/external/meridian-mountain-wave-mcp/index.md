@@ -1,6 +1,6 @@
 ---
 title: "Meridian by Mountain Wave MCP: One Company, Seventeen"
-description: "120 keyless tools over 574M public records: a cross-agency dossier that puts SEC, USAspending, OFAC, USPTO, FDA and county data on one entity key."
+description: "120 keyless tools over 574M public records that put SEC, USAspending, OFAC, USPTO, FDA and county data on one company entity key."
 category: "Business Intelligence"
 stars: "n/a (hosted; keyless discovery, 120 tools)"
 added: 2026-12-11
