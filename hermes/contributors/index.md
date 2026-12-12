@@ -64,6 +64,7 @@ Check the [Pending Review Queue](https://github.com/CorpusIQ/corpusiq-docs/issue
 | [@royan-agent](https://github.com/royan-agent) | 1 | 1 | Contributor |
 | [@akii-technologies](https://github.com/akii-technologies) | 1 | 1 | Contributor |
 | [@shisan12323](https://github.com/shisan12323) | 1 | 1 | Contributor |
+| [@msto-nympharai](https://github.com/msto-nympharai) | 1 | 1 | Contributor |
 
 ## Inclusion Criteria
 
