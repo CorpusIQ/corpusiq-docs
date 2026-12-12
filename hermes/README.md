@@ -8,7 +8,7 @@ tags:
   - production-deployment
   - ai-agent-architecture
   - mcp-ecosystem
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 canonical: "https://www.corpusiq.io/docs/hermes/"
 robots: "index,follow"
 

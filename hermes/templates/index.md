@@ -3,7 +3,7 @@ title: "Templates - CorpusIQ Docs"
 description: Ready-to-use templates for Hermes Agent configurations, skills, and deployment patterns. Part of the Hermes Skills Library.
 canonical: "https://www.corpusiq.io/docs/hermes/templates/"
 robots: "index,follow"
-last_updated: "2026-11-08"
+last_updated: "2026-12-12"
 tags: ["hermes template", "agent template", "skill template"]
 
 ---
@@ -62,17 +62,9 @@ Brief overview of what this skill covers.
 - Command that proves the step worked
 ```
 
-## Verification
-
-How to confirm everything works:
-
-```bash
-your-verification-command
-```
-
 ## Config Template
 
-Minimal `config.yaml` for a new Hermes Agent setup:
+Minimal `config.yaml` for a new Hermes Agent setup. The fastest path is `hermes setup --portal`, which writes a working config from one OAuth login:
 
 ```yaml
 model:
@@ -101,7 +93,7 @@ hermes cron create "0 9 * * *" \
   --deliver local
 ```
 
-`--deliver` accepts `origin`, `local`, `telegram`, `discord`, `signal`, `platform:chat_id`, `bot-chat[:profile]`, or `room:<room_id>[@profile]`. To run the job under a different profile, set the profile for that invocation with `HERMES_PROFILE=default hermes cron create ...`, or change the sticky default with `hermes profile use default`. Add `--skill <name>` (repeatable) to attach skills, or `--script <file> --no-agent` for a script-only job that never wakes the model.
+`--deliver` accepts `origin`, `local`, `inbox`, `all`, any connected platform name (`telegram`, `discord`, `slack`, `whatsapp`, `signal`, `matrix`, `email`, `sms`, and the rest of the gateway's 19 native platforms), a `platform:chat_id[:thread_id]` target, or a comma-separated list of targets. `bot-chat[:agent]` delivers to a local agent's Bot Chat. Pin the model the job runs on with `--model <name> --provider <name>`, or `--pin` to lock the current main model; `--reasoning-effort` sets a per-job thinking level. To run the job under a different profile, set the profile for that invocation with `HERMES_PROFILE=default hermes cron create ...`, or change the sticky default with `hermes profile use default`. Add `--skill <name>` (repeatable) to attach skills, or `--script <file> --no-agent` for a script-only job that never wakes the model.
 
 ---
 
