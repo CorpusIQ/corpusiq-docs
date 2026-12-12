@@ -1,6 +1,6 @@
 ---
 title: "Hermes Ecosystem - Complete Resource Directory"
-description: "The definitive directory of Hermes Agent resources - 1602+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
+description: "The definitive directory of Hermes Agent resources - 1603+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
 last_updated: "2026-12-12"
@@ -598,7 +598,7 @@ GitHub's official community-contributed instructions, agents, skills, and config
 ### CorpusIQ/corpusiq-docs/hermes ← YOU ARE HERE
 ⭐ **[Star this repo →](https://github.com/CorpusIQ/corpusiq-docs)**
 
-The most comprehensive Hermes production resource: 1,700+ pages, 1602+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
+The most comprehensive Hermes production resource: 1,700+ pages, 1603+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
 
 **Related:** [Architecture →](/hermes/architecture) · [Knowledge →](/hermes/knowledge) · [Crons →](/hermes/governance/scheduling) · [MCP →](/hermes/mcp)
 
@@ -9676,6 +9676,16 @@ Python plugin for Hermes Agent adding five read-only tools and a skill to query 
 
 ---
 
+### nymphar-ai/lead-scorer-plugin
+⭐ **0** · `Python` · [github.com/nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin)
+
+Lead Scorer: the vendor's plugin and hosted MCP connection for B2B prospect research, scoring and outreach drafts. The package carries 32 skill directories (`skills/<name>/SKILL.md`, verified in the tree at `466f8005`) and a `.mcp.json` that declares a remote Streamable HTTP server at `https://mcp.lead-scorer.com/mcp`. The readme documents the Hermes path directly: after installing and enabling the plugin, `hermes mcp login lead-scorer` opens the consent screen and Hermes keeps the OAuth tokens, and the package marks the server untrusted so write tools need approval. Nothing is redistributable here: the public source declares no licence and the product is proprietary, so link upstream only. The server answers `401` at the door with its RFC 9728 protected-resource document `200`, so there is no keyless tool list to measure and the vendor's 226-tool count is their claim, not a verified surface. Some enrichment tools consume vendor credits.
+
+**Maintainer:** NYMPHAR.AI
+**Key capabilities:** agent-skills, claude-code-plugins, gemini-cli-extension, mcp-server, model-context-protocol
+
+---
+
 
 ## 🛠 Tools & Utilities
 
@@ -15451,7 +15461,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 1602 |
+| Total repos indexed | 1603 |
 | Categories | 18 |
 | Official Nous Research repos | 10 |
 | Community awesome lists | 35 |

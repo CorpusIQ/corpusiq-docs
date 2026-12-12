@@ -48859,5 +48859,30 @@
     "status": "approved",
     "approved_at": "2026-12-12",
     "approved_by": "drain-batch:batch-20261212-01.json"
+  },
+  {
+    "name": "nymphar-ai/lead-scorer-plugin",
+    "url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "description": "Official Lead Scorer plugin and hosted MCP server connection for B2B prospect research, scoring and outreach drafts.",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "claude-code-plugins",
+      "gemini-cli-extension",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "updated_at": "2026-12-11",
+    "category": "Skills & Plugins",
+    "score": 36,
+    "tier": "REVIEW",
+    "submitter": "msto-nympharai",
+    "submission_issue": 804,
+    "status": "approved",
+    "approved_at": "2026-12-12T19:03:33.174305+00:00",
+    "promotion_note": "Maintainer submission via issue #804; rubric reads advertising only, but the readme documents a Hermes section with 'hermes mcp login lead-scorer' (verified: this host ships 'hermes mcp login'), 32 SKILL.md directories and the .mcp.json Streamable HTTP declaration verified in the tree at 466f8005; endpoint 401 with the protected-resource document 200, so the 226-tool claim stays unverified and the entry says so.",
+    "promoted_from": "REVIEW score 36"
   }
 ]

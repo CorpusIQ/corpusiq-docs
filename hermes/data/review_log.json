@@ -27452,5 +27452,14 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-12T11:37:34.731632+00:00"
+  },
+  {
+    "repo": "nymphar-ai/lead-scorer-plugin",
+    "action": "approved_manual_promotion",
+    "score": 36,
+    "tier": "REVIEW",
+    "reason": "Maintainer submission via issue #804; rubric reads advertising only, but the readme documents a Hermes section with 'hermes mcp login lead-scorer' (verified: this host ships 'hermes mcp login'), 32 SKILL.md directories and the .mcp.json Streamable HTTP declaration verified in the tree at 466f8005; endpoint 401 with the protected-resource document 200, so the 226-tool claim stays unverified and the entry says so.",
+    "issue": 804,
+    "timestamp": "2026-12-12T19:03:33.221571+00:00"
   }
 ]
