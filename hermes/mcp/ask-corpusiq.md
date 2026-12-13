@@ -4,15 +4,15 @@ description: "ask_corpusiq is the high-level CorpusIQ MCP tool: it routes a busi
 canonical: "/hermes/mcp/ask-corpusiq/"
 robots: "index, follow"
 tags: [mcp, corpusiq, ask-corpusiq, router, runbook, deterministic, tool]
-last_updated: "2026-11-10"
+last_updated: "2026-12-13"
 ---
 
 # ask_corpusiq: Deterministic Single-Tool Access to Business Data
 
 `ask_corpusiq` is the high-level MCP tool that gives AI clients a single
-entry point to the user's connected business data. Instead of exposing
-dozens of connector tools and letting the model decide which to call, the
-client sees one tool. CorpusIQ decides the rest: which skill to run, which
+entry point to the user's connected business data. Instead of letting the
+model pick which connector tools to call, the question goes to the engine
+in one call. CorpusIQ decides the rest: which skill to run, which
 connectors to use, how to validate, and how to answer.
 
 ## Why one tool
