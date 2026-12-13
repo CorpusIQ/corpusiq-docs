@@ -16,6 +16,7 @@ Track every Hermes Agent release. New versions are auto-detected and documented 
 
 | Version | Date | Name | Highlights |
 |---------|------|------|------------|
+| [v1.0.3](/hermes/changelog/v1.0.3) | December 12, 2026 | Patch Release | Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
 | [v1.0.2](/hermes/changelog/v1.0.2) | December 10, 2026 | Patch Release | Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the CLI. |
 | [v1.0.1](/hermes/changelog/v1.0.1) | December 10, 2026 | Patch Release | Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
 | [v1.0.0](/hermes/changelog/v1.0.0) | December 8, 2026 | Patch Release | The Olympus Release: a redesigned Desktop and Webapp, Hermes Cloud machines that appear on their own after sign-in, background running from login, MCP from one screen, subagents that resume after a crash, and a plugin catalog that grew from 1,051 to 2,918 entries. Rolls up the v0.23.1 to v0.23.6 patch tags. |
