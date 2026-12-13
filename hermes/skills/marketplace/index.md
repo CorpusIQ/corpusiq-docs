@@ -1,6 +1,6 @@
 ---
 title: "Skills Marketplace - CorpusIQ Docs"
-description: "Discover and install community skills from skills.sh - 2,335+ curated skills across 22 categories. Browse by category, check trending skills, submit"
+description: "Discover and install community skills from skills.sh - 2,351+ curated skills across 22 categories. Browse by category, check trending skills, submit"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/marketplace/"
 robots: "index,follow"
 last_updated: "2026-12-12"
@@ -12,9 +12,11 @@ tags: ["hermes skill", "skill marketplace", "skills.sh"]
 
 The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. Every skill listed here is a production-ready, executable workflow from [skills.sh](https://skills.sh) - install with a single command and use immediately.
 
-**2,335+ curated skill repos across 22 categories.** Updated weekly as new skills are published.
+**2,351+ curated skill repos across 22 categories.** Updated weekly as new skills are published.
 
 ## Recent Sweeps
+
+- [December 12, 2026 (Evening) - Claude Night Market - Claude Code Plugin Marketplace Setup (athola/claude-night-market, 11.5K combined, 96 listings, 358 stars, MIT), Microsoft SQL Skills - Azure Database Agent Setup (microsoft/microsoft-sql, 7.7K combined, 95 listings, 81 stars, NOASSERTION), Dogfooded Skills - Agent Skill Library Setup (fellowship-dev/dogfooded-skills, 7.3K combined, 61 listings, 3 stars, no LICENSE file), Bitwarden AI Plugins - Security Review Suite Setup (bitwarden/ai-plugins, 4.2K combined, 96 listings, 167 stars, NOASSERTION), Scrapfly Skills - Web Scraping Suite Setup (scrapfly/skills, 4.0K combined, 12 listings, 5 stars, MIT), Steel Skills - Cloud Browser Agent Setup (steel-dev/skills, 3.0K combined, 5 listings, 5 stars, no LICENSE file), Stellar Dev Skill - Stellar Blockchain Development Setup (stellar/stellar-dev-skill, 3.0K combined, 10 listings, 61 stars, Apache-2.0), litellm-skills - LiteLLM Proxy Management Setup (berriai/litellm-skills, 2.8K combined, 22 listings, 115 stars, MIT), UiPath Skills - RPA and Agent Automation Setup (uipath/skills, 2.3K combined, 51 listings, 192 stars, Apache-2.0), Contentstack Agent Skills - Headless CMS Setup (contentstack/contentstack-agent-skills, 2.1K combined, 36 listings, 7 stars, MIT), Neon AI Development Toolkit - Rules Setup (neondatabase/ai-rules, 2.1K combined, 6 listings, 86 stars, MIT), Hostinger MCP - Web Hosting and VPS Operations Setup (hostinger/mcp, 1.4K combined, 14 listings, 182 stars, MIT), Biome Skills - Toolchain Contributor Setup (biomejs/biome, 1.4K combined, 16 listings, 26434 stars, Apache-2.0), Oxylabs Agent Skills - Web Scraping Suite Setup (oxylabs/agent-skills, 1.3K combined, 12 listings, 865 stars, MIT), AG-UI Skills - Agent-User Interaction Protocol Setup (ag-ui-protocol/ag-ui, 0.6K combined, 23 listings, 22869 stars, MIT), WebMCP Tools Skills - Agent-Ready Web Setup (googlechromelabs/webmcp-tools, 0.4K combined, 3 listings, 829 stars, Apache-2.0)](/hermes/skills/marketplace/new-dec12-2026-evening-skills) - the standing 20-query window was re-run (891 unique listings, 69 new, 189 partial, 0 failed) and its uncovered remainder is structurally spent apart from a host page with no repository, so a fresh 214-lane probe on agent protocol and infrastructure vocabulary, niche vertical practice software and task phrasing (8,169 listings across 4,017 sources, 0 failed lanes) was merged with the standing window and the December 11 pool to 19,035 distinct listings across 7,658 sources, leaving 4,897 sources without a catalog page; 16 repository-shaped candidates exact-sized through the skills.sh search API with strict source equality, 16 exact-source packs built and 16 publisher clusters published, 558 listings, 16 setup guides, 55,210 combined installs.
 
 - [December 12, 2026 (Morning) - testbud Skills - Agent Harness Testing Setup (zernie/testbud, 18.4K combined, 38 listings, 18 stars, MIT), SEO Skills - Search Console, Audit and AI Visibility Setup (iannuttall/seo-skills, 13.4K combined, 7 listings, 0 stars, Apache-2.0), Claude SEO AI - GEO and AEO Audit Toolkit Setup (soyenriquerocha/claude-seo-ai, 7.5K combined, 34 listings, 90 stars, MIT), AIBlueprint Skills - Claude Code Configuration Setup (melvynx/aiblueprint, 2.9K combined, 42 listings, 269 stars, no LICENSE file), Langfuse Skills - Repository Maintenance Setup (langfuse/langfuse, 2.7K combined, 42 listings, 38,520 stars, NOASSERTION), e2e Skills - Agentic End-to-End Testing Setup (e2e-inc/e2e, 2.6K combined, 6 listings, 15,056 stars, Apache-2.0), Open Computer Use - Codex Alternative Setup Guide (ifuryst/open-computer-use, 2.5K combined, 1 listings, 3,231 stars, MIT), uinaf Agent Skills - Per-Repository Setup (uinaf/agent-skills, 2.2K combined, 23 listings, 0 stars, MIT), Fugazi QA Skills - Test Automation Setup (fugazi/test-automation-skills-agents, 1.8K combined, 13 listings, 278 stars, MIT), ACE Studio Agent Skills - AI Music Studio Setup (beatmagic/acestudio_agent_plugin, 1.5K combined, 4 listings, 7 stars, MIT), mcp2cli - MCP, OpenAPI and GraphQL CLI Setup (knowsuchagency/mcp2cli, 1.5K combined, 1 listings, 2,453 stars, MIT), Maton API Gateway Skill - Managed Auth Setup (maton-ai/api-gateway-skill, 1.4K combined, 1 listings, 36 stars, MIT), New API Skills - AI Gateway Management Setup (quantumnous/skills, 1.3K combined, 2 listings, 105 stars, MIT), Browser Control - Local Browser Driver Setup (anomalyco/browser-control, 1.1K combined, 3 listings, 497 stars, MIT)](/hermes/skills/marketplace/new-dec12-2026-morning-skills) - the standing 20-query window was re-run (891 unique listings, 69 new, 189 partial, 0 failed) and its uncovered remainder is structurally spent, so the December 11 morning and evening probe pools (12,541 distinct listings across 5,339 sources) were re-cross-referenced against the current tree, leaving 4,511 sources without a catalog page; 14 repository-shaped candidates exact-sized through the skills.sh search API with strict source equality, two mirror repositories dropped, three repositories dropped on GitHub 404, 14 exact-source packs built and 14 publisher clusters published, 217 listings, 14 setup guides, 60,656 combined installs.
 
@@ -433,7 +435,7 @@ New skills are discovered weekly through automated sweeps of skills.sh. Each dis
 
 ---
 
-**Total: 2,335+ curated skill repos across 22 categories.** Install any with `npx skills add <owner/repo@skill>`. Updated as new skills are published.
+**Total: 2,351+ curated skill repos across 22 categories.** Install any with `npx skills add <owner/repo@skill>`. Updated as new skills are published.
 
 *← [Skills Home](/hermes/skills) | [Skills Catalog](/hermes/skills/catalog) | [Latest Discoveries →](/hermes/skills/marketplace/new-june29-2026)*
 
@@ -519,7 +521,7 @@ New skills are discovered weekly through automated sweeps of skills.sh. Each dis
 
 ### What is the Hermes Skills Marketplace?
 
-The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,335+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command.
+The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,351+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command.
 
 ### How do I install a skill from the marketplace?
 
@@ -539,7 +541,7 @@ Weekly, with recent sweep pages published as new publisher clusters and skills a
       "name": "What is the Hermes Skills Marketplace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,335+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command."
+        "text": "The Skills Marketplace is the community hub for discovering, installing, and sharing Hermes agent skills. It indexes 2,351+ curated skill repositories across 22 categories from skills.sh, each with a setup guide and installation command."
       }
     },
     {
