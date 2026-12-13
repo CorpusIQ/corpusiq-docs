@@ -935,9 +935,9 @@ Local web UI to inspect Claude Code, Codex, GitHub Copilot, OpenCode and Hermes 
 ### aaaaadrien/hermes
 ⭐ **5** · `Python` · [github.com/aaaaadrien/hermes](https://github.com/aaaaadrien/hermes)
 
-Création de mon chatbot avec support des outils annexes. (N'a aucun lien avec le Hermes Agent  de nousresearch)
+Création de mon chatbot avec support des outils annexes. (N'a aucun lien avec le Hermes Agent de nousresearch)
 
-**Key capabilities:** Création de mon chatbot avec support des outils annexes. (N'a aucun lien avec le Hermes Agent  de nousresearch)
+**Key capabilities:** Création de mon chatbot avec support des outils annexes. (N'a aucun lien avec le Hermes Agent de nousresearch)
 
 ---
 
@@ -2297,9 +2297,9 @@ Independent Windows-native downstream implementing Hermes Agent contracts- agent
 ### dp-pcs/ogp
 ⭐ **24** · `TypeScript` · [github.com/dp-pcs/ogp](https://github.com/dp-pcs/ogp)
 
-Open Gateway Protocol — federation daemon for AI agent gateways. Cryptographically signed peer-to-peer messaging across OpenClaw, Hermes, and standalone deployments.
+Open Gateway Protocol - federation daemon for AI agent gateways. Cryptographically signed peer-to-peer messaging across OpenClaw, Hermes, and standalone deployments.
 
-**Key capabilities:** Open Gateway Protocol — federation daemon for AI agent gateways. Cryptographically signed peer-to-peer messaging across 
+**Key capabilities:** Open Gateway Protocol - federation daemon for AI agent gateways. Cryptographically signed peer-to-peer messaging across 
 
 ---
 
@@ -3534,7 +3534,7 @@ Hermes memory plugin: @doc: chain docs, prompt block, provenance-pointer compact
 ### SpencerRaw/ai-gas-station
 ⭐ **0** · `Python` · [github.com/SpencerRaw/ai-gas-station](https://github.com/SpencerRaw/ai-gas-station)
 
-⛽ AI加油站 — Three-mode AI+Research assistant Hermes Agent skill: daily paper push, custom AI solution for your research, passive 'use AI here' reminders. From 「找函数」to Self-Improving.
+⛽ AI加油站 - Three-mode AI+Research assistant Hermes Agent skill: daily paper push, custom AI solution for your research, passive 'use AI here' reminders. From 「找函数」to Self-Improving.
 
 **Key capabilities:** ai4s, cron-job, hermes-agent, literature-review, research-automation, self-improving, streamlit
 
@@ -3543,9 +3543,9 @@ Hermes memory plugin: @doc: chain docs, prompt block, provenance-pointer compact
 ### aajin32/codegraph
 ⭐ **0** · `TypeScript` · [github.com/aajin32/codegraph](https://github.com/aajin32/codegraph)
 
-Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
-**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool c
+**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent - fewer tokens, fewer tool c
 
 ---
 
@@ -3648,9 +3648,9 @@ A database for AI agents. No schema, SQL, or structure required. Claude Code, Co
 ### git-syl/hermes-agent-demo
 ⭐ **31** · `Java` · [github.com/git-syl/hermes-agent-demo](https://github.com/git-syl/hermes-agent-demo)
 
-A multi-model Agent runtime built on Spring Boot 4 / Spring AI 2.0: model routing (Anthropic / DeepSeek / OpenAI /   custom), thinking toggle, Task subagents, hot-pluggable Skills, Docker sandbox + Code Interpreter, MCP tools, dify/n8n   integration, RAG with pgvector, Human-in-the-Loop approvals - all streamed as structured SSE events.
+A multi-model Agent runtime built on Spring Boot 4 / Spring AI 2.0: model routing (Anthropic / DeepSeek / OpenAI / custom), thinking toggle, Task subagents, hot-pluggable Skills, Docker sandbox + Code Interpreter, MCP tools, dify/n8n integration, RAG with pgvector, Human-in-the-Loop approvals - all streamed as structured SSE events.
 
-**Key capabilities:** A multi-model Agent runtime built on Spring Boot 4 / Spring AI 2.0: model routing (Anthropic / DeepSeek / OpenAI /   cus
+**Key capabilities:** A multi-model Agent runtime built on Spring Boot 4 / Spring AI 2.0: model routing (Anthropic / DeepSeek / OpenAI / cus
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
 
 ---
@@ -4182,7 +4182,7 @@ Self-hosted installer for existing WSL/Ubuntu environment and lifecycle manager 
 ### sixgodgit/nyx
 ⭐ **4** · `Python` · [github.com/sixgodgit/nyx](https://github.com/sixgodgit/nyx)
 
-沙漏记忆系统 — 19 MCP工具，全文搜索/语义搜索/知识图谱/人格分析。Hermes Agent 深度记忆增强。Forked & maintained by sixgodgit, original by lovevin1314-tech.
+沙漏记忆系统 - 19 MCP工具，全文搜索/语义搜索/知识图谱/人格分析。Hermes Agent 深度记忆增强。Forked & maintained by sixgodgit, original by lovevin1314-tech.
 
 **Key capabilities:** agent-memory, hermes-agent, knowledge-graph, memory-system, rag, vector-search
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -6646,7 +6646,7 @@ Vibe-coded training app built on React, Supabase, and Amplify with Hermes Agent 
 ### suradath/Hermes-blender-mcp
 ⭐ **0** · `Python` · [github.com/suradath/Hermes-blender-mcp](https://github.com/suradath/Hermes-blender-mcp)
 
-MCP Server และ plug-in สำหรับให้ Hermes Agent สั่งงาน Blender 5.2 ผ่าน bpy - 12 เครื่องมือ · คลังของฟรี ตัวสร้างโมเดลโพลิกอน  สามารถแนบรูปแล้วให้ Hermes สร้างโมเดลใน Blender ได้
+MCP Server และ plug-in สำหรับให้ Hermes Agent สั่งงาน Blender 5.2 ผ่าน bpy - 12 เครื่องมือ · คลังของฟรี ตัวสร้างโมเดลโพลิกอน สามารถแนบรูปแล้วให้ Hermes สร้างโมเดลใน Blender ได้
 
 **Key capabilities:** MCP Server และ plug-in สำหรับให้ Hermes Agent สั่งงาน Blender 5.2 ผ่าน bpy - 12 เครื่องมือ · คลังของฟรี ตัวสร้างโมเดลโพล
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -7123,7 +7123,7 @@ Take back your feed: HermesTube brings your subscriptions into Hermes Agent, whe
 ### dongwei6688/policy-search-china-skill
 ⭐ **13** · `Python` · [github.com/dongwei6688/policy-search-china-skill](https://github.com/dongwei6688/policy-search-china-skill)
 
-国内政策文件搜索与引用 — 跨 Agent 平台通用 Skill。搜索国务院/工信部/国家数据局/国资委/能源局/发改委/网信办的政策文件，提取逐字引文，生成结构化 HTML 汇编
+国内政策文件搜索与引用 - 跨 Agent 平台通用 Skill。搜索国务院/工信部/国家数据局/国资委/能源局/发改委/网信办的政策文件，提取逐字引文，生成结构化 HTML 汇编
 
 **Key capabilities:** china, chinese, citation, digital-transformation, government, hermes-agent, policy, research
 
@@ -9986,9 +9986,9 @@ Ukrainian localization for the original NousResearch Hermes Agent, CLI, TUI and 
 ### agentmetal/agents
 ⭐ **0** · `JavaScript` · [github.com/agentmetal/agents](https://github.com/agentmetal/agents)
 
-AgentMetal skills + Claude plugin — teach Claude / Hermes / OpenClaw to provision VPSes via AgentMetal.
+AgentMetal skills + Claude plugin - teach Claude / Hermes / OpenClaw to provision VPSes via AgentMetal.
 
-**Key capabilities:** AgentMetal skills + Claude plugin — teach Claude / Hermes / OpenClaw to provision VPSes via AgentMetal.
+**Key capabilities:** AgentMetal skills + Claude plugin - teach Claude / Hermes / OpenClaw to provision VPSes via AgentMetal.
 
 ---
 
@@ -10559,9 +10559,9 @@ a simplified setup for Nvidia openshell + Hermes agent with custom gateway to hi
 ### lainiceanuraduc/PraeCode
 ⭐ **1** · `TypeScript` · [github.com/lainiceanuraduc/PraeCode](https://github.com/lainiceanuraduc/PraeCode)
 
-A VSCode extension based on Hermes Agent, by Nous Research - https://github.com/NousResearch/hermes-agent   Made because Hermes Agent deserves a decent VSCode extension..
+A VSCode extension based on Hermes Agent, by Nous Research - https://github.com/NousResearch/hermes-agent Made because Hermes Agent deserves a decent VSCode extension..
 
-**Key capabilities:** A VSCode extension based on Hermes Agent, by Nous Research - https://github.com/NousResearch/hermes-agent   Made because
+**Key capabilities:** A VSCode extension based on Hermes Agent, by Nous Research - https://github.com/NousResearch/hermes-agent Made because
 
 ---
 
@@ -12603,7 +12603,7 @@ A safety-first toolkit for migrating OpenClaw-style agent setups into Hermes Age
 ### KosmGit/hermes-officecraft
 ⭐ **6** · `JavaScript` · [github.com/KosmGit/hermes-officecraft](https://github.com/KosmGit/hermes-officecraft)
 
-Officecraft — the pixel-art office & kanban control room for Hermes Agent: see what your agents and kanban chains are doing, and act on them.
+Officecraft - the pixel-art office & kanban control room for Hermes Agent: see what your agents and kanban chains are doing, and act on them.
 
 **Key capabilities:** agent-dashboard, ai-agents, control-room, hermes-agent, hermes-plugin, isometric, kanban, multi-agent
 
@@ -13417,9 +13417,9 @@ Unified AI agent factory harness: run Claude, Antigravity and Hermes agents in p
 ### arthaschan/job-cv-apply
 ⭐ **0** · [github.com/arthaschan/job-cv-apply](https://github.com/arthaschan/job-cv-apply)
 
-Hermes Agent 求职辅助 Skill — 覆盖从岗位发现到投递记录的全链路 | Job search workflow for Hermes Agent
+Hermes Agent 求职辅助 Skill - 覆盖从岗位发现到投递记录的全链路 | Job search workflow for Hermes Agent
 
-**Key capabilities:** Hermes Agent 求职辅助 Skill — 覆盖从岗位发现到投递记录的全链路 | Job search workflow for Hermes Agent
+**Key capabilities:** Hermes Agent 求职辅助 Skill - 覆盖从岗位发现到投递记录的全链路 | Job search workflow for Hermes Agent
 
 ---
 
@@ -14693,9 +14693,9 @@ https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install
 ### busminer/solvent
 ⭐ **1** · `HTML` · [github.com/busminer/solvent](https://github.com/busminer/solvent)
 
-Agentic receivables operator — recovers unpaid Stripe invoices by gently reminding, not collecting. Hermes decides, NVIDIA Nemotron Content Safety screens, Stripe settles, the human approves every irreversible step.
+Agentic receivables operator - recovers unpaid Stripe invoices by gently reminding, not collecting. Hermes decides, NVIDIA Nemotron Content Safety screens, Stripe settles, the human approves every irreversible step.
 
-**Key capabilities:** Agentic receivables operator — recovers unpaid Stripe invoices by gently reminding, not collecting. Hermes decides, NVID
+**Key capabilities:** Agentic receivables operator - recovers unpaid Stripe invoices by gently reminding, not collecting. Hermes decides, NVID
 
 ---
 
@@ -15652,9 +15652,9 @@ Jacky CLI - an AI agent CLI with dual local/cloud model support and a built-in b
 ### marketintellabs/hermes-paperclip-adapter
 ⭐ **6** · `TypeScript` · [github.com/marketintellabs/hermes-paperclip-adapter](https://github.com/marketintellabs/hermes-paperclip-adapter)
 
-MarketIntelLabs fork of NousResearch/hermes-paperclip-adapter — published to npm as @marketintellabs/hermes-paperclip-adapter
+MarketIntelLabs fork of NousResearch/hermes-paperclip-adapter - published to npm as @marketintellabs/hermes-paperclip-adapter
 
-**Key capabilities:** MarketIntelLabs fork of NousResearch/hermes-paperclip-adapter — published to npm as @marketintellabs/hermes-paperclip-ad
+**Key capabilities:** MarketIntelLabs fork of NousResearch/hermes-paperclip-adapter - published to npm as @marketintellabs/hermes-paperclip-ad
 
 ---
 
