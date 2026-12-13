@@ -49,7 +49,7 @@ The `instructions` string states the scope rule before any call: *"Datos públic
 
 ## Where this earns its place
 
-The catalog's Mexican coverage is thin: one supplier-compliance surface ([Vigia Legal](/hermes/mcp/servers/external/vigia-legal-mcp/)) for SAT 69-B and REPSE, and otherwise nothing. This is the broader instrument: 123 official files, cross-referenced by legal entity, keyless, with the licence, the cut-off and the US equivalent attached to every source.
+The catalog's Mexican coverage is thin: one supplier-compliance surface ([Vigia Legal](/hermes/mcp/servers/external/vigialegal-mcp/)) for SAT 69-B and REPSE, and otherwise nothing. This is the broader instrument: 123 official files, cross-referenced by legal entity, keyless, with the licence, the cut-off and the US equivalent attached to every source.
 
 For an operator buying from, selling to, or lending to a Mexican company, the useful shape is the single call that returns the DENUE registrations, the consumer complaints, the anti-monopoly resolutions and the tax-blacklist hits together, each with its file date, plus an explicit statement that a missing row proves nothing. That is a due-diligence first pass in one chat turn, and the citations are strong enough to hand to a reviewer.
 
