@@ -64,7 +64,7 @@ Every CorpusIQ surface was measured at the 10:00 MST tick, in one pass:
 - **mcpservers.org**: all eighteen server-bearing maps **200**; **both** CorpusIQ slugs sit in this pass's union (`/servers/corpusiq-io`, `/servers/corpusiq/corpusiq-docs`). The detail route answers **403** under the directory's edge policy and the reader proxy answers **401** on this egress, so presence is evidenced by the canonical index rather than a page fetch - unchanged from the pattern of the last dozen passes.
 - **mcp.so**: `/servers/corpusiq-docs` **200** at **856,884 bytes**, titled *Corpusiq Docs MCP Server*; the product slugs (`/servers/corpusiq`, `/servers/corpusiq-io`) answer **404**, filing **#3537** still open.
 - **Glama**: the product connector page `/mcp/connectors/io.corpusiq/multi-source-mcp` **200** at **549,366 bytes**, titled *CorpusIQ - MCP Connector*, serving `mcp2.corpusiq.io/mcp` as its endpoint; the namespace page `/mcp/servers/corpusiq-io` **200** and `/mcp/servers/CorpusIQ/corpusiq-docs` **200**.
-- **Smithery**: the search API answered **500** with a **40-byte** body on two attempts and `/servers/@benoit-p/Cprusiq` answered *Not found*, so the surface is recorded unmeasured rather than delisted.
+- **Smithery**: the search API answered **500** with a **40-byte** body on two attempts and `/servers/Cprusiq` answered *Not found*, so the surface is recorded unmeasured rather than delisted.
 - **Anthropic Claude connectors**: the watcher scanned **1,302** pages over three passes and returned exit **0**, not listed.
 
 ## External catalog
