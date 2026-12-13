@@ -27461,5 +27461,89 @@
     "reason": "Maintainer submission via issue #804; rubric reads advertising only, but the readme documents a Hermes section with 'hermes mcp login lead-scorer' (verified: this host ships 'hermes mcp login'), 32 SKILL.md directories and the .mcp.json Streamable HTTP declaration verified in the tree at 466f8005; endpoint 401 with the protected-resource document 200, so the 226-tool claim stays unverified and the entry says so.",
     "issue": 804,
     "timestamp": "2026-12-12T19:03:33.221571+00:00"
+  },
+  {
+    "repo": "sovergarden-dev/trueMoA",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177036+00:00"
+  },
+  {
+    "repo": "aesoteric-labs/hermes-aesoteric",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177049+00:00"
+  },
+  {
+    "repo": "algorithme/hermes-personal-broker",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177052+00:00"
+  },
+  {
+    "repo": "znu4847/yomori-v3",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177054+00:00"
+  },
+  {
+    "repo": "super-agent-os/plugins",
+    "score": 58,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177057+00:00"
+  },
+  {
+    "repo": "BansheeTech/Connsect",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177058+00:00"
+  },
+  {
+    "repo": "ArtKeyAi/halfdesk-mcp",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177060+00:00"
+  },
+  {
+    "repo": "ThetaPollinator/tec-launchpad",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177062+00:00"
+  },
+  {
+    "repo": "DeveshwarH1996/hermes-hardware-design",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177064+00:00"
+  },
+  {
+    "repo": "useboard/board-plugin",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177066+00:00"
+  },
+  {
+    "repo": "rodricksz4h5/hermes-agent",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177068+00:00"
+  },
+  {
+    "repo": "aldemaroc/hermes-light",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-13T11:35:16.177070+00:00"
   }
 ]
