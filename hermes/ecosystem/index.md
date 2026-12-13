@@ -15468,7 +15468,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 | UI/Dashboard projects | 156 |
 | Memory systems | 136 |
 | MCP integrations | 338 |
-| Skill collections & plugins | 308 |
+| Skill collections & plugins | 309 |
 | Tools & utilities | 244 |
 | Research/benchmark projects | 17 |
 | Deployment & infra projects | 62 |
@@ -15538,7 +15538,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 1602 repos · 18 categories · 1M+ community stars · 308 skill collections · 338 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 1603 repos · 18 categories · 1M+ community stars · 309 skill collections · 338 MCP integrations · 35 domain applications
 
 ---
 
