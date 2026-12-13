@@ -107,8 +107,8 @@
     "description": "ask_corpusiq is the high-level CorpusIQ MCP tool: it routes a business question through the engine in router-first or runbook mode",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/ask-corpusiq",
     
-    "datePublished": "2026-11-10",
-    "dateModified": "2026-11-10",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-10">
+  <meta name="last-updated" content="2026-12-13">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ask_corpusiq: Deterministic Single-Tool Access to Business", "url": "https://www.corpusiq.io/docs/hermes/mcp/ask-corpusiq", "image": "https://www.corpusiq.io/og?title=ask_corpusiq%3A%20Deterministic%20Single-Tool%20Access%20to%20Business&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/ask-corpusiq"}, "datePublished": "2026-11-01", "dateModified": "2026-11-10", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "ask_corpusiq is the high-level CorpusIQ MCP tool: it routes a business question through the engine in router-first or runbook mode", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ask_corpusiq: Deterministic Single-Tool Access to Business", "url": "https://www.corpusiq.io/docs/hermes/mcp/ask-corpusiq", "image": "https://www.corpusiq.io/og?title=ask_corpusiq%3A%20Deterministic%20Single-Tool%20Access%20to%20Business&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/ask-corpusiq"}, "datePublished": "2026-11-01", "dateModified": "2026-12-13", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "ask_corpusiq is the high-level CorpusIQ MCP tool: it routes a business question through the engine in router-first or runbook mode", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "ask_corpusiq: Deterministic Single-Tool Access to Business", "item": "https://www.corpusiq.io/docs/hermes/mcp/ask-corpusiq"}]}</script>
 </head>
   
@@ -14503,9 +14503,9 @@
 
 <h1 id="ask_corpusiq-deterministic-single-tool-access-to-business-data">ask_corpusiq: Deterministic Single-Tool Access to Business Data<a class="headerlink" href="#ask_corpusiq-deterministic-single-tool-access-to-business-data" title="Anchor link to this section">&para;</a></h1>
 <p><code>ask_corpusiq</code> is the high-level MCP tool that gives AI clients a single
-entry point to the user's connected business data. Instead of exposing
-dozens of connector tools and letting the model decide which to call, the
-client sees one tool. CorpusIQ decides the rest: which skill to run, which
+entry point to the user's connected business data. Instead of letting the
+model pick which connector tools to call, the question goes to the engine
+in one call. CorpusIQ decides the rest: which skill to run, which
 connectors to use, how to validate, and how to answer.</p>
 <h2 id="why-one-tool">Why one tool<a class="headerlink" href="#why-one-tool" title="Anchor link to this section">&para;</a></h2>
 <p>Every tool exposed to a client model is a decision point. Models are good
