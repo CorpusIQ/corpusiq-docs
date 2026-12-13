@@ -107,8 +107,8 @@
     "description": "Hermes Agent v1.0.0 patch release - release notes, highlights, and security fixes.",
     "url": "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0",
     
-    "datePublished": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-12-10">
+  <meta name="last-updated" content="2026-12-12">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Hermes Agent v1.0.0 Patch Release", "url": "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0", "image": "https://www.corpusiq.io/og?title=Hermes%20Agent%20v1.0.0%20Patch%20Release&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0"}, "datePublished": "2026-12-08", "dateModified": "2026-12-10", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Hermes Agent v1.0.0 patch release - release notes, highlights, and security fixes.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Hermes Agent v1.0.0 Patch Release", "url": "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0", "image": "https://www.corpusiq.io/og?title=Hermes%20Agent%20v1.0.0%20Patch%20Release&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0"}, "datePublished": "2026-12-08", "dateModified": "2026-12-12", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Hermes Agent v1.0.0 patch release - release notes, highlights, and security fixes.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Changelog", "item": "https://www.corpusiq.io/docs/hermes/changelog"}, {"@type": "ListItem", "position": 4, "name": "Hermes Agent v1.0.0 Patch Release", "item": "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0"}]}</script>
 </head>
   
@@ -14969,11 +14969,11 @@
 
 <h1 id="hermes-agent-v100">Hermes Agent v1.0.0<a class="headerlink" href="#hermes-agent-v100" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Release Date:</strong> 2026-12-08</p>
-<blockquote>
-<p>[!NOTE]
-Published with waived test: <code>Full CI pipeline / Python tests / e2e</code> (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)
+<div class="admonition note">
+<p class="admonition-title">Release verification</p>
+<p>Published with waived test: <code>Full CI pipeline / Python tests / e2e</code> (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)
 Published with waived test: <code>Windows signed-package acceptance (x64, https://hermes-assets.nousresearch.com/releases/tag/rc.3-... / packaged bundle (open-app-update)</code> (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)</p>
-</blockquote>
+</div>
 <p><strong>Release Date:</strong> December 8, 2026
 <strong>Since v0.23.0:</strong> ~22,110 commits · ~5,345 merged PRs (about half of them plugin-catalog entries) · ~18,380 files changed · ~1,562,000 insertions · ~442,000 deletions · <strong>~3,340 issues closed</strong> · ~2,300 contributors</p>
 <blockquote>
@@ -15548,7 +15548,7 @@ xin-c @yuanshen101 @yubingz @yunganas @yungchentang @yusuf-madkour @yusupsupriya
 <p><strong>Full Changelog</strong>: <a href="https://github.com/NousResearch/hermes-agent/compare/v0.23.0...v1.0.0">v0.23.0...v1.0.0</a></p>
 <h2 id="frequently-asked-questions">Frequently Asked Questions<a class="headerlink" href="#frequently-asked-questions" title="Anchor link to this section">&para;</a></h2>
 <h3 id="what-changed-in-hermes-agent-v100">What changed in Hermes Agent v1.0.0?<a class="headerlink" href="#what-changed-in-hermes-agent-v100" title="Anchor link to this section">&para;</a></h3>
-<p>[!NOTE]</p>
+<p>The Olympus Release. v1.0.0 rolls up and fully documents the v0.23.1 to v0.23.6 patch tags, and ships a redesigned Desktop and Webapp, Hermes Cloud machines that appear on their own after sign-in, background running from login, MCP from one screen, subagents that resume after a crash, and a plugin catalog that grew from 1,051 to 2,918 entries.</p>
 <h3 id="when-was-hermes-agent-v100-released">When was Hermes Agent v1.0.0 released?<a class="headerlink" href="#when-was-hermes-agent-v100-released" title="Anchor link to this section">&para;</a></h3>
 <p>December 8, 2026</p>
 <hr />
