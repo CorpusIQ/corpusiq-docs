@@ -196,26 +196,50 @@ def deploy_vercel():
     # main kept moving (found 2026-10-19). site/ is gitignored, so this file
     # never enters the repo.
     try:
-        sha = subprocess.run(
+        # 2026-12-14 (Norton rule): the marker must name the commit that was
+        # BUILT - HEAD - never origin/main. The old code preferred
+        # `git rev-parse origin/main`, so on the evening sweep of 2026-12-13
+        # production published content from f3d94219 while build-info.json
+        # claimed 6a1f8853. The external freshness check (compare origin/main
+        # with the marker) then passed against a one-commit-old site and the
+        # new page section was invisible on docs.corpusiq.io. A marker that
+        # can lie is worse than no marker.
+        head = subprocess.run(
+            "git rev-parse HEAD", shell=True, cwd=REPO_DIR,
+            capture_output=True, text=True,
+        ).stdout.strip()
+        origin_main = subprocess.run(
             "git rev-parse origin/main", shell=True, cwd=REPO_DIR,
             capture_output=True, text=True,
-        ).stdout.strip() or subprocess.run(
-            "git rev-parse HEAD", shell=True, cwd=REPO_DIR,
-            capture_output=True, text=True,
         ).stdout.strip()
-        local_head = subprocess.run(
-            "git rev-parse HEAD", shell=True, cwd=REPO_DIR,
-            capture_output=True, text=True,
-        ).stdout.strip()
+        if not head:
+            print("FATAL: could not resolve HEAD for the build marker")
+            sys.exit(1)
+        # Fail closed only when HEAD is strictly BEHIND origin/main: that is a
+        # stale build and publishing it would misdescribe production. HEAD AHEAD
+        # of origin/main is legitimate (steps 2b/2c/2d commit housekeeping that
+        # is pushed afterwards), so it is recorded, not rejected.
+        if origin_main and head != origin_main:
+            behind = subprocess.run(
+                "git merge-base --is-ancestor HEAD origin/main",
+                shell=True, cwd=REPO_DIR,
+            ).returncode == 0
+            if behind:
+                print(
+                    f"FATAL: built HEAD {head[:10]} is behind origin/main "
+                    f"{origin_main[:10]} - refusing to publish a stale build"
+                )
+                sys.exit(1)
         marker_path = os.path.join(REPO_DIR, "site", "build-info.json")
         with open(marker_path, "w") as f:
             json.dump({
-                "commit": sha,
-                "local_head": local_head,
+                "commit": head,
+                "origin_main": origin_main,
+                "local_head": head,
                 "deployed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                 "source": "deploy_docs.py",
             }, f)
-        print(f"   Build marker: {sha[:10]}")
+        print(f"   Build marker: {head[:10]}")
     except Exception as exc:
         # Fatal on purpose (Oct 19 2026): a relative path made this write land
         # outside site/ when the wrapper ran us from another cwd, so the deploy
