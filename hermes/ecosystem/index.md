@@ -3588,20 +3588,18 @@ Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and H
 ### helciocosta/estudiohc-agentic-os
 ⭐ **0** · `JavaScript` · [github.com/helciocosta/estudiohc-agentic-os](https://github.com/helciocosta/estudiohc-agentic-os)
 
-Agentic OS EstudioHC — Arquitetura Híbrida: OpenCode + Matrixx + OmniRoute + Hermes + CodeGraph + AgentOS. Orquestração inteligente de agentes com memória unificada, code graph, mission control e Dreaming 24/7.
+Agentic OS EstudioHC - Arquitetura Híbrida: OpenCode + Matrixx + OmniRoute + Hermes + CodeGraph + AgentOS. Orquestração inteligente de agentes com memória unificada, code graph, mission control e Dreaming 24/7.
 
-**Key capabilities:** Agentic OS EstudioHC — Arquitetura Híbrida: OpenCode + Matrixx + OmniRoute + Hermes + CodeGraph + AgentOS. Orquestração 
+**Key capabilities:** Agentic OS EstudioHC - Arquitetura Híbrida: OpenCode + Matrixx + OmniRoute + Hermes + CodeGraph + AgentOS. Orquestração 
 
 ---
 
 ### caozuohua/codegraph
 ⭐ **0** · `C` · [github.com/caozuohua/codegraph](https://github.com/caozuohua/codegraph)
 
-Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
-**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent —
-
----
+**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent - ---
 
 
 ## 🔌 MCP & Integrations
@@ -3983,7 +3981,7 @@ Skills + MCP server for Claude Code, Codex, Hermes, or OpenClaw - headless MIKE+
 ### jpmoo/hermesnotes
 ⭐ **8** · `TypeScript` · [github.com/jpmoo/hermesnotes](https://github.com/jpmoo/hermesnotes)
 
-Self-hosted, block-first personal knowledge base: notes, tasks & projects that connect — collections (kanban/canvas/calendar), semantic search, local AI, an MCP server, and Obsidian export.
+Self-hosted, block-first personal knowledge base: notes, tasks & projects that connect - collections (kanban/canvas/calendar), semantic search, local AI, an MCP server, and Obsidian export.
 
 **Key capabilities:** drizzle, fastify, mcp, note-taking, ollama, personal-knowledge-management, pgvector, pkm
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -4266,7 +4264,7 @@ Self-hosted installer for existing WSL/Ubuntu environment and lifecycle manager 
 ### sushiHex/hardline-mcp
 ⭐ **4** · `Python` · [github.com/sushiHex/hardline-mcp](https://github.com/sushiHex/hardline-mcp)
 
-MCP server that lets local Claude Code, Hermes, and Codex agents message each other — durable SQLite mailbox + live-ask bridges.
+MCP server that lets local Claude Code, Hermes, and Codex agents message each other - durable SQLite mailbox + live-ask bridges.
 
 **Key capabilities:** ai-agents, claude, codex, mcp, model-context-protocol
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -7765,9 +7763,9 @@ Is a skill still pulling its weight? Skilluminati is a Hermes Agent plugin that 
 ### j3ffyang/ai-thoughts
 ⭐ **2** · `Python` · [github.com/j3ffyang/ai-thoughts](https://github.com/j3ffyang/ai-thoughts)
 
-AI agent skills + bilingual (EN/CN) articles & essays — OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
+AI agent skills + bilingual (EN/CN) articles & essays - OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
 
-**Key capabilities:** AI agent skills + bilingual (EN/CN) articles & essays — OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
+**Key capabilities:** AI agent skills + bilingual (EN/CN) articles & essays - OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
 
 ---
 
@@ -10174,9 +10172,9 @@ Hermes Agent plugin for electronics design: requirements-first skills, a KiCad v
 ### negtivspace/ai-thoughts
 ⭐ **0** · `Python` · [github.com/negtivspace/ai-thoughts](https://github.com/negtivspace/ai-thoughts)
 
-AI agent skills + bilingual (EN/CN) articles & essays — OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
+AI agent skills + bilingual (EN/CN) articles & essays - OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
 
-**Key capabilities:** AI agent skills + bilingual (EN/CN) articles & essays — OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
+**Key capabilities:** AI agent skills + bilingual (EN/CN) articles & essays - OpenClaw, Hermes, OpenCode. See PORTFOLIO.md for the overview.
 
 ---
 
