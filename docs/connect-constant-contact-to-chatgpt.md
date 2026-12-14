@@ -78,6 +78,8 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 ## Related Pages
 
 - [Constant Contact connector reference](connectors/constantcontact.md) - what is visible and what to check when it is not
+- [Connect Constant Contact to Claude](connect-constant-contact-to-claude.md) - campaign record beside the store and analytics in Claude
+- [Connect Constant Contact to Perplexity](connect-constant-contact-to-perplexity.md) - send days beside Perplexity's public answer
 - [Connect Mailchimp to ChatGPT](connect-mailchimp-to-chatgpt.md) - the other email platform, and the same send-to-revenue questions
 - [Connect Klaviyo to ChatGPT](connect-klaviyo-to-chatgpt.md) - email and SMS beside the store
 - [Connect ActiveCampaign to ChatGPT](connect-activecampaign-to-chatgpt.md) - automation and lifecycle campaigns

@@ -43,6 +43,8 @@ CorpusIQ never sends mail or edits contacts.
 ## See also
 
 - [Connect Constant Contact to ChatGPT](../connect-constant-contact-to-chatgpt.md) - the ChatGPT setup and the campaign questions worth asking.
+- [Connect Constant Contact to Claude](../connect-constant-contact-to-claude.md) - campaign record beside the store and analytics in Claude.
+- [Connect Constant Contact to Perplexity](../connect-constant-contact-to-perplexity.md) - send days beside Perplexity's public answer.
 - [Mailchimp](mailchimp.md) - the other email platform, read the same way.
 - [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 

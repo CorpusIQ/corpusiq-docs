@@ -88,7 +88,7 @@ That's it. You can now use Hermes Agent interactively. For persistent operation 
 
 ### Option: Hermes Desktop App (macOS / Windows / Linux)
 
-Prefer a graphical interface over the terminal? The official **Hermes Desktop** app ships as a first-party download alongside the current release line (v1.0.0, released December 8, 2026) - a native Electron application, not a terminal wrapper:
+Prefer a graphical interface over the terminal? The official **Hermes Desktop** app ships as a first-party download alongside the current release line (v1.0.4, released December 13, 2026) - a native Electron application, not a terminal wrapper:
 
 - One-click install from [hermesagent.com/desktop](https://hermesagent.com/desktop) with in-app self-update
 - Proper chat window with streaming, drag-and-drop files, clipboard image paste
