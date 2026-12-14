@@ -3,7 +3,7 @@ title: "Agent Capability Audit - the 4 must-install plugins test"
 description: "A creator's 4 must-install plugin test for Hermes agents, audited against the CorpusIQ stack: cost control, model picker, goal management, agent bridge"
 category: best-practices
 tags: [hermes-agent, agent-capabilities, cost-control, model-routing, memory, mcp]
-last_updated: 2026-11-10
+last_updated: 2026-12-14
 canonical: "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit/"
 robots: "index,follow"
 ---
@@ -34,14 +34,16 @@ CorpusIQ stack against each one.
 | Live cost control | Token-usage monitoring on every session plus cost attribution tracking across the fleet | Covered |
 | Model picker | A model router with a cost ladder (cheap primary, escalation tiers for complex work) | Covered |
 | Goal management | Semantic memory + session handoff + knowledge-graph notes so objectives persist across sessions | Covered |
-| Agent bridge | MCP server for tool sharing across agents + email delivery for human-facing reports | Partial - no WhatsApp voice bridge (Hermes covers Discord voice channels natively) |
+| Agent bridge | MCP server for tool sharing across agents + email delivery for human-facing reports | Partial - WhatsApp voice notes supported (transcribed in, TTS audio out); no live voice-call bridge (Hermes live voice channels are Discord-only) |
 
 ## Takeaway
 
 The checklist is satisfied by Hermes-native capabilities (cost tracking, model
 routing, persistent memory, MCP) - no third-party plugin is required to cover the
-four categories. The one genuine gap versus the creator's suite is the **WhatsApp
-voice bridge**: Hermes voice mode covers the CLI and live conversations in Discord
-voice channels natively, so Discord is not a gap. The CorpusIQ fleet delivers its
-agent-to-human output by email. If agent reach on WhatsApp becomes a priority, that
-bridge is the addition to make.
+four categories. The one genuine gap versus the creator's suite is a **live WhatsApp
+voice-call bridge**. Hermes voice mode covers the CLI and live conversations in Discord
+voice channels natively, so Discord is not a gap. The WhatsApp bridge already handles
+voice messages - incoming voice notes are transcribed with the configured STT provider
+and TTS replies go out as MP3 attachments - but not live voice calls. The CorpusIQ fleet
+delivers its agent-to-human output by email. If live voice reach on WhatsApp becomes a
+priority, that bridge is the addition to make.
