@@ -17854,7 +17854,7 @@
   {
     "name": "pisces19860207/zhengdao",
     "url": "https://github.com/pisces19860207/zhengdao",
-    "description": "Android AI agent runtime \u2014 real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. \u5b89\u5353\u4e0a\u7684 AI Agent \u8fd0\u884c\u73af\u5883\uff1a\u514d root\u3001\u96f6\u547d\u4ee4\u3001\u4e00\u952e\u5b89\u88c5\u3002Requires Android 16 (API 36) + arm64.",
+    "description": "Android AI agent runtime — real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. 安卓上的 AI Agent 运行环境：免 root、零命令、一键安装。Requires Android 16 (API 36) + arm64.",
     "stars": 1,
     "forks": 0,
     "language": "Kotlin",
@@ -27545,5 +27545,654 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-13T11:35:16.177070+00:00"
+  },
+  {
+    "repo": "ArchibongHQ/just-hire-me-agentic-workflow",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536084+00:00"
+  },
+  {
+    "repo": "PavelFlegr/spindle",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536098+00:00"
+  },
+  {
+    "repo": "PasanRamyanath/SecOs",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536101+00:00"
+  },
+  {
+    "repo": "vvvvv-droid/hermes-tools",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536104+00:00"
+  },
+  {
+    "repo": "songyz-623/24-billys",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536106+00:00"
+  },
+  {
+    "repo": "hermes-labs-ai/lintlang",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536108+00:00"
+  },
+  {
+    "repo": "BingkangShi/rooftop-lab",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536110+00:00"
+  },
+  {
+    "repo": "runfali/dsh-skill-curator",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536111+00:00"
+  },
+  {
+    "repo": "Tuik-AI/hermes-recruiter-tools",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536113+00:00"
+  },
+  {
+    "repo": "Otter-man/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536115+00:00"
+  },
+  {
+    "repo": "harley243/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536117+00:00"
+  },
+  {
+    "repo": "mysticalsin/hermes-agent",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536119+00:00"
+  },
+  {
+    "repo": "vixiikeen/hermes-upgrade-ui",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536121+00:00"
+  },
+  {
+    "repo": "Lachine1/remove-useless-api-key-error",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536123+00:00"
+  },
+  {
+    "repo": "m1ck5k1/hermes-agent-mirror",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-14T11:36:06.536125+00:00"
+  },
+  {
+    "repo": "ANG-Ventures/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Ahlnos-Inc/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Dewario/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "DrZM007/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Francistab705/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Helmi/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "HengYangDS/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "JensenLZX/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Kyzcreig/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "LuChangQiu/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Lusuzucky/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "MAJOR-AGV/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "RealEphemeralEuphoria/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "RealShocky/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Setsuna-Yukirin/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "SilecHank/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "TKaxv-7S/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "Th0rgal/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "ZhanqiLiu/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "archaict/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "batumilove/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "bestnite/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "calumba-holding/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "carcraze/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "colingreig/hermes-agent-upstream-contrib",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "dannysl/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "dejohnson31/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "devinhurry/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "dieutx/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "dot-agi/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "elibend220/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "enterkey-io/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "ethernet8023/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "exiao/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "fangliquanflq/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "fsca8/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "georgeokelly/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "huwei/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "jckm14/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "jsky-james/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "justinbowes/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "justinbrenton/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "kidclone3/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "kishorchintala/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "kkangg1/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "kodewulf/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "later0day/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "latipun7/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "lehmannm360/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "meefs/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "mikeholownych/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "n4igme/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "naufil601/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "nenyatech-mirror/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "pcjcosta/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "phongsun01/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "praveen221/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "qenex-ai/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "qixiaoz/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "rattanasak-ops/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "royalaid/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "sahilm-ti/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "saimon4eg/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "sam7894604/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "samuelsamuraj/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "sirendhead/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "stefanpieter/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "voyfei-lang/hermes-agent",
+    "score": 0,
+    "tier": "CURATION",
+    "action": "reclassified_rejected",
+    "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
+    "timestamp": "2026-12-14T11:38:35.004690+00:00"
   }
 ]
