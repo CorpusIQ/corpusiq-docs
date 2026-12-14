@@ -1070,7 +1070,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/axonaut</loc>
-         <lastmod>2026-11-10</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/calendly</loc>
@@ -1106,7 +1106,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/constantcontact</loc>
-         <lastmod>2026-12-10</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/cosmosdb</loc>
@@ -3427,6 +3427,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/boxtrack-mcp</loc>
          <lastmod>2026-11-23</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/brandexa-mcp</loc>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/breakreach-mcp</loc>
@@ -7613,6 +7617,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/swanum-comps-mcp</loc>
+         <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/synthora-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8723,6 +8731,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december12-2026-night</loc>
          <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december13-2026-evening</loc>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december13-2026-midday</loc>
