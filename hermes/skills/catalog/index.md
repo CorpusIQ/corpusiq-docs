@@ -3,7 +3,7 @@ title: "Hermes Skills Catalog - Quality-Tiered Directory"
 description: "Curated directory of community-validated Hermes agent skills. Quality tiers (Production/Beta/Community), starter pack, evaluation guide, and installation"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/"
 robots: "index,follow"
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -177,6 +177,26 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 
 ## All Skills Catalog Pages
+
+### New - December 14, 2026 Morning Sweep (18 publisher guides)
+- [Bitrix Framework Skills - 1C-Bitrix D7 Setup](/hermes/skills/catalog/bitrix-framework-skills-setup) - bxmaximum/bitrix-framework-skills, 21.4K combined, 53 listings, 88 stars, MIT, 1C-Bitrix D7 framework skills covering ORM, modules, caching, iblocks, catalog, sale and Bitrix24.
+- [XGENT Skills - Product and Engineering Workflow Setup](/hermes/skills/catalog/xgent-ai-skills-setup) - xgent-ai/skills, 12.4K combined, 83 listings, 1 stars, MIT, PRD, dev-plan, test-plan and delivery workflow skills for product and engineering teams.
+- [Manifest Dev - Spec-Driven Agent Workflow Setup](/hermes/skills/catalog/manifest-dev-setup) - doodledood/manifest-dev, 9.4K combined, 55 listings, 80 stars, MIT, define, do and figure-out workflow skills for coding agents from specify to evidence.
+- [Remit - Design Intent Verification Setup Guide](/hermes/skills/catalog/lvlup-remit-setup) - lvlup-sw/remit, 7.6K combined, 41 listings, 19 stars, Apache-2.0, surface open behavioral choices before build and verify the delivered Git revision.
+- [Roblox AI Skills - 18 Game Development Skills Setup](/hermes/skills/catalog/syphodev-roblox-ai-skills-setup) - syphodev-yt/roblox-ai-skills, 6.0K combined, 18 listings, 348 stars, NOASSERTION, 18 Roblox game development skills: Luau code, UI, maps, 3D models, VFX, SFX and cutscenes.
+- [Wkentaro Agent Skills - GitHub and Review Workflow Setup](/hermes/skills/catalog/wkentaro-agent-skills-setup) - wkentaro/agent-skills, 5.8K combined, 46 listings, 1 stars, no LICENSE file, recommit, review-fix, GitHub labels and session workflow skills for coding agents.
+- [Git Gouda - Git Repository Setup and Policy Skills](/hermes/skills/catalog/git-gouda-setup) - paulnsorensen/git-gouda, 5.8K combined, 19 listings, 0 stars, MIT, Git repository setup, protection, maintenance and GitHub policy skills.
+- [Claude Animation Skills - 16 Motion Styles Setup](/hermes/skills/catalog/claude-animation-skills-setup) - artemnovitckii/claude-animation-skills, 5.7K combined, 12 listings, 2701 stars, MIT, 16 coding-agent skills that render vertical animations in PS2, Sims, Roblox, Vox and other styles without footage.
+- [Desplega AI Toolbox - Agent Workflow Toolkit Setup](/hermes/skills/catalog/desplega-ai-toolbox-setup) - desplega-ai/ai-toolbox, 5.5K combined, 36 listings, 38 stars, no LICENSE file, agent workflow tools for research, planning, TDD and verification, each a standalone subdirectory.
+- [AI Marketing Skills - Growth, SEO and Content Ops Setup](/hermes/skills/catalog/ericosiu-ai-marketing-skills-setup) - ericosiu/ai-marketing-skills, 4.9K combined, 53 listings, 3944 stars, MIT, growth experiments, sales pipeline, content ops, outbound, SEO and finance automation skills.
+- [Testomatio Skills - Test Management and QA Setup](/hermes/skills/catalog/testomatio-skills-setup) - testomatio/skills, 4.8K combined, 58 listings, 23 stars, no LICENSE file, test management, test design, automation review and QA workflow skills for Testomat.io.
+- [PaddleOCR Skills - Document OCR and Parsing Setup](/hermes/skills/catalog/paddleocr-skills-setup) - aidenwu0209/paddleocr-skills, 4.5K combined, 6 listings, 36 stars, Apache-2.0, PaddleOCR text recognition and document parsing skills.
+- [Fabricioctelles Skills - Agent Skills Collection Setup](/hermes/skills/catalog/fabricioctelles-skills-setup) - fabricioctelles/skills, 4.3K combined, 29 listings, 160 stars, Apache-2.0, reusable agent skill modules covering knowledge format, design validation and localization.
+- [RouterOS Skills - MikroTik Network Administration Setup](/hermes/skills/catalog/routeros-skills-setup) - wiresage/routeros-skills, 3.8K combined, 35 listings, 15 stars, MIT, MikroTik RouterOS troubleshooting, firewall, routing, wireless and VPN skills.
+- [Lateral Thinking - Creative Ideation Skills Setup](/hermes/skills/catalog/lateral-thinking-setup) - danium/lateral-thinking, 3.6K combined, 10 listings, 343 stars, MIT, eight lateral thinking techniques plus a router to move a stuck agent past the obvious answer.
+- [LGPD Skills - Brazil Privacy Compliance Setup](/hermes/skills/catalog/lgpd-skills-setup) - goul4rt/lgpd-skills, 3.2K combined, 19 listings, 367 stars, MIT, Brazilian LGPD, ANPD and ECA Digital privacy audit and governance skills.
+- [Design Skills - Brand Strategy and Creative Direction Setup](/hermes/skills/catalog/zstvns-design-skills-setup) - zstvns/design-skills, 2.8K combined, 11 listings, 85 stars, MIT, brand audit, strategy, creative direction, logo and design-system skills.
+- [Self Media Content Workflow - Content Ops Setup](/hermes/skills/catalog/self-media-content-workflow-setup) - yanhua1010/self-media-content-workflow, 2.4K combined, 10 listings, 777 stars, MIT, social content briefs, trend research, platform-native copy and short video for Xiaohongshu, WeChat, X and YouTube.
 
 ### New - December 13, 2026 Evening Sweep (15 publisher guides)
 - [Clueso Skills - Product Video Workflows Setup](/hermes/skills/catalog/clueso-ai-skills-setup) - clueso-ai/skills, 10.3K combined, 90 listings, 32 stars, Apache-2.0, screen recordings and briefs turned into demos, training videos and help clips through the Clueso MCP.
