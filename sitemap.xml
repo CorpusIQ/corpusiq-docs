@@ -1490,7 +1490,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog</loc>
-         <lastmod>2026-12-12</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v0.10.0</loc>
@@ -1719,6 +1719,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.3</loc>
          <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.4</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/commander</loc>
@@ -3789,6 +3793,10 @@
          <lastmod>2026-12-11</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/compbond-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/competitor-tracker-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -5415,6 +5423,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/leadsync-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/leaseproof-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/ledgenter-mcp</loc>
@@ -8437,6 +8449,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/zemanium-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/zenith-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8763,6 +8779,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december13-2026-night</loc>
          <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december14-2026-midday</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december14-2026-night</loc>
