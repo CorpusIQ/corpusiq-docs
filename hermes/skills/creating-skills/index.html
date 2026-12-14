@@ -13558,6 +13558,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#check-the-instructions-before-running-the-skill" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check the Instructions Before Running the Skill
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#unit-level-testing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14765,6 +14776,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#check-the-instructions-before-running-the-skill" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check the Instructions Before Running the Skill
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#unit-level-testing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14965,6 +14987,16 @@ Common issues and how to resolve them.
 <p><strong>Unknown errors</strong>: Catch-all that logs the full error and returns a user-friendly message. "Something went wrong during step X. The error has been logged. Try again or check your connector configuration."</p>
 <h2 id="testing-methodology">Testing Methodology<a class="headerlink" href="#testing-methodology" title="Anchor link to this section">&para;</a></h2>
 <p>Test your skill systematically before sharing it:</p>
+<h3 id="check-the-instructions-before-running-the-skill">Check the Instructions Before Running the Skill<a class="headerlink" href="#check-the-instructions-before-running-the-skill" title="Anchor link to this section">&para;</a></h3>
+<p>From your skill's parent directory, run this command with uv and Python 3.10+
+installed. Replace <code>customer-insight</code> with your skill's directory name.</p>
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--isolated<span class="w"> </span>--from<span class="w"> </span><span class="nv">lintlang</span><span class="o">==</span><span class="m">0</span>.10.0<span class="w"> </span>lintlang<span class="w"> </span>scan<span class="w"> </span>--fail-on<span class="w"> </span>fail<span class="w"> </span>--<span class="w"> </span>./customer-insight/SKILL.md
+</code></pre></div>
+<p>For example, <code>Retry until success.</code> reports <code>H2</code> and exits with status 1. Rewrite
+it as <code>Retry at most three times. If all attempts fail, return an error.</code> and
+run the same command again. Run this check after editing the skill and before
+publishing it. LintLang reads the file locally without running Hermes or
+calling a connector. Use the tests below to exercise the skill's behavior.</p>
 <h3 id="unit-level-testing">Unit-Level Testing<a class="headerlink" href="#unit-level-testing" title="Anchor link to this section">&para;</a></h3>
 <p>Test each step in isolation by providing mock inputs. Does step 3 produce correct output when given the expected format from step 2? If you can't test steps independently, refactor until you can.</p>
 <h3 id="happy-path-testing">Happy Path Testing<a class="headerlink" href="#happy-path-testing" title="Anchor link to this section">&para;</a></h3>
