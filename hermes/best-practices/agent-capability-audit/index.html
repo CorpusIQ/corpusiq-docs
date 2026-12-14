@@ -107,8 +107,8 @@
     "description": "A creator\u0027s 4 must-install plugin test for Hermes agents, audited against the CorpusIQ stack: cost control, model picker, goal management, agent bridge",
     "url": "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit",
     
-    "datePublished": "2026-11-10",
-    "dateModified": "2026-11-10",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-10">
+  <meta name="last-updated" content="2026-12-14">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Capability Audit - the 4 must-install plugins test", "url": "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit", "image": "https://www.corpusiq.io/og?title=Agent%20Capability%20Audit%20-%20the%204%20must-install%20plugins%20test&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit"}, "datePublished": "2026-11-01", "dateModified": "2026-11-10", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A creator's 4 must-install plugin test for Hermes agents, audited against the CorpusIQ stack: cost control, model picker, goal management, agent bridge", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Capability Audit - the 4 must-install plugins test", "url": "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit", "image": "https://www.corpusiq.io/og?title=Agent%20Capability%20Audit%20-%20the%204%20must-install%20plugins%20test&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit"}, "datePublished": "2026-11-01", "dateModified": "2026-12-14", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A creator's 4 must-install plugin test for Hermes agents, audited against the CorpusIQ stack: cost control, model picker, goal management, agent bridge", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Best Practices", "item": "https://www.corpusiq.io/docs/hermes/best-practices"}, {"@type": "ListItem", "position": 4, "name": "Agent Capability Audit - the 4 must-install plugins test", "item": "https://www.corpusiq.io/docs/hermes/best-practices/agent-capability-audit"}]}</script>
 </head>
   
@@ -14585,18 +14585,20 @@ CorpusIQ stack against each one.</p>
 <tr>
 <td>Agent bridge</td>
 <td>MCP server for tool sharing across agents + email delivery for human-facing reports</td>
-<td>Partial - no WhatsApp voice bridge (Hermes covers Discord voice channels natively)</td>
+<td>Partial - WhatsApp voice notes supported (transcribed in, TTS audio out); no live voice-call bridge (Hermes live voice channels are Discord-only)</td>
 </tr>
 </tbody>
 </table>
 <h2 id="takeaway">Takeaway<a class="headerlink" href="#takeaway" title="Anchor link to this section">&para;</a></h2>
 <p>The checklist is satisfied by Hermes-native capabilities (cost tracking, model
 routing, persistent memory, MCP) - no third-party plugin is required to cover the
-four categories. The one genuine gap versus the creator's suite is the <strong>WhatsApp
-voice bridge</strong>: Hermes voice mode covers the CLI and live conversations in Discord
-voice channels natively, so Discord is not a gap. The CorpusIQ fleet delivers its
-agent-to-human output by email. If agent reach on WhatsApp becomes a priority, that
-bridge is the addition to make.</p>
+four categories. The one genuine gap versus the creator's suite is a <strong>live WhatsApp
+voice-call bridge</strong>. Hermes voice mode covers the CLI and live conversations in Discord
+voice channels natively, so Discord is not a gap. The WhatsApp bridge already handles
+voice messages - incoming voice notes are transcribed with the configured STT provider
+and TTS replies go out as MP3 attachments - but not live voice calls. The CorpusIQ fleet
+delivers its agent-to-human output by email. If live voice reach on WhatsApp becomes a
+priority, that bridge is the addition to make.</p>
 
 
 
