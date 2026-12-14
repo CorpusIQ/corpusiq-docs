@@ -93,7 +93,7 @@ When a new release is detected, a changelog page is generated, committed to `Cor
 
 ### What is the latest Hermes Agent version?
 
-v1.0.0, published December 8, 2026. See the release notes for the full changes.
+v1.0.4, published December 13, 2026. See the release notes for the full changes.
 
 ### How often is the Hermes changelog updated?
 
@@ -113,7 +113,7 @@ Run `hermes update` from the terminal, or install fresh with the official instal
       "name": "What is the latest Hermes Agent version?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "v1.0.0, published December 8, 2026. See the release notes for the full changes."
+        "text": "v1.0.4, published December 13, 2026. See the release notes for the full changes."
       }
     },
     {

@@ -61,6 +61,8 @@ Axonaut returns a whole collection per resource. CorpusIQ pages that collection 
 - [Odoo](odoo.md) - ERP and CRM records across modules in one query.
 - [HubSpot](hubspot.md) - CRM pipeline and deal reporting.
 - [Connect Axonaut to ChatGPT](../connect-axonaut-to-chatgpt.md) - the same records asked in plain English from ChatGPT.
+- [Connect Axonaut to Claude](../connect-axonaut-to-claude.md) - quotations, invoices and pipeline inside a Claude conversation.
+- [Connect Axonaut to Perplexity](../connect-axonaut-to-perplexity.md) - invoices and pipeline beside Perplexity's public answer.
 - [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 
 ---

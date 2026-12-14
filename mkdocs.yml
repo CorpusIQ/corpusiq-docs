@@ -234,6 +234,8 @@ nav:
   - Connect Etsy to Claude: connect-etsy-to-claude.md
   - Connect SHOPLINE to Claude: connect-shopline-to-claude.md
   - Connect OneDrive to Claude: connect-onedrive-to-claude.md
+  - Connect Constant Contact to Claude: connect-constant-contact-to-claude.md
+  - Connect Axonaut to Claude: connect-axonaut-to-claude.md
 - Perplexity Integrations:
   - Connect QuickBooks to Perplexity: connect-quickbooks-to-perplexity.md
   - Connect Shopify to Perplexity: connect-shopify-to-perplexity.md
@@ -281,6 +283,8 @@ nav:
   - Connect Calendly to Perplexity: connect-calendly-to-perplexity.md
   - Connect Close to Perplexity: connect-close-to-perplexity.md
   - Connect Etsy to Perplexity: connect-etsy-to-perplexity.md
+  - Connect Constant Contact to Perplexity: connect-constant-contact-to-perplexity.md
+  - Connect Axonaut to Perplexity: connect-axonaut-to-perplexity.md
 - Business AI Use Cases:
   - AI for Business Intelligence: ai-for-business-intelligence.md
   - AI for Financial Analysis: ai-for-financial-analysis.md

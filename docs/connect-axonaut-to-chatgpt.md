@@ -80,6 +80,8 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 ## Related Pages
 
 - [Axonaut connector reference](connectors/axonaut.md) - what is visible and what to check when it is not
+- [Connect Axonaut to Claude](connect-axonaut-to-claude.md) - quotations, invoices and pipeline inside a Claude conversation
+- [Connect Axonaut to Perplexity](connect-axonaut-to-perplexity.md) - invoices and pipeline beside Perplexity's public answer
 - [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - accounting and invoicing questions for your books
 - [Connect Odoo to ChatGPT](connect-odoo-to-chatgpt.md) - ERP records across modules in one query
 - [Connect HubSpot to ChatGPT](connect-hubspot-to-chatgpt.md) - CRM pipeline and deal reporting
