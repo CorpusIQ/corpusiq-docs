@@ -128,6 +128,21 @@ Every tool call can fail. Your skill should handle these failure modes explicitl
 
 Test your skill systematically before sharing it:
 
+### Check the Instructions Before Running the Skill
+
+From your skill's parent directory, run this command with uv and Python 3.10+
+installed. Replace `customer-insight` with your skill's directory name.
+
+```bash
+uvx --isolated --from lintlang==0.10.0 lintlang scan --fail-on fail -- ./customer-insight/SKILL.md
+```
+
+For example, `Retry until success.` reports `H2` and exits with status 1. Rewrite
+it as `Retry at most three times. If all attempts fail, return an error.` and
+run the same command again. Run this check after editing the skill and before
+publishing it. LintLang reads the file locally without running Hermes or
+calling a connector. Use the tests below to exercise the skill's behavior.
+
 ### Unit-Level Testing
 Test each step in isolation by providing mock inputs. Does step 3 produce correct output when given the expected format from step 2? If you can't test steps independently, refactor until you can.
 
