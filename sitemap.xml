@@ -2102,7 +2102,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/1clickreport-mcp</loc>
@@ -3917,6 +3917,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cpapass-uniform-cpa-exam-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/craft-quantities-mcp</loc>
          <lastmod>2026-12-03</lastmod>
     </url>
@@ -4515,6 +4519,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/finalpeace-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/finatic-portfolio-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/finbridge-mcp</loc>
@@ -5853,6 +5861,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/miloprep-exam-reference-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/miniorange-wordpress-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -5991,6 +6003,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/nerai-risk-intelligence-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/netts-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/neuralverge-mcp</loc>
@@ -7717,6 +7733,10 @@
          <lastmod>2026-12-11</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/the-next-race-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/the-nls-mcp</loc>
          <lastmod>2026-12-13</lastmod>
     </url>
@@ -8470,7 +8490,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-aug26-2026-afternoon</loc>
@@ -8743,6 +8763,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december13-2026-night</loc>
          <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december14-2026-night</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december2-2026-evening</loc>
@@ -10262,7 +10286,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/creating-skills</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-13</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/skill-marketplaces</loc>
