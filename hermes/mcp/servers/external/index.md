@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 14, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 14, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 14, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 1 Feed Arrival Held, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the 10:00 midday sweep. All **18** server-bearing maps answered **200** for **46,498** raw `<loc>`, the per-map counts identical to the 10:03 MST capture, and the locale- and fragment-normalised `/servers/` key set held at **31,310 on both bases**: 0 additions, 0 removals, and no `lastmod` row at or after the **17:04Z** cutoff (newest **2026-12-14T11:31:27Z**). The feed answered **200** at **156,406 bytes** with **33** anchors over **33** distinct slugs and **30** stamps, one card in (**lena**, 17:13Z) and one out (**hotato**). The queue ran **#9810** to **#9813** with four filings: three servers and one client.
+
+- [Bashō MCP - Canadian Tenders, Permits and Lobbying](/hermes/mcp/servers/external/basho-intel-mcp/) - **nine read-only tools over Canadian permits, council pre-RFP signals, municipal contract awards, open tenders on CanadaBuys and SEAO, lobbying, tribunal rulings and a contractor compliance check.** Measured: `initialize` **200** keyless as **basho-intel-mcp 1.1.0** on **2025-03-26**, `tools/list` **200** with **9** tools all `readOnlyHint: true`; every `tools/call` returned **402** with an x402 v2 `payment-required` header (USDC on Base) asking **50,000** base units (**$0.05**) for `search_tenders`, **100,000** (**$0.10**) for `search_permits`, **250,000** (**$0.25**) for `lookup_entity` and **1,000,000** (**$1.00**) for `check_compliance`, matching the stated prices; the API root reports **152,260** records across nine datasets (**84,923** lobbying mandates, **54,744** RBQ licences, **4,819** contracts, **1,595** tenders, **541** council signals, **147** permits, **32** rulings); official registry `io.github.nicolaszindy/basho-intel` **1.1.0**.
+
+Held with the shelf named: **Lena** (feed arrival, ads-operations shelf, the Meta ad-account surface carried by Ryze Meta Ads MCP), **Battle Training** (#9811, gaming), **jsonloupe** (#9812, local data-file shelf carried by PipeTable), **Apollo** (#9813, filed as an MCP client, not a server).
 
 ## 🆕 December 14, 2026 - Midday (427 Directory Additions, 0 Removed, 3 Guides)
 
