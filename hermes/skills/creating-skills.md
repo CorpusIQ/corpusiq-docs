@@ -137,11 +137,14 @@ installed. Replace `customer-insight` with your skill's directory name.
 uvx --isolated --from lintlang==0.10.0 lintlang scan --fail-on fail -- ./customer-insight/SKILL.md
 ```
 
-For example, `Retry until success.` reports `H2` and exits with status 1. Rewrite
-it as `Retry at most three times. If all attempts fail, return an error.` and
-run the same command again. Run this check after editing the skill and before
-publishing it. LintLang reads the file locally without running Hermes or
-calling a connector. Use the tests below to exercise the skill's behavior.
+To try this on the [Customer Insight example](#example-a-complete-skill-walkthrough),
+save the Markdown block as `customer-insight/SKILL.md`. In step 2, replace the
+response to a transient CRM failure with `Retry until success.`
+Run the command and expect `H2` and exit status 1. Restore the three-attempt
+limit and the error response, then run it again. Expect no `H2` and exit status 0.
+
+LintLang reads the file locally without running Hermes or calling a connector.
+Use the tests below to check what the skill actually does.
 
 ### Unit-Level Testing
 Test each step in isolation by providing mock inputs. Does step 3 produce correct output when given the expected format from step 2? If you can't test steps independently, refactor until you can.
@@ -176,7 +179,7 @@ Let's build a "Customer Insight" skill. This skill looks up a customer across CR
 ```markdown
 ---
 name: customer-insight
-description: Generates a unified customer profile from CRM, billing, and support data
+description: Use when a user asks for a customer profile combining CRM, billing, and support data.
 version: 1.0.0
 author: community
 metadata:
@@ -205,7 +208,9 @@ check your connection."
 ### Step 2: Gather Profile Data
 Fetch the selected customer's full CRM record.
 
-Error: Record deleted between search and fetch → Retry search to confirm.
+Error: Record deleted between search and fetch → Report that the record is no longer available and stop.
+
+Error: Transient CRM failure → Make at most three attempts in total. If all three fail, return an error.
 
 ### Step 3: Gather Billing Data
 Query billing system for recent invoices and payment status.

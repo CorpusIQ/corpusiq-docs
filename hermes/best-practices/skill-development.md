@@ -66,6 +66,11 @@ Write 5-10 trigger patterns covering different ways users might ask. **Good:** "
 
 ## Testing Methodology
 
+Before running the skill, [check the retry limit in `SKILL.md`](../skills/creating-skills.md#check-the-instructions-before-running-the-skill).
+In step 2 of the Customer Insight example, mock the CRM fetch so it always
+times out. Verify that the skill makes three calls in total (the first attempt
+and two retries), then returns an error without a fourth call.
+
 | Test Type | What to Test |
 |---|---|
 | **Unit** | Each step in isolation with mock inputs |
