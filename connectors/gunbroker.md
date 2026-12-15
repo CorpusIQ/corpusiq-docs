@@ -49,7 +49,16 @@ CorpusIQ never lists items, edits prices, or contacts buyers.
 - **Two-factor blocking login** - Temporarily disable 2FA, connect, and re-enable. CorpusIQ keeps a long-lived API token after the first login.
 - **Empty inventory summary** - If you have no active listings, the summary returns zeros. Check active listings directly to confirm.
 
-<!-- DOC-GAP: No internal SETUP doc exists. Setup steps inferred from registry + vendor public docs. Verify before publish. -->
+## See also
+
+- [eBay](ebay.md) - marketplace listings, orders and fees for a seller.
+- [Shopify](shopify.md) - storefront orders and inventory.
+- [QuickBooks](quickbooks.md) - accounting and fee records for your books.
+- [Connect GunBroker to ChatGPT](../connect-gunbroker-to-chatgpt.md) - the same records asked in plain English from ChatGPT.
+- [Connect GunBroker to Claude](../connect-gunbroker-to-claude.md) - listings and orders inside a Claude conversation.
+- [Connect GunBroker to Perplexity](../connect-gunbroker-to-perplexity.md) - listings and orders beside Perplexity's public answer.
+- [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
+
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
