@@ -8288,6 +8288,8 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 ## Related Pages
 
 - [Axonaut connector reference](connectors/axonaut.md) - what is visible and what to check when it is not
+- [Connect Axonaut to Claude](connect-axonaut-to-claude.md) - quotations, invoices and pipeline inside a Claude conversation
+- [Connect Axonaut to Perplexity](connect-axonaut-to-perplexity.md) - invoices and pipeline beside Perplexity's public answer
 - [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - accounting and invoicing questions for your books
 - [Connect Odoo to ChatGPT](connect-odoo-to-chatgpt.md) - ERP records across modules in one query
 - [Connect HubSpot to ChatGPT](connect-hubspot-to-chatgpt.md) - CRM pipeline and deal reporting
@@ -8297,6 +8299,338 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 - [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - the operating argument
 
 *Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+# How to Connect Axonaut to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-axonaut-to-claude
+
+
+# How to Connect Axonaut to Claude with CorpusIQ MCP
+
+Invoicing, quoting, expenses and the sales pipeline are recorded in Axonaut. The questions about them get asked somewhere else, usually after someone opens three screens and exports two lists to rebuild what the business already knows. Connecting Axonaut to Claude through CorpusIQ MCP puts those records in the conversation, so the answer arrives with the invoice or the quotation behind it.
+
+### Why Connect Axonaut to Claude?
+
+- **Receivables in one question.** Which invoices are still unpaid this month, and who owes what, without filtering an export first.
+- **Quotations waiting on a signature.** See which quotes went out and which ones have not come back.
+- **Pipeline by stage.** Open opportunities read as a list, with the amounts and the stage each one sits in.
+- **Supplier spend.** What the business spent with each supplier last quarter, read from the expense and accounting records.
+- **Renewals ahead.** Contracts renewing in the next 60 days, answered before the date passes.
+- **Read path only.** The API key reads records. Claude cannot create or edit a quotation, an invoice or a payment.
+
+### How It Works
+
+1. **Create an API key in Axonaut** under Paramètres, then API.
+2. **Connect Axonaut to CorpusIQ** by pasting the key into the Axonaut connector form.
+3. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+4. **Claude answers** from the retrieved companies, quotations, invoices and opportunities, naming the records it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In Axonaut**
+
+1. Open **Paramètres**, then **API**.
+2. Copy your API key. The key belongs to an Axonaut user, and that user's permissions decide which records it can read.
+
+**In CorpusIQ**
+
+3. Log in and open **Connectors**.
+4. Find **Axonaut**, click **Connect**, paste the key and save.
+5. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+6. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+7. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+8. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+9. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Companies, contacts and suppliers
+- Quotations and invoices, with line items and status
+- Payments recorded against invoices
+- CRM opportunities and events
+- Expenses and accounting entries
+- Products, contracts, employees and users
+- Custom fields configured in your Axonaut account
+
+The connection issues read calls only. Your Axonaut quotations, invoices, payments and pipeline are not modified.
+
+### Example Claude Questions
+
+**Invoicing and receivables**
+
+- "Which invoices are still unpaid this month, and who owes what?"
+- "Show me invoices over 1,000 EUR that fell due in the last 30 days."
+- "What did we invoice last month, compared with the month before?"
+
+**Quotes and pipeline**
+
+- "What quotations are waiting on a customer signature?"
+- "Show me open opportunities by stage."
+- "Which opportunities have had no new event in the last 14 days?"
+
+**Spend and contracts**
+
+- "What did we spend with each supplier last quarter?"
+- "Which contracts renew in the next 60 days?"
+
+**Cross-source**
+
+- "For customers with an unpaid invoice, what is the billing history in Stripe?" (requires the Stripe connector)
+- "Which open opportunities belong to companies that came through the website form?" (requires the CRM or forms connector)
+
+### Security
+
+- **Read access only.** The API key is used to read companies, quotations, invoices, payments, expenses and pipeline records. Claude cannot create, update, or delete a record.
+- **Key-scoped access.** The key inherits the permissions of the Axonaut user who created it. A key from a user who can only see part of the account sees only that part.
+- **Revocable at any time.** Revoke or regenerate the key in Axonaut, or disconnect the connector in CorpusIQ. Either ends the connection.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Axonaut, CorpusIQ, and Claude.
+
+### Comparison: Axonaut Screens vs Axonaut Through Claude
+
+| Aspect | Axonaut screens | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Pick a module and a filter | A question about a period or a customer |
+| Output | Lists you then read | An answer with the records behind it |
+| Invoice plus quote plus pipeline | Switch between modules | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The screens show one module at a time. Claude answers the question that crosses modules.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude create an invoice or change a quotation?</strong></summary>
+
+No. The connection reads companies, contacts, quotations, invoices, payments, opportunities, expenses, accounting entries, products, contracts, employees, users and custom fields. Creating or editing a record stays in Axonaut, done by a person.
+</details>
+
+<details>
+<summary><strong>Why does a section look empty?</strong></summary>
+
+The API key belongs to an Axonaut user, and that user's permissions decide which records the key can read. Issue the key from a user who can already see the records you want to ask about.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+Axonaut returns a whole collection per resource. CorpusIQ pages that collection and hands the assistant one window at a time together with the total record count and a `has_more` flag, so it can tell you that more records exist and ask for the next page rather than quietly showing a truncated list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Records are read when you ask, so an invoice recorded a minute ago is already visible. An accounting period that has not been closed can still move, which is a bookkeeping fact, not a connector fault.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See our [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Axonaut connector reference](connectors/axonaut.md) - what is visible and what to check when it is not
+- [Connect Axonaut to ChatGPT](connect-axonaut-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect Axonaut to Perplexity](connect-axonaut-to-perplexity.md) - quotations and pipeline beside Perplexity's public answer
+- [Connect QuickBooks to Claude](connect-quickbooks-to-claude.md) - accounting and invoicing questions for your books
+- [Connect Odoo to Claude](connect-odoo-to-claude.md) - ERP records across modules in one query
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - CRM pipeline and deal reporting
+- [Connect Stripe to Claude](connect-stripe-to-claude.md) - payments beside the invoice record
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Axonaut](https://www.corpusiq.io/pricing?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-axonaut-to-claude)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect Axonaut to Perplexity with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-axonaut-to-perplexity
+
+
+# How to Connect Axonaut to Perplexity with CorpusIQ MCP
+
+Perplexity can tell you what a normal quote-to-cash cycle looks like and how businesses usually chase a late invoice. It cannot tell you which of your own invoices are still unpaid or which quotations have not come back.
+
+Those records live in Axonaut. Connecting Axonaut through CorpusIQ MCP puts the two halves in one thread: Perplexity answers from your live quotations, invoices, payments and pipeline, and names the records it read.
+
+### Why Connect Axonaut to Perplexity?
+
+- **Late invoices against the norm.** "Nine invoices are past due. What is the usual collection sequence at this point, and which of these are the oldest?"
+- **Quotes without a signature.** "Which quotations have been out more than two weeks, and what follow-up is normal by then?"
+- **Pipeline by stage.** "Show me open opportunities by stage, with their values."
+- **Supplier spend.** "What did we spend with each supplier last quarter?"
+- **Renewals ahead.** "Which contracts renew in the next 60 days?"
+- **Read-only by key scope.** The retrieval tools documented on this page are read-only, and the key you paste determines what they can reach.
+
+### How It Works
+
+1. **Create an API key in Axonaut** under Paramètres, then API, and paste it into the CorpusIQ Axonaut connector form.
+2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
+3. **Perplexity asks** your invoicing, quoting and pipeline records alongside its public answer.
+4. **The answer names the records it used**, so a figure can be checked against Axonaut itself.
+
+Direct MCP retrieval does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In Axonaut**
+
+1. Open **Paramètres**, then **API**.
+2. Copy your API key. The key belongs to an Axonaut user, and that user's permissions decide which records it can read.
+
+**In CorpusIQ**
+
+3. Log in and open **Connectors**.
+4. Find **Axonaut**, click **Connect**, paste the key and save.
+
+**In Perplexity**
+
+5. Open **Settings** and find the **MCP servers** section.
+6. Add a custom MCP server and paste the endpoint:
+
+```
+https://mcp2.corpusiq.io/mcp
+```
+
+7. Connect and approve the CorpusIQ authorization page once.
+8. Start a new thread and ask about a customer, a period or a stage.
+
+### What Perplexity Can Read
+
+- Companies, contacts and suppliers
+- Quotations and invoices, with line items and status
+- Payments recorded against invoices
+- CRM opportunities and events
+- Expenses and accounting entries
+- Products, contracts, employees and users
+- Custom fields configured in your Axonaut account
+
+The connection reads. It never creates or edits a quotation, an invoice or a payment, never changes a company or an opportunity, never records an expense and never posts an accounting entry.
+
+### Example Perplexity Questions
+
+**Receivables and collections**
+
+- "Which invoices are still unpaid this month, and what is the usual reminder cadence for accounts this age?"
+- "Show me the oldest unpaid invoices and tell me what action usually gets them paid."
+
+**Quotes and pipeline**
+
+- "What quotations are waiting on a customer signature?"
+- "Show me open opportunities by stage and explain what a healthy mix looks like at this point in the quarter."
+
+**Spend and contracts**
+
+- "What did we spend with each supplier last quarter?"
+- "Which contracts renew in the next 60 days?"
+
+**Cross-source**
+
+- "Compare invoiced revenue this month with what Stripe actually collected." (requires the Stripe connector)
+- "Which unpaid invoices belong to customers whose email campaign went out last week?" (requires an email connector)
+
+### Security
+
+- **Read access only.** The API key reads the objects listed above. There is no path from Perplexity that creates or edits a quotation, invoice, payment or opportunity.
+- **Key-scoped access.** The key inherits the permissions of the Axonaut user who created it.
+- **Revocable at any time.** Regenerate or delete the key in Axonaut and the connection ends immediately.
+- **Account-scoped.** Access follows the key. An Axonaut account you have not connected stays out of reach.
+- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Axonaut, CorpusIQ, and Perplexity.
+
+### Comparison: Axonaut Screens vs Axonaut in Perplexity
+
+| Aspect | Axonaut screens | CorpusIQ MCP with Perplexity |
+|---|---|---|
+| Input | Pick a module and a filter | A question about a customer or a period |
+| Output | Lists you then interpret | An answer with the records behind it |
+| Quotes plus invoices plus pipeline | Switch between modules | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The screens show what the account recorded. Perplexity answers what it means alongside the records.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Perplexity create or change a record in Axonaut?</strong></summary>
+
+No. The key carries read access and the connector has no write tool. Quotations, invoices, payments, opportunities, expenses and accounting entries are read-only.
+</details>
+
+<details>
+<summary><strong>Why does the connection refuse my API key?</strong></summary>
+
+Copy the key again from Paramètres, then API. A trailing space in the pasted key is the usual cause, and the key must belong to a user who can see the records you want.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+Axonaut returns a whole collection per resource. CorpusIQ pages it and returns the total record count and a `has_more` flag with each window, so the assistant can ask for the next page instead of showing a truncated list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Records are read at the moment you ask. An accounting period that has not been closed can still move, which is a bookkeeping fact, not a connector fault.
+</details>
+
+<details>
+<summary><strong>Where is my Axonaut data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Axonaut connector reference](connectors/axonaut.md) - connection requirements, visible objects and troubleshooting
+- [Connect Axonaut to ChatGPT](connect-axonaut-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect Axonaut to Claude](connect-axonaut-to-claude.md) - quotations and pipeline inside a Claude conversation
+- [Connect QuickBooks to Perplexity](connect-quickbooks-to-perplexity.md) - accounting questions against your books
+- [Connect Odoo to Perplexity](connect-odoo-to-perplexity.md) - ERP records across modules
+- [Connect HubSpot to Perplexity](connect-hubspot-to-perplexity.md) - CRM pipeline and deal reporting
+- [Connect Stripe to Perplexity](connect-stripe-to-perplexity.md) - what was actually collected
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Axonaut](https://www.corpusiq.io/pricing?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-axonaut-to-perplexity)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Bing Webmaster Tools to ChatGPT with CorpusIQ MCP
@@ -10087,6 +10421,8 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 ## Related Pages
 
 - [Constant Contact connector reference](connectors/constantcontact.md) - what is visible and what to check when it is not
+- [Connect Constant Contact to Claude](connect-constant-contact-to-claude.md) - campaign record beside the store and analytics in Claude
+- [Connect Constant Contact to Perplexity](connect-constant-contact-to-perplexity.md) - send days beside Perplexity's public answer
 - [Connect Mailchimp to ChatGPT](connect-mailchimp-to-chatgpt.md) - the other email platform, and the same send-to-revenue questions
 - [Connect Klaviyo to ChatGPT](connect-klaviyo-to-chatgpt.md) - email and SMS beside the store
 - [Connect ActiveCampaign to ChatGPT](connect-activecampaign-to-chatgpt.md) - automation and lifecycle campaigns
@@ -10097,6 +10433,321 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 - [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - the operating argument
 
 *Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+# How to Connect Constant Contact to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-constant-contact-to-claude
+
+
+# How to Connect Constant Contact to Claude with CorpusIQ MCP
+
+The Constant Contact dashboard knows what you sent and who received it. It does not know what happened next: whether the send week shows up in site sessions, whether the orders landed, whether the list is holding. Those answers sit in other systems. Connecting Constant Contact to Claude through CorpusIQ MCP puts the campaign record in the same conversation as the store and the analytics, so one question can span the send and its effect.
+
+### Why Connect Constant Contact to Claude?
+
+- **Campaign inventory.** Your last ten campaigns, their status and what is still scheduled, in one answer.
+- **List shape.** How big each list is and which one grew the most this quarter.
+- **The week ahead.** What is queued to send before Friday.
+- **Contact search.** Find contacts on a domain or with a given tag and count them by list.
+- **Send days beside site sessions.** Compare a send date with site traffic on the same day, when the analytics connector is connected.
+- **Read path only.** The connection reads campaigns, contacts and lists. It cannot send mail, schedule a campaign, edit a contact or move anybody between lists.
+
+### How It Works
+
+1. **Connect Constant Contact to CorpusIQ** from the Connectors screen and approve read access on the Constant Contact consent page.
+2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+3. **CorpusIQ translates** your question into Constant Contact API calls, retrieves the matching campaigns, contacts and lists, and assembles the records.
+4. **Claude answers** from that retrieved content, naming the campaigns and lists behind each figure.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Find **Constant Contact** and click **Connect**.
+3. Sign in to Constant Contact when the consent screen appears and approve read access.
+4. Constant Contact turns from gray to green.
+5. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+6. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+7. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+8. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+9. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Email campaigns and their status: sent, scheduled and draft
+- Contacts, with search and filtering
+- Contact lists and their membership
+
+The connection issues read calls only. The connector returns send-level data rather than deep engagement reporting, so opens and clicks in detail remain a Constant Contact dashboard question.
+
+### Example Claude Questions
+
+**Campaigns**
+
+- "Show me my last 10 campaigns and which of them are still scheduled."
+- "What is scheduled to send this week?"
+- "Which campaigns are sitting in draft?"
+- "List every campaign that went out last quarter, with send dates."
+
+**Lists and contacts**
+
+- "How big is each of my email lists, and which one grew the most this quarter?"
+- "Find the contacts whose address ends in gmail.com and count them by list."
+- "How many contacts joined a list in the last 30 days?"
+
+**Cross-source**
+
+- "Compare my send days to site sessions on the same days and tell me where they line up." (requires Google Analytics connected)
+- "Did last week's newsletter move sales?" (requires Shopify connected)
+
+### Security
+
+- **Read access only.** The connection reads campaigns, contacts and lists. No send, schedule or contact-edit path is exposed to the assistant.
+- **Revocable at any time.** Disconnect the connector in CorpusIQ; Constant Contact OAuth tokens refresh automatically, and a disconnect ends access.
+- **Account-scoped.** The connection sees the Constant Contact account you authorized. Lists and campaigns in a different login stay out of reach.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Constant Contact, CorpusIQ, and Claude.
+
+### Comparison: Constant Contact Reports vs Constant Contact Through Claude
+
+| Aspect | Constant Contact reporting | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Pick a campaign or a list report | A question about a period or a segment |
+| Campaign plus list | Two screens | One answer |
+| Send effect on revenue | Separate store report | Same conversation as the campaign |
+| Ad-hoc questions | Build the view first | Just ask |
+| Write access | Full, by you | None, read access only |
+
+Constant Contact reporting tells you what was sent. Claude answers what it was worth.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude send or schedule an email campaign?</strong></summary>
+
+No. The connector has no send, schedule or draft path. Campaigns are read as records; sending stays in Constant Contact, done by a person.
+</details>
+
+<details>
+<summary><strong>Can Claude edit a contact or move it between lists?</strong></summary>
+
+No. Contacts and list membership are read-only. Edits stay in Constant Contact.
+</details>
+
+<details>
+<summary><strong>Why is a campaign missing?</strong></summary>
+
+Check that it exists in the account you authorized. Accounts with more than one login can have lists and campaigns split across them, and the connector can only see what the authorized account owns.
+</details>
+
+<details>
+<summary><strong>Why do opens and clicks not match the dashboard?</strong></summary>
+
+The connector returns send-level data rather than deep engagement reporting. For opens, clicks and bounce detail, check the Constant Contact dashboard itself.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Campaigns, contacts and lists are read when you ask. A send made minutes ago can still read as in progress, which is a timing fact, not a connector fault.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See our [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Constant Contact connector reference](connectors/constantcontact.md) - what is visible and what to check when it is not
+- [Connect Constant Contact to ChatGPT](connect-constant-contact-to-chatgpt.md) - the same campaign questions inside a ChatGPT thread
+- [Connect Constant Contact to Perplexity](connect-constant-contact-to-perplexity.md) - send days beside Perplexity's public answer
+- [Connect Mailchimp to Claude](connect-mailchimp-to-claude.md) - the other email platform, read the same way
+- [Connect Klaviyo to Claude](connectors/connect-klaviyo-to-claude.md) - email and SMS beside the store
+- [Connect ActiveCampaign to Claude](connect-activecampaign-to-claude.md) - automation and lifecycle campaigns
+- [Connect Shopify to Claude](connect-shopify-to-claude.md) - the revenue side of the comparison
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Constant Contact](https://www.corpusiq.io/pricing?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-constant-contact-to-claude)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect Constant Contact to Perplexity with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-constant-contact-to-perplexity
+
+
+# How to Connect Constant Contact to Perplexity with CorpusIQ MCP
+
+Perplexity can tell you what a healthy list growth rate looks like and which send cadence usually keeps an audience warm. It cannot tell you how big your own lists are, what went out last month, or what is queued for Friday.
+
+The campaign record lives in Constant Contact. Connecting it through CorpusIQ MCP puts that record in the same thread as Perplexity's public answer, so the question crosses from "what usually works" to "what did we actually send".
+
+### Why Connect Constant Contact to Perplexity?
+
+- **Campaign history.** "Show me my last 10 campaigns and which of them are still scheduled."
+- **List growth.** "How big is each list, and which one grew most this quarter? Is that growth normal for the list size?"
+- **The week ahead.** "What is scheduled to send this week, and is that spacing about right?"
+- **Contact search.** "Find the contacts whose address ends in gmail.com and count them by list."
+- **Send days beside site traffic.** "Compare my send days to site sessions and tell me where they line up." (requires Google Analytics connected)
+- **Read-only by scope.** The retrieval tools documented on this page are read-only, and the account you authorize determines what they can reach.
+
+### How It Works
+
+1. **Connect Constant Contact to CorpusIQ** from the Connectors screen and approve read access on the Constant Contact consent page.
+2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
+3. **Perplexity asks** your campaigns, contacts and lists alongside its public answer.
+4. **The answer names the records it used**, so a campaign figure can be checked against Constant Contact itself.
+
+Direct MCP retrieval is read-only and does not retain raw customer files or full connector response payloads; operational query logs are retained for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Find **Constant Contact** and click **Connect**.
+3. Sign in to Constant Contact when the consent screen appears and approve read access.
+4. Constant Contact turns from gray to green.
+
+**In Perplexity**
+
+5. Open **Settings** and find the **MCP servers** section.
+6. Add a custom MCP server and paste the endpoint:
+
+```
+https://mcp2.corpusiq.io/mcp
+```
+
+7. Connect and approve the CorpusIQ authorization page once.
+8. Start a new thread and ask about a campaign, a list or a week.
+
+### What Perplexity Can Read
+
+- Email campaigns and their status: sent, scheduled and draft
+- Contacts, with search and filtering
+- Contact lists and their membership
+
+The connector returns send-level data rather than deep engagement reporting. Opens and clicks in detail remain a Constant Contact dashboard question.
+
+### Example Perplexity Questions
+
+**Campaigns**
+
+- "Show me my last 10 campaigns and which of them are still scheduled."
+- "What is scheduled to send this week?"
+- "Which campaigns are sitting in draft, and what is the usual reason to hold one?"
+
+**Lists and contacts**
+
+- "How big is each of my email lists, and which one grew the most this quarter?"
+- "Find the contacts whose address ends in gmail.com and count them by list."
+
+**Cross-source**
+
+- "Compare my send days to site sessions on the same days." (requires Google Analytics connected)
+- "Did last week's newsletter move sales?" (requires Shopify connected)
+
+### Security
+
+- **Read access only.** The connector reads campaigns, contacts and lists. There is no path from Perplexity that sends mail, schedules a campaign, edits a contact or moves a contact between lists.
+- **Revocable at any time.** Disconnect the connector in CorpusIQ; Constant Contact OAuth tokens refresh automatically, and a disconnect ends access.
+- **Account-scoped.** The connection sees the Constant Contact account you authorized. Lists and campaigns in a different login stay out of reach.
+- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Constant Contact, CorpusIQ, and Perplexity.
+
+### Comparison: Constant Contact Screens vs Constant Contact in Perplexity
+
+| Aspect | Constant Contact reporting | CorpusIQ MCP with Perplexity |
+|---|---|---|
+| Input | Pick a campaign or a list report | A question about a campaign or a list |
+| Output | Metrics you then interpret | An answer with the records named |
+| List plus campaign | Two screens | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Full, by you | None, read access only |
+
+The dashboard shows what was sent. Perplexity answers what it was worth and what to try next.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Perplexity send or schedule an email campaign?</strong></summary>
+
+No. The connector has no send, schedule or draft path. Campaigns are read as records.
+</details>
+
+<details>
+<summary><strong>Can Perplexity edit a contact or a list?</strong></summary>
+
+No. Contacts and list membership are read-only. Edits stay in Constant Contact.
+</details>
+
+<details>
+<summary><strong>Why is a campaign missing?</strong></summary>
+
+Check that it exists in the account you authorized. Accounts with more than one login can have lists and campaigns split across them, and the connector can only see what the authorized account owns.
+</details>
+
+<details>
+<summary><strong>Why do opens and clicks not match the dashboard?</strong></summary>
+
+The connector returns send-level data rather than deep engagement reporting. For opens, clicks and bounce detail, check the Constant Contact dashboard itself.
+</details>
+
+<details>
+<summary><strong>Where is my Constant Contact data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Constant Contact connector reference](connectors/constantcontact.md) - connection requirements, visible objects and troubleshooting
+- [Connect Constant Contact to ChatGPT](connect-constant-contact-to-chatgpt.md) - the same campaign questions inside a ChatGPT thread
+- [Connect Constant Contact to Claude](connect-constant-contact-to-claude.md) - campaign record beside the store and analytics
+- [Connect Mailchimp to Perplexity](connect-mailchimp-to-perplexity.md) - the other email platform, read the same way
+- [Connect Klaviyo to Perplexity](connect-klaviyo-to-perplexity.md) - email and SMS beside the store
+- [Connect ActiveCampaign to Perplexity](connect-activecampaign-to-perplexity.md) - automation and lifecycle campaigns
+- [Connect Shopify to Perplexity](connect-shopify-to-perplexity.md) - the revenue side of the comparison
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Constant Contact](https://www.corpusiq.io/pricing?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-constant-contact-to-perplexity)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Azure Cosmos DB to ChatGPT with CorpusIQ MCP
@@ -38882,6 +39533,8 @@ Axonaut returns a whole collection per resource. CorpusIQ pages that collection 
 - [Odoo](odoo.md) - ERP and CRM records across modules in one query.
 - [HubSpot](hubspot.md) - CRM pipeline and deal reporting.
 - [Connect Axonaut to ChatGPT](../connect-axonaut-to-chatgpt.md) - the same records asked in plain English from ChatGPT.
+- [Connect Axonaut to Claude](../connect-axonaut-to-claude.md) - quotations, invoices and pipeline inside a Claude conversation.
+- [Connect Axonaut to Perplexity](../connect-axonaut-to-perplexity.md) - invoices and pipeline beside Perplexity's public answer.
 - [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 
 ---
@@ -39853,6 +40506,8 @@ CorpusIQ never sends mail or edits contacts.
 ## See also
 
 - [Connect Constant Contact to ChatGPT](../connect-constant-contact-to-chatgpt.md) - the ChatGPT setup and the campaign questions worth asking.
+- [Connect Constant Contact to Claude](../connect-constant-contact-to-claude.md) - campaign record beside the store and analytics in Claude.
+- [Connect Constant Contact to Perplexity](../connect-constant-contact-to-perplexity.md) - send days beside Perplexity's public answer.
 - [Mailchimp](mailchimp.md) - the other email platform, read the same way.
 - [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 

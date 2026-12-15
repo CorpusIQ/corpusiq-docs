@@ -194,7 +194,15 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-axonaut-to-chatgpt</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-axonaut-to-claude</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-axonaut-to-perplexity</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-bing-webmaster-tools-to-chatgpt</loc>
@@ -246,7 +254,15 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-constant-contact-to-chatgpt</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-constant-contact-to-claude</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-constant-contact-to-perplexity</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-cosmosdb-to-chatgpt</loc>
@@ -1070,7 +1086,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/axonaut</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/calendly</loc>
@@ -1106,7 +1122,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/constantcontact</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/cosmosdb</loc>
@@ -1718,7 +1734,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.3</loc>
-         <lastmod>2026-12-12</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.4</loc>
@@ -3531,6 +3547,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calculaimpostos-mcp</loc>
          <lastmod>2026-12-11</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calculator-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/caldav-mcp</loc>
@@ -5365,6 +5385,10 @@
          <lastmod>2026-11-12</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/label-clerk-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/labelqueue-mcp</loc>
          <lastmod>2026-11-22</lastmod>
     </url>
@@ -6373,6 +6397,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/parcelslash-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/parlel-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -7081,6 +7109,10 @@
          <lastmod>2026-11-26</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/searswilliam-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/seatlayer-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -7147,6 +7179,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/sendsets-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/seniorlegit-mcp</loc>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/sentinelle-creances-mcp</loc>
@@ -8785,6 +8821,10 @@
          <lastmod>2026-12-13</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december14-2026-evening</loc>
+         <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december14-2026-midday-supplement</loc>
          <lastmod>2026-12-14</lastmod>
     </url>
@@ -10262,7 +10302,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup</loc>
-         <lastmod>2026-12-08</lastmod>
+         <lastmod>2026-12-14</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/backup-and-restore</loc>
