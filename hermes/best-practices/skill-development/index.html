@@ -111,8 +111,8 @@
     "description": "Complete Hermes Agent skill development guide. SKILL.md anatomy, trigger patterns, verification steps, error recovery, testing methodology, lifecycle.",
     "url": "https://www.corpusiq.io/docs/hermes/best-practices/skill-development",
     
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-19">
+  <meta name="last-updated" content="2026-12-15">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Skill Dev", "url": "https://www.corpusiq.io/docs/hermes/best-practices/skill-development", "image": "https://www.corpusiq.io/og?title=Skill%20Dev&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/best-practices/skill-development"}, "datePublished": "2026-11-01", "dateModified": "2026-11-19", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Complete Hermes Agent skill development guide. SKILL.md anatomy, trigger patterns, verification steps, error recovery, testing methodology, lifecycle.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Skill Dev", "url": "https://www.corpusiq.io/docs/hermes/best-practices/skill-development", "image": "https://www.corpusiq.io/og?title=Skill%20Dev&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/best-practices/skill-development"}, "datePublished": "2026-11-01", "dateModified": "2026-12-15", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Complete Hermes Agent skill development guide. SKILL.md anatomy, trigger patterns, verification steps, error recovery, testing methodology, lifecycle.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Best Practices", "item": "https://www.corpusiq.io/docs/hermes/best-practices"}, {"@type": "ListItem", "position": 4, "name": "Skill Dev", "item": "https://www.corpusiq.io/docs/hermes/best-practices/skill-development"}]}</script>
 </head>
   
@@ -15073,6 +15073,10 @@
 <li><strong>Partial failures:</strong> Return successes + failure summary</li>
 </ul>
 <h2 id="testing-methodology">Testing Methodology<a class="headerlink" href="#testing-methodology" title="Anchor link to this section">&para;</a></h2>
+<p>Before running the skill, <a href="https://www.corpusiq.io/docs/hermes/skills/creating-skills#check-the-instructions-before-running-the-skill">check the retry limit in <code>SKILL.md</code></a>.
+In step 2 of the Customer Insight example, mock the CRM fetch so it always
+times out. Verify that the skill makes three calls in total (the first attempt
+and two retries), then returns an error without a fourth call.</p>
 <table>
 <thead>
 <tr>
