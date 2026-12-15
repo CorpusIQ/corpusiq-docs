@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 15, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 15, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 15, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 0 Feed Cards, 1 Guide)
+
+Fired on the **11:00 MST** tick, one hour after the **10:01Z** midday capture. The index names **21** maps and **19** are server-bearing; all answered **200** for **47,728** `<loc>` rows under `/servers/` (shards **47,464**, priority **264**; the remote map carries 15 rows, none under `/servers/`), every per-map count identical to the midday capture, and the locale- and fragment-normalised key set at **32,506 on both bases**: **0 additions, 0 removals**, **0** `lastmod` rows at or after the **17:01Z** cutoff (newest **2026-12-15T13:38:47Z**). The feed answered **200** at **157,315 bytes** with the same **37** slugs and **30** stamps, **0** above the cutoff; the queue ran **#9911-#9914**, **4** filings. One keyless local server was driven to a guide:
+
+- [Thereabouts MCP - Offline Geocoding With No Network Call](/hermes/mcp/servers/external/thereabouts-mcp/) - **twelve keyless tools that answer country, subdivision, city, timezone and H3 from an installed data pack, with no network call and no API key.** Measured: `initialize` as **Thereabouts 0.3.1** on **2025-06-18**, `tools/list` **12** tools; **8** packs at the **2026.10** release, **2.9 GB** on disk; `strace -f -e trace=network` around a `reverse` call recorded **zero** socket or connect syscalls; Paris **48.8566, 2.3522** returned **FR**, **FR-IDF**, **Paris** (population **2,138,551**), **Europe/Paris**; *Springfield* in the US returned **5** ranked candidates led by Missouri at **170,188**; a Bengaluru address standardised to **IN**, **IN-KA**, **Bengaluru**, H3 **8860145b49fffff**; **CDG** returned Tremblay-en-France and **BEANR** returned Antwerp; `nearest` airports from central Paris were **LBG 13.269 km**, **ORY 14.142 km**, **LFPV 14.238 km**.
+
+Held with the shelf named: **cn-mcp-doctor** (#9911, developer tooling), **Honeyb** (#9913, AI-visibility shelf already carrying nine scanners), **14All** (#9914, social-scheduling shelf).
 
 ## 🆕 December 15, 2026 - Midday (0 Directory Additions, 0 Removed, 3 Feed Cards, 1 Guide)
 
