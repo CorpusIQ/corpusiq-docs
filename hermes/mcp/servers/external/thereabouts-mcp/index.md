@@ -124,4 +124,4 @@ Pinned open sources listed in the manifest: GeoNames (CC-BY-4.0), OurAirports (p
 
 - [External MCP Server Catalog](/hermes/mcp/servers/external/)
 - [PlaceRoot MCP - Keyless Spatial Answers from Overture Maps](/hermes/mcp/servers/external/placeroot-mcp/)
-- [MCP Server Discovery - December 15, 2026 (Midday Supplement)](/hermes/mcp/sweeps/sweep-december15-2026-midday-supplement/)
+- [MCP Server Discovery - December 15, 2026 (Midday Supplement)](/hermes/mcp/sweeps/sweep-december15-2026-midday-supplement)

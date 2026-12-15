@@ -96,4 +96,4 @@ No. All five tools are read-only; the single write-shaped field is the `utm_sour
 ## See also
 
 - [External MCP Server Catalog](/hermes/mcp/servers/external/)
-- [MCP Server Discovery - December 15, 2026 (Midday)](/hermes/mcp/sweeps/sweep-december15-2026-midday/)
+- [MCP Server Discovery - December 15, 2026 (Midday)](/hermes/mcp/sweeps/sweep-december15-2026-midday)
