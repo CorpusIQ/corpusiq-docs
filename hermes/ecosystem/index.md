@@ -3658,16 +3658,16 @@ Pre-indexed code knowledge graph for Claude Code, Codex, Gemini, Cursor, OpenCod
 ### airmonitor/memory-os
 ⭐ **0** · `Python` · [github.com/airmonitor/memory-os](https://github.com/airmonitor/memory-os)
 
-A 6-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider.
+A 6-layer memory operating system for Hermes Agent - persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider.
 
-**Key capabilities:** A 6-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, aut
+**Key capabilities:** A 6-layer memory operating system for Hermes Agent - persistent memory with Qdrant, structured facts, fabric recall, aut
 
 ---
 
 ### mhmudsaed/hermes-support-agent
 ⭐ **0** · `Python` · [github.com/mhmudsaed/hermes-support-agent](https://github.com/mhmudsaed/hermes-support-agent)
 
-Bilingual (EN/AR) customer-support agent — cited answers from your own docs (RAG), low-confidence questions become structured human tickets.
+Bilingual (EN/AR) customer-support agent - cited answers from your own docs (RAG), low-confidence questions become structured human tickets.
 
 **Key capabilities:** ai-agents, automation, python
 
@@ -3676,9 +3676,9 @@ Bilingual (EN/AR) customer-support agent — cited answers from your own docs (R
 ### timothybrush/codegraph
 ⭐ **0** · `C` · [github.com/timothybrush/codegraph](https://github.com/timothybrush/codegraph)
 
-Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent - fewer tokens, fewer tool calls, 100% local
 
-**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent — fewer tokens, fewer tool c
+**Key capabilities:** Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and Hermes Agent - fewer tokens, fewer tool c
 
 ---
 
@@ -5326,7 +5326,7 @@ Defensive harness for 1B-12B local LLMs in production agentic workflows. 5-layer
 ### satohubai/sato-hub-skill
 ⭐ **1** · `Shell` · [github.com/satohubai/sato-hub-skill](https://github.com/satohubai/sato-hub-skill)
 
-⬡ Sato Hub skill + plugin — query the scored index of onchain-agent tooling (frameworks, MCPs, wallets, x402, ERC-8004) and its agent-economy numbers from Claude Code, Codex, Cursor, Hermes
+⬡ Sato Hub skill + plugin - query the scored index of onchain-agent tooling (frameworks, MCPs, wallets, x402, ERC-8004) and its agent-economy numbers from Claude Code, Codex, Cursor, Hermes
 
 **Key capabilities:** agent-skills, ai-agents, claude-code, codex, crypto, erc-8004, mcp, model-context-protocol
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -7269,7 +7269,7 @@ Control your Halfdesk AI Suites from any MCP client: Claude Code, Claude Desktop
 ### BingkangShi/rooftop-lab
 ⭐ **0** · `Python` · [github.com/BingkangShi/rooftop-lab](https://github.com/BingkangShi/rooftop-lab)
 
-RoofTop Lab — Quantitative factor & strategy backtesting, causal event forecasting, and financial evidence library for DSH, MCP, Antigravity, Codex & Hermes Agent.
+RoofTop Lab - Quantitative factor & strategy backtesting, causal event forecasting, and financial evidence library for DSH, MCP, Antigravity, Codex & Hermes Agent.
 
 **Key capabilities:** codex, deepseek-harness, dsh-plugin, finance, hermes-agent, mcp-server, quant
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -7319,7 +7319,7 @@ Static, capability-bound MCP workflows for Hermes G2
 ### Predator04/Hermes-CoAgent
 ⭐ **0** · `Python` · [github.com/Predator04/Hermes-CoAgent](https://github.com/Predator04/Hermes-CoAgent)
 
-Windows desktop automation API server for AI agents — mouse, keyboard, screenshots, OCR, UIA, browser, MCP bridge, one-click deploy
+Windows desktop automation API server for AI agents - mouse, keyboard, screenshots, OCR, UIA, browser, MCP bridge, one-click deploy
 
 **Key capabilities:** ai-agent, api, automation, coagent, desktop, flask, hermes, mcp
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -10370,54 +10370,54 @@ Hermes Agent plugin: keep open chats running after their launch API key changed 
 ### aantonio85/21-day-self-interview
 ⭐ **0** · `Python` · [github.com/aantonio85/21-day-self-interview](https://github.com/aantonio85/21-day-self-interview)
 
-🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
+🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
 
-**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflec
+**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflec
 
 ---
 
 ### gmannsk/21-day-self-interview
 ⭐ **0** · `Python` · [github.com/gmannsk/21-day-self-interview](https://github.com/gmannsk/21-day-self-interview)
 
-🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
+🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
 
-**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflec
+**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflec
 
 ---
 
 ### tcarposa/21-day-self-interview
 ⭐ **0** · `Python` · [github.com/tcarposa/21-day-self-interview](https://github.com/tcarposa/21-day-self-interview)
 
-🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
+🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
 
-**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflec
+**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflec
 
 ---
 
 ### dogethanti/21-day-self-interview
 ⭐ **0** · `Python` · [github.com/dogethanti/21-day-self-interview](https://github.com/dogethanti/21-day-self-interview)
 
-🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
+🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
 
-**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflec
+**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflec
 
 ---
 
 ### edwinaldva/21-day-self-interview
 ⭐ **0** · `Python` · [github.com/edwinaldva/21-day-self-interview](https://github.com/edwinaldva/21-day-self-interview)
 
-🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
+🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
 
-**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflec
+**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflec
 
 ---
 
 ### salareus/21-day-self-interview
 ⭐ **0** · `Python` · [github.com/salareus/21-day-self-interview](https://github.com/salareus/21-day-self-interview)
 
-🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
+🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflecting your own words back to you. Bilingual zh/en. A Hermes Agent skill. 每晚三个问题，一面慢慢显影的镜子。
 
-**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days — and remembers, reflec
+**Key capabilities:** 🪞 An AI existential-psychology counselor asks you 3 meaningful questions every night for 21 days - and remembers, reflec
 
 ---
 
@@ -14026,9 +14026,9 @@ Your business just hired its first team. Launch a working AI agent team in one c
 ### ystartgo/portable-hermes-agent
 ⭐ **0** · `Python` · [github.com/ystartgo/portable-hermes-agent](https://github.com/ystartgo/portable-hermes-agent)
 
-Hermes Agent made portable desktop for Windows — 100 tools, GUI, local models via LM Studio, TTS, Music, ComfyUI, workflows, tool maker. No install. No Docker. No admin rights.
+Hermes Agent made portable desktop for Windows - 100 tools, GUI, local models via LM Studio, TTS, Music, ComfyUI, workflows, tool maker. No install. No Docker. No admin rights.
 
-**Key capabilities:** Hermes Agent made portable desktop for Windows — 100 tools, GUI, local models via LM Studio, TTS, Music, ComfyUI, workfl
+**Key capabilities:** Hermes Agent made portable desktop for Windows - 100 tools, GUI, local models via LM Studio, TTS, Music, ComfyUI, workfl
 
 ---
 
@@ -14653,9 +14653,9 @@ Gehärtetes, selbst betriebenes Deployment des Hermes-Agent-Frameworks mit lokal
 ### growthunter/hermes-agent
 ⭐ **0** · `Shell` · [github.com/growthunter/hermes-agent](https://github.com/growthunter/hermes-agent)
 
-Hermes Agent — self-improving AI agent by Nous Research. Deploy on Railway with one click.
+Hermes Agent - self-improving AI agent by Nous Research. Deploy on Railway with one click.
 
-**Key capabilities:** Hermes Agent — self-improving AI agent by Nous Research. Deploy on Railway with one click.
+**Key capabilities:** Hermes Agent - self-improving AI agent by Nous Research. Deploy on Railway with one click.
 
 ---
 
@@ -16297,9 +16297,9 @@ MarketIntelLabs fork of NousResearch/hermes-paperclip-adapter - published to npm
 ### jbradf0rd/apollo
 ⭐ **3** · `JavaScript` · [github.com/jbradf0rd/apollo](https://github.com/jbradf0rd/apollo)
 
-Apollo — Hermes-Driven Browser Agent: an AI browser agent whose hands live in your browser and whose brain is your Hermes agent. Fork of OpenSidekick.
+Apollo - Hermes-Driven Browser Agent: an AI browser agent whose hands live in your browser and whose brain is your Hermes agent. Fork of OpenSidekick.
 
-**Key capabilities:** Apollo — Hermes-Driven Browser Agent: an AI browser agent whose hands live in your browser and whose brain is your Herme
+**Key capabilities:** Apollo - Hermes-Driven Browser Agent: an AI browser agent whose hands live in your browser and whose brain is your Herme
 
 ---
 
