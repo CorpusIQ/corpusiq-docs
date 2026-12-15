@@ -17854,7 +17854,7 @@
   {
     "name": "pisces19860207/zhengdao",
     "url": "https://github.com/pisces19860207/zhengdao",
-    "description": "Android AI agent runtime — real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. 安卓上的 AI Agent 运行环境：免 root、零命令、一键安装。Requires Android 16 (API 36) + arm64.",
+    "description": "Android AI agent runtime \u2014 real Debian 13 on your phone, no root, no commands, one tap to run your own CLI agents. \u5b89\u5353\u4e0a\u7684 AI Agent \u8fd0\u884c\u73af\u5883\uff1a\u514d root\u3001\u96f6\u547d\u4ee4\u3001\u4e00\u952e\u5b89\u88c5\u3002Requires Android 16 (API 36) + arm64.",
     "stars": 1,
     "forks": 0,
     "language": "Kotlin",
@@ -28194,5 +28194,75 @@
     "action": "reclassified_rejected",
     "reason": "unmodified zero-star stock clone of NousResearch/hermes-agent (identical description, no divergence signal)",
     "timestamp": "2026-12-14T11:38:35.004690+00:00"
+  },
+  {
+    "repo": "rlaope/hermes-party",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315941+00:00"
+  },
+  {
+    "repo": "jc-gh25/hermes-agent-model-evaluation",
+    "score": 39,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315954+00:00"
+  },
+  {
+    "repo": "sampoker3321/ekko-cache-cliff",
+    "score": 35,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315957+00:00"
+  },
+  {
+    "repo": "kooleelee/agent-quota",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315959+00:00"
+  },
+  {
+    "repo": "Ruan0205/hermes-privacy-gateway",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315961+00:00"
+  },
+  {
+    "repo": "getondaru/onda",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315962+00:00"
+  },
+  {
+    "repo": "Dizang/hermes-linkedin-studio",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315964+00:00"
+  },
+  {
+    "repo": "souza-vinicius/vstack",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315966+00:00"
+  },
+  {
+    "repo": "XijlI/hermes-memory-manager",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315968+00:00"
+  },
+  {
+    "repo": "Dawncoral/wallaby-memory",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-15T11:43:48.315970+00:00"
   }
 ]
