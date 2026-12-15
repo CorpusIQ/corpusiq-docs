@@ -305,7 +305,10 @@ def insert_into_published_index(row):
     if not PUBLISHED_INDEX.exists():
         return False
     text = PUBLISHED_INDEX.read_text()
-    if row["url"] in text:
+    # A bare substring test false-positives when one URL is a prefix of another
+    # (Cesarus85/hermes-lookout matched inside Cesarus85/hermes-lookout-comms),
+    # so require a URL boundary.
+    if re.search(re.escape(row["url"].rstrip("/")) + r"""(?=[)\s"'<>]|$)""", text):
         return False
     heading = PUBLISHED_HEADINGS.get(row.get("category", ""))
     if not heading or heading not in text:
