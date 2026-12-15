@@ -3,7 +3,7 @@ title: "Connect Axonaut to ChatGPT via MCP"
 description: "Connect Axonaut to ChatGPT through CorpusIQ MCP. Ask about quotations, invoices, payments and the CRM pipeline in plain English, read-only."
 category: ChatGPT Integrations
 tags: ["connect Axonaut to ChatGPT", "Axonaut ChatGPT integration", "MCP Axonaut connector", "Axonaut invoices in ChatGPT", "Axonaut CRM pipeline", "CorpusIQ MCP"]
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 canonical: "https://www.corpusiq.io/docs/connect-axonaut-to-chatgpt"
 robots: "index,follow"
 ---
