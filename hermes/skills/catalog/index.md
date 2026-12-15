@@ -178,6 +178,24 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 15, 2026 Morning Sweep (16 publisher guides)
+- [React Native Community Skills - Upgrade and Strict API Setup](/hermes/skills/catalog/react-native-community-skills-setup) - react-native-community/skills, 1.6K combined, 2 listings, 28 stars, MIT, React Native upgrade and Strict TypeScript API migration skills
+- [CloudWeGo Eino Ext - Go LLM Framework Extensions Setup](/hermes/skills/catalog/cloudwego-eino-ext-setup) - cloudwego/eino-ext, 1.6K combined, 4 listings, 848 stars, Apache-2.0, Eino Go LLM framework component and agent skills
+- [Railcode Skills - Apps, Managed Agents and Org Setup](/hermes/skills/catalog/railcode-hq-railcode-skills-setup) - railcode-hq/railcode-skills, 1.6K combined, 4 listings, 1 stars, no LICENSE file, Railcode apps, managed agents, org admin and migration skills
+- [Blender Agent Studio - Blender 3D Workflow Setup](/hermes/skills/catalog/ifbars-blender-agent-studio-setup) - ifbars/blender-agent-studio, 1.6K combined, 13 listings, 146 stars, MIT, Blender plugin skills for editable .blend files and renders
+- [Antdv Next Skills - Vue 3 Component Library Setup](/hermes/skills/catalog/antdv-next-skills-setup) - antdv-next/skills, 1.5K combined, 2 listings, 12 stars, MIT, Antdv Next Vue 3 and mobile component reference skills
+- [DannyMac180 Skills - Agent Audit and Prompt Craft Setup](/hermes/skills/catalog/dannymac180-skills-setup) - dannymac180/skills, 1.5K combined, 21 listings, 1137 stars, MIT, Prompt and harness audits, workflow planning and writing skills
+- [Sascha Skills - React, Design and Quality Checklists Setup](/hermes/skills/catalog/saschb2b-skills-setup) - saschb2b/skills, 1.4K combined, 27 listings, 23 stars, MIT, React, code quality, UX and game design checklists
+- [Open Images for Free Use - Licensed Image Sourcing Setup](/hermes/skills/catalog/peter-duffy95-open-images-for-free-use-skill-setup) - peter-duffy95/open-images-for-free-use-skill, 1.4K combined, 1 listings, 0 stars, no LICENSE file, Pre-vetted, license-verified image sourcing
+- [CAP Skills - SAP Cloud Application Programming Setup](/hermes/skills/catalog/capire-skills-setup) - capire/skills, 1.4K combined, 10 listings, 23 stars, Apache-2.0, SAP CAP development, upgrade and CDS review skills
+- [AI Accounting Skills - Bookkeeping to Beancount Setup](/hermes/skills/catalog/cynco-labs-ai-accounting-skills-setup) - cynco-labs/ai-accounting-skills, 1.3K combined, 48 listings, 6 stars, MIT, Bookkeeping from bank statements to Beancount and Fava
+- [Juparave Dotfiles - Flutter Riverpod Expert Setup](/hermes/skills/catalog/juparave-dotfiles-setup) - juparave/dotfiles, 1.3K combined, 7 listings, 1 stars, no LICENSE file, Flutter Riverpod expert guidance in a personal dotfiles repo
+- [React Native Unistyles - v3 Styling and Migration Setup](/hermes/skills/catalog/jpudysz-react-native-unistyles-setup) - jpudysz/react-native-unistyles, 1.3K combined, 3 listings, 2985 stars, no LICENSE file, Unistyles v3 styling and v2 to v3 migration skills
+- [Nelson - Royal Navy Operating Procedures Setup](/hermes/skills/catalog/aspegio-nelson-setup) - aspegio/nelson, 1.3K combined, 1 listings, 426 stars, MIT, Royal Navy style agent operating procedures
+- [Maximem Synap SDK - Agent Memory Layer Setup](/hermes/skills/catalog/vaibhav0806-maximem-synap-sdk-setup) - vaibhav0806/maximem_synap_sdk, 1.3K combined, 2 listings, 0 stars, Apache-2.0, Maximem Synap memory layer SDK and synap skill
+- [LeanSpec - Spec-Driven Development Setup](/hermes/skills/catalog/codervisor-leanspec-setup) - codervisor/leanspec, 1.3K combined, 10 listings, 305 stars, MIT, Spec-driven development with agent-browser and CI helpers
+- [TomTom Skills - Architecture and Language Reference Setup](/hermes/skills/catalog/tomlord1122-tomtom-skill-setup) - tomlord1122/tomtom-skill, 1.2K combined, 96 listings, 0 stars, no LICENSE file, Go, TypeScript, Svelte, Electron and research skills
+
 ### New - December 14, 2026 Evening Sweep (23 publisher guides)
 - [AVIZ Claude Skills Library - Media and Workflow Suite Setup](/hermes/skills/catalog/aviz85-claude-skills-library-setup) - aviz85/claude-skills-library, 4.4K combined, 36 listings, 53 stars, no LICENSE file, PDF, video, YouTube, WhatsApp and WordPress skills
 - [lwlee2608 Agent Skills - Coding Workflow Suite Setup](/hermes/skills/catalog/lwlee2608-agent-skills-setup) - lwlee2608/agent-skills, 4.3K combined, 29 listings, 2 stars, MIT, PR, review, planning and handoff skills for coding agents
