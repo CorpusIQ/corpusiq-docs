@@ -1,7 +1,7 @@
 ---
 title: "Axonaut - CorpusIQ Docs"
 description: "Query Axonaut from ChatGPT, Claude or Perplexity. Companies, quotations, invoices, expenses and CRM pipeline answered in plain English, read-only"
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 ---
 # Axonaut
 

@@ -3,7 +3,7 @@ title: "Connect Constant Contact to ChatGPT via MCP"
 description: "Connect Constant Contact to ChatGPT through CorpusIQ MCP. Ask which campaigns went out, who is on each list and what came back, read-only."
 category: ChatGPT Integrations
 tags: ["connect Constant Contact to ChatGPT", "Constant Contact ChatGPT integration", "MCP Constant Contact connector", "email campaign performance in ChatGPT", "email list size", "CorpusIQ MCP"]
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 canonical: "https://www.corpusiq.io/docs/connect-constant-contact-to-chatgpt"
 robots: "index,follow"
 ---
