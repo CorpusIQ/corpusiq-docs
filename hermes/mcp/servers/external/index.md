@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-14"
+last_updated: "2026-12-15"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 14, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 15, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 15, 2026 - Night (0 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
+
+Fired on the **03:00 MST** tick six hours after the **04:03Z** evening capture. The index names **21** maps and **19** are server-bearing; all answered **200** for **47,753** `<loc>` rows under `/servers/` (shards **47,476**, priority **262**, remote **15**), with every per-map distinct count unchanged and the locale- and fragment-normalised key set at **32,507 on both bases**: **0 additions, 0 removals**, and **0** `lastmod` rows at or after the **04:03Z** cutoff (newest **2026-12-15T01:10:30Z**). The feed answered **200** at **156,668 bytes** with **37** anchors over **37** distinct slugs and **30** stamps, none above the cutoff; the queue ran **#9862-#9885**, **23** filings (**#9863** returns **404**). Two keyless servers were driven to guides:
+
+- [Critical Minerals MCP - Export Controls by Mineral](/hermes/mcp/servers/external/critical-minerals-mcp/) - **eight tools over 13 mineral export restrictions, supply shares and dated policy events, six of them keyless, each record citing its source.** Measured: **7** minerals at `as_of` **2026-12-14**; **13** records (**9** export-licence, **2** import-restriction, **1** export-ban, **1** other; **11** CN, **1** EU, **1** US); the rare-earths record `cn-medium-heavy-rare-earths-2025-57` suspended with Announcement No. 58 of 2026 continuing the suspension to **10 January 2027**; two Pro tools answered **401** `invalid_token`.
+- [FAIR-EO MCP - Earth Observation Benchmarks](/hermes/mcp/servers/external/fair-eo-mcp/) - **nine keyless tools over 278 Earth-observation datasets, 150 models, 1,240 experiments and static test-split leaderboards.** Measured: **278** datasets, **150** models, **1,240** experiments (generated **2026-12-15T09:00:33.726Z**); `search_datasets` on `flood` at **16** datasets; `pastis_hd` at **4,226** training samples, **20** classes and **10** bands; `benchmark_leaderboard` on `pastis_hd` with SegFormer **0.2235** IOU mean first of **10** models.
+
+Held with the shelf named: **Quanhu Drinkware** (#9862, single-vendor factory catalogue), **Tokenify** (#9864, media generation), **ApexFetch Google Ads Transparency & LinkedIn Ad Library** (#9865, Apify actor), **Clarvu** (#9867, marketing automation), **Siftctx** (#9868, local context compression), **Vynqlo** (#9869, gift cards and subscription resale), **Universal Netlist** (#9870, EDA and PCB), **Plaintext** (#9871, local password manager), **Apify B2B Lead and RAG suite** (#9872, Apify), **Pubfly** (#9873, app-store releases), **ApexFetch Agent Tools** (#9874, Apify), **Marka** (#9875, second-hand marketplace), **SeedVR2** (#9876, media generation), **FindWorkEmails** (#9877, email finder), **DepthCarve** (#9878, CNC and laser depth maps), **computer-use-mini** (#9879, browser automation), **TikTok LIVE MCP** (#9880, social data behind an API key), **PickTime** (#9881, appointment scheduling), **Praxloop** (#9882, developer workflow), **Gurify** (#9883, job search), **PWBULL Machinery Catalog** (#9885, single-vendor machinery catalogue).
 
 ## 🆕 December 14, 2026 - Evening (1,200 Directory Additions, 4 Removed, 2 Feed Cards, 5 Guides)
 
