@@ -107,15 +107,18 @@ def find_external_links(content):
     """Find all external HTTP(S) links in markdown content."""
     # Match markdown links: [text](url)
     md_links = re.findall(r'\[([^\]]*)\]\((https?://[^\s\)]+)\)', content)
-    # Match bare URLs
+    # Match bare URLs. A URL often sits inside an inline code span
+    # (`https://...`) or ends a sentence, so the character class would swallow
+    # the closing backtick or punctuation and turn a live endpoint into a
+    # false 404 in the broken-link check. Strip those trailing delimiters.
     bare_urls = re.findall(r'(?<!\()(https?://[^\s\)<>"\']+)', content)
-    
+
     links = []
     for text, url in md_links:
         links.append((url, text[:80]))
     for url in bare_urls:
-        links.append((url, ""))
-    
+        links.append((url.rstrip("`'\"" ".,;:"), ""))
+
     return links
 
 

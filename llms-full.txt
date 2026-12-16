@@ -22261,6 +22261,441 @@ No. PostHog is exposed to ChatGPT, Claude and Perplexity through the same endpoi
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
+# How to Connect Postscript to ChatGPT with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-postscript-to-chatgpt
+
+
+# How to Connect Postscript to ChatGPT with CorpusIQ MCP
+
+An SMS list lives in Postscript: subscribers, opt-in keywords, and the Shopify customer each subscriber is linked to. The questions about that list - how fast it grew last month, which keyword brings people in - get asked somewhere else, usually after an export. **Connecting Postscript to ChatGPT through CorpusIQ MCP** lets the assistant read those records directly, so the answer arrives with the subscriber or the keyword behind it instead of a rebuilt count.
+
+Direct MCP retrieval is read-only and does not retain raw customer files or full connector response payloads; operational query logs are retained for up to 30 days.
+
+## What Questions Can You Ask?
+
+- "How many new SMS subscribers did we get last month?"
+- "Show me my active Postscript keywords."
+- "Which Postscript subscribers are also Shopify customers?"
+- "Find SMS opt-ins from the last 7 days."
+- "Which opt-in keyword brought in the most subscribers?"
+- "Look up the subscriber record for this phone number."
+
+## FAQ: Common Questions
+
+<details>
+<summary><strong>Is this read-only?</strong></summary>
+
+Yes. The connector reads your SMS subscriber list, individual subscriber records and active opt-in keywords. It never sends SMS, edits a subscriber or changes a keyword.
+</details>
+
+<details>
+<summary><strong>How does the connection authenticate?</strong></summary>
+
+With a Postscript API key. Create one in Postscript under Settings, then API, and paste it on the Postscript connector in CorpusIQ. The key is issued for one Postscript shop.
+</details>
+
+<details>
+<summary><strong>What does ChatGPT actually receive?</strong></summary>
+
+The records that answer the question: the subscriber list with phone numbers and Shopify customer linkage, subscriber details such as opt-in date, source and status, and your active opt-in keywords with their IDs. The list filters by email, phone number, Shopify customer ID and created or updated date ranges.
+</details>
+
+<details>
+<summary><strong>Can ChatGPT show campaign or message analytics?</strong></summary>
+
+No. This connector reads subscribers and opt-in keywords only. The Postscript API does not expose individual message-level metrics here, so use Postscript's own dashboard for campaign analytics.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+The subscriber list comes back one page at a time. CorpusIQ hands the assistant one page with each call so it can ask for the next page rather than treating one page as the whole list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Subscribers and keywords are read when you ask, so a subscriber who opted in a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational query logs may persist for up to 30 days. See our [security documentation](../security/) for the detail.
+</details>
+
+## How It Works
+
+1. You create a Postscript API key under Settings, then API, and paste it on the Postscript connector in CorpusIQ.
+2. You add the CorpusIQ MCP server to ChatGPT. See the [Quick Start guide](quick-start.md).
+3. ChatGPT discovers the Postscript tools and calls them when a question needs subscriber or keyword data.
+4. Answers name the records they came from, so a count can be checked against Postscript itself.
+
+## Setup Guide
+
+1. **Sign up** at [corpusiq.io](https://www.corpusiq.io). The 30-day trial needs no credit card.
+2. **Copy the API key.** In Postscript, open Settings, then API, and create a new key (or copy an existing one).
+3. **Connect Postscript.** In the CorpusIQ dashboard, open Connectors, find Postscript, click Connect, paste the key and save. The tile turns from gray to green once the connection is verified.
+4. **Connect ChatGPT.** Add the CorpusIQ MCP server per the [Quick Start guide](quick-start.md).
+5. **Verify.** Ask "how many new SMS subscribers did we get last month" and compare the number against Postscript.
+6. **Explore.** Then ask the question that used to take an export: which opt-in keyword brings in the most subscribers.
+
+## Related Pages
+
+- [Postscript connector reference](connectors/postscript.md) - what is visible and what to check when it is not
+- [Connect Postscript to Claude](connect-postscript-to-claude.md) - subscribers and keywords inside a Claude conversation
+- [Connect Postscript to Perplexity](connect-postscript-to-perplexity.md) - SMS subscriber data beside Perplexity's public answer
+- [Connect Klaviyo to ChatGPT](connect-klaviyo-to-chatgpt.md) - email and SMS marketing records in one place
+- [Connect Shopify to ChatGPT](connect-shopify-to-chatgpt.md) - storefront orders and customer records
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+- [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup
+- [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - the operating argument
+
+**Next steps:** [Start a free 30-day trial and connect Postscript](https://www.corpusiq.io/connectors?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-postscript-to-chatgpt)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+# How to Connect Postscript to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-postscript-to-claude
+
+
+# How to Connect Postscript to Claude with CorpusIQ MCP
+
+Subscribers, opt-in keywords and the Shopify customer behind each opt-in are recorded in Postscript. The questions about that list get asked somewhere else, usually after someone exports a list and rebuilds what the account already knows. Connecting Postscript to Claude through CorpusIQ MCP puts those records in the conversation, so the answer arrives with the subscriber or the keyword behind it.
+
+### Why Connect Postscript to Claude?
+
+- **Subscriber growth in one question.** How many new SMS subscribers arrived last month or in the last 7 days.
+- **Active opt-in keywords.** Which keywords the shop uses and which one brings people in.
+- **Shopify linkage.** Which Postscript subscribers are also Shopify customers.
+- **Subscriber records on demand.** Opt-in date, source and status for one phone number or email.
+- **Filters built in.** Search by email, phone number, Shopify customer ID or a created or updated date range.
+- **Read path only.** Claude can read subscribers and keywords. It cannot send SMS, edit a subscriber or change a keyword.
+
+### How It Works
+
+1. **Create a Postscript API key.** Open Settings, then API, in Postscript and copy the key.
+2. **Connect Postscript to CorpusIQ** by pasting the key on the Postscript connector form.
+3. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+4. **Claude answers** from the retrieved subscribers and keywords, naming the records it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In Postscript**
+
+1. Open **Settings**, then **API**, and create a new API key (or copy an existing one).
+
+**In CorpusIQ**
+
+2. Log in and open **Connectors**.
+3. Find **Postscript**, click **Connect**, paste the API key and save.
+4. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+5. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+6. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+7. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+8. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Your SMS subscriber list with phone numbers and Shopify customer linkage
+- Subscriber details: opt-in date, source and status
+- Your active opt-in keywords
+- Individual subscriber and keyword records by ID
+
+The connection issues read calls only. Your Postscript subscribers, keywords and shop settings are not modified.
+
+### Example Claude Questions
+
+**Subscribers**
+
+- "How many new SMS subscribers did we get last month?"
+- "Find SMS opt-ins from the last 7 days."
+- "Show me the subscriber record for this phone number."
+
+**Keywords**
+
+- "Show me my active Postscript keywords."
+- "Which opt-in keyword brought in the most subscribers?"
+
+**Cross-source**
+
+- "Which Postscript subscribers are also Shopify customers?" (requires the Shopify connector)
+- "Compare new SMS subscribers last month with Klaviyo email subscribers." (requires the Klaviyo connector)
+
+### Security
+
+- **Read access only.** The connection issues read calls for subscribers and opt-in keywords. Claude cannot send SMS, edit a subscriber or change a keyword.
+- **Credential handled once.** The Postscript API key is stored for this connection.
+- **Revocable at any time.** Disconnect Postscript in CorpusIQ to end the connection.
+- **Account-scoped.** Access follows the Postscript shop whose API key you connected.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Postscript, CorpusIQ, and Claude.
+
+### Comparison: Postscript Screens vs Postscript Through Claude
+
+| Aspect | Postscript screens | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Pick a subscriber filter or keyword view | A question about a period, a phone number or a keyword |
+| Output | Lists you then read | An answer with the records behind it |
+| Subscribers plus keywords | Switch between views | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The screens show what the shop recorded. Claude answers the question that crosses views.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude send SMS or change a subscriber in Postscript?</strong></summary>
+
+No. The connection reads the SMS subscriber list, subscriber records and active opt-in keywords. Sending SMS, editing a subscriber and changing a keyword stay in Postscript, done by a person.
+</details>
+
+<details>
+<summary><strong>Why does the connection say the API key is invalid?</strong></summary>
+
+Regenerate the key in Postscript under Settings, then API, and paste it again. Whitespace around the key will break it.
+</details>
+
+<details>
+<summary><strong>Why are no subscribers showing?</strong></summary>
+
+Confirm the API key was issued for the correct Postscript shop. The key is scoped to one shop.
+</details>
+
+<details>
+<summary><strong>Can Claude show campaign or message analytics?</strong></summary>
+
+No. This connector reads subscribers and opt-in keywords only. The Postscript API does not expose individual message-level metrics here, so use Postscript's own dashboard for campaign analytics.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+The subscriber list comes back one page at a time. CorpusIQ hands the assistant one page with each call so it can ask for the next page rather than treating one page as the whole list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Subscribers and keywords are read when you ask, so a subscriber who opted in a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See our [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Postscript connector reference](connectors/postscript.md) - what is visible and what to check when it is not
+- [Connect Postscript to ChatGPT](connect-postscript-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect Postscript to Perplexity](connect-postscript-to-perplexity.md) - SMS subscriber data beside Perplexity's public answer
+- [Connect Klaviyo to Claude](connectors/connect-klaviyo-to-claude.md) - email and SMS marketing records in one place
+- [Connect Shopify to Claude](connect-shopify-to-claude.md) - storefront orders and customer records
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Postscript](https://www.corpusiq.io/connectors?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-postscript-to-claude)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect Postscript to Perplexity with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-postscript-to-perplexity
+
+
+# How to Connect Postscript to Perplexity with CorpusIQ MCP
+
+Perplexity can tell you what a normal SMS opt-in rate looks like for a category and how list growth usually works. It cannot tell you how many subscribers your own shop gained last month, which keyword brought them in, or which of them are also Shopify customers.
+
+Those records live in Postscript. Connecting Postscript through CorpusIQ MCP puts the two halves in one thread: Perplexity answers from your live subscriber list and keywords, and names the records it read.
+
+### Why Connect Postscript to Perplexity?
+
+- **Subscriber growth against the market.** "How many new SMS subscribers did we get last month?"
+- **Opt-in keywords.** "Show me my active Postscript keywords."
+- **Shopify linkage.** "Which Postscript subscribers are also Shopify customers?"
+- **Recent opt-ins.** "Find SMS opt-ins from the last 7 days."
+- **Subscriber lookup.** "Look up the subscriber record for this phone number."
+- **Read-only tools.** The retrieval tools documented on this page are read-only, and the connection is established with a Postscript API key.
+
+### How It Works
+
+1. **Connect Postscript in CorpusIQ** by pasting your Postscript API key in the connector form.
+2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
+3. **Perplexity asks** your subscriber and keyword records alongside its public answer.
+4. **The answer names the records it used**, so a count can be checked against Postscript itself.
+
+Direct MCP retrieval does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In Postscript**
+
+1. Open **Settings**, then **API**, and create a new API key (or copy an existing one).
+2. Confirm the key was issued for the correct Postscript shop.
+
+**In CorpusIQ**
+
+3. Log in and open **Connectors**.
+4. Find **Postscript**, click **Connect**, paste the API key and save.
+
+**In Perplexity**
+
+5. Open **Settings** and find the **MCP servers** section.
+6. Add a custom MCP server and paste the endpoint:
+
+```
+https://mcp2.corpusiq.io/mcp
+```
+
+7. Connect and approve the CorpusIQ authorization page once.
+8. Start a new thread and ask about a period, a phone number or a keyword.
+
+### What Perplexity Can Read
+
+- Your SMS subscriber list with phone numbers and Shopify customer linkage
+- Subscriber details: opt-in date, source and status
+- Your active opt-in keywords
+- Individual subscriber and keyword records by ID
+- List filters for email, phone number, Shopify customer ID and created or updated date ranges
+
+The connection reads. It never sends SMS, edits a subscriber or changes a keyword.
+
+### Example Perplexity Questions
+
+**Subscribers**
+
+- "How many new SMS subscribers did we get last month?"
+- "Find SMS opt-ins from the last 7 days."
+- "Look up the subscriber record for this phone number."
+
+**Keywords**
+
+- "Show me my active Postscript keywords."
+- "Which opt-in keyword brought in the most subscribers?"
+
+**Cross-source**
+
+- "Which Postscript subscribers are also Shopify customers?" (requires the Shopify connector)
+- "Compare new SMS subscribers last month with Klaviyo email subscribers." (requires the Klaviyo connector)
+
+### Security
+
+- **Read access only.** The connection reads the objects listed above. There is no path from Perplexity that sends SMS, edits a subscriber or changes a keyword.
+- **Credential handled once.** The Postscript API key is stored for this connection.
+- **Revocable at any time.** Disconnect Postscript in CorpusIQ and the connection ends.
+- **Account-scoped.** Access follows the Postscript shop whose API key you connected.
+- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between Postscript, CorpusIQ, and Perplexity.
+
+### Comparison: Postscript Screens vs Postscript in Perplexity
+
+| Aspect | Postscript screens | CorpusIQ MCP with Perplexity |
+|---|---|---|
+| Input | Pick a subscriber filter or keyword view | A question about a period, a phone number or a keyword |
+| Output | Lists you then interpret | An answer with the records behind it |
+| Subscribers plus keywords | Switch between views | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The screens show what the account recorded. Perplexity answers what it means alongside the records.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Perplexity send SMS or change a subscriber in Postscript?</strong></summary>
+
+No. The connection carries read access and there is no write tool. Subscribers and keywords are read only.
+</details>
+
+<details>
+<summary><strong>Why does the connection say the API key is invalid?</strong></summary>
+
+Regenerate the key in Postscript under Settings, then API, and paste it again. Whitespace around the key will break it.
+</details>
+
+<details>
+<summary><strong>Why are no subscribers showing?</strong></summary>
+
+Confirm the API key was issued for the correct Postscript shop. The key is scoped to one shop.
+</details>
+
+<details>
+<summary><strong>Can Perplexity show campaign or message analytics?</strong></summary>
+
+No. This connector reads subscribers and opt-in keywords only. The Postscript API does not expose individual message-level metrics here, so use Postscript's own dashboard for campaign analytics.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+The subscriber list comes back one page at a time. CorpusIQ hands the assistant one page with each call so it can ask for the next page rather than treating one page as the whole list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Subscribers and keywords are read when you ask, so a subscriber who opted in a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my Postscript data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Postscript connector reference](connectors/postscript.md) - connection requirements, visible objects and troubleshooting
+- [Connect Postscript to ChatGPT](connect-postscript-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect Postscript to Claude](connect-postscript-to-claude.md) - subscribers and keywords inside a Claude conversation
+- [Connect Klaviyo to Perplexity](connect-klaviyo-to-perplexity.md) - email and SMS marketing records in one place
+- [Connect Shopify to Perplexity](connect-shopify-to-perplexity.md) - storefront orders and customer records
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect Postscript](https://www.corpusiq.io/connectors?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-postscript-to-perplexity)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
 # How to Connect QuickBooks to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-quickbooks-to-chatgpt
 
@@ -42932,6 +43367,15 @@ Read-only. CorpusIQ never sends SMS, edits subscribers, or changes keywords.
 - "Invalid API key" - regenerate the key in Postscript and paste it again. Whitespace around the key will break it.
 - No subscribers showing - confirm the API key was issued for the correct Postscript shop.
 - Missing fields - Postscript's API doesn't expose individual message-level metrics here; use Postscript's own dashboard for campaign analytics.
+
+## See also
+
+- [Connect Postscript to ChatGPT](../connect-postscript-to-chatgpt.md) - subscribers and keywords asked in plain English from ChatGPT.
+- [Connect Postscript to Claude](../connect-postscript-to-claude.md) - the same records inside a Claude conversation.
+- [Connect Postscript to Perplexity](../connect-postscript-to-perplexity.md) - SMS subscriber data beside Perplexity's public answer.
+- [Klaviyo](klaviyo.md) - email and SMS marketing records in one place.
+- [Shopify](shopify.md) - storefront orders and customer records.
+- [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 
 <!-- DOC-GAP: No internal SETUP doc exists. Setup steps inferred from registry + Postscript public API docs. Verify before publish. -->
 ---

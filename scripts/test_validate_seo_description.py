@@ -29,7 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from validate_seo import parse_description  # noqa: E402
+from validate_seo import parse_description, find_external_links  # noqa: E402
 
 
 FOLDED = """title: "ChatGPT Integration - CorpusIQ Docs"
@@ -111,6 +111,28 @@ class BlockScalarStopsAtNextKeyTests(unittest.TestCase):
         desc = parse_description(fm)
         self.assertNotIn("canonical", desc)
         self.assertNotIn("https://", desc)
+
+
+class ExternalLinkExtractionTests(unittest.TestCase):
+    def test_url_in_backticks_has_no_trailing_backtick(self):
+        links = find_external_links(
+            "CData exposes one managed MCP endpoint (`https://mcp.cloud.cdata.com/mcp`) in front."
+        )
+        urls = [u for u, _ in links]
+        self.assertIn("https://mcp.cloud.cdata.com/mcp", urls)
+        self.assertNotIn("https://mcp.cloud.cdata.com/mcp`", urls)
+
+    def test_bare_url_trailing_punctuation_is_stripped(self):
+        links = find_external_links(
+            "See https://example.org/path. Then stop."
+        )
+        urls = [u for u, _ in links]
+        self.assertIn("https://example.org/path", urls)
+
+    def test_markdown_link_url_is_unchanged(self):
+        links = find_external_links("[Docs](https://example.org/docs)")
+        urls = [u for u, _ in links]
+        self.assertIn("https://example.org/docs", urls)
 
 
 if __name__ == "__main__":
