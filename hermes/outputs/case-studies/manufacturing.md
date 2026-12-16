@@ -10,7 +10,7 @@ tags:
   - IoT
   - AI agent
   - industrial automation
-last_updated: "2026-11-07"
+last_updated: "2026-12-15"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/manufacturing/"
 robots: "index,follow"
 
@@ -162,7 +162,7 @@ The outcome: fewer surprises, less manual data-gathering, and faster response to
 
 ### What manufacturing systems does Hermes connect to?
 
-Hermes connects to ERP systems (SAP, Oracle, Microsoft Dynamics, Odoo) via database connectors, MES platforms, CMMS maintenance systems, quality databases (LIMS, SPC software), and IoT sensor data stores. Any system with SQL or API access is connectable.
+Hermes connects to ERP systems (SAP, Oracle, Microsoft Dynamics) via the database connectors, Odoo through its dedicated connector, MES platforms, CMMS maintenance systems, quality databases (LIMS, SPC software), and IoT sensor data stores. Any system with SQL access is connectable through the database connectors; API-only systems can be requested as a CorpusIQ connector.
 
 ### Can Hermes predict equipment failures?
 
@@ -178,7 +178,7 @@ Yes. Hermes can start with a single database connection to your ERP and one aler
 
 ### Can Hermes integrate with my existing MES?
 
-If your MES has SQL database access (PostgreSQL or MSSQL), Hermes connects directly via database connectors. For API-based MES platforms, custom API connectors can be configured.
+If your MES has SQL database access (PostgreSQL or Microsoft SQL Server), Hermes connects directly via the database connectors. For API-only MES platforms, request a CorpusIQ connector.
 
 ## Related Pages
 

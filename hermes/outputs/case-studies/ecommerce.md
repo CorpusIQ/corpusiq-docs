@@ -10,7 +10,7 @@ tags:
   - multi-channel
   - AI agent
   - retail automation
-last_updated: "2026-11-07"
+last_updated: "2026-12-15"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/ecommerce/"
 robots: "index,follow"
 
@@ -101,12 +101,11 @@ For businesses using MAP (Minimum Advertised Price) policies, a cron monitors ma
 ## Getting Started
 
 Most ecommerce Hermes setups connect to:
-- Ecommerce platform (Shopify, WooCommerce, Magento)
-- Marketplaces (Amazon Seller Central, eBay, Walmart)
+- Ecommerce platform (Shopify, SHOPLINE)
+- Marketplaces (Amazon Seller, eBay)
 - Email marketing (Klaviyo, Mailchimp)
 - Analytics (GA4)
-- Accounting (QuickBooks, Xero)
-- Shipping (ShipStation, EasyPost)
+- Accounting (QuickBooks)
 
 The value compounds with each integration. Inventory from the warehouse, orders from Shopify, customer segments from Klaviyo, and financials from QuickBooks give Hermes a complete picture that no single dashboard provides.
 
@@ -114,7 +113,7 @@ The value compounds with each integration. Inventory from the warehouse, orders 
 
 ### What ecommerce platforms does Hermes connect to?
 
-Hermes connects to Shopify, WooCommerce, Magento, Amazon Seller Central, eBay, and Walmart. Additional platforms can be integrated through database connectors or custom API connectors.
+Hermes connects to Shopify, SHOPLINE, Amazon Seller, and eBay. Additional platforms can be integrated through the PostgreSQL or Microsoft SQL Server database connectors, or requested as a CorpusIQ connector.
 
 ### How does Hermes prevent overselling across channels?
 

@@ -10,7 +10,7 @@ tags:
   - academic research
   - AI agent
   - edtech
-last_updated: "2026-11-07"
+last_updated: "2026-12-15"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/education/"
 robots: "index,follow"
 
@@ -126,7 +126,7 @@ Hermes monitors LMS activity, assignment completion, quiz score trends, and disc
 
 ### What LMS platforms does Hermes connect to?
 
-Hermes connects to any LMS with SQL database access (PostgreSQL, MSSQL) or API-based integration. Common platforms include Canvas, Blackboard, Moodle, and D2L Brightspace.
+Hermes connects to an LMS through the PostgreSQL or Microsoft SQL Server database connectors when the platform exposes SQL access. An API-only LMS can be requested as a CorpusIQ connector.
 
 ### Can Hermes help with accreditation reporting?
 

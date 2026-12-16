@@ -10,7 +10,7 @@ tags:
   - impact reporting
   - AI agent
   - fundraising automation
-last_updated: "2026-11-07"
+last_updated: "2026-12-15"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/nonprofit/"
 robots: "index,follow"
 
@@ -119,18 +119,17 @@ Demonstrating impact is how nonprofits attract funding and maintain trust. Herme
 ## Getting Started
 
 Nonprofit Hermes setups typically connect to:
-- CRM/donor database (Salesforce Nonprofit Cloud, Bloomerang, DonorPerfect)
-- Accounting (QuickBooks, Sage Intacct)
+- CRM/donor database (Salesforce)
+- Accounting (QuickBooks)
 - Email marketing (Mailchimp, Constant Contact)
-- Grant management (Fluxx, GrantHub)
-- Volunteer management (VolunteerMatch, Galaxy Digital)
-- Program monitoring (custom databases, survey tools)
+- Grant and volunteer platforms with SQL access through the database connectors
+- Program monitoring (PostgreSQL or Microsoft SQL Server databases)
 
 ## FAQ
 
 ### What donor databases does Hermes connect to?
 
-Hermes connects to Salesforce Nonprofit Cloud, Bloomerang, DonorPerfect, and any donor database with SQL or API access. Custom integrations can be built for proprietary fundraising platforms.
+Hermes connects to Salesforce, and to donor databases with SQL access through the PostgreSQL or Microsoft SQL Server connectors. Other fundraising platforms can be requested as CorpusIQ connectors.
 
 ### Can Hermes automatically send thank-you notes to donors?
 

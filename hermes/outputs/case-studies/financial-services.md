@@ -10,7 +10,7 @@ tags:
   - regulatory filing
   - AI agent
   - fintech automation
-last_updated: "2026-11-07"
+last_updated: "2026-12-15"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/financial-services/"
 robots: "index,follow"
 
@@ -129,7 +129,7 @@ The skill maintains a filing calendar, and when a filing deadline approaches:
 
 ### Market Data Integration
 
-Hermes can pull market data from financial data providers through API connectors:
+Hermes can pull market data from financial data providers through the database connectors or the Web Fetch connector:
 
 ```yaml
 - name: market-data-ingest
@@ -161,7 +161,7 @@ The outcome: a single operations analyst can manage reconciliation and monitorin
 
 ### What financial systems does Hermes connect to?
 
-Hermes connects to portfolio management systems, custodial platforms, accounting software (QuickBooks), billing systems (Stripe), and any financial database with PostgreSQL or MSSQL access. Custom API connectors can be built for proprietary systems.
+Hermes connects to the databases behind portfolio management and custodial platforms (PostgreSQL, Microsoft SQL Server), accounting software (QuickBooks), and billing systems (Stripe). Other systems can be requested as a CorpusIQ connector.
 
 ### Can Hermes replace my reconciliation team?
 
