@@ -3,7 +3,7 @@ title: "How to Rewind a Hermes Conversation Without Losing Context"
 description: "Rewind a Hermes conversation in the TUI or CLI: edit an earlier prompt, resend it, or fork from before it, and leave the original transcript intact."
 category: guides
 tags: ["hermes agent", "sessions", "cli", "tui", "prompt recovery"]
-last_updated: "2026-11-12"
+last_updated: "2026-12-16"
 canonical: "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind/"
 robots: "index,follow"
 ---
