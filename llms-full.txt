@@ -15689,6 +15689,448 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
+# How to Connect GunBroker to ChatGPT with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-gunbroker-to-chatgpt
+
+
+# How to Connect GunBroker to ChatGPT with CorpusIQ MCP
+
+A GunBroker seller's listings, watchers, bids, sold items and fees all live in one place. The questions about that side of the business get asked somewhere else: in a spreadsheet rebuilt from exports, or in a message from a buyer asking what shipped. **Connecting GunBroker to ChatGPT through CorpusIQ MCP** lets the assistant read those listings and orders directly, so the answer arrives with the listing or the order behind it instead of a rebuilt total.
+
+Direct MCP retrieval is read-only and does not retain raw customer files or full connector response payloads; operational query logs are retained for up to 30 days.
+
+## What Questions Can You Ask?
+
+- "How many active GunBroker listings do I have right now?"
+- "What did I sell on GunBroker in the last 30 days?"
+- "Show me listings ending in the next 24 hours."
+- "Which listings have watchers but no bids?"
+- "Are there any open fraud claims on my account?"
+- "What did I pay in final value fees last month?"
+- "Find an FFL near ZIP 30303."
+
+## FAQ: Common Questions
+
+<details>
+<summary><strong>Is this read-only?</strong></summary>
+
+Yes. The connector reads your account summary, active listings, sold and unsold items, scheduled launches, inventory counts, watched items, orders, feedback, billing, marketplace categories and FFL records. It never lists an item, edits a price or contacts a buyer.
+</details>
+
+<details>
+<summary><strong>How does the connection authenticate?</strong></summary>
+
+With your GunBroker username and password, entered once in the secure connector form. CorpusIQ exchanges them for an API token and discards the password. If two-factor sign-in blocks the connection, temporarily disable 2FA, connect, then re-enable it. CorpusIQ keeps the long-lived token after the first login.
+</details>
+
+<details>
+<summary><strong>What does ChatGPT actually receive?</strong></summary>
+
+The records that answer the question: active listings with bids, watchers and end dates, sold and expired items, the inventory summary with its exact counts, watched items, orders with buyer and fulfillment details, feedback, open claims, and your billing lines. Marketplace search and FFL lookups are available too.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+Lists come one page at a time. CorpusIQ hands the assistant the total count and a `has_more` flag with each window, so it can tell you more records exist and ask for the next page rather than quietly showing a truncated list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Listings, bids and watchers are read when you ask, so a bid that landed a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational query logs may persist for up to 30 days. See our [security documentation](../security/) for the detail.
+</details>
+
+## How It Works
+
+1. You enter your GunBroker username and password on the GunBroker connector in CorpusIQ, which exchanges them for an API token.
+2. You add the CorpusIQ MCP server to ChatGPT. See the [Quick Start guide](quick-start.md).
+3. ChatGPT discovers the GunBroker tools and calls them when a question needs listing, inventory or order data.
+4. Answers name the listing or the order they came from, so a figure can be checked against GunBroker itself.
+
+## Setup Guide
+
+1. **Sign up** at [corpusiq.io](https://www.corpusiq.io). The 30-day trial needs no credit card.
+2. **Prepare your login.** Disable GunBroker two-factor sign-in for about a minute; you can re-enable it right after connecting.
+3. **Connect GunBroker.** In the CorpusIQ dashboard, open Connectors, find GunBroker, click Connect, enter your username and password and save. The tile turns from gray to green once the connection is verified.
+4. **Connect ChatGPT.** Add the CorpusIQ MCP server per the [Quick Start guide](quick-start.md).
+5. **Verify.** Ask "how many active listings do I have right now" and check the number against GunBroker.
+6. **Explore.** Then ask the question that used to take a spreadsheet: what sold in the last 30 days and what the fees were.
+
+## Related Pages
+
+- [GunBroker connector reference](connectors/gunbroker.md) - what is visible and what to check when it is not
+- [Connect GunBroker to Claude](connect-gunbroker-to-claude.md) - listings and orders inside a Claude conversation
+- [Connect GunBroker to Perplexity](connect-gunbroker-to-perplexity.md) - seller and listing data beside Perplexity's public answer
+- [Connect eBay to ChatGPT](connect-ebay-to-chatgpt.md) - marketplace listings and orders for a seller
+- [Connect Shopify to ChatGPT](connect-shopify-to-chatgpt.md) - storefront orders and inventory
+- [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - fees beside the accounting record
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+- [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup
+- [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - the operating argument
+
+**Next steps:** [Start a free 30-day trial and connect GunBroker](https://www.corpusiq.io/connect/gunbroker-with-chatgpt?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-gunbroker-to-chatgpt)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+# How to Connect GunBroker to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-gunbroker-to-claude
+
+
+# How to Connect GunBroker to Claude with CorpusIQ MCP
+
+Listings, watchers, bids, sold items and fees are recorded in GunBroker. The questions about them get asked somewhere else, usually after someone opens three screens and exports two lists to rebuild what the account already knows. Connecting GunBroker to Claude through CorpusIQ MCP puts those records in the conversation, so the answer arrives with the listing or the order behind it.
+
+### Why Connect GunBroker to Claude?
+
+- **Active listings in one question.** How many listings are live right now, and which ones end in the next 24 hours.
+- **Sold and unsold together.** What sold in the last 30 days and which expired listings ended with watchers.
+- **Watchers against bids.** Listings people are watching that have not drawn a bid yet.
+- **Fees and billing.** Listing fees and final value fees read from the account's billing lines.
+- **Disputes up front.** Open fraud or dispute claims answered before they are chased by email.
+- **Read path only.** The connection reads records. Claude cannot list an item, edit a price or contact a buyer.
+
+### How It Works
+
+1. **Prepare your GunBroker login.** If two-factor sign-in is on, temporarily disable it, then re-enable it after connecting.
+2. **Connect GunBroker to CorpusIQ** by entering your username and password in the GunBroker connector form. CorpusIQ exchanges them for an API token and discards the password.
+3. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+4. **Claude answers** from the retrieved listings, inventory and orders, naming the records it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In GunBroker**
+
+1. Have your GunBroker username and password ready. The username is case-sensitive.
+2. If two-factor sign-in is on, temporarily disable it. You can re-enable it after the connection is made.
+
+**In CorpusIQ**
+
+3. Log in and open **Connectors**.
+4. Find **GunBroker**, click **Connect**, enter your username and password and save.
+5. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+6. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+7. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y", "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+8. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+9. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Account summary, seller rating and standing
+- Active listings with bids, watchers, end dates and title
+- Sold items, unsold (expired) items and scheduled launches
+- Inventory summary with exact counts
+- Watched items
+- Orders with buyer info, item, amount and fulfillment status
+- Feedback received and open fraud or dispute claims
+- Billing - listing fees, final value fees and account charges
+- Marketplace search and category browsing
+- FFL lookups by buyer ZIP code
+
+The connection issues read calls only. Your GunBroker listings, orders and account details are not modified.
+
+### Example Claude Questions
+
+**Listings and inventory**
+
+- "How many active GunBroker listings do I have right now?"
+- "Show me listings ending in the next 24 hours."
+- "Which active listings have watchers but no bids?"
+
+**Sales and orders**
+
+- "What did I sell on GunBroker in the last 30 days?"
+- "Show me orders that have not been fulfilled yet."
+- "Which unsold listings from the last 14 days had watchers?"
+
+**Fees and disputes**
+
+- "What did I pay in final value fees last month?"
+- "Are there any open fraud claims on my account?"
+
+**Cross-source**
+
+- "For the items sold last month, what did the payouts look like in Stripe?" (requires the Stripe connector)
+- "Which orders belong to customers with an open invoice in QuickBooks?" (requires the QuickBooks connector)
+
+### Security
+
+- **Read access only.** The connection reads the account summary, listings, orders, feedback, billing and FFL records. Claude cannot create, update or delete a listing or an order, and cannot contact a buyer.
+- **Credential handled once.** Your username and password are exchanged for an API token during setup and the password is discarded.
+- **Revocable at any time.** Disconnect GunBroker in CorpusIQ to end the connection.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between GunBroker, CorpusIQ, and Claude.
+
+### Comparison: GunBroker Screens vs GunBroker Through Claude
+
+| Aspect | GunBroker screens | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Pick a listing status and a filter | A question about a period or an item |
+| Output | Lists you then read | An answer with the records behind it |
+| Listings plus orders plus fees | Switch between screens | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The screens show one view at a time. Claude answers the question that crosses views.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude list an item, change a price or contact a buyer?</strong></summary>
+
+No. The connection reads the account summary, active listings, sold and unsold items, scheduled launches, inventory counts, watched items, orders, feedback, billing, marketplace categories and FFL records. Listing, editing and messaging stay in GunBroker, done by a person.
+</details>
+
+<details>
+<summary><strong>Why does the connection refuse my login?</strong></summary>
+
+GunBroker is case-sensitive on the username. Check the capitalization and try again. If two-factor sign-in is on, disable it for the connection, then re-enable it after connecting.
+</details>
+
+<details>
+<summary><strong>Why does an inventory summary show zeros?</strong></summary>
+
+An account with no active listings returns zero counts. Check the active listings list directly to confirm.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+Lists come one page at a time. CorpusIQ pages the collection and hands the assistant one window at a time together with the total record count and a `has_more` flag, so it can tell you that more records exist and ask for the next page rather than quietly showing a truncated list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Listings, bids, watchers and orders are read when you ask, so a bid that landed a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See our [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [GunBroker connector reference](connectors/gunbroker.md) - what is visible and what to check when it is not
+- [Connect GunBroker to ChatGPT](connect-gunbroker-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect GunBroker to Perplexity](connect-gunbroker-to-perplexity.md) - listings and orders beside Perplexity's public answer
+- [Connect eBay to Claude](connect-ebay-to-claude.md) - marketplace listings and orders for a seller
+- [Connect Shopify to Claude](connect-shopify-to-claude.md) - storefront orders and inventory
+- [Connect QuickBooks to Claude](connect-quickbooks-to-claude.md) - fees beside the accounting record
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect GunBroker](https://www.corpusiq.io/connectors/claude?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-gunbroker-to-claude)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect GunBroker to Perplexity with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-gunbroker-to-perplexity
+
+
+# How to Connect GunBroker to Perplexity with CorpusIQ MCP
+
+Perplexity can tell you what a normal sell-through looks like for a category and how marketplace fees usually work. It cannot tell you which of your own listings are live, which ended with watchers and no bid, or what you actually sold last month.
+
+Those records live in GunBroker. Connecting GunBroker through CorpusIQ MCP puts the two halves in one thread: Perplexity answers from your live listings, inventory and orders, and names the records it read.
+
+### Why Connect GunBroker to Perplexity?
+
+- **Live listings against the market.** "How many listings do I have active right now, and how does the count compare with what I ran last quarter?"
+- **Ending soon.** "Show me listings ending in the next 24 hours and what a usual last-day bid pattern looks like."
+- **Sold and unsold.** "What sold in the last 30 days, and which expired listings ended with watchers?"
+- **Fees and billing.** "What did final value fees come to last month?"
+- **Disputes.** "Are there any open fraud claims on my account?"
+- **Read-only tools.** The retrieval tools documented on this page are read-only, and the connection is established with your GunBroker login.
+
+### How It Works
+
+1. **Connect GunBroker in CorpusIQ** by entering your GunBroker username and password in the connector form. CorpusIQ exchanges them for an API token and discards the password.
+2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
+3. **Perplexity asks** your listing, inventory and order records alongside its public answer.
+4. **The answer names the records it used**, so a figure can be checked against GunBroker itself.
+
+Direct MCP retrieval does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In GunBroker**
+
+1. Have your GunBroker username and password ready. The username is case-sensitive.
+2. If two-factor sign-in is on, temporarily disable it. You can re-enable it after the connection is made.
+
+**In CorpusIQ**
+
+3. Log in and open **Connectors**.
+4. Find **GunBroker**, click **Connect**, enter your username and password and save.
+
+**In Perplexity**
+
+5. Open **Settings** and find the **MCP servers** section.
+6. Add a custom MCP server and paste the endpoint:
+
+```
+https://mcp2.corpusiq.io/mcp
+```
+
+7. Connect and approve the CorpusIQ authorization page once.
+8. Start a new thread and ask about a listing, an order or a period.
+
+### What Perplexity Can Read
+
+- Account summary, seller rating and standing
+- Active listings with bids, watchers, end dates and title
+- Sold items, unsold (expired) items and scheduled launches
+- Inventory summary with exact counts
+- Watched items
+- Orders with buyer info, item, amount and fulfillment status
+- Feedback received and open fraud or dispute claims
+- Billing - listing fees, final value fees and account charges
+- Marketplace search and category browsing
+- FFL lookups by buyer ZIP code
+
+The connection reads. It never lists an item, edits a price or contacts a buyer.
+
+### Example Perplexity Questions
+
+**Listings and inventory**
+
+- "How many active GunBroker listings do I have right now?"
+- "Show me listings ending in the next 24 hours."
+- "Which active listings have watchers but no bids?"
+
+**Sales and orders**
+
+- "What did I sell on GunBroker in the last 30 days?"
+- "Show me orders that have not been fulfilled yet."
+
+**Fees and disputes**
+
+- "What did I pay in final value fees last month?"
+- "Are there any open fraud claims on my account?"
+
+**Cross-source**
+
+- "Compare what sold on GunBroker last month with what Stripe actually collected." (requires the Stripe connector)
+- "Which sold items belong to customers with an open invoice in QuickBooks?" (requires the QuickBooks connector)
+
+### Security
+
+- **Read access only.** The connection reads the objects listed above. There is no path from Perplexity that creates, edits or deletes a listing or an order.
+- **Credential handled once.** Your username and password are exchanged for an API token during setup and the password is discarded.
+- **Revocable at any time.** Disconnect GunBroker in CorpusIQ and the connection ends.
+- **Account-scoped.** Access follows the GunBroker account you connected. An account you have not connected stays out of reach.
+- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between GunBroker, CorpusIQ, and Perplexity.
+
+### Comparison: GunBroker Screens vs GunBroker in Perplexity
+
+| Aspect | GunBroker screens | CorpusIQ MCP with Perplexity |
+|---|---|---|
+| Input | Pick a listing status and a filter | A question about a period or an item |
+| Output | Lists you then interpret | An answer with the records behind it |
+| Listings plus orders plus fees | Switch between screens | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, read access only |
+
+The screens show what the account recorded. Perplexity answers what it means alongside the records.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Perplexity create or change a listing in GunBroker?</strong></summary>
+
+No. The connection carries read access and there is no write tool. Listings, orders, feedback, claims and billing are read only.
+</details>
+
+<details>
+<summary><strong>Why does the connection refuse my login?</strong></summary>
+
+GunBroker is case-sensitive on the username. Check the capitalization and try again. If two-factor sign-in is on, disable it for the connection and re-enable it after connecting.
+</details>
+
+<details>
+<summary><strong>Why does an inventory summary show zeros?</strong></summary>
+
+An account with no active listings returns zero counts. Check the active listings list directly to confirm.
+</details>
+
+<details>
+<summary><strong>Why does a list stop at a round number?</strong></summary>
+
+Lists come one page at a time. CorpusIQ pages the collection and returns the total record count and a `has_more` flag with each window, so the assistant can ask for the next page instead of showing a truncated list.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Listings, bids, watchers and orders are read at the moment you ask.
+</details>
+
+<details>
+<summary><strong>Where is my GunBroker data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [GunBroker connector reference](connectors/gunbroker.md) - connection requirements, visible objects and troubleshooting
+- [Connect GunBroker to ChatGPT](connect-gunbroker-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect GunBroker to Claude](connect-gunbroker-to-claude.md) - listings and orders inside a Claude conversation
+- [Connect eBay to Perplexity](connect-ebay-to-perplexity.md) - marketplace listings and orders for a seller
+- [Connect Shopify to Perplexity](connect-shopify-to-perplexity.md) - storefront orders and inventory
+- [Connect QuickBooks to Perplexity](connect-quickbooks-to-perplexity.md) - fees beside the accounting record
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect GunBroker](https://www.corpusiq.io/connectors/perplexity?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-gunbroker-to-perplexity)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
 # How to Connect HubSpot to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-hubspot-to-chatgpt
 
@@ -41366,7 +41808,16 @@ CorpusIQ never lists items, edits prices, or contacts buyers.
 - **Two-factor blocking login** - Temporarily disable 2FA, connect, and re-enable. CorpusIQ keeps a long-lived API token after the first login.
 - **Empty inventory summary** - If you have no active listings, the summary returns zeros. Check active listings directly to confirm.
 
-<!-- DOC-GAP: No internal SETUP doc exists. Setup steps inferred from registry + vendor public docs. Verify before publish. -->
+## See also
+
+- [eBay](ebay.md) - marketplace listings, orders and fees for a seller.
+- [Shopify](shopify.md) - storefront orders and inventory.
+- [QuickBooks](quickbooks.md) - accounting and fee records for your books.
+- [Connect GunBroker to ChatGPT](../connect-gunbroker-to-chatgpt.md) - the same records asked in plain English from ChatGPT.
+- [Connect GunBroker to Claude](../connect-gunbroker-to-claude.md) - listings and orders inside a Claude conversation.
+- [Connect GunBroker to Perplexity](../connect-gunbroker-to-perplexity.md) - listings and orders beside Perplexity's public answer.
+- [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
+
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*

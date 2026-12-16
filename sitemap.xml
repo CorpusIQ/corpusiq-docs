@@ -405,6 +405,18 @@
          <lastmod>2026-11-12</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-gunbroker-to-chatgpt</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-gunbroker-to-claude</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-gunbroker-to-perplexity</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-hubspot-to-chatgpt</loc>
          <lastmod>2026-11-11</lastmod>
     </url>
@@ -1170,7 +1182,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/gunbroker</loc>
-         <lastmod>2026-12-10</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/hubspot</loc>
@@ -3653,6 +3665,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/changedon-mcp</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/chargingnear-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -5341,6 +5357,10 @@
          <lastmod>2026-11-22</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kk-capital-mcp</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/klarefi-mcp</loc>
          <lastmod>2026-11-28</lastmod>
     </url>
@@ -5399,6 +5419,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/labelqueue-mcp</loc>
          <lastmod>2026-11-22</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/labslope-mcp</loc>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/landlens-one-mcp</loc>
@@ -8853,6 +8877,10 @@
          <lastmod>2026-12-14</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december15-2026-evening</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december15-2026-midday-supplement</loc>
          <lastmod>2026-12-15</lastmod>
     </url>
@@ -10150,15 +10178,15 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/ecommerce</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/education</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/financial-services</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/government</loc>
@@ -10166,7 +10194,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/healthcare</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/legal-firms</loc>
@@ -10174,11 +10202,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/manufacturing</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/nonprofit</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services</loc>
