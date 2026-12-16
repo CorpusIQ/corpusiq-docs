@@ -40,7 +40,7 @@ The most common confusion is treating rewind as a file-safety feature. It is not
 
 Rewind repairs the reasoning. Checkpoints repair the disk. If an agent misread the task and then wrote forty files, rewinding the conversation leaves the forty files in place, and rolling the files back leaves the bad reasoning in the transcript. Do both, conversation first: once the premise is fixed, a re-run against the restored files is usually clean.
 
-Checkpoints and rollback are documented separately by Nous Research: [Checkpoints & Rollback](https://hermes-agent.nousresearch.com/docs/user-guide/checkpoints-and-rollback).
+Checkpoints and rollback are documented separately by Nous Research: [Checkpoints & Rollback](https://hermesagent.com/docs/user-guide/checkpoints-and-rollback).
 
 ## When to rewind, when to fork, when to start over
 
