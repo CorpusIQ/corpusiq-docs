@@ -111,8 +111,8 @@
     "description": "Rewind a Hermes conversation in the TUI or CLI: edit an earlier prompt, resend it, or fork from before it, and leave the original transcript intact.",
     "url": "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind",
     
-    "datePublished": "2026-11-12",
-    "dateModified": "2026-11-12",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-12">
+  <meta name="last-updated" content="2026-12-16">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Rewind a Conversation", "url": "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind", "image": "https://www.corpusiq.io/og?title=Rewind%20a%20Conversation&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind"}, "datePublished": "2026-11-12", "dateModified": "2026-11-12", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Rewind a Hermes conversation in the TUI or CLI: edit an earlier prompt, resend it, or fork from before it, and leave the original transcript intact.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Rewind a Conversation", "url": "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind", "image": "https://www.corpusiq.io/og?title=Rewind%20a%20Conversation&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind"}, "datePublished": "2026-11-12", "dateModified": "2026-12-16", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Rewind a Hermes conversation in the TUI or CLI: edit an earlier prompt, resend it, or fork from before it, and leave the original transcript intact.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://www.corpusiq.io/docs/hermes/guides"}, {"@type": "ListItem", "position": 4, "name": "Rewind a Conversation", "item": "https://www.corpusiq.io/docs/hermes/guides/conversation-rewind"}]}</script>
 </head>
   
@@ -15039,7 +15039,7 @@
 </tbody>
 </table>
 <p>Rewind repairs the reasoning. Checkpoints repair the disk. If an agent misread the task and then wrote forty files, rewinding the conversation leaves the forty files in place, and rolling the files back leaves the bad reasoning in the transcript. Do both, conversation first: once the premise is fixed, a re-run against the restored files is usually clean.</p>
-<p>Checkpoints and rollback are documented separately by Nous Research: <a href="https://hermes-agent.nousresearch.com/docs/user-guide/checkpoints-and-rollback">Checkpoints &amp; Rollback</a>.</p>
+<p>Checkpoints and rollback are documented separately by Nous Research: <a href="https://hermesagent.com/docs/user-guide/checkpoints-and-rollback">Checkpoints &amp; Rollback</a>.</p>
 <h2 id="when-to-rewind-when-to-fork-when-to-start-over">When to rewind, when to fork, when to start over<a class="headerlink" href="#when-to-rewind-when-to-fork-when-to-start-over" title="Anchor link to this section">&para;</a></h2>
 <p>The three moves are not interchangeable, and choosing badly costs a session.</p>
 <p><strong>Edit and resend</strong> when you want the same session to continue and you know exactly what was wrong. The correction is one sentence: a scope you left out, a file you named wrongly, an assumption the agent made that you can now state as a constraint. This is the cheapest move and the one you should reach for first.</p>
