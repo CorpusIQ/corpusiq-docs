@@ -28264,5 +28264,103 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-15T11:43:48.315970+00:00"
+  },
+  {
+    "repo": "Dockase/legal-skills",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446846+00:00"
+  },
+  {
+    "repo": "airub-ru/hermes-provider-airub",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446860+00:00"
+  },
+  {
+    "repo": "jcrabapple/hylo",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446863+00:00"
+  },
+  {
+    "repo": "islamMendjel/project_HERMES",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446865+00:00"
+  },
+  {
+    "repo": "Mannopboy/hermes-telegram-userbot",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446867+00:00"
+  },
+  {
+    "repo": "0x-49/kibiqr-integrations",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446869+00:00"
+  },
+  {
+    "repo": "gary3207/00.Graphify",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446871+00:00"
+  },
+  {
+    "repo": "0x0041/lim-stack",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446873+00:00"
+  },
+  {
+    "repo": "win10ogod/hermes-plugin-skillcompiler",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446874+00:00"
+  },
+  {
+    "repo": "lysanderlyu/hermes-menubar",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446876+00:00"
+  },
+  {
+    "repo": "Unreset/Unreset",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446878+00:00"
+  },
+  {
+    "repo": "wenlong4517-alt/LangBot",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446880+00:00"
+  },
+  {
+    "repo": "quikk1/krypt-code",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446882+00:00"
+  },
+  {
+    "repo": "joey-zhou/hermes-agent-pro",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-16T11:40:12.446883+00:00"
   }
 ]
