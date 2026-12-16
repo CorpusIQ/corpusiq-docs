@@ -10,7 +10,7 @@ tags:
   - appointment scheduling
   - AI agent
   - medical automation
-last_updated: "2026-11-07"
+last_updated: "2026-12-15"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/healthcare/"
 robots: "index,follow"
 
@@ -148,7 +148,7 @@ Hermes can support controls such as profile isolation, minimum-necessary access,
 
 ### What EHR systems can Hermes connect to?
 
-Hermes connects to any EHR with SQL database access (PostgreSQL, MSSQL) or API-based integration. Common systems include Epic, Cerner, Meditech, and Athenahealth through their respective database or API interfaces.
+Hermes connects to an EHR through the PostgreSQL or Microsoft SQL Server database connectors when the system exposes SQL access. An API-only EHR can be requested as a CorpusIQ connector.
 
 ### Can Hermes automate prior authorization?
 
