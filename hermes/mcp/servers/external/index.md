@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 16, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 16, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 16, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 2 Feed Cards, 1 Guide)
+
+Fired on the **11:00 MST** tick, one hour after the **10:02 MST** midday capture. The index names **21** maps and **19** are server-bearing; all answered **200** for the same **48,229** `<loc>` rows (shards **47,971**, priority **243**, remote **15**; **48,214** under `/servers/`), every per-map distinct count identical to the midday capture, and the locale- and fragment-normalised key set at **32,881 on both bases**: **0 additions, 0 removals**; **0** `lastmod` rows at or after the **17:02Z** cutoff (newest **2026-12-16T12:18:27Z**). The feed answered **200** at **158,425 bytes** with **37** slugs and **30** stamps: **2** new cards (**labour-hire-solutions**, **multi-trades-recruitment**) arrived and **2** rotated off, both arrivals held. The queue ran **#10010**, **1** filing, driven to a guide:
+
+- [Air Waybill Tracker MCP - Air Cargo AWB Lookup, Check Digit and ONE Record](/hermes/mcp/servers/external/airwaybill-tracker-mcp/) - **four keyless tools that identify the airline behind an air waybill, verify its check digit, point to the carrier's tracking page and build an IATA ONE Record waybill.** Measured: `initialize` as **airwaybilltracker 1.1.0** on **2025-06-18**, `tools/list` **4** tools; `validate_awb` on **176-12345675** returned `check_digit: ok`, prefix **176** **Emirates SkyCargo**, and on **176-12345674** returned `check_digit: bad`; the live `/api/v1/carriers` list returned **176** prefix records over **168** distinct carrier names; `track_awb` on **176-12345675** returned `open_url`, `carrier_url: null` keyless with the note that the direct link needs a key, and recognised **FedEx 123456789012** and **UPS 1Z999AA10123456784** as courier numbers while **DHL JD0146000038895** returned an in-band error; `awb_to_onerecord` built a `cargo:Waybill` JSON-LD with **LHR-DXB**, **3** pieces, **120.5 kg**, reference **PO-42** and a `DLV` expected event at **2026-12-20T00:00:00Z**.
+
+Held with the shelf named: **Labour Hire Solutions** and **Multi Trades Recruitment** (feed cards; one nine-tool UK staffing-agency template on two brands, the same Bolton office and **5,083**-person candidate count, `request_workers` a lead form), on the **recruiting shelf**.
 
 ## 🆕 December 16, 2026 - Midday (0 Directory Additions, 1 Removed, 7 Feed Cards, 2 Guides)
 
