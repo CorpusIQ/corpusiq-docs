@@ -12,7 +12,7 @@ tags: ["hermes agent", "ai agent", "nous research"]
 
 The largest structured collection of Hermes Agent tools, skills, MCP servers, agents, blueprints, and case studies - all in one organized place. Updated daily.
 
-**Current release:** Hermes Agent v1.0.4 (released December 13, 2026). [Changelog](changelog/index.md).
+**Current release:** Hermes Agent v1.0.5 (released December 16, 2026). [Changelog](changelog/index.md).
 
 ## Running Hermes unattended?
 

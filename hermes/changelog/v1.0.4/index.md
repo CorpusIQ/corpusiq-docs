@@ -50,7 +50,7 @@ December 13, 2026
 
 ---
 
-*← [v1.0.3 - Patch Release](/hermes/changelog/v1.0.3) | [Changelog Home](/hermes/changelog) →*
+*← [v1.0.3 - Patch Release](/hermes/changelog/v1.0.3) | [v1.0.5 - Patch Release](/hermes/changelog/v1.0.5) →*
 
 *↑ [Changelog Home](/hermes/changelog)*
 
