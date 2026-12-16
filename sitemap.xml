@@ -1518,7 +1518,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog</loc>
-         <lastmod>2026-12-14</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v0.10.0</loc>
@@ -1751,6 +1751,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.4</loc>
          <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.5</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/commander</loc>
@@ -2943,6 +2947,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-atlas</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-hydromate-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp</loc>
@@ -6385,6 +6393,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/packopt-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/packy-tracking-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8899,6 +8911,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december15-2026-night</loc>
          <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-midday</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-night</loc>
