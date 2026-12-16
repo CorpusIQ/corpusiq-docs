@@ -3,7 +3,7 @@ title: "Skills Marketplace - CorpusIQ Docs"
 description: "Discover and install community skills from skills.sh - 2,483+ curated skills across 22 categories. Browse by category, check trending skills, submit"
 canonical: "https://www.corpusiq.io/docs/hermes/skills/marketplace/"
 robots: "index,follow"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 tags: ["hermes skill", "skill marketplace", "skills.sh"]
 
 ---
