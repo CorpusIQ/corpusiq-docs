@@ -3029,6 +3029,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/airwaybill-tracker-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/aisa-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8911,6 +8915,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december15-2026-night</loc>
          <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-midday-supplement</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-midday</loc>
