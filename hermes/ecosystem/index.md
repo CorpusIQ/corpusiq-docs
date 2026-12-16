@@ -10698,7 +10698,7 @@ Recruiter LinkedIn desk as a single Hermes Agent plugin: 8-verb skill, local hum
 ### pertsevds/kali-pentest
 ⭐ **0** · `Python` · [github.com/pertsevds/kali-pentest](https://github.com/pertsevds/kali-pentest)
 
-Kali Linux penetration testing skill for AI agents (Claude Code, OpenClaw, Hermes Agent). 200+ CLI tools, 15 scenario playbooks. Autonomously plans attack paths, selects tools, and integrates results across phases to adapt the penetration strategy — with human approval gates for high-risk actions.
+Kali Linux penetration testing skill for AI agents (Claude Code, OpenClaw, Hermes Agent). 200+ CLI tools, 15 scenario playbooks. Autonomously plans attack paths, selects tools, and integrates results across phases to adapt the penetration strategy - with human approval gates for high-risk actions.
 
 **Key capabilities:** Kali Linux penetration testing skill for AI agents (Claude Code, OpenClaw, Hermes Agent). 200+ CLI tools, 15 scenario pl
 
@@ -10725,9 +10725,9 @@ Agent-commerce skill for Nano (XNO): one agentskills.io SKILL.md to create a wal
 ### totuslife7-arch/hermes-help-center
 ⭐ **0** · `JavaScript` · [github.com/totuslife7-arch/hermes-help-center](https://github.com/totuslife7-arch/hermes-help-center)
 
-A native Hermes Desktop plugin that adds a full interactive Help Center — CLI reference, tools, slash commands, connections, config, skills, symbols, FAQ, troubleshooting, and a complete features overview. Just drop it in your desktop-plugins folder.
+A native Hermes Desktop plugin that adds a full interactive Help Center - CLI reference, tools, slash commands, connections, config, skills, symbols, FAQ, troubleshooting, and a complete features overview. Just drop it in your desktop-plugins folder.
 
-**Key capabilities:** A native Hermes Desktop plugin that adds a full interactive Help Center — CLI reference, tools, slash commands, connecti
+**Key capabilities:** A native Hermes Desktop plugin that adds a full interactive Help Center - CLI reference, tools, slash commands, connecti
 
 ---
 
@@ -13731,9 +13731,9 @@ Source-backed companion guide for agent skills, AI agent workflows, framework re
 ### lysncom/hermes-self-improvement
 ⭐ **1** · `Python` · [github.com/lysncom/hermes-self-improvement](https://github.com/lysncom/hermes-self-improvement)
 
-Legacy Hermes prototype — evolved into universal multi-agent long-term memory system at https://github.com/lysncom/agent-long-memory
+Legacy Hermes prototype - evolved into universal multi-agent long-term memory system at https://github.com/lysncom/agent-long-memory
 
-**Key capabilities:** Legacy Hermes prototype — evolved into universal multi-agent long-term memory system at https://github.com/lysncom/agent
+**Key capabilities:** Legacy Hermes prototype - evolved into universal multi-agent long-term memory system at https://github.com/lysncom/agent
 
 ---
 
