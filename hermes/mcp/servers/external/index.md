@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 15, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 16, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 16, 2026 - Night (0 Directory Additions, 0 Removed, 2 Feed Cards, 2 Guides)
+
+Fired on the **03:00 MST** tick, six hours after the **04:00Z** evening capture closed. The index names **21** maps and **19** are server-bearing; all answered **200** for **48,272** `<loc>` rows under `/servers/` (shards **48,028**, priority **244**, remote **0**), every per-map distinct count identical to the evening capture, and the locale- and fragment-normalised key set read **32,882 on both bases**: **0 additions and 0 removals**; **0** `lastmod` rows at or after the **04:00Z** cutoff (newest **2026-12-16T01:43:27Z**). The feed answered **200** at **158,115 bytes** with **37** slugs and **30** stamps, **2** slugs new since the evening capture (**AI STUDIOS**, **ContextGate**), both held with the shelf named. The queue ran **#9953-#9970**, **18** filings; two keyless servers were driven to guides:
+
+- [Gaja Map MCP - Korean Places, Addresses and Transit Without a Key](/hermes/mcp/servers/external/gajamap-mcp/) - **seven keyless tools for South Korean places, road addresses, pharmacies and public transit directions from open data.** Measured: `initialize` as **gajamap 0.1.0** on **2025-06-18**, `tools/list` **7** tools; **서울특별시청** geocoded at **37.566488, 126.978075**, postcode **04524**, **14** places at the address; **아이레커피** **26 m** from 서울시청; **3** pharmacies in **500 m**, **5층사랑약국** at **83 m**; a **41-minute** transit route on **서울2호선**, **15** stops and **742 m** walking; reverse geocode at **37.4979, 127.0276** to **서초동** with **강남역** **37 m** away.
+- [Sopdag MCP - Swedish Bin Collection Days and Sorting Guide](/hermes/mcp/servers/external/sopdag-mcp/) - **four keyless tools that return Swedish household bin collection dates, sorting rules and recycling centre hours.** Measured: `initialize` as **se.sopdag/sopdag 1.0.2** on **2025-06-18**, `tools/list` **4** tools; municipality **0780** Växjö; bin dates **2026-12-16**, **2026-12-22** moved from the **23rd**, **2026-12-29** moved from the **30th**, **2027-01-06** estimated for **Trettondedag jul**; `sorting_guide` returned **Paper packaging** for a pizza box; **11** Stockholm recycling centres under **Stockholm Vatten och Avfall**.
+
+Held with the shelf named: **China Cable Factory** (#9953, single-vendor factory catalogue), **DeFiAgent** (#9954, token launchpad), **EPA ECHO Facilities** (#9955, Apify actor), **Oxyok Platform** (#9957, ChatGPT plugin only, accounting shelf), **SaveYourClicks GA4** (#9958, web-analytics shelf), **Ferry** (#9959, notes shelf), **Deviantly** (#9960, e-commerce data shelf), **LetsBot** (#9961, messaging shelf), **Scenepond** (#9963, media generation), **Statify** (#9964, app-store shelf), **Lentima** (#9965, local stdio, finance research shelf), **AI Song Checker** (#9966, local stdio, audio shelf), **Kodex MCP** (#9967, self-hosted repository), **stata-code** (#9968, local stdio, local Stata licence required), **CadRoam** (#9969, local stdio, API key), **Sleeng** (#9970, agent-communication shelf); feed cards **AI STUDIOS** (media generation, OAuth) and **ContextGate** (MCP governance gateway, OAuth).
 
 ## 🆕 December 15, 2026 - Evening (376 Directory Additions, 0 Removed, 11 Feed Cards, 3 Guides)
 
