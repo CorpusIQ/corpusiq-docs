@@ -39,6 +39,15 @@ Read-only. CorpusIQ never sends SMS, edits subscribers, or changes keywords.
 - No subscribers showing - confirm the API key was issued for the correct Postscript shop.
 - Missing fields - Postscript's API doesn't expose individual message-level metrics here; use Postscript's own dashboard for campaign analytics.
 
+## See also
+
+- [Connect Postscript to ChatGPT](../connect-postscript-to-chatgpt.md) - subscribers and keywords asked in plain English from ChatGPT.
+- [Connect Postscript to Claude](../connect-postscript-to-claude.md) - the same records inside a Claude conversation.
+- [Connect Postscript to Perplexity](../connect-postscript-to-perplexity.md) - SMS subscriber data beside Perplexity's public answer.
+- [Klaviyo](klaviyo.md) - email and SMS marketing records in one place.
+- [Shopify](shopify.md) - storefront orders and customer records.
+- [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
+
 <!-- DOC-GAP: No internal SETUP doc exists. Setup steps inferred from registry + Postscript public API docs. Verify before publish. -->
 ---
 
