@@ -585,6 +585,18 @@
          <lastmod>2026-11-18</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-postscript-to-chatgpt</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-postscript-to-claude</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-postscript-to-perplexity</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-quickbooks-to-chatgpt</loc>
          <lastmod>2026-11-29</lastmod>
     </url>
@@ -1750,10 +1762,14 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.4</loc>
-         <lastmod>2026-12-14</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.5</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.6</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
     <url>
@@ -1890,7 +1906,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/content-ops</loc>
-         <lastmod>2026-11-13</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/content-ops/engagement</loc>
@@ -3693,6 +3709,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/chatbooks-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/checkchinatransit-mcp</loc>
          <lastmod>2026-11-14</lastmod>
     </url>
@@ -3727,6 +3747,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cite42-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/citecache-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/citedby-mcp</loc>
@@ -5067,6 +5091,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/hesper-atlas-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/hey-fonts-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/heylead-mcp</loc>
@@ -7693,6 +7721,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stymie-golf-mcp</loc>
+         <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/subtext-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -8915,6 +8947,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december15-2026-night</loc>
          <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-evening</loc>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-midday-supplement</loc>
@@ -10166,7 +10202,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/orchestration/crewai</loc>
-         <lastmod>2026-11-12</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/orchestration/hermes</loc>
@@ -10394,7 +10430,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup</loc>
-         <lastmod>2026-12-14</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/backup-and-restore</loc>
