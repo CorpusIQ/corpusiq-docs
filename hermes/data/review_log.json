@@ -28362,5 +28362,110 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-16T11:40:12.446883+00:00"
+  },
+  {
+    "repo": "georgejieh/freerun",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793148+00:00"
+  },
+  {
+    "repo": "EverMind-AI/everos2-plugins",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793163+00:00"
+  },
+  {
+    "repo": "hermes-tuxlan-bot/agent-skills",
+    "score": 22,
+    "tier": "LOW_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793191+00:00"
+  },
+  {
+    "repo": "bobvane/hermes-code-agent",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793194+00:00"
+  },
+  {
+    "repo": "muzhi1991/hermes-easel-bridge",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793196+00:00"
+  },
+  {
+    "repo": "g0GobliN/sutra",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793198+00:00"
+  },
+  {
+    "repo": "klingai-developer/kling-ai-hermes-plugin-cn",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793200+00:00"
+  },
+  {
+    "repo": "OtterBoops/hermes-worker",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793202+00:00"
+  },
+  {
+    "repo": "violentzone/Yin-MCP",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793204+00:00"
+  },
+  {
+    "repo": "hunterlaidlawwork/lobby-multiplayer",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793206+00:00"
+  },
+  {
+    "repo": "web3blind/hermes-plugin-mail-bridge",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793208+00:00"
+  },
+  {
+    "repo": "Dequanjae/Hermes-best-practice",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793210+00:00"
+  },
+  {
+    "repo": "samhanoun/claude-mem",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793212+00:00"
+  },
+  {
+    "repo": "mkschulze/hermes-second-brain",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793214+00:00"
+  },
+  {
+    "repo": "FedotCompot/hermes-resume-interrupted-plugin",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-17T11:37:15.793215+00:00"
   }
 ]
