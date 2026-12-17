@@ -16,6 +16,7 @@ Track every Hermes Agent release. New versions are auto-detected and documented 
 
 | Version | Date | Name | Highlights |
 |---------|------|------|------------|
+| [v1.0.6](/hermes/changelog/v1.0.6) | December 15, 2026 | Patch Release | Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process takes over. |
 | [v1.0.5](/hermes/changelog/v1.0.5) | December 16, 2026 | Patch Release | This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. |
 | [v1.0.4](/hermes/changelog/v1.0.4) | December 13, 2026 | Patch Release | Patch release. This tag rolls up the ~146 PRs merged since v1.0.3 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
 | [v1.0.3](/hermes/changelog/v1.0.3) | December 12, 2026 | Patch Release | Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
@@ -94,7 +95,7 @@ When a new release is detected, a changelog page is generated, committed to `Cor
 
 ### What is the latest Hermes Agent version?
 
-v1.0.5, published December 16, 2026. See the release notes for the full changes.
+v1.0.6, published December 15, 2026. See the release notes for the full changes.
 
 ### How often is the Hermes changelog updated?
 
@@ -114,7 +115,7 @@ Run `hermes update` from the terminal, or install fresh with the official instal
       "name": "What is the latest Hermes Agent version?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "v1.0.5, published December 16, 2026. See the release notes for the full changes."
+        "text": "v1.0.6, published December 15, 2026. See the release notes for the full changes."
       }
     },
     {
