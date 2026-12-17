@@ -3,7 +3,7 @@ title: "CrewAI + Hermes Integration - CorpusIQ Docs"
 description: "Production guide for multi-agent orchestration with CrewAI and Hermes - agent definitions, task delegation, coordination strategies"
 canonical: "https://www.corpusiq.io/docs/hermes/orchestration/crewai/"
 robots: "index,follow"
-last_updated: "2026-11-12"
+last_updated: "2026-12-16"
 tags: ["hermes orchestration", "multi-agent", "agent workflow"]
 
 ---
@@ -46,7 +46,7 @@ CrewAI defines *who* does *what*. Hermes provides *how* - model selection, tool 
 
 ### Prerequisites
 
-- Hermes v0.20.0 or later installed and configured
+- Hermes v1.0 or later installed and configured
 - Python 3.11+
 - CrewAI package (`crewai` and `crewai[tools]`)
 - At least one configured LLM provider in Hermes
@@ -345,15 +345,13 @@ result = content_crew.kickoff()
 
 ### Event-Driven Coordination
 
-Use Hermes cron jobs to trigger CrewAI workflows on a schedule:
+Use Hermes cron jobs to trigger CrewAI workflows on a schedule. Jobs are created with the CLI and stored together in `~/.hermes/cron/jobs.json` - there is no per-job YAML file to hand-edit. Skills, model pins and delivery targets are flags on the job itself:
 
-```yaml
-# hermes/cron/content_strategy.yaml
-name: weekly_content_strategy
-schedule: "0 9 * * 1"  # Every Monday at 9am
-task: crewai.kickoff.weekly_content_strategy
-timeout: 3600  # 1 hour max
-notify_on: ["complete", "failure"]
+```bash
+# Every Monday at 9am, trigger the weekly content strategy crew
+hermes cron create "0 9 * * 1" \
+  "Run the weekly content strategy crew (crewai.kickoff.weekly_content_strategy) and report the result." \
+  --name weekly-content-strategy
 ```
 
 ### Conditional Coordination
