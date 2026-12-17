@@ -3,7 +3,7 @@ title: "Content Operations - CorpusIQ Docs"
 description: Automated content production with Hermes - HeyGen video, Postiz publishing, social automation, community engagement
 canonical: "https://www.corpusiq.io/docs/hermes/content-ops/"
 robots: "index,follow"
-last_updated: "2026-11-13"
+last_updated: "2026-12-16"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -30,17 +30,17 @@ Research → Draft → Review → Schedule → Post → Monitor → Engage
 
 | Platform | Tool | Content Type |
 |----------|------|-------------|
-| TikTok | HeyGen video agent + Postiz CLI | UGC-style AI videos |
+| TikTok | HyperFrames video + Postiz CLI | UGC-style short videos |
 | Instagram | Postiz CLI | Video + image posts |
 | X/Twitter | Postiz CLI | Technical threads |
-| Reddit | Playwright with a saved login session | Helpful comments + posts (browsing is login-gated) |
+| Reddit | Postiz CLI | Helpful comments + posts (Postiz only, no browser automation) |
 | Discord | Native API | Community engagement |
 | LinkedIn | Postiz CLI | Professional content |
 | HN | Playwright | Technical discussion |
 
 ## Rotation Schedule
 
-5 rotating content avatars daily across all platforms. Each avatar targets a specific audience segment with tailored messaging.
+Short-form videos run on a rotating schedule. Each video is a fresh HTML/CSS composition rendered with HyperFrames (1080x1920, 30-45 seconds, unique palette, type and motion per video) with an approved TTS voiceover merged in with ffmpeg. Renders go to review before publication.
 
 ---
 
