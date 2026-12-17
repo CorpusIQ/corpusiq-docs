@@ -178,6 +178,12 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 17, 2026 Morning Sweep (4 publisher guides)
+- [OpenWeb Ninja Skills - Universal Scraper API Setup](/hermes/skills/catalog/openweb-ninja-openwebninja-skills-setup) - openweb-ninja/openwebninja-skills, 0.5K combined, 2 listings, 5 stars, MIT, Universal scraper over 53 OpenWeb Ninja data APIs
+- [Travel Companion - Trip Planning Skill Setup](/hermes/skills/catalog/banjtheman-travel-companion-skill-setup) - banjtheman/travel-companion-skill, 0.3K combined, 1 listings, 0 stars, no LICENSE file, Trip planning via browser research with itinerary email
+- [nb CLI - Jupyter Notebook CLI for Agents Setup](/hermes/skills/catalog/jupyter-ai-contrib-nb-cli-setup) - jupyter-ai-contrib/nb-cli, 0.3K combined, 1 listings, 107 stars, BSD-3-Clause, Rust CLI for Jupyter notebooks with AI-optimized Markdown output
+- [The Claude Protocol - Multi-Agent Orchestration Setup](/hermes/skills/catalog/avivk5498-the-claude-protocol-setup) - avivk5498/the-claude-protocol, 0.3K combined, 2 listings, 348 stars, MIT, Enforcement-first multi-agent orchestration with Beads task tracking
+
 ### New - December 16, 2026 Evening Sweep (29 publisher guides)
 - [Notion CLI - Full Notion API from the Terminal Setup](/hermes/skills/catalog/4ier-notion-cli-setup) - 4ier/notion-cli, 1.9K combined, 1 listings, 247 stars, MIT, Full Notion API from one Go CLI binary
 - [Midtrans Agent Skills - Payment Gateway Integration Setup](/hermes/skills/catalog/veritrans-midtrans-agent-skills-setup) - veritrans/midtrans-agent-skills, 0.5K combined, 1 listings, 17 stars, BSD-3-Clause, Official Midtrans payment gateway integration skill
