@@ -3,14 +3,12 @@ title: Hermes Agent v1.0.0 Patch Release
 description: Hermes Agent v1.0.0 patch release - release notes, highlights, and security fixes.
 canonical: "https://www.corpusiq.io/docs/hermes/changelog/v1.0.0/"
 robots: "index,follow"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
 
 # Hermes Agent v1.0.0
-
-**Release Date:** 2026-12-08
 
 !!! note "Release verification"
     Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)

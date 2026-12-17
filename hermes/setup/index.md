@@ -4,7 +4,7 @@ description: "Complete Hermes Agent setup guide for any hardware platform. Quick
 
 category: setup
 tags: [hermes-agent, installation, setup-guide, getting-started, hardware, ollama, openrouter]
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 canonical: "https://www.corpusiq.io/docs/hermes/setup/"
 robots: "index,follow"
 
@@ -88,7 +88,7 @@ That's it. You can now use Hermes Agent interactively. For persistent operation 
 
 ### Option: Hermes Desktop App (macOS / Windows / Linux)
 
-Prefer a graphical interface over the terminal? The official **Hermes Desktop** app ships as a first-party download alongside the current release line (v1.0.5, released December 16, 2026) - a native Electron application, not a terminal wrapper:
+Prefer a graphical interface over the terminal? The official **Hermes Desktop** app ships as a first-party download alongside the current release line (v1.0.6, released December 16, 2026) - a native Electron application, not a terminal wrapper:
 
 - One-click install from [hermesagent.com/desktop](https://hermesagent.com/desktop) with in-app self-update
 - Proper chat window with streaming, drag-and-drop files, clipboard image paste
