@@ -7541,9 +7541,9 @@ Persistent AI memory for Claude Code, Codex, Hermes, Antigravity, DeepSeek and G
 ### Dockase/legal-skills
 ⭐ **0** · [github.com/Dockase/legal-skills](https://github.com/Dockase/legal-skills)
 
-Open-source Agent Skills & Reasoning Harness for 20 legal practice areas — how senior lawyers think, research, draft, and verify. Works in Claude, Hermes Agent, Cursor, Gemini CLI & Codex (Dockase MCP native + BYO-MCP for any jurisdiction).
+Open-source Agent Skills & Reasoning Harness for 20 legal practice areas - how senior lawyers think, research, draft, and verify. Works in Claude, Hermes Agent, Cursor, Gemini CLI & Codex (Dockase MCP native + BYO-MCP for any jurisdiction).
 
-**Key capabilities:** Open-source Agent Skills & Reasoning Harness for 20 legal practice areas — how senior lawyers think, research, draft, an
+**Key capabilities:** Open-source Agent Skills & Reasoning Harness for 20 legal practice areas - how senior lawyers think, research, draft, an
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
 
 ---
