@@ -1270,7 +1270,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/postscript</loc>
-         <lastmod>2026-12-10</lastmod>
+         <lastmod>2026-12-16</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/quickbooks</loc>
@@ -2154,7 +2154,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/1clickreport-mcp</loc>
@@ -2799,6 +2799,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/7maps-mcp</loc>
          <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/a1-gallery-mcp</loc>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/a4b-cmms-mcp</loc>
@@ -5333,6 +5337,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/jank-killer-mcp</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/japan-corporate-number-mcp</loc>
          <lastmod>2026-12-05</lastmod>
     </url>
@@ -7045,6 +7053,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/rn-agent-devtools-mcp</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/roic-ai-mcp-server</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -7835,6 +7847,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/taxley-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/taxsale-intelligence-mcp</loc>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/ted-tender-monitor</loc>
@@ -8642,7 +8658,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-aug26-2026-afternoon</loc>
@@ -8963,6 +8979,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december16-2026-night</loc>
          <lastmod>2026-12-16</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december17-2026-night</loc>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december2-2026-evening</loc>
