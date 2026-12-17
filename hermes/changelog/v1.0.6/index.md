@@ -3,14 +3,14 @@ title: Hermes Agent v1.0.6 Patch Release
 description: Hermes Agent v1.0.6 patch release - release notes, highlights, and security fixes.
 canonical: "https://www.corpusiq.io/docs/hermes/changelog/v1.0.6/"
 robots: "index,follow"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
 
 # Hermes Agent v1.0.6
 
-**Release Date:** 2026-12-16
+**Release Date:** December 16, 2026
 
 ## Mobile push notifications on Hermes Cloud
 
@@ -61,7 +61,7 @@ Pairing could succeed while Team Gateway left push notifications disconnected. R
 
 ### When was Hermes Agent v1.0.6 released?
 
-December 15, 2026
+December 16, 2026
 
 
 ---
