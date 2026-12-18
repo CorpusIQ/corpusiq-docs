@@ -3,7 +3,7 @@ title: Hermes Agent v1.0.6 Patch Release
 description: Hermes Agent v1.0.6 patch release - release notes, highlights, and security fixes.
 canonical: "https://www.corpusiq.io/docs/hermes/changelog/v1.0.6/"
 robots: "index,follow"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---

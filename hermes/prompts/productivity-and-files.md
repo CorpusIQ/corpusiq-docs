@@ -3,7 +3,7 @@ title: "Productivity, Inbox and File Prompts for Hermes Agent"
 description: "Productivity prompts for Hermes agents: search, organize, and analyze documents across Google Drive, Dropbox, OneDrive, and SharePoint."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-18"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
@@ -42,7 +42,7 @@ reason.
 
 **What this does:** Today's meetings.
 **Connectors used:** Calendar (Google or Outlook).
-**Behind the scenes:** `list_my_calendar_events` /
+**Behind the scenes:** `calendar_connector` actions `list_my_calendar_events` /
 `list_my_outlook_events`.
 **Sample answer shape:** Time-ordered meeting list with attendees and
 location.
@@ -53,7 +53,8 @@ location.
 
 **What this does:** Inbox search with natural language.
 **Connectors used:** Email.
-**Behind the scenes:** `search_gmail` / `search_my_outlook_emails`.
+**Behind the scenes:** `email_connector` actions `search_gmail` /
+`search_my_outlook_emails`.
 **Sample answer shape:** Matching threads with snippets.
 
 ---
@@ -63,8 +64,8 @@ location.
 **What this does:** Searches Google Drive (or OneDrive, or Dropbox) for
 files matching the query.
 **Connectors used:** Drive.
-**Behind the scenes:** `search_drive`, `search_my_onedrive`, or
-`search_my_dropbox`.
+**Behind the scenes:** `drive_connector` actions `search_drive`,
+`search_my_onedrive`, or `search_my_dropbox`.
 **Sample answer shape:** File list with name, type, last modified, and
 the snippet that matched.
 
@@ -75,8 +76,9 @@ the snippet that matched.
 **What this does:** Finds the file then reads its content into the
 conversation so the assistant can answer follow-ups.
 **Connectors used:** Drive.
-**Behind the scenes:** `search_drive` → `get_file_content` (or the
-OneDrive/Dropbox equivalents).
+**Behind the scenes:** `drive_connector` actions `search_drive` →
+`get_file_content` (or `search_my_onedrive` → `read_my_onedrive_file`,
+`search_my_dropbox` → `read_my_dropbox_file`).
 **Sample answer shape:** A summary of the document, with the assistant
 ready to answer follow-up questions about it.
 
@@ -86,7 +88,7 @@ ready to answer follow-up questions about it.
 
 **What this does:** Reads a specific range from a Google Sheet.
 **Connectors used:** Drive.
-**Behind the scenes:** `read_sheet`.
+**Behind the scenes:** `drive_connector` action `read_sheet`.
 **Sample answer shape:** Tabular data from the requested range.
 
 ---
@@ -96,7 +98,8 @@ ready to answer follow-up questions about it.
 **What this does:** Calendar density - meeting hours, focus blocks,
 overcommitted days.
 **Connectors used:** Calendar.
-**Behind the scenes:** `list_my_calendar_events` over the week.
+**Behind the scenes:** `calendar_connector` action `list_my_calendar_events`
+over the week.
 **Sample answer shape:** Day-by-day meeting load with totals.
 
 ---
@@ -105,7 +108,7 @@ overcommitted days.
 
 **What this does:** Top active channels, member count, recent volume.
 **Connectors used:** Slack.
-**Behind the scenes:** `get_slack_workspace_analytics`.
+**Behind the scenes:** `slack_connector` action `get_workspace_analytics`.
 **Sample answer shape:** Workspace topline plus top channels by
 activity.
 
@@ -115,7 +118,7 @@ activity.
 
 **What this does:** Cross-channel message search.
 **Connectors used:** Slack.
-**Behind the scenes:** `search_slack_messages`.
+**Behind the scenes:** `slack_connector` action `search_messages`.
 **Sample answer shape:** Matching messages with channel, user, and
 timestamp.
 
