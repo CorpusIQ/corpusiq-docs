@@ -3,7 +3,7 @@ title: "Multi-Source Query Prompts for Hermes Agent"
 description: "Multi-source prompts that span three or more connectors at once, cross-referencing CRM data with billing, ads, and email."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/multi-source/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-17"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
@@ -89,9 +89,9 @@ revenue, attribution to ecommerce revenue.
 ### "How does email-driven revenue compare to my paid ads?"
 
 **Connectors used:** Klaviyo, Google Ads, Meta Ads, Shopify, GA4.
-**Behind the scenes:** `cross_source_email` correlation
-(`correlate_email_vs_social_ads`,
-`correlate_email_revenue_vs_ecommerce`).
+**Behind the scenes:** `cross_source_email_connector` actions
+`correlate_email_vs_social_ads`,
+`correlate_email_revenue_vs_ecommerce`.
 **Sample answer shape:** Per-day comparison of email-attributed revenue
 vs paid-attributed revenue.
 
@@ -100,8 +100,8 @@ vs paid-attributed revenue.
 ### "Give me a unified channel attribution summary."
 
 **Connectors used:** Klaviyo, Shopify, GA4, Meta Ads.
-**Behind the scenes:** `get_channel_attribution_summary` cross-source
-tool.
+**Behind the scenes:** `cross_source_email_connector` action
+`get_channel_attribution_summary`.
 **Sample answer shape:** Per-channel revenue contribution rolled up
 across email, SMS, paid, and organic.
 
