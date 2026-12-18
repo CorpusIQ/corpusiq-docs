@@ -107,8 +107,8 @@
     "description": "Revenue and finance prompts for Hermes agents. Query ARR, MRR, churn, cash flow, and P\u0026L from QuickBooks and Shopify.",
     "url": "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-18">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Revenue and Finance Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance", "image": "https://www.corpusiq.io/og?title=Revenue%20and%20Finance%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Revenue and finance prompts for Hermes agents. Query ARR, MRR, churn, cash flow, and P&L from QuickBooks and Shopify.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Revenue and Finance Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance", "image": "https://www.corpusiq.io/og?title=Revenue%20and%20Finance%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance"}, "datePublished": "2026-11-01", "dateModified": "2026-12-18", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Revenue and finance prompts for Hermes agents. Query ARR, MRR, churn, cash flow, and P&L from QuickBooks and Shopify.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Prompts", "item": "https://www.corpusiq.io/docs/hermes/prompts"}, {"@type": "ListItem", "position": 4, "name": "Revenue and Finance Prompts for Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance"}]}</script>
 </head>
   
@@ -14943,7 +14943,8 @@ line.</p>
 <p><strong>What this does:</strong> Raw list of unpaid invoices past their due date,
 sorted by days overdue.
 <strong>Connectors used:</strong> QuickBooks.
-<strong>Behind the scenes:</strong> Direct <code>get_quickbooks_overdue_invoices</code> call.
+<strong>Behind the scenes:</strong> Direct <code>quickbooks_connector</code> action
+<code>get_overdue_invoices</code> call.
 <strong>Sample answer shape:</strong> Table of customer, invoice #, amount, due date,
 days overdue.</p>
 <hr />
@@ -14951,7 +14952,7 @@ days overdue.</p>
 <p><strong>What this does:</strong> Pulls the Profit &amp; Loss report from QuickBooks for the
 prior month.
 <strong>Connectors used:</strong> QuickBooks.
-<strong>Behind the scenes:</strong> <code>get_quickbooks_profit_loss</code>.
+<strong>Behind the scenes:</strong> <code>quickbooks_connector</code> action <code>get_profit_loss</code>.
 <strong>Sample answer shape:</strong> Standard P&amp;L - revenue lines, COGS, gross
 profit, operating expenses, net income.</p>
 <hr />
@@ -14959,14 +14960,14 @@ profit, operating expenses, net income.</p>
 <p><strong>What this does:</strong> Accounts receivable aging report - current, 30, 60,
 90+ buckets.
 <strong>Connectors used:</strong> QuickBooks.
-<strong>Behind the scenes:</strong> <code>get_quickbooks_ar_aging</code>.
+<strong>Behind the scenes:</strong> <code>quickbooks_connector</code> action <code>get_ar_aging</code>.
 <strong>Sample answer shape:</strong> Aging buckets with customer totals in each.</p>
 <hr />
 <h3 id="hows-our-ap-aging-anything-urgent-to-pay">"How's our AP aging? Anything urgent to pay?"<a class="headerlink" href="#hows-our-ap-aging-anything-urgent-to-pay" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Accounts payable aging - bills coming due and
 overdue.
 <strong>Connectors used:</strong> QuickBooks.
-<strong>Behind the scenes:</strong> <code>get_quickbooks_ap_aging</code>.
+<strong>Behind the scenes:</strong> <code>quickbooks_connector</code> action <code>get_ap_aging</code>.
 <strong>Sample answer shape:</strong> Aging buckets, with vendors listed and urgency
 flagged.</p>
 <hr />

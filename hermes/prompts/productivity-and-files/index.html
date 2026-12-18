@@ -107,8 +107,8 @@
     "description": "Productivity prompts for Hermes agents: search, organize, and analyze documents across Google Drive, Dropbox, OneDrive, and SharePoint.",
     "url": "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-18">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Productivity, Inbox and File Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files", "image": "https://www.corpusiq.io/og?title=Productivity%2C%20Inbox%20and%20File%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Productivity prompts for Hermes agents: search, organize, and analyze documents across Google Drive, Dropbox, OneDrive, and SharePoint.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Productivity, Inbox and File Prompts for Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files", "image": "https://www.corpusiq.io/og?title=Productivity%2C%20Inbox%20and%20File%20Prompts%20for%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files"}, "datePublished": "2026-11-01", "dateModified": "2026-12-18", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Productivity prompts for Hermes agents: search, organize, and analyze documents across Google Drive, Dropbox, OneDrive, and SharePoint.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Prompts", "item": "https://www.corpusiq.io/docs/hermes/prompts"}, {"@type": "ListItem", "position": 4, "name": "Productivity, Inbox and File Prompts for Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/prompts/productivity-and-files"}]}</script>
 </head>
   
@@ -14940,7 +14940,7 @@ reason.</p>
 <h3 id="whats-on-my-calendar-today">"What's on my calendar today?"<a class="headerlink" href="#whats-on-my-calendar-today" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Today's meetings.
 <strong>Connectors used:</strong> Calendar (Google or Outlook).
-<strong>Behind the scenes:</strong> <code>list_my_calendar_events</code> /
+<strong>Behind the scenes:</strong> <code>calendar_connector</code> actions <code>list_my_calendar_events</code> /
 <code>list_my_outlook_events</code>.
 <strong>Sample answer shape:</strong> Time-ordered meeting list with attendees and
 location.</p>
@@ -14948,15 +14948,16 @@ location.</p>
 <h3 id="find-emails-from-person-about-topic">"Find emails from [person] about [topic]."<a class="headerlink" href="#find-emails-from-person-about-topic" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Inbox search with natural language.
 <strong>Connectors used:</strong> Email.
-<strong>Behind the scenes:</strong> <code>search_gmail</code> / <code>search_my_outlook_emails</code>.
+<strong>Behind the scenes:</strong> <code>email_connector</code> actions <code>search_gmail</code> /
+<code>search_my_outlook_emails</code>.
 <strong>Sample answer shape:</strong> Matching threads with snippets.</p>
 <hr />
 <h3 id="find-my-q3-contract-with-vendor-in-drive">"Find my Q3 contract with [vendor] in Drive."<a class="headerlink" href="#find-my-q3-contract-with-vendor-in-drive" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Searches Google Drive (or OneDrive, or Dropbox) for
 files matching the query.
 <strong>Connectors used:</strong> Drive.
-<strong>Behind the scenes:</strong> <code>search_drive</code>, <code>search_my_onedrive</code>, or
-<code>search_my_dropbox</code>.
+<strong>Behind the scenes:</strong> <code>drive_connector</code> actions <code>search_drive</code>,
+<code>search_my_onedrive</code>, or <code>search_my_dropbox</code>.
 <strong>Sample answer shape:</strong> File list with name, type, last modified, and
 the snippet that matched.</p>
 <hr />
@@ -14964,35 +14965,37 @@ the snippet that matched.</p>
 <p><strong>What this does:</strong> Finds the file then reads its content into the
 conversation so the assistant can answer follow-ups.
 <strong>Connectors used:</strong> Drive.
-<strong>Behind the scenes:</strong> <code>search_drive</code> → <code>get_file_content</code> (or the
-OneDrive/Dropbox equivalents).
+<strong>Behind the scenes:</strong> <code>drive_connector</code> actions <code>search_drive</code> →
+<code>get_file_content</code> (or <code>search_my_onedrive</code> → <code>read_my_onedrive_file</code>,
+<code>search_my_dropbox</code> → <code>read_my_dropbox_file</code>).
 <strong>Sample answer shape:</strong> A summary of the document, with the assistant
 ready to answer follow-up questions about it.</p>
 <hr />
 <h3 id="read-row-2-50-of-my-kpi-tracker-spreadsheet">"Read row 2-50 of my KPI tracker spreadsheet."<a class="headerlink" href="#read-row-2-50-of-my-kpi-tracker-spreadsheet" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Reads a specific range from a Google Sheet.
 <strong>Connectors used:</strong> Drive.
-<strong>Behind the scenes:</strong> <code>read_sheet</code>.
+<strong>Behind the scenes:</strong> <code>drive_connector</code> action <code>read_sheet</code>.
 <strong>Sample answer shape:</strong> Tabular data from the requested range.</p>
 <hr />
 <h3 id="how-busy-is-my-calendar-this-week">"How busy is my calendar this week?"<a class="headerlink" href="#how-busy-is-my-calendar-this-week" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Calendar density - meeting hours, focus blocks,
 overcommitted days.
 <strong>Connectors used:</strong> Calendar.
-<strong>Behind the scenes:</strong> <code>list_my_calendar_events</code> over the week.
+<strong>Behind the scenes:</strong> <code>calendar_connector</code> action <code>list_my_calendar_events</code>
+over the week.
 <strong>Sample answer shape:</strong> Day-by-day meeting load with totals.</p>
 <hr />
 <h3 id="summarize-my-slack-workspace-activity">"Summarize my Slack workspace activity."<a class="headerlink" href="#summarize-my-slack-workspace-activity" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Top active channels, member count, recent volume.
 <strong>Connectors used:</strong> Slack.
-<strong>Behind the scenes:</strong> <code>get_slack_workspace_analytics</code>.
+<strong>Behind the scenes:</strong> <code>slack_connector</code> action <code>get_workspace_analytics</code>.
 <strong>Sample answer shape:</strong> Workspace topline plus top channels by
 activity.</p>
 <hr />
 <h3 id="search-slack-for-messages-about-topic">"Search Slack for messages about [topic]."<a class="headerlink" href="#search-slack-for-messages-about-topic" title="Anchor link to this section">&para;</a></h3>
 <p><strong>What this does:</strong> Cross-channel message search.
 <strong>Connectors used:</strong> Slack.
-<strong>Behind the scenes:</strong> <code>search_slack_messages</code>.
+<strong>Behind the scenes:</strong> <code>slack_connector</code> action <code>search_messages</code>.
 <strong>Sample answer shape:</strong> Matching messages with channel, user, and
 timestamp.</p>
 <p><em>From the <a href="https://github.com/CorpusIQ/corpusiq-docs/tree/main/hermes/prompts">Hermes Prompt Collection</a> - production prompts for AI agents. Powered by <a href="https://www.corpusiq.io">CorpusIQ</a>.</em></p>
