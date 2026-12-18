@@ -3,7 +3,7 @@ title: "Customer and CRM Prompts for Hermes Agent"
 description: "Prompt templates for customer data analysis, CRM operations, and business intelligence across HubSpot and LeadConnector pipelines."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/customer-and-crm/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-18"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
@@ -65,7 +65,7 @@ suggested save play.
 
 **What this does:** Searches your CRM for a person.
 **Connectors used:** HubSpot or LeadConnector.
-**Behind the scenes:** `search_hubspot_contacts` or
+**Behind the scenes:** `crm_connector` actions `search_hubspot_contacts` or
 `search_leadconnector_contacts`.
 **Sample answer shape:** Matching contacts with email, phone, company,
 and last-activity.

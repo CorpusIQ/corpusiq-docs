@@ -3,7 +3,7 @@ title: "Revenue and Finance Prompts for Hermes Agent"
 description: "Revenue and finance prompts for Hermes agents. Query ARR, MRR, churn, cash flow, and P&L from QuickBooks and Shopify."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/revenue-and-finance/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-18"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
@@ -45,7 +45,8 @@ line.
 **What this does:** Raw list of unpaid invoices past their due date,
 sorted by days overdue.
 **Connectors used:** QuickBooks.
-**Behind the scenes:** Direct `get_quickbooks_overdue_invoices` call.
+**Behind the scenes:** Direct `quickbooks_connector` action
+`get_overdue_invoices` call.
 **Sample answer shape:** Table of customer, invoice #, amount, due date,
 days overdue.
 
@@ -56,7 +57,7 @@ days overdue.
 **What this does:** Pulls the Profit & Loss report from QuickBooks for the
 prior month.
 **Connectors used:** QuickBooks.
-**Behind the scenes:** `get_quickbooks_profit_loss`.
+**Behind the scenes:** `quickbooks_connector` action `get_profit_loss`.
 **Sample answer shape:** Standard P&L - revenue lines, COGS, gross
 profit, operating expenses, net income.
 
@@ -67,7 +68,7 @@ profit, operating expenses, net income.
 **What this does:** Accounts receivable aging report - current, 30, 60,
 90+ buckets.
 **Connectors used:** QuickBooks.
-**Behind the scenes:** `get_quickbooks_ar_aging`.
+**Behind the scenes:** `quickbooks_connector` action `get_ar_aging`.
 **Sample answer shape:** Aging buckets with customer totals in each.
 
 ---
@@ -77,7 +78,7 @@ profit, operating expenses, net income.
 **What this does:** Accounts payable aging - bills coming due and
 overdue.
 **Connectors used:** QuickBooks.
-**Behind the scenes:** `get_quickbooks_ap_aging`.
+**Behind the scenes:** `quickbooks_connector` action `get_ap_aging`.
 **Sample answer shape:** Aging buckets, with vendors listed and urgency
 flagged.
 
