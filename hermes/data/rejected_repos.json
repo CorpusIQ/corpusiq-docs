@@ -16552,5 +16552,109 @@
   "rejected_at": "2026-12-17",
   "rejection_reason": "repo page not live (404)",
   "rejection_class": "dead"
+ },
+ {
+  "name": "Leisure-Auf1/Terence-Agent",
+  "url": "https://github.com/Leisure-Auf1/Terence-Agent",
+  "description": "Hermes Agent \u65e5\u5fd7\u4f53\u7cfb \u2014 error-registry, architecture-constraints, task-progress, skill-registry",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-07-13T05:01:20Z",
+  "category": "core",
+  "score": 49,
+  "tier": "REVIEW",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-07-13T05:03:16.999317+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-18",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "mickeyttsc/ekko-studio-fpk",
+  "url": "https://github.com/mickeyttsc/ekko-studio-fpk",
+  "description": "fnOS (\u98de\u725b) FPK packaging for Ekko Studio \u2014 auto-builds from two upstreams: EKKOLearnAI/ekko-studio (Web UI) + NousResearch/hermes-agent (bundled kernel source)",
+  "stars": 1,
+  "forks": 0,
+  "language": "Shell",
+  "topics": [],
+  "updated_at": "2026-10-15T15:52:52Z",
+  "category": "ui",
+  "score": 49,
+  "tier": "REVIEW",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-10-16T04:07:20.201189+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-18",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "thehaseebahmed/hermesgots",
+  "url": "https://github.com/thehaseebahmed/hermesgots",
+  "description": "Hermes Bots that got your back! A playful companion app for your Hermes Agent.",
+  "stars": 0,
+  "forks": 0,
+  "language": "TypeScript",
+  "topics": [
+   "hermes",
+   "hermes-agent",
+   "hermes-agent-plugin"
+  ],
+  "updated_at": "2026-10-20T04:57:36Z",
+  "category": "core",
+  "score": 49,
+  "tier": "REVIEW",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-10-20T05:00:35.779253+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-18",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
+ },
+ {
+  "name": "WilliamWang6586/hermes-skills",
+  "url": "https://github.com/WilliamWang6586/hermes-skills",
+  "description": "\u738b\u5b50\u6db5\u7684 Hermes Agent \u6280\u80fd\u5305\u5408\u96c6\uff0843 \u4e2a\u6280\u80fd\uff0c\u542b\u4e00\u952e\u5b89\u88c5\u811a\u672c\uff09",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-10-28T05:00:56Z",
+  "category": "core",
+  "score": 49,
+  "tier": "REVIEW",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "active_week",
+   "has_homepage"
+  ],
+  "near_duplicates": [
+   "ZeroPointRepo/awesome-hermes-skills",
+   "Undermybelt/hermes-skills-research",
+   "BBridgeers/hermes-skills"
+  ],
+  "discovered_at": "2026-10-28T05:00:58.967291+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-18",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
  }
 ]

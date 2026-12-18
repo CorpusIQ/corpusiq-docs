@@ -28467,5 +28467,96 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-17T11:37:15.793215+00:00"
+  },
+  {
+    "repo": "henryupdown-dev/dio-agent-cybersecurity-appsec-DESAFIO_DIO",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244915+00:00"
+  },
+  {
+    "repo": "zolkin/hermes-plugin-mykb",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244928+00:00"
+  },
+  {
+    "repo": "lesterppo/colab-llm-deploy",
+    "score": 35,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244931+00:00"
+  },
+  {
+    "repo": "eyaeya/xiaomi-central-hub-gateway-cli",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244933+00:00"
+  },
+  {
+    "repo": "StalkC/stalkchain-plugin",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244936+00:00"
+  },
+  {
+    "repo": "Ravishankar13072105/hermes-skills",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244937+00:00"
+  },
+  {
+    "repo": "zalodesk/zalodesk-mcp",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244939+00:00"
+  },
+  {
+    "repo": "Rikinshah787/open-skydive",
+    "score": 68,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244941+00:00"
+  },
+  {
+    "repo": "MihaiGabrielLaudoiu/homelab-agents-stack",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244943+00:00"
+  },
+  {
+    "repo": "telesherpa/telesherpa-hermes-plugin",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244945+00:00"
+  },
+  {
+    "repo": "GOXF/botark",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244946+00:00"
+  },
+  {
+    "repo": "huidegit2/Hermes-Agent-fnOS",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244948+00:00"
+  },
+  {
+    "repo": "Thecasualcosmonaut/hermes-agent-agents",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-18T11:38:24.244950+00:00"
   }
 ]
