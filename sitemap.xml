@@ -5641,6 +5641,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/listenbox-mcp</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/listinggood-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -9071,6 +9075,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december17-2026-night</loc>
          <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december18-2026-midday-supplement</loc>
+         <lastmod>2026-12-18</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december18-2026-midday</loc>
