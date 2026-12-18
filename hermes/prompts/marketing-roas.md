@@ -3,7 +3,7 @@ title: "Marketing and ROAS Prompts for Hermes Agent"
 description: "Marketing and ROAS prompts for Hermes agents: ad spend efficiency, true CAC, cross-channel performance, and campaign ROI."
 canonical: "https://www.corpusiq.io/docs/hermes/prompts/marketing-roas/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-17"
 tags: ["hermes prompt", "prompt engineering", "ai prompt"]
 
 ---
@@ -46,8 +46,8 @@ it.
 **What this does:** Cross-source correlation - does spend translate to
 traffic, and traffic to revenue, on a day-by-day basis?
 **Connectors used:** Google Ads, GA4.
-**Behind the scenes:** `correlate_ads_spend_vs_ga4_revenue` and
-`correlate_ads_spend_vs_ga4_sessions` cross-source tools.
+**Behind the scenes:** `cross_source_ads_connector` actions
+`correlate_spend_vs_ga4_revenue` and `correlate_spend_vs_ga4_sessions`.
 **Sample answer shape:** Daily spend vs sessions vs revenue, with a
 ROAS line at the bottom.
 
@@ -59,8 +59,8 @@ ROAS line at the bottom.
 not invent a "waste" threshold - it surfaces high-spend / low-conversion
 campaigns so you can judge.
 **Connectors used:** Google Ads.
-**Behind the scenes:** `list_google_ads_campaigns` +
-`get_google_ads_campaign_performance`.
+**Behind the scenes:** `google_ads_connector` actions `list_campaigns` +
+`get_campaign_performance`.
 **Sample answer shape:** Campaign table sorted by spend with conversions,
 CTR, CPC, and conversion rate.
 
@@ -71,7 +71,7 @@ CTR, CPC, and conversion rate.
 **What this does:** Pulls the Google Ads search terms report - the queries
 your keywords matched on. Reveals negative-keyword opportunities.
 **Connectors used:** Google Ads.
-**Behind the scenes:** `get_google_ads_search_terms`.
+**Behind the scenes:** `google_ads_connector` action `get_search_terms`.
 **Sample answer shape:** Top search terms with impressions, clicks, cost,
 and conversions.
 
@@ -82,7 +82,7 @@ and conversions.
 **What this does:** Account-level Meta (Facebook + Instagram) summary - 
 spend, impressions, reach, frequency, CPM, CPC, conversions.
 **Connectors used:** Meta Ads.
-**Behind the scenes:** `get_facebook_account_insights`.
+**Behind the scenes:** `meta_ads_connector` action `get_facebook_account_insights`.
 **Sample answer shape:** Headline metrics table for the window.
 
 ---
@@ -91,7 +91,7 @@ spend, impressions, reach, frequency, CPM, CPC, conversions.
 
 **What this does:** Per-campaign breakdown ranked by return.
 **Connectors used:** Meta Ads.
-**Behind the scenes:** `list_facebook_campaigns` +
+**Behind the scenes:** `meta_ads_connector` actions `list_facebook_campaigns` +
 `get_facebook_campaign_insights`.
 **Sample answer shape:** Campaign list sorted by ROAS.
 
@@ -101,8 +101,9 @@ spend, impressions, reach, frequency, CPM, CPC, conversions.
 
 **What this does:** Age/gender breakdown for Meta and Google Ads.
 **Connectors used:** Meta Ads, Google Ads.
-**Behind the scenes:** `get_facebook_age_gender_insights` +
-`get_google_ads_age_gender_performance`.
+**Behind the scenes:** `meta_ads_connector` action
+`get_facebook_age_gender_insights` + `google_ads_connector` action
+`get_age_gender_performance`.
 **Sample answer shape:** Age-gender grid with spend and conversions.
 
 ---
@@ -112,8 +113,8 @@ spend, impressions, reach, frequency, CPM, CPC, conversions.
 **What this does:** TikTok organic - followers, top videos, total views
 and engagement.
 **Connectors used:** TikTok.
-**Behind the scenes:** `get_tiktok_account_analytics`,
-`get_tiktok_video_analytics`.
+**Behind the scenes:** `tiktok_connector` actions `get_account_analytics`,
+`get_video_analytics`.
 **Sample answer shape:** Account totals and a top-10 video list.
 
 ---
@@ -123,7 +124,7 @@ and engagement.
 **What this does:** GA4 acquisition report - channels, sources, mediums
 sorted by sessions and conversions.
 **Connectors used:** GA4.
-**Behind the scenes:** `run_ga4_report`.
+**Behind the scenes:** `ga4_connector` action `run_report`.
 **Sample answer shape:** Source/medium table with sessions, users,
 engagement, conversions.
 
