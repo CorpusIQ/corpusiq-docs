@@ -11,7 +11,13 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 18, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+> > **Last updated:** December 18, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog).
+
+## 🆕 December 18, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 0 Feed Cards, 1 Guide)
+
+Fired on the **11:00 MST** tick, one hour after the **10:01 MST** midday capture. The index names **21** maps and **19** are server-bearing; all answered **200** for the same **48,687** `<loc>` rows (shards **48,416**, priority **256**, remote **15**; **48,672** under `/servers/`), every per-map distinct count identical to the midday capture, and the locale- and fragment-normalised key set at **33,278 on both bases**: **0 additions, 0 removals**; **0** `lastmod` rows at or after the **17:01Z** cutoff (newest **2026-12-18T15:16:39Z**). The feed answered **200** at **150,650 bytes** with **37** slugs on both reads (0 in, 0 out), and the queue ran **#10174**, one filing.
+
+- [Listenbox MCP - Podcast Hosting for YouTube Creators](/hermes/mcp/servers/external/listenbox-mcp/) - **twenty-nine OAuth 2.1 tools manage podcasts, episodes, RSS imports, collaborators and IAB-aligned download analytics from chat.** Measured: keyless `initialize` **200** on **2025-06-18** as `listenbox` **1.0.2**; `tools/list` **29** tools (12 read-only, 17 write, 15 destructive); unauthenticated `tools/call` **401** with `WWW-Authenticate` naming the protected-resource metadata and scopes `listenbox:read` `listenbox:write`; authorization-server document with PKCE **S256** and a `registration_endpoint`; registry `app.listenbox/mcp` **1.0.2** `isLatest`; repo GPL-3.0.
 
 ## 🆕 December 18, 2026 - Midday (12 Directory Additions, 2 Removed, 3 Feed Cards, 5 Guides)
 
