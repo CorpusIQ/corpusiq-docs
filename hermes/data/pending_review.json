@@ -2380,7 +2380,7 @@
       "hugocarreira/agentrc"
     ],
     "discovered_at": "2026-06-18T07:05:30.665752+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "leoncanales23/hermes-agent",
@@ -3437,7 +3437,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-06-19T06:04:06.868936+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Spencerx/hermes-agent",
@@ -4448,7 +4448,7 @@
       "hugocarreira/agentrc"
     ],
     "discovered_at": "2026-06-20T05:01:02.821849+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "arthaschan/job-cv-apply",
@@ -6746,7 +6746,7 @@
       "Panoramar8046/hermes-agent-metaharness"
     ],
     "discovered_at": "2026-06-24T05:06:11.162702+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "monah-studio/WeChatHermes",
@@ -7089,7 +7089,7 @@
       "awesome-hermes-agent"
     ],
     "discovered_at": "2026-06-24T07:02:01.476048+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "caesaryin2026/hermes-news",
@@ -7611,7 +7611,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-06-25T07:04:25.888360+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "scorion1750/hermes-agent",
@@ -8480,7 +8480,7 @@
       "awesome-hermes-agent"
     ],
     "discovered_at": "2026-06-26T07:04:07.943896+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "baohaoxiang/codex-email-wechat-operator-skill",
@@ -8923,7 +8923,7 @@
       "tale-project/tale"
     ],
     "discovered_at": "2026-06-27T08:01:59.326080+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "darvax/coolify-hermes-agent-arm64",
@@ -12162,7 +12162,7 @@
       "AVIDS2/memorix"
     ],
     "discovered_at": "2026-07-02T05:01:17.939297+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "KevinUnk/jarvis-hermes-ui",
@@ -15029,7 +15029,7 @@
       "ruvnet/metaharness"
     ],
     "discovered_at": "2026-07-13T05:04:34.622651+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "mogilventures/mogil-bench",
@@ -16741,7 +16741,7 @@
       "awesome-hermes-agent"
     ],
     "discovered_at": "2026-07-15T05:09:15.803427+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Jb8777/hermes-agent",
@@ -19699,7 +19699,7 @@
       "zcweah1981/awesome-hermes-agent-zh"
     ],
     "discovered_at": "2026-07-18T05:03:03.738314+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "N4N-LABS/n4n-hermes",
@@ -21864,7 +21864,7 @@
       "Intelligent-Internet/zenith"
     ],
     "discovered_at": "2026-07-20T07:06:12.826048+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "SeerBench/hermes-multiuser-web-service",
@@ -22931,7 +22931,7 @@
       "zcweah1981/awesome-hermes-agent-zh"
     ],
     "discovered_at": "2026-07-21T07:05:18.441447+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "sbrejnev988-coder/hermes-omnicouncil",
@@ -24059,7 +24059,7 @@
       "Anil-matcha/awesome-hermes-agent"
     ],
     "discovered_at": "2026-07-22T07:05:41.531588+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "somarimapps/tokenwise",
@@ -24318,7 +24318,7 @@
       "Anil-matcha/awesome-hermes-agent"
     ],
     "discovered_at": "2026-07-23T05:03:40.156915+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "batumilove/hermes-agent",
@@ -24464,7 +24464,7 @@
       "kaankacar/stellar-agent-kit"
     ],
     "discovered_at": "2026-07-23T06:06:45.420060+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "fangliquanflq/hermes-agent",
@@ -24840,7 +24840,7 @@
       "ruvnet/ruflo"
     ],
     "discovered_at": "2026-07-23T08:03:41.623146+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "zjdCander/gbrain",
@@ -25329,7 +25329,7 @@
     ],
     "near_duplicates": [],
     "discovered_at": "2026-07-24T07:04:01.991335+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "later0day/hermes-agent",
@@ -26095,7 +26095,7 @@
       "Anil-matcha/awesome-hermes-agent"
     ],
     "discovered_at": "2026-07-25T07:03:50.174354+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "sheldon-im/hermes-webui",
@@ -26773,7 +26773,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-07-26T06:03:17.979684+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "chuanqi87/appgraph",
@@ -26821,7 +26821,7 @@
       "Javis603/token-monitor"
     ],
     "discovered_at": "2026-07-26T06:03:20.982654+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Th0rgal/hermes-agent",
@@ -29081,7 +29081,7 @@
       "Anil-matcha/awesome-hermes-agent"
     ],
     "discovered_at": "2026-07-29T06:03:18.571400+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "HgFinance/multi_agent",
@@ -29248,7 +29248,7 @@
       "liaohch3/claude-tap"
     ],
     "discovered_at": "2026-07-29T07:06:05.586941+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "naufil601/hermes-agent",
@@ -29352,7 +29352,7 @@
       "Anil-matcha/awesome-hermes-agent"
     ],
     "discovered_at": "2026-07-29T07:06:11.592919+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "FlexNetOS/hermes-agent",
@@ -31669,7 +31669,7 @@
       "liaohch3/claude-tap"
     ],
     "discovered_at": "2026-08-10T16:51:48.249672+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "kingofqueens6ix/continuity-bureau",
@@ -35068,7 +35068,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-12T08:11:02.298975+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "runzhliu/aik8s",
@@ -35761,7 +35761,7 @@
       "pyrate-llama/hermes-ui"
     ],
     "discovered_at": "2026-08-13T07:06:29.072203+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Dave1524/Hermes_Agent_Workforce_Praetorium",
@@ -37007,7 +37007,7 @@
       "aivrar/portable-hermes-agent"
     ],
     "discovered_at": "2026-08-14T08:05:59.267109+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "prateekrajgautam/hermes-agent-docker",
@@ -39372,7 +39372,7 @@
       "MemTensor/memmy-agent"
     ],
     "discovered_at": "2026-08-17T07:08:04.836994+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "perspective0labs/hermes-cursor-provider",
@@ -39636,7 +39636,7 @@
       "NousResearch/hermes-agent"
     ],
     "discovered_at": "2026-08-17T07:10:25.091173+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "kkangg1/hermes-agent",
@@ -39794,7 +39794,7 @@
       "ahmadrosid/nakama"
     ],
     "discovered_at": "2026-08-17T08:04:46.230250+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "grayhatdevelopers/vidxp",
@@ -42328,7 +42328,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-20T08:05:12.036386+00:00",
-    "status": "approved",
+    "status": "rejected",
     "decided_at": "2026-12-04T11:39:10Z"
   },
   {
@@ -42358,7 +42358,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-20T08:05:15.038572+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "SuperInstance/cns-bridge",
@@ -46907,7 +46907,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-26T06:04:49.861120+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "monthop-gmail/hermes-line-bot",
@@ -47951,7 +47951,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-08-27T06:03:48.265733+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "dacoolbaby/hermes-agent-issue-94248-evidence",
@@ -48708,7 +48708,7 @@
       "uzairansaruzi/hermex"
     ],
     "discovered_at": "2026-08-28T05:04:39.701499+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Atabak-Nikouseresht/hermes-crypto-lab",
@@ -48793,7 +48793,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-08-28T06:03:58.419461+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "x-cmd-install/claude-tap",
@@ -52173,7 +52173,7 @@
       "kkllxy/hermes-web-ui"
     ],
     "discovered_at": "2026-09-01T05:03:07.982960+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "WanderleeDev/my-hermes-profile-telegram",
@@ -55580,7 +55580,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-09-06T08:04:40.998174+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "madao002/hermes-agent",
@@ -60187,7 +60187,7 @@
       "pyrate-llama/hermes-ui"
     ],
     "discovered_at": "2026-09-13T05:02:45.933721+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "joyanes97/agentic-stack",
@@ -61223,7 +61223,7 @@
       "aivrar/portable-hermes-agent"
     ],
     "discovered_at": "2026-09-15T06:02:35.262585+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "tripplen23/hermes-agent",
@@ -62028,7 +62028,7 @@
       "vivekchand/clawmetry"
     ],
     "discovered_at": "2026-09-16T06:02:48.550619+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "PabloJustDevelops/hermes-skills-windows",
@@ -63349,7 +63349,7 @@
       "aivrar/portable-hermes-agent"
     ],
     "discovered_at": "2026-09-28T07:06:19.612538+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "dlaszlo/llm-school-notes-template",
@@ -65891,7 +65891,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-10-01T04:01:26.898160+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "postscarcityai/yuigui",
@@ -69288,7 +69288,7 @@
       "kaishi00/hermes-conduit"
     ],
     "discovered_at": "2026-10-05T10:02:51.301870+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "whillans/nanoflux",
@@ -71592,7 +71592,7 @@
       "HuangYuChuh/ComfyUI_Skills_OpenClaw"
     ],
     "discovered_at": "2026-10-12T10:04:46.189663+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "itsfedor/esl-automation-suite",
@@ -78510,7 +78510,7 @@
       "rexleimo/aios"
     ],
     "discovered_at": "2026-10-22T04:01:22.439752+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "proinworks/dongryo-integrations",
@@ -80531,7 +80531,7 @@
       "pyrate-llama/hermes-ui"
     ],
     "discovered_at": "2026-10-24T10:01:34.505132+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "aurorals1/claude-mem",
@@ -84481,7 +84481,7 @@
       "homarr-labs/dashboard-icons"
     ],
     "discovered_at": "2026-10-30T10:02:41.399604+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Astoltzweb/hermes-console",
@@ -84978,7 +84978,7 @@
       "bablobanov/hermes-agent-telegram-dashboard"
     ],
     "discovered_at": "2026-10-31T05:01:18.401894+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "tsrman/AurumAI",
@@ -88296,7 +88296,7 @@
       "bablobanov/hermes-agent-telegram-dashboard"
     ],
     "discovered_at": "2026-11-06T10:01:30.726571+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "Sumukh047/Hermes-Celestia",
@@ -112753,7 +112753,7 @@
       "mooyeali/hermes-agent-service"
     ],
     "discovered_at": "2026-12-11T11:34:58.982905+00:00",
-    "status": "approved"
+    "status": "rejected"
   },
   {
     "name": "paazuuu/hermes-agent",
