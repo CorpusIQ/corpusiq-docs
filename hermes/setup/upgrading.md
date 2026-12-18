@@ -3,7 +3,7 @@ title: "Upgrading Hermes Agent - Breaking Changes and Migration"
 description: "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step."
 category: setup
 tags: [hermes-agent, upgrade, migration, breaking-changes, release-notes, browser-tools]
-last_updated: 2026-12-10
+last_updated: 2026-12-18
 canonical: "https://www.corpusiq.io/docs/hermes/setup/upgrading/"
 robots: "index,follow"
 
@@ -100,6 +100,24 @@ The older signature scheme covered the request body only, so a captured body cou
 ### Which slash command replaced /reload-mcp?
 
 `/reload mcp`. The same consolidation turned `/reload-skills` into `/reload skills` and folded `/heartbeat` into `/loop`, and `/reload` on its own reloads both MCP servers and skills. A retired spelling still works: it replies with the new form rather than raising an error, which is why a stale script can look healthy while teaching a command that no longer appears in help.
+
+## Patch windows after v1.0.0
+
+The patch releases in the v1.0 line change nothing in a config file and rename no command. Three of them carry a one-time step - two for a Windows desktop install and one for Hermes Cloud mobile setup - and the rest are ordinary rollups. A machine on v1.0.0 can go straight to the newest v1.0.x patch.
+
+| Release | What it changes for an install you already run | What to do |
+|---|---|---|
+| v1.0.1 | Patch rollup of roughly 311 pull requests since v1.0.0 for the CLI and installers, the Microsoft Store app, Docker and Hermes Cloud | Nothing beyond the normal update; the desktop builds shipped in v1.0.2 |
+| v1.0.2 | Ships the desktop builds v1.0.1 left out - the macOS app, the Windows installers and the Linux AppImages - plus the fixes merged since | On the desktop app, jump straight to v1.0.2 |
+| v1.0.3 | Patch rollup of roughly 372 pull requests since v1.0.2; in-app updates now drain the gateway themselves | On a Windows Store-style install at v1.0.0-v1.0.2, the in-app update fails while the gateway runs with error 0x80073D02: leave the update window open, end the Hermes gateway (`python.exe`) in Task Manager, then click Update |
+| v1.0.4 | Patch rollup of roughly 146 pull requests since v1.0.3 | A Windows desktop app updating from v1.0.3 has to open Hermes again from Start after the update finishes - the v1.0.3 updater installs v1.0.4 but cannot reopen it |
+| v1.0.5 | Patch rollup of 358 pull requests since v1.0.4, plus named SSH machines as agent devices and the `hermes machines` command | Nothing beyond the normal update |
+| v1.0.6 | Keeps Hermes Cloud mobile push notifications connected after pairing, and announces when Hermes has recovered from a crash | On Hermes Cloud, retry mobile setup once the gateway is on v1.0.6 |
+| v1.0.7 | Patch rollup of 148 pull requests since v1.0.6 | Nothing beyond the normal update |
+
+### Why did the Windows desktop update fail on v1.0.0 to v1.0.2?
+
+The Microsoft Store-style Windows app on v1.0.0 through v1.0.2 cannot install an in-app update while the background gateway is running: the update stops with error 0x80073D02. Click **Update now**, and when it fails leave the "Update Hermes Agent?" window open, end the Hermes gateway (`python.exe`) in Task Manager, then click **Update** again. From v1.0.3 the updater drains the gateway itself, so this is a one-time step for a Windows install still on the v1.0.0-v1.0.2 line.
 
 ## Patch windows after v0.23.0
 
