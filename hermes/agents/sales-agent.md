@@ -8,7 +8,7 @@ tags:
   - lead-qualification
   - crm-automation
   - ai-sales-assistant
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 canonical: "https://www.corpusiq.io/docs/hermes/agents/sales-agent/"
 robots: "index,follow"
 
