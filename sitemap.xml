@@ -5509,6 +5509,10 @@
          <lastmod>2026-12-15</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/labtestinsight-mcp</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/landlens-one-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -5531,6 +5535,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/lavox-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/lawfulweb-mcp</loc>
+         <lastmod>2026-12-18</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/lawstronaut-mcp</loc>
@@ -7793,6 +7801,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/strong-tower-freight-mcp</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stymie-golf-mcp</loc>
          <lastmod>2026-12-16</lastmod>
     </url>
@@ -9075,6 +9087,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december17-2026-night</loc>
          <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december18-2026-evening</loc>
+         <lastmod>2026-12-18</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december18-2026-midday-supplement</loc>
@@ -10594,7 +10610,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/upgrading</loc>
-         <lastmod>2026-12-10</lastmod>
+         <lastmod>2026-12-18</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/windows-wsl</loc>

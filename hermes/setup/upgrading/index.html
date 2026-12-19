@@ -111,8 +111,8 @@
     "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.",
     "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading",
     
-    "datePublished": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-12-10">
+  <meta name="last-updated" content="2026-12-18">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-10", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-18", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Setup", "item": "https://www.corpusiq.io/docs/hermes/setup"}, {"@type": "ListItem", "position": 4, "name": "Upgrading Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}]}</script>
 </head>
   
@@ -12722,6 +12722,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#patch-windows-after-v100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch windows after v1.0.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Patch windows after v1.0.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-did-the-windows-desktop-update-fail-on-v100-to-v102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did the Windows desktop update fail on v1.0.0 to v1.0.2?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#patch-windows-after-v0230" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15177,6 +15205,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#patch-windows-after-v100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch windows after v1.0.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Patch windows after v1.0.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-did-the-windows-desktop-update-fail-on-v100-to-v102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did the Windows desktop update fail on v1.0.0 to v1.0.2?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#patch-windows-after-v0230" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15544,6 +15600,56 @@
 <p>The older signature scheme covered the request body only, so a captured body could be replayed. v1.0.0 requires <code>X-Webhook-Signature-V2</code> and <code>X-Webhook-Timestamp</code> together and rejects the body-only header with a 401, loopback included. Generic webhook senders need the two new headers; GitHub and Linear keep their own signature headers and need nothing.</p>
 <h3 id="which-slash-command-replaced-reload-mcp">Which slash command replaced /reload-mcp?<a class="headerlink" href="#which-slash-command-replaced-reload-mcp" title="Anchor link to this section">&para;</a></h3>
 <p><code>/reload mcp</code>. The same consolidation turned <code>/reload-skills</code> into <code>/reload skills</code> and folded <code>/heartbeat</code> into <code>/loop</code>, and <code>/reload</code> on its own reloads both MCP servers and skills. A retired spelling still works: it replies with the new form rather than raising an error, which is why a stale script can look healthy while teaching a command that no longer appears in help.</p>
+<h2 id="patch-windows-after-v100">Patch windows after v1.0.0<a class="headerlink" href="#patch-windows-after-v100" title="Anchor link to this section">&para;</a></h2>
+<p>The patch releases in the v1.0 line change nothing in a config file and rename no command. Three of them carry a one-time step - two for a Windows desktop install and one for Hermes Cloud mobile setup - and the rest are ordinary rollups. A machine on v1.0.0 can go straight to the newest v1.0.x patch.</p>
+<table>
+<thead>
+<tr>
+<th>Release</th>
+<th>What it changes for an install you already run</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v1.0.1</td>
+<td>Patch rollup of roughly 311 pull requests since v1.0.0 for the CLI and installers, the Microsoft Store app, Docker and Hermes Cloud</td>
+<td>Nothing beyond the normal update; the desktop builds shipped in v1.0.2</td>
+</tr>
+<tr>
+<td>v1.0.2</td>
+<td>Ships the desktop builds v1.0.1 left out - the macOS app, the Windows installers and the Linux AppImages - plus the fixes merged since</td>
+<td>On the desktop app, jump straight to v1.0.2</td>
+</tr>
+<tr>
+<td>v1.0.3</td>
+<td>Patch rollup of roughly 372 pull requests since v1.0.2; in-app updates now drain the gateway themselves</td>
+<td>On a Windows Store-style install at v1.0.0-v1.0.2, the in-app update fails while the gateway runs with error 0x80073D02: leave the update window open, end the Hermes gateway (<code>python.exe</code>) in Task Manager, then click Update</td>
+</tr>
+<tr>
+<td>v1.0.4</td>
+<td>Patch rollup of roughly 146 pull requests since v1.0.3</td>
+<td>A Windows desktop app updating from v1.0.3 has to open Hermes again from Start after the update finishes - the v1.0.3 updater installs v1.0.4 but cannot reopen it</td>
+</tr>
+<tr>
+<td>v1.0.5</td>
+<td>Patch rollup of 358 pull requests since v1.0.4, plus named SSH machines as agent devices and the <code>hermes machines</code> command</td>
+<td>Nothing beyond the normal update</td>
+</tr>
+<tr>
+<td>v1.0.6</td>
+<td>Keeps Hermes Cloud mobile push notifications connected after pairing, and announces when Hermes has recovered from a crash</td>
+<td>On Hermes Cloud, retry mobile setup once the gateway is on v1.0.6</td>
+</tr>
+<tr>
+<td>v1.0.7</td>
+<td>Patch rollup of 148 pull requests since v1.0.6</td>
+<td>Nothing beyond the normal update</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-did-the-windows-desktop-update-fail-on-v100-to-v102">Why did the Windows desktop update fail on v1.0.0 to v1.0.2?<a class="headerlink" href="#why-did-the-windows-desktop-update-fail-on-v100-to-v102" title="Anchor link to this section">&para;</a></h3>
+<p>The Microsoft Store-style Windows app on v1.0.0 through v1.0.2 cannot install an in-app update while the background gateway is running: the update stops with error 0x80073D02. Click <strong>Update now</strong>, and when it fails leave the "Update Hermes Agent?" window open, end the Hermes gateway (<code>python.exe</code>) in Task Manager, then click <strong>Update</strong> again. From v1.0.3 the updater drains the gateway itself, so this is a one-time step for a Windows install still on the v1.0.0-v1.0.2 line.</p>
 <h2 id="patch-windows-after-v0230">Patch windows after v0.23.0<a class="headerlink" href="#patch-windows-after-v0230" title="Anchor link to this section">&para;</a></h2>
 <p>Not every useful change is a breaking one. The patch releases in the v0.23 line are listed below with what each changes for an existing install and any action attached. All of them are included in v1.0.0, so a machine moving from v0.22 or v0.23 to 1.0 takes this table and the v1.0.0 section together.</p>
 <table>
