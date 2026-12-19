@@ -10676,9 +10676,9 @@ Hermes Agent plugin for the Telesherpa ontology platform: agent-guide skill and 
 ### zolkin/hermes-plugin-mykb
 ⭐ **0** · `Python` · [github.com/zolkin/hermes-plugin-mykb](https://github.com/zolkin/hermes-plugin-mykb)
 
-Hermes Agent plugin: /mykb slash command — kanban board, cards and attachments read locally, mid-turn, no agent call
+Hermes Agent plugin: /mykb slash command - kanban board, cards and attachments read locally, mid-turn, no agent call
 
-**Key capabilities:** Hermes Agent plugin: /mykb slash command — kanban board, cards and attachments read locally, mid-turn, no agent call
+**Key capabilities:** Hermes Agent plugin: /mykb slash command - kanban board, cards and attachments read locally, mid-turn, no agent call
 
 ---
 
@@ -10732,9 +10732,9 @@ OpenTelemetry plugins for every coding agent, in the Agent Plugins format - a ma
 ### eyaeya/xiaomi-central-hub-gateway-cli
 ⭐ **145** · `TypeScript` · [github.com/eyaeya/xiaomi-central-hub-gateway-cli](https://github.com/eyaeya/xiaomi-central-hub-gateway-cli)
 
-xgg · 小米米家云端直控 × 中枢自动化 双栈全面 CLI —— 用 Codex / 小豆 / 豆包 / 千问 / WorkBuddy / 小龙虾 / Hermes  等 AI Agent 驱动你的米家设备和网关，以自然语言方式控制、编写、排查智能家居自动化流程。
+xgg · 小米米家云端直控 × 中枢自动化 双栈全面 CLI - - 用 Codex / 小豆 / 豆包 / 千问 / WorkBuddy / 小龙虾 / Hermes 等 AI Agent 驱动你的米家设备和网关，以自然语言方式控制、编写、排查智能家居自动化流程。
 
-**Key capabilities:** xgg · 小米米家云端直控 × 中枢自动化 双栈全面 CLI —— 用 Codex / 小豆 / 豆包 / 千问 / WorkBuddy / 小龙虾 / Hermes  等 AI Agent 驱动你的米家设备和网关，以自然语言方式控制、编
+**Key capabilities:** xgg · 小米米家云端直控 × 中枢自动化 双栈全面 CLI - - 用 Codex / 小豆 / 豆包 / 千问 / WorkBuddy / 小龙虾 / Hermes 等 AI Agent 驱动你的米家设备和网关，以自然语言方式控制、编
 
 ---
 
