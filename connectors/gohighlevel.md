@@ -1,7 +1,7 @@
 ---
 title: "GoHighLevel (LeadConnector) - CorpusIQ Docs"
-description: "If you run an agency or service business on GoHighLevel, this is where contacts, pipelines, appointments, and payments all converge. Connecting it let."
-last_updated: "2026-12-10"
+description: "GoHighLevel (LeadConnector) connects contacts, pipelines, appointments and payments so CorpusIQ answers agency questions from one view."
+last_updated: "2026-12-19"
 ---
 # GoHighLevel (LeadConnector)
 
@@ -44,6 +44,15 @@ CorpusIQ never sends messages, books appointments, or charges customers.
 - **"Location not authorized"** - During OAuth you may have picked the wrong sub-account. Disconnect and reconnect to choose the right one.
 - **No conversations found** - The conversations API requires the `conversations.readonly` scope; reconnect to refresh scopes if you connected before that scope was added.
 - **Empty pipeline** - Make sure your opportunities live in the location you authorized, not a sibling sub-account.
+
+## See also
+
+- [HubSpot](hubspot.md) - contacts, deals and companies for your CRM.
+- [Close](close.md) - leads, opportunities and sales rep activity.
+- [Connect GoHighLevel to ChatGPT](../connect-gohighlevel-to-chatgpt.md) - the same records asked in plain English from ChatGPT.
+- [Connect GoHighLevel to Claude](../connect-gohighlevel-to-claude.md) - contacts and pipeline inside a Claude conversation.
+- [Connect GoHighLevel to Perplexity](../connect-gohighlevel-to-perplexity.md) - agency CRM data beside Perplexity's public answer.
+- [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 
 <!-- DOC-GAP: No internal SETUP doc exists. Setup steps inferred from registry + vendor public docs. Verify before publish. -->
 ---

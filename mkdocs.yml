@@ -190,6 +190,7 @@ nav:
   - Connect Axonaut to ChatGPT: connect-axonaut-to-chatgpt.md
   - Connect GunBroker to ChatGPT: connect-gunbroker-to-chatgpt.md
   - Connect Postscript to ChatGPT: connect-postscript-to-chatgpt.md
+  - Connect GoHighLevel to ChatGPT: connect-gohighlevel-to-chatgpt.md
 - Claude Integrations:
   - Connect Shopify to Claude: connect-shopify-to-claude.md
   - Connect QuickBooks to Claude: connect-quickbooks-to-claude.md
@@ -240,6 +241,7 @@ nav:
   - Connect Axonaut to Claude: connect-axonaut-to-claude.md
   - Connect GunBroker to Claude: connect-gunbroker-to-claude.md
   - Connect Postscript to Claude: connect-postscript-to-claude.md
+  - Connect GoHighLevel to Claude: connect-gohighlevel-to-claude.md
 - Perplexity Integrations:
   - Connect QuickBooks to Perplexity: connect-quickbooks-to-perplexity.md
   - Connect Shopify to Perplexity: connect-shopify-to-perplexity.md
@@ -291,6 +293,7 @@ nav:
   - Connect Axonaut to Perplexity: connect-axonaut-to-perplexity.md
   - Connect GunBroker to Perplexity: connect-gunbroker-to-perplexity.md
   - Connect Postscript to Perplexity: connect-postscript-to-perplexity.md
+  - Connect GoHighLevel to Perplexity: connect-gohighlevel-to-perplexity.md
 - Business AI Use Cases:
   - AI for Business Intelligence: ai-for-business-intelligence.md
   - AI for Financial Analysis: ai-for-financial-analysis.md

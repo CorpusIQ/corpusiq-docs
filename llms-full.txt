@@ -12933,6 +12933,445 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
+# How to Connect GoHighLevel to ChatGPT with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-gohighlevel-to-chatgpt
+
+
+# How to Connect GoHighLevel to ChatGPT with CorpusIQ MCP
+
+A GoHighLevel sub-account holds the daily life of an agency: contacts, pipeline opportunities, calendar appointments, conversation threads and payment orders. The questions about them - which stage deals sit in, which appointments are booked this week, what was collected last month - get answered somewhere else, usually after an export. **Connecting GoHighLevel to ChatGPT through CorpusIQ MCP** lets the assistant read those records directly, so the answer arrives with the contact or the opportunity behind it instead of a rebuilt count.
+
+Direct MCP retrieval is read-only and does not retain raw customer files or full connector response payloads; operational query logs are retained for up to 30 days.
+
+## What Questions Can You Ask?
+
+- "How many opportunities are in my pipeline?"
+- "Show me appointments booked this week."
+- "Find the conversation thread with Jane Doe."
+- "List payments collected in the last 30 days."
+- "What forms do I have set up?"
+- "Which contacts are tagged as a new lead?"
+
+## FAQ: Common Questions
+
+<details>
+<summary><strong>Is this read-only?</strong></summary>
+
+Yes. The connector reads your location details, contacts, opportunities, calendars, appointments, conversations, payments and forms. It never sends messages, books appointments or charges customers.
+</details>
+
+<details>
+<summary><strong>How does the connection authenticate?</strong></summary>
+
+With GoHighLevel's OAuth flow. In CorpusIQ, open Dashboard then Connectors, click Connect on GoHighLevel, sign in, and pick the sub-account (location) you want CorpusIQ to read.
+</details>
+
+<details>
+<summary><strong>What does ChatGPT actually receive?</strong></summary>
+
+The records that answer the question: location details (name, address, phone, timezone, plan), contacts with their custom fields and tags, opportunities with their pipeline stage, calendars and appointments with date filters, conversation threads with their full message history, payment orders and the forms configured in the location.
+</details>
+
+<details>
+<summary><strong>Why does the connection say "Location not authorized"?</strong></summary>
+
+During OAuth you may have picked the wrong sub-account. Disconnect and reconnect to choose the right one.
+</details>
+
+<details>
+<summary><strong>Why are conversations missing?</strong></summary>
+
+The conversations API requires the `conversations.readonly` scope. If you connected before that scope was added, reconnect to refresh the connection.
+</details>
+
+<details>
+<summary><strong>Why is my pipeline empty?</strong></summary>
+
+Make sure your opportunities live in the location you authorized, not a sibling sub-account.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Contacts, opportunities, appointments and payments are read when you ask, so a record created a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational query logs may persist for up to 30 days. See our [security documentation](../security/) for the detail.
+</details>
+
+## How It Works
+
+1. You connect GoHighLevel in CorpusIQ with its OAuth flow and pick a sub-account (location).
+2. You add the CorpusIQ MCP server to ChatGPT. See the [Quick Start guide](quick-start.md).
+3. ChatGPT discovers the GoHighLevel tools and calls them when a question needs CRM data.
+4. Answers name the records they came from, so a count can be checked against GoHighLevel itself.
+
+## Setup Guide
+
+1. **Sign up** at [corpusiq.io](https://www.corpusiq.io). The 30-day trial needs no credit card.
+2. **Connect GoHighLevel.** In the CorpusIQ dashboard, open Connectors, find GoHighLevel (LeadConnector), click Connect, sign in, and choose the sub-account (location) you want CorpusIQ to read.
+3. **Connect ChatGPT.** Add the CorpusIQ MCP server per the [Quick Start guide](quick-start.md).
+4. **Verify.** Ask "how many opportunities are in my pipeline" and compare the number against GoHighLevel.
+5. **Explore.** Then ask the question that used to take an export: which appointments were booked this week.
+
+## Related Pages
+
+- [GoHighLevel connector reference](connectors/gohighlevel.md) - what is visible and what to check when it is not
+- [Connect GoHighLevel to Claude](connect-gohighlevel-to-claude.md) - the same records inside a Claude conversation
+- [Connect GoHighLevel to Perplexity](connect-gohighlevel-to-perplexity.md) - agency CRM data beside Perplexity's public answer
+- [Connect HubSpot to ChatGPT](connect-hubspot-to-chatgpt.md) - CRM contacts, deals and companies
+- [Connect Close to ChatGPT](connect-close-to-chatgpt.md) - leads, opportunities and sales rep activity
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+- [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup
+- [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - the operating argument
+
+**Next steps:** [Start a free 30-day trial and connect GoHighLevel](https://www.corpusiq.io/connect/gohighlevel-with-chatgpt?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-gohighlevel-to-chatgpt)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+# How to Connect GoHighLevel to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-gohighlevel-to-claude
+
+
+# How to Connect GoHighLevel to Claude with CorpusIQ MCP
+
+Contacts, pipeline opportunities, appointments, conversations and payment orders for an agency sub-account all live in GoHighLevel. The questions about them get asked somewhere else, usually after someone exports a list and rebuilds what the account already knows. Connecting GoHighLevel to Claude through CorpusIQ MCP puts those records in the conversation, so the answer arrives with the contact or the opportunity behind it.
+
+### Why Connect GoHighLevel to Claude?
+
+- **Pipeline health in one question.** How many opportunities are open, and which stage they sit in.
+- **Appointments without a calendar click.** Appointments booked this week, or within a date range.
+- **Conversation history.** Find a thread and read the full message history across SMS, email and calls.
+- **Payments and forms.** What was collected in a period, and which forms the location runs.
+- **Contacts on demand.** Search by name, email or phone, with custom fields and tags.
+- **Read path only.** Claude can read CRM records. It never sends messages, books appointments or charges customers.
+
+### How It Works
+
+1. **Connect GoHighLevel to CorpusIQ** through its OAuth flow, picking the sub-account (location) you want read.
+2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+3. **Ask about the account** as you would ask a colleague who has the screens open.
+4. **Claude answers** from the retrieved records and names the ones it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Find **GoHighLevel (LeadConnector)**, click **Connect**, sign in, and choose the sub-account (location) you want CorpusIQ to read.
+3. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+4. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+5. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+6. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+7. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- Location details: name, address, phone, timezone and plan
+- Contacts with their custom fields and tags, plus search by name, email or phone
+- Opportunities (pipeline deals) and individual opportunity details
+- Calendars and appointments, with optional date-range filters
+- Conversation threads across SMS, email and calls, including full message history
+- Payment orders and the forms configured in the location
+
+The connection issues read calls only. Your GoHighLevel contacts, opportunities, calendars, conversations, payments and forms are not modified.
+
+### Example Claude Questions
+
+**Pipeline**
+
+- "How many opportunities are in my pipeline?"
+- "Show me the open opportunities by stage."
+
+**Appointments**
+
+- "Show me appointments booked this week."
+
+**Conversations and contacts**
+
+- "Find the conversation thread with Jane Doe."
+- "Look up the contacts tagged as a new lead."
+- "Find the GoHighLevel contact for this phone number."
+
+**Payments and forms**
+
+- "List payments collected in the last 30 days."
+- "What forms do I have set up?"
+
+**Cross-source**
+
+- "Compare this month's payments with the invoices in QuickBooks." (requires the QuickBooks connector)
+- "Which new leads from last week also exist as contacts in HubSpot?" (requires the HubSpot connector)
+
+### Security
+
+- **Read access only.** The connection issues read calls for the records listed above. Claude cannot send messages, book appointments or charge customers.
+- **Credential handled once.** GoHighLevel sign-in happens through the OAuth flow, and the connection is tied to the sub-account you picked.
+- **Revocable at any time.** Disconnect GoHighLevel in CorpusIQ to end the connection.
+- **Account-scoped.** Access follows the GoHighLevel sub-account (location) you authorized.
+- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between GoHighLevel, CorpusIQ, and Claude.
+
+### Comparison: GoHighLevel Screens vs GoHighLevel Through Claude
+
+| Aspect | GoHighLevel screens | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Open a contact, pipeline, calendar or conversation view | A question about a period, a contact or a stage |
+| Output | Lists you then read | An answer with the records behind it |
+| Across objects | Switch between tabs | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, the reads documented here only |
+
+The screens show what the sub-account recorded. Claude answers the question that crosses views.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude send messages or change records in GoHighLevel?</strong></summary>
+
+No. The connection reads the records listed above. Sending messages, booking appointments, editing contacts and charging customers stay in GoHighLevel, done by a person.
+</details>
+
+<details>
+<summary><strong>Why does the connection say "Location not authorized"?</strong></summary>
+
+During OAuth you may have picked the wrong sub-account. Disconnect and reconnect to choose the right one.
+</details>
+
+<details>
+<summary><strong>Why are conversations missing?</strong></summary>
+
+The conversations API requires the `conversations.readonly` scope. If you connected before that scope was added, reconnect to refresh the connection.
+</details>
+
+<details>
+<summary><strong>Why is my pipeline empty?</strong></summary>
+
+Make sure your opportunities live in the location you authorized, not a sibling sub-account.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Contacts, opportunities, appointments and payments are read when you ask, so a record created a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See our [security documentation](../security/) for the detail.
+</details>
+
+### Related Pages
+
+- [GoHighLevel connector reference](connectors/gohighlevel.md) - what is visible and what to check when it is not
+- [Connect GoHighLevel to ChatGPT](connect-gohighlevel-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect GoHighLevel to Perplexity](connect-gohighlevel-to-perplexity.md) - agency CRM data beside Perplexity's public answer
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - CRM contacts, deals and companies
+- [Connect Close to Claude](connect-close-to-claude.md) - leads, opportunities and sales rep activity
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect GoHighLevel](https://www.corpusiq.io/connectors/claude?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-gohighlevel-to-claude)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect GoHighLevel to Perplexity with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-gohighlevel-to-perplexity
+
+
+# How to Connect GoHighLevel to Perplexity with CorpusIQ MCP
+
+Perplexity can tell you what a healthy pipeline looks like for an agency of your size. It cannot tell you how many opportunities are in your own pipeline, which appointments are booked this week, or what was collected last month.
+
+Those records live in GoHighLevel. Connecting GoHighLevel through CorpusIQ MCP puts the two halves in one thread: Perplexity answers from your live GoHighLevel data and names the records it read.
+
+### Why Connect GoHighLevel to Perplexity?
+
+- **Pipeline against the market.** "How many opportunities are in my pipeline?"
+- **Appointments.** "Show me appointments booked this week."
+- **Conversations.** "Find the conversation thread with Jane Doe."
+- **Payments.** "List payments collected in the last 30 days."
+- **Forms.** "What forms do I have set up?"
+- **Read-only tools.** The retrieval tools documented on this page are read-only, and the connection is established through GoHighLevel's OAuth flow.
+
+### How It Works
+
+1. **Connect GoHighLevel in CorpusIQ** through its OAuth flow, picking the sub-account (location) you want read.
+2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
+3. **Perplexity asks** your live GoHighLevel records alongside its public answer.
+4. **The answer names the records it used**, so a count can be checked against GoHighLevel itself.
+
+Direct MCP retrieval does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Find **GoHighLevel (LeadConnector)**, click **Connect**, sign in, and choose the sub-account (location) you want CorpusIQ to read.
+
+**In Perplexity**
+
+3. Open **Settings** and find the **MCP servers** section.
+4. Add a custom MCP server and paste the endpoint:
+
+```
+https://mcp2.corpusiq.io/mcp
+```
+
+5. Connect and approve the CorpusIQ authorization page once.
+6. Start a new thread and ask about a period, a contact or a stage.
+
+### What Perplexity Can Read
+
+- Location details: name, address, phone, timezone and plan
+- Contacts with their custom fields and tags, plus search by name, email or phone
+- Opportunities (pipeline deals) and individual opportunity details
+- Calendars and appointments, with optional date-range filters
+- Conversation threads across SMS, email and calls, including full message history
+- Payment orders and the forms configured in the location
+
+The connection reads. It never sends messages, books appointments or charges customers.
+
+### Example Perplexity Questions
+
+**Pipeline**
+
+- "How many opportunities are in my pipeline?"
+- "Show me the open opportunities by stage."
+
+**Appointments**
+
+- "Show me appointments booked this week."
+
+**Conversations and contacts**
+
+- "Find the conversation thread with Jane Doe."
+- "Look up the contacts tagged as a new lead."
+
+**Payments and forms**
+
+- "List payments collected in the last 30 days."
+- "What forms do I have set up?"
+
+**Cross-source**
+
+- "Compare this month's payments with the invoices in QuickBooks." (requires the QuickBooks connector)
+- "Which new leads from last week also exist as contacts in HubSpot?" (requires the HubSpot connector)
+
+### Security
+
+- **Read access only.** The connection reads the objects listed above. There is no path from Perplexity that sends messages, books appointments or charges customers.
+- **Credential handled once.** GoHighLevel sign-in happens through the OAuth flow, and the connection is tied to the sub-account you picked.
+- **Revocable at any time.** Disconnect GoHighLevel in CorpusIQ and the connection ends.
+- **Account-scoped.** Access follows the GoHighLevel sub-account (location) you authorized.
+- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between GoHighLevel, CorpusIQ, and Perplexity.
+
+### Comparison: GoHighLevel Screens vs GoHighLevel in Perplexity
+
+| Aspect | GoHighLevel screens | CorpusIQ MCP with Perplexity |
+|---|---|---|
+| Input | Open a contact, pipeline, calendar or conversation view | A question about a period, a contact or a stage |
+| Output | Lists you then interpret | An answer with the records behind it |
+| Across objects | Switch between tabs | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, the reads documented here only |
+
+The screens show what the sub-account recorded. Perplexity answers what it means alongside the records.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Perplexity send messages or change records in GoHighLevel?</strong></summary>
+
+No. The connection carries read access and there is no write tool. Contacts, opportunities, appointments, conversations, payments and forms are read only.
+</details>
+
+<details>
+<summary><strong>Why does the connection say "Location not authorized"?</strong></summary>
+
+During OAuth you may have picked the wrong sub-account. Disconnect and reconnect to choose the right one.
+</details>
+
+<details>
+<summary><strong>Why are conversations missing?</strong></summary>
+
+The conversations API requires the `conversations.readonly` scope. If you connected before that scope was added, reconnect to refresh the connection.
+</details>
+
+<details>
+<summary><strong>Why is my pipeline empty?</strong></summary>
+
+Make sure your opportunities live in the location you authorized, not a sibling sub-account.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Contacts, opportunities, appointments and payments are read when you ask, so a record created a minute ago is already visible.
+</details>
+
+<details>
+<summary><strong>Where is my GoHighLevel data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [GoHighLevel connector reference](connectors/gohighlevel.md) - connection requirements, visible objects and troubleshooting
+- [Connect GoHighLevel to ChatGPT](connect-gohighlevel-to-chatgpt.md) - the same records asked from a ChatGPT thread
+- [Connect GoHighLevel to Claude](connect-gohighlevel-to-claude.md) - contacts and pipeline inside a Claude conversation
+- [Connect HubSpot to Perplexity](connect-hubspot-to-perplexity.md) - CRM contacts, deals and companies
+- [Connect Close to Perplexity](connect-close-to-perplexity.md) - leads, opportunities and sales rep activity
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect GoHighLevel](https://www.corpusiq.io/connectors/perplexity?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-gohighlevel-to-perplexity)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
 # How to Connect Google Ads to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-google-ads-to-chatgpt
 
@@ -41900,6 +42339,15 @@ CorpusIQ never sends messages, books appointments, or charges customers.
 - **"Location not authorized"** - During OAuth you may have picked the wrong sub-account. Disconnect and reconnect to choose the right one.
 - **No conversations found** - The conversations API requires the `conversations.readonly` scope; reconnect to refresh scopes if you connected before that scope was added.
 - **Empty pipeline** - Make sure your opportunities live in the location you authorized, not a sibling sub-account.
+
+## See also
+
+- [HubSpot](hubspot.md) - contacts, deals and companies for your CRM.
+- [Close](close.md) - leads, opportunities and sales rep activity.
+- [Connect GoHighLevel to ChatGPT](../connect-gohighlevel-to-chatgpt.md) - the same records asked in plain English from ChatGPT.
+- [Connect GoHighLevel to Claude](../connect-gohighlevel-to-claude.md) - contacts and pipeline inside a Claude conversation.
+- [Connect GoHighLevel to Perplexity](../connect-gohighlevel-to-perplexity.md) - agency CRM data beside Perplexity's public answer.
+- [Connector directory](../connectors.md) - all 40+ CorpusIQ connectors in one place.
 
 <!-- DOC-GAP: No internal SETUP doc exists. Setup steps inferred from registry + vendor public docs. Verify before publish. -->
 ---
