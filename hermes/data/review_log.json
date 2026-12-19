@@ -28558,5 +28558,156 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-18T11:38:24.244950+00:00"
+  },
+  {
+    "repo": "kaluk78/Hermes-MCP",
+    "score": 40,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "hermes_mention",
+      "active_week"
+    ],
+    "timestamp": "2026-12-19T11:34:42.471711+00:00"
+  },
+  {
+    "repo": "FeliksMaks/Kernal-Opt_Skill",
+    "score": 38,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850098+00:00"
+  },
+  {
+    "repo": "human30/hermes-muse-code",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850112+00:00"
+  },
+  {
+    "repo": "axioncs/hermes-nix",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850115+00:00"
+  },
+  {
+    "repo": "2201870774-dot/hermes_personal_agent_mac_plugin",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850117+00:00"
+  },
+  {
+    "repo": "jsoehner/skills-backup",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850119+00:00"
+  },
+  {
+    "repo": "medaka0213/hermes-android",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850121+00:00"
+  },
+  {
+    "repo": "Invoker89/astra-ai-lab",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850123+00:00"
+  },
+  {
+    "repo": "hoanglong2311/mcpgw",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850125+00:00"
+  },
+  {
+    "repo": "xsqff-svg/editroom-windows",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850127+00:00"
+  },
+  {
+    "repo": "Vrbx84/hermes-hybrid-app",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850129+00:00"
+  },
+  {
+    "repo": "Hermes-cli-rs/imgrid-rs",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850131+00:00"
+  },
+  {
+    "repo": "Hermes-cli-rs/host-exec-rs",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850133+00:00"
+  },
+  {
+    "repo": "amirsalaar/sksync",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850135+00:00"
+  },
+  {
+    "repo": "wangyier999/T3Agents",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850137+00:00"
+  },
+  {
+    "repo": "user6811992/quarscope-guard",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850138+00:00"
+  },
+  {
+    "repo": "Mohammad-Younes/claude-mem",
+    "score": 38,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850140+00:00"
+  },
+  {
+    "repo": "KimDaeHwan99/hermes-lang-ko-plus",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850142+00:00"
+  },
+  {
+    "repo": "alhan/hermes-bench",
+    "score": 56,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850144+00:00"
+  },
+  {
+    "repo": "DaFeiYu-boop/hermes-termux",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850146+00:00"
+  },
+  {
+    "repo": "SebaWag/hermes-samskara",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-19T11:37:07.850147+00:00"
   }
 ]
