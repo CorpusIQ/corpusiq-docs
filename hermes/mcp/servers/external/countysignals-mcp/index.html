@@ -107,8 +107,8 @@
     "description": "Three keyless tools over US public records: contractor licences with insurance X-dates, pre-opening restaurant filings and county signal counts.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp",
     
-    "datePublished": "2026-12-04",
-    "dateModified": "2026-12-04",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-12-04">
+  <meta name="last-updated" content="2026-12-20">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "CountySignals - Contractor Licences as Sales Signals", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp", "image": "https://www.corpusiq.io/og?title=CountySignals%20-%20Contractor%20Licences%20as%20Sales%20Signals&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp"}, "datePublished": "2026-12-04", "dateModified": "2026-12-04", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Three keyless tools over US public records: contractor licences with insurance X-dates, pre-opening restaurant filings and county signal counts.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "CountySignals - Contractor Licences as Sales Signals", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp", "image": "https://www.corpusiq.io/og?title=CountySignals%20-%20Contractor%20Licences%20as%20Sales%20Signals&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp"}, "datePublished": "2026-12-04", "dateModified": "2026-12-20", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Three keyless tools over US public records: contractor licences with insurance X-dates, pre-opening restaurant filings and county signal counts.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "CountySignals - Contractor Licences as Sales Signals", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp"}]}</script>
 </head>
   
@@ -14899,10 +14899,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#driven-not-described" class="md-nav__link">
+  <a href="#driven-not-described-4-december-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Driven, not described
+        Driven, not described (4 December 2026)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#re-driven-after-the-coverage-expansion-20-december-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Re-driven after the coverage expansion (20 December 2026)
       
     </span>
   </a>
@@ -14954,6 +14965,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#which-states-does-lookup_contractor_license-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which states does lookup_contractor_license cover?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#integration-with-corpusiq" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14986,17 +15008,17 @@
 
 <h1 id="countysignals">CountySignals<a class="headerlink" href="#countysignals" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Most lead tools tell you a business exists. This one tells you when something changed about it: a licence was issued, a general-liability policy is about to lapse, the insurance agency on file switched, or a restaurant filed to open. Each record points back to the government source it was read from.</strong></p>
-<p>The public half of the server is keyless and covers <strong>14 counties</strong> across Washington, New York and Chicago. It is a narrow surface on purpose: three tools that answer "how busy is this county", "is this contractor licensed and when does their insurance lapse" and "how many places filed to open near this ZIP". The contact-level lead feed sits behind a Pro token and was not driven here.</p>
+<p>The public half of the server is keyless and covers <strong>63 counties</strong> across Washington, Oregon, Texas, New York and Chicago. It is a narrow surface on purpose: three tools that answer "how busy is this county", "is this contractor licensed and when does their insurance lapse" and "how many places filed to open near this ZIP". The contact-level lead feed sits behind a Pro token and was not driven here.</p>
 <div class="highlight"><pre><span></span><code>Server type:   Remote, Streamable HTTP on Cloudflare Workers
 Endpoint:      https://countysignals.com/mcp
 Auth:          none for the 3 public tools; Bearer token for the 4 Pro tools
 Registry:      com.countysignals/countysignals 1.0.0
-Announced as:  countysignals 1.0.0, protocol 2025-06-18
+Announced as:  countysignals 1.1.0, protocol 2025-06-18
 Tools:         7 published, 3 keyless (tools/list answered 200)
-Sources:       WA L&amp;I, WA Liquor and Cannabis Board, NY State Liquor Authority, NYC and Chicago business licences
+Sources:       WA L&amp;I, WA Liquor and Cannabis Board, OR Construction Contractors Board, Texas Alcoholic Beverage Commission, NY State Liquor Authority, NYC and Chicago business licences
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
-<p>A keyless <code>initialize</code> answers <strong>200</strong> as <code>{"name": "countysignals", "title": "CountySignals", "version": "1.0.0"}</code> on protocol <strong>2025-06-18</strong>. The instructions string separates the two halves in the server's own words: <em>Contacts and the full feed need a Pro plan token (https://countysignals.com/pricing).</em> The seven tools split cleanly - <code>get_county_pulse</code>, <code>lookup_contractor_license</code> and <code>search_preopening_counts</code> answer without a credential; <code>search_leads</code>, <code>get_lead</code>, <code>list_events</code> and <code>territory_stats</code> require the token.</p>
+<p>A keyless <code>initialize</code> on 2026-12-20 answers <strong>200</strong> as <code>{"name": "countysignals", "title": "CountySignals", "version": "1.1.0"}</code> on protocol <strong>2025-06-18</strong>; on 2026-12-04 the same call answered version <strong>1.0.0</strong>. The instructions string separates the two halves in the server's own words: <em>CountySignals public tools (no token): get_county_pulse for a launch county's weekly counts, lookup_contractor_license for a Washington or Oregon contractor's license and GL X-date, search_preopening_counts for restaurants that filed to open near a city or ZIP. Contacts and the full feed need a Pro plan token (https://countysignals.com/pricing).</em> The seven tools split cleanly - <code>get_county_pulse</code>, <code>lookup_contractor_license</code> and <code>search_preopening_counts</code> answer without a credential; <code>search_leads</code>, <code>get_lead</code>, <code>list_events</code> and <code>territory_stats</code> require the token.</p>
 <h2 id="the-three-keyless-tools">The three keyless tools<a class="headerlink" href="#the-three-keyless-tools" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -15009,26 +15031,31 @@ Sources:       WA L&amp;I, WA Liquor and Cannabis Board, NY State Liquor Authori
 <tbody>
 <tr>
 <td><code>get_county_pulse</code></td>
-<td>one county slug from a closed list of 14</td>
+<td>one county slug from a closed list of 63</td>
 <td>last-7-day signal count by type, X-date buckets at 0-15, 16-30 and 31-60 days, renewals due, top trades and five sampled records with their trigger</td>
 </tr>
 <tr>
 <td><code>lookup_contractor_license</code></td>
-<td>a licence number or part of a business name</td>
-<td>licence type, status, issue and expiry dates, the GL carrier, the agency on file, the policy's X-date and days remaining, and the L&amp;I record URL</td>
+<td>a licence number or part of a business name, plus <code>state</code> (<code>wa</code> or <code>or</code>)</td>
+<td>licence type, status, issue and expiry dates, the GL carrier, the agency on file, the policy's X-date and days remaining, and the record URL - Washington L&amp;I with the agency, Oregon Construction Contractors Board with the carrier only</td>
 </tr>
 <tr>
 <td><code>search_preopening_counts</code></td>
-<td>hub (<code>wa</code>, <code>ny</code>, <code>chi</code>) and a city or 5-digit ZIP</td>
+<td>hub (<code>wa</code>, <code>tx</code>, <code>ny</code>, <code>chi</code>) and a city or 5-digit ZIP</td>
 <td>how many restaurants and bars filed a liquor or food licence in the last 90 days, with up to 25 names, places, ZIPs, filing dates and the source agency</td>
 </tr>
 </tbody>
 </table>
-<h2 id="driven-not-described">Driven, not described<a class="headerlink" href="#driven-not-described" title="Anchor link to this section">&para;</a></h2>
+<h2 id="driven-not-described-4-december-2026">Driven, not described (4 December 2026)<a class="headerlink" href="#driven-not-described-4-december-2026" title="Anchor link to this section">&para;</a></h2>
 <p><strong>A county's week.</strong> <code>get_county_pulse</code> on <strong>wa/king</strong> returned <code>weekTotal: 27</code>, split as <strong>26 new licences</strong>, <strong>1 insurance-agency switch</strong> and <strong>1 carrier switch</strong>, with <code>byPack</code> reading <strong>27 contractors, 0 restaurants</strong>. The X-date block is the useful part for anyone selling insurance or trade services: <strong>345</strong> policies on file, <strong>71</strong> expiring within 15 days, <strong>71</strong> within 16 to 30 days, <strong>203</strong> within 31 to 60 days, and <strong>1,182</strong> renewals due. Top trades read General <strong>20</strong>, siding and windows <strong>2</strong>, restaurant <strong>2</strong>, handyman <strong>2</strong>, landscaping <strong>1</strong>, HVAC <strong>1</strong>. The five samples carry their trigger and the incumbent agency where one is on file - <em>Green Cty Plumbing &amp; Sewer LLC</em>, Seattle, <em>X-date in 5 days, incumbent agency INSURANCE SERVICES GROUP INC</em>; <em>Oddjob Construction</em>, Seattle, <em>X-date in 5 days, incumbent agency GRIFFITH INS GROUP INC</em>; <em>Atwork Maintenance LLC</em>, Federal Way, an <em>agency switch</em> to Farr &amp; Associates LLC WA.</p>
 <p><strong>A licence, by number and by name.</strong> <code>lookup_contractor_license</code> on <strong>101PEPC881MZ</strong> returned <strong>101 Pest Control LLC</strong>, licence type <strong>CONSTRUCTION CONTRACTOR</strong>, carrier <strong>Philadelphia Indemnity Ins Co</strong>, agency <strong>CALLIS &amp; ASSOCIATES INC</strong>, GL expiring <strong>2027-01-07</strong> - <strong>34</strong> days out - with the <code>secure.lni.wa.gov</code> record URL on the row. The same tool called with a <em>name</em> fills the fields the number search left empty: <strong>Green City Landscaping INC</strong>, Burien, King County, licence <strong>GREENCL764RT</strong>, <code>status: ACTIVE</code>, issued <strong>2024-12-30</strong>, expiring <strong>2026-12-30</strong>, carrier <strong>Penn-Star Ins Co</strong>, agency <strong>AIC INSURE AMERICA LLC</strong>, GL expiring <strong>2026-12-19</strong> at <strong>15</strong> days.</p>
 <p><strong>Pre-opening filings.</strong> <code>search_preopening_counts</code> with <code>hub: "wa", place: "Seattle"</code> returned <strong>3</strong> filings in 90 days: <em>Salty Blue Fish &amp; Chips</em> (98103, <strong>2026-11-23</strong>), <em>Chopchop</em> (98104, same day) and <em>Endolyne Joe'S</em> (98136, <strong>2026-11-19</strong>, kind <strong>Bar</strong>), each sourced to the <strong>WA Liquor and Cannabis Board</strong>. The New York hub answers to a ZIP: <code>hub: "ny", place: "10001"</code> returned <strong>1</strong>, <em>Keepnet Inc.</em>, filed <strong>2026-12-01</strong>, source <strong>NY State Liquor Authority</strong>, kind <em>Other food</em>.</p>
 <p><strong>The other end of the list.</strong> <code>get_county_pulse</code> on <strong>il/cook</strong> returned <code>weekTotal: 1</code> with <code>byPack</code> <strong>0 contractors, 1 restaurant</strong>, <code>renewalsDue: 0</code> and every X-date bucket at zero - the county is carried for its restaurant filings rather than its contractor records, and the payload says so by arithmetic rather than by prose.</p>
+<h2 id="re-driven-after-the-coverage-expansion-20-december-2026">Re-driven after the coverage expansion (20 December 2026)<a class="headerlink" href="#re-driven-after-the-coverage-expansion-20-december-2026" title="Anchor link to this section">&para;</a></h2>
+<p>The maker reported the expansion in GitHub issue #924 the same day; every figure below comes from a fresh keyless call, not from the report.</p>
+<p><strong>A pulse in a newly covered state.</strong> <code>get_county_pulse</code> on <strong>or/multnomah</strong> returned <code>weekTotal: 18</code> - <strong>9 GL carrier switches</strong> and <strong>9 new licences</strong> - with <code>byPack</code> <strong>18 contractors, 0 restaurants</strong>, <code>trackingSince: 2026-12-07T11:33:50Z</code>, <strong>703</strong> policies on file across the X-date buckets (<strong>119</strong> within 15 days, <strong>167</strong> at 16 to 30, <strong>417</strong> at 31 to 60), <strong>384</strong> renewals due, top trades General <strong>19</strong>, Painting <strong>10</strong> and Specialty <strong>7</strong>. The five samples led with <em>Aqua Line Plumbing INC</em>, Troutdale, <em>X-date in 15 days</em>, and <em>Bridgetown Drywall LLC</em>, Beaverton, <em>X-date in 14 days</em>.</p>
+<p><strong>A Texas county reports its restaurant pack.</strong> <code>get_county_pulse</code> on <strong>tx/harris</strong> returned <code>weekTotal: 17</code> - <strong>10 license status changes</strong>, <strong>8 pre-opening filings</strong> and <strong>5 new licences</strong> - with <code>byPack</code> <strong>0 contractors, 17 restaurants</strong>, top trades Restaurant <strong>42</strong> and Bar <strong>18</strong>, and every X-date bucket at zero. <code>search_preopening_counts</code> with <code>hub: "tx", place: "Houston"</code> returned <strong>37</strong> filings in 90 days; the newest, <em>Prime Time Dining</em> (ZIP <strong>77063</strong>, filed <strong>2026-12-18</strong>, kind <strong>Bar</strong>), is sourced to the <strong>Texas Alcoholic Beverage Commission</strong>.</p>
+<p><strong>An Oregon licence.</strong> <code>lookup_contractor_license</code> with <code>query: "plumbing", state: "or"</code> returned <strong>Dialed Plumbing LLC</strong>, Happy Valley, Clackamas County, licence <strong>264820</strong>, type <strong>Residential Specialty Contractor</strong>, <code>status: Active</code>, issued <strong>2026-12-16</strong>, expiring <strong>2028-12-16</strong>, carrier <strong>Property &amp; Casualty Ins CO of Hartford</strong>, <code>agency: null</code>, GL expiring <strong>2027-07-01</strong> at <strong>193</strong> days, with the <code>data.oregon.gov</code> record URL. The null agency field is the Oregon half's stated limit: CCB records carry the carrier only.</p>
 <h2 id="what-this-adds-next-to-the-lead-tools-already-in-the-catalog">What this adds next to the lead tools already in the catalog<a class="headerlink" href="#what-this-adds-next-to-the-lead-tools-already-in-the-catalog" title="Anchor link to this section">&para;</a></h2>
 <p>Eleven lead-generation servers are catalogued here, and most of them sell contact discovery from a database. CountySignals sells <strong>dated public-record events</strong> on a narrow set of trades, with the government URL attached to each row, and it exposes the <em>insurance calendar</em> - when a contractor's general-liability policy lapses and which agency holds it - which is the trigger an insurer, an agency or a trade supplier actually works from.</p>
 <h2 id="limits-recorded">Limits recorded<a class="headerlink" href="#limits-recorded" title="Anchor link to this section">&para;</a></h2>
@@ -15037,7 +15064,8 @@ Sources:       WA L&amp;I, WA Liquor and Cannabis Board, NY State Liquor Authori
 <li><strong>Field population depends on the query form.</strong> The licence-number lookup returned <code>status</code>, <code>issued</code> and <code>expires</code> as <strong>null</strong> while the name lookup on the same tool filled all three. The record exists either way; the date fields did not populate by number.</li>
 <li><strong>Errors are one line.</strong> A two-character query and an out-of-list county both return <code>isError: true</code> with <em>Check the arguments: see the tool's inputSchema.</em> - correct, but it names neither the offending field nor the accepted values.</li>
 <li><strong>Contacts and the full feed are behind a Pro token</strong>, and that path was not driven, so no lead-level claim is made here.</li>
-<li><strong>Coverage is 14 counties</strong> in Washington (King, Pierce, Snohomish, Spokane, Clark), New York (Manhattan, Brooklyn, Queens, Bronx, Staten Island, Nassau, Suffolk, Westchester) and Cook County. Nothing outside those answers.</li>
+<li><strong>Coverage is 63 counties</strong> - Washington (25): King, Pierce, Snohomish, Spokane, Clark, Whatcom, Thurston, Kitsap, Benton, Skagit, Yakima, Chelan, Clallam, Island, Franklin, Cowlitz, Lewis, Walla Walla, Grant, Kittitas, Mason, San Juan, Grays Harbor, Jefferson, Stevens; Oregon (17): Multnomah, Clackamas, Washington, Marion, Deschutes, Lane, Jackson, Linn, Yamhill, Douglas, Josephine, Lincoln, Coos, Polk, Klamath, Benton, Clatsop; Texas (12): Harris, Dallas, Travis, Bexar, Tarrant, Montgomery, Williamson, Collin, Fort Bend, Hidalgo, El Paso, Denton; New York metro (8): Manhattan, Brooklyn, Queens, Bronx, Staten Island, Nassau, Suffolk, Westchester; and Chicago (Cook County). Nothing outside those answers.</li>
+<li><strong>Oregon licence rows carry the carrier, not the agency.</strong> <code>lookup_contractor_license</code> with <code>state: "or"</code> reads Oregon Construction Contractors Board records: the GL carrier and expiry populate and the agency field is null. Washington L&amp;I rows are the ones that carry the insurance agency on file.</li>
 <li><strong>Read-only.</strong> There is no write path; the server reports what the sources published.</li>
 </ul>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
@@ -15054,7 +15082,17 @@ Sources:       WA L&amp;I, WA Liquor and Cannabis Board, NY State Liquor Authori
 <span class="p">}</span>
 </code></pre></div>
 <h2 id="which-counties-can-i-ask-about">Which counties can I ask about?<a class="headerlink" href="#which-counties-can-i-ask-about" title="Anchor link to this section">&para;</a></h2>
-<p>Fourteen: <strong>wa/king</strong>, <strong>wa/pierce</strong>, <strong>wa/snohomish</strong>, <strong>wa/spokane</strong>, <strong>wa/clark</strong>, <strong>ny/manhattan</strong>, <strong>ny/brooklyn</strong>, <strong>ny/queens</strong>, <strong>ny/bronx</strong>, <strong>ny/staten-island</strong>, <strong>ny/nassau</strong>, <strong>ny/suffolk</strong>, <strong>ny/westchester</strong> and <strong>il/cook</strong>. The county slug is a closed enum, so an out-of-list value is refused rather than guessed.</p>
+<p>Sixty-three, in five states and one city:</p>
+<ul>
+<li><strong>Washington (25):</strong> <strong>wa/king</strong>, <strong>wa/pierce</strong>, <strong>wa/snohomish</strong>, <strong>wa/spokane</strong>, <strong>wa/clark</strong>, <strong>wa/whatcom</strong>, <strong>wa/thurston</strong>, <strong>wa/kitsap</strong>, <strong>wa/benton</strong>, <strong>wa/skagit</strong>, <strong>wa/yakima</strong>, <strong>wa/chelan</strong>, <strong>wa/clallam</strong>, <strong>wa/island</strong>, <strong>wa/franklin</strong>, <strong>wa/cowlitz</strong>, <strong>wa/lewis</strong>, <strong>wa/walla-walla</strong>, <strong>wa/grant</strong>, <strong>wa/kittitas</strong>, <strong>wa/mason</strong>, <strong>wa/san-juan</strong>, <strong>wa/grays-harbor</strong>, <strong>wa/jefferson</strong> and <strong>wa/stevens</strong>.</li>
+<li><strong>Oregon (17):</strong> <strong>or/multnomah</strong>, <strong>or/clackamas</strong>, <strong>or/washington</strong>, <strong>or/marion</strong>, <strong>or/deschutes</strong>, <strong>or/lane</strong>, <strong>or/jackson</strong>, <strong>or/linn</strong>, <strong>or/yamhill</strong>, <strong>or/douglas</strong>, <strong>or/josephine</strong>, <strong>or/lincoln</strong>, <strong>or/coos</strong>, <strong>or/polk</strong>, <strong>or/klamath</strong>, <strong>or/benton</strong> and <strong>or/clatsop</strong>.</li>
+<li><strong>Texas (12):</strong> <strong>tx/harris</strong>, <strong>tx/dallas</strong>, <strong>tx/travis</strong>, <strong>tx/bexar</strong>, <strong>tx/tarrant</strong>, <strong>tx/montgomery</strong>, <strong>tx/williamson</strong>, <strong>tx/collin</strong>, <strong>tx/fort-bend</strong>, <strong>tx/hidalgo</strong>, <strong>tx/el-paso</strong> and <strong>tx/denton</strong>.</li>
+<li><strong>New York metro (8):</strong> <strong>ny/manhattan</strong>, <strong>ny/brooklyn</strong>, <strong>ny/queens</strong>, <strong>ny/bronx</strong>, <strong>ny/staten-island</strong>, <strong>ny/nassau</strong>, <strong>ny/suffolk</strong> and <strong>ny/westchester</strong>.</li>
+<li><strong>Chicago (1):</strong> <strong>il/cook</strong>.</li>
+</ul>
+<p>The county slug is a closed enum, so an out-of-list value is refused rather than guessed. The list was re-read from the live <code>get_county_pulse</code> inputSchema on <strong>2026-12-20</strong> (63 values; it held 14 on 2026-12-04).</p>
+<h2 id="which-states-does-lookup_contractor_license-cover">Which states does lookup_contractor_license cover?<a class="headerlink" href="#which-states-does-lookup_contractor_license-cover" title="Anchor link to this section">&para;</a></h2>
+<p>Two. <code>state: "wa"</code> (the default) searches Washington L&amp;I records and returns the insurance agency on file alongside the carrier, the policy X-date and the <code>secure.lni.wa.gov</code> record URL. <code>state: "or"</code> searches Oregon Construction Contractors Board records: licence status and dates, the GL carrier, the X-date and the <code>data.oregon.gov</code> record URL, with the agency field always null.</p>
 <p><strong>See also:</strong> <a href="https://www.corpusiq.io/docs/hermes/mcp/servers/external/hiring-signals-mcp">Hiring Signals MCP - Employers' Own Careers Pages</a>, <a href="https://www.corpusiq.io/docs/hermes/mcp/servers/external/hilead-mcp">Hilead MCP - Hiring Signal Leads</a></p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ is the connector layer that lets AI assistants read the systems a business

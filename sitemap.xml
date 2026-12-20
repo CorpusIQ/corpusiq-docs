@@ -4042,7 +4042,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/countysignals-mcp</loc>
-         <lastmod>2026-12-04</lastmod>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/courtlistener-mcp</loc>
@@ -5101,6 +5101,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/haft-seen-table-mcp</loc>
+         <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/hail-mcp</loc>
          <lastmod>2026-11-18</lastmod>
     </url>
@@ -5351,6 +5355,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/integrate-io-mcp</loc>
          <lastmod>2026-11-03</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/interestratehistory-mcp</loc>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/intesta-mcp</loc>
@@ -8729,6 +8737,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/xoenglish-mcp</loc>
+         <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/xposedornot-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -9219,6 +9231,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december2-2026-night</loc>
          <lastmod>2026-12-02</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december20-2026-midday</loc>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december20-2026-night</loc>
