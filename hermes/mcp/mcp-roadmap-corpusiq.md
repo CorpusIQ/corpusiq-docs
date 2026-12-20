@@ -4,18 +4,18 @@ description: "The MCP roadmap's five priority areas, mapped to what CorpusIQ alr
 canonical: "/hermes/mcp/mcp-roadmap-corpusiq/"
 robots: "index, follow"
 tags: [mcp, roadmap, progressive-discovery, stateless, agent-identity, answerspec, governance]
-last_updated: 2026-11-11
+last_updated: 2026-12-20
 ---
 
 # MCP Roadmap and CorpusIQ
 
 The Model Context Protocol team publishes a roadmap that sets the direction
-for protocol work. The updated roadmap (last revised 2026-08-22) organizes the
+for protocol work. The updated roadmap (last updated 2026-11-16) organizes the
 work into five priority areas: agentic messaging primitives, HTTP-native
-transport unification, agent identity and enterprise-ready security, improved
-primitives, and SDK developer experience. Several of them describe patterns
-CorpusIQ already shipped. This page maps each priority area to the CorpusIQ
-implementation.
+transport unification and hardening, agent identity and enterprise-ready
+security, improved primitives, and improved SDK developer experience. Several
+of them describe patterns CorpusIQ already shipped. This page maps each
+priority area to the CorpusIQ implementation.
 
 ## Progressive discovery
 
@@ -46,7 +46,9 @@ contract, every client.
 
 Statelessness is not an open roadmap item: it shipped. The 2026-07-28
 specification release removed protocol-level sessions and the
-initialization handshake, and 2026-07-28 remains the current revision. Servers
+initialization handshake, and 2026-07-28 remains the current revision. The
+roadmap's next specification release is targeted for March 30, 2027, replacing
+the earlier December 2026 target on a six-month release cycle. Servers
 can now scale horizontally without holding state.
 
 CorpusIQ builds on this: answers are self-contained. The rendered result is a
