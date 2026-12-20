@@ -120607,5 +120607,36 @@
     ],
     "discovered_at": "2026-12-19T11:36:37.204006+00:00",
     "status": "pending"
+  },
+  {
+    "name": "Amarel-Taylor-Scott/medallion-org-brain-kit",
+    "url": "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit",
+    "description": "Bronze -> Silver -> Gold local SQLite FTS5 Knowledge Medallion with zero-secret scrubbing paired with a seeded Monte Carlo recurring growth & stress-test simulator.",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "knowledge-graph",
+      "medallion-architecture",
+      "monte-carlo-simulation",
+      "org-brain"
+    ],
+    "updated_at": "2026-12-20T05:51:51Z",
+    "category": "memory",
+    "score": 32,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "detailed_description",
+      "active_week",
+      "has_homepage"
+    ],
+    "near_duplicates": [],
+    "discovered_at": "2026-12-20T10:04:21.788926+00:00",
+    "status": "pending",
+    "submission_issue": 916,
+    "submitter": "Amarel-Taylor-Scott",
+    "submitted_at": "2026-12-20T07:20:11Z",
+    "review_note": "Community submission #916; score 32 REVIEW (rubric reads name/description/topics only). Manual look: remote OAuth 2.1 MCP server (app.teleionlabs.com/mcp/v1, 401 + auth-server and protected-resource documents 200) plus an agent SKILL.md under plugins/teleion-org-brain; no Hermes reference anywhere in the repo (README/SKILL.md name Grok Bot, Cursor, Claude Code, Codex, Muse), so queued for review rather than promoted. 0 stars, created and pushed 2026-12-20, MIT."
   }
 ]
