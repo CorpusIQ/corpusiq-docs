@@ -28718,5 +28718,131 @@
     "source": "community_submission",
     "issue": 916,
     "timestamp": "2026-12-20T10:04:21.788926+00:00"
+  },
+  {
+    "repo": "PrimarchDatNT/agent-client",
+    "score": 37,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651777+00:00"
+  },
+  {
+    "repo": "dceoy/docker-hermes-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651781+00:00"
+  },
+  {
+    "repo": "switchroom/switchroom",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651783+00:00"
+  },
+  {
+    "repo": "vatagaapps/hermes-drive",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651785+00:00"
+  },
+  {
+    "repo": "Everwalker/inflight-space-claim",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651787+00:00"
+  },
+  {
+    "repo": "kay-pcplace/hermes-pcplace",
+    "score": 56,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651789+00:00"
+  },
+  {
+    "repo": "Tuxbull-Open-Source/kube.hermes_setup_v1",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651791+00:00"
+  },
+  {
+    "repo": "jinshenganyuci/Docker-Hermes",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651793+00:00"
+  },
+  {
+    "repo": "evgolsh/threadpacket",
+    "score": 61,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651795+00:00"
+  },
+  {
+    "repo": "junhewk/herdr-orchmcp",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651796+00:00"
+  },
+  {
+    "repo": "meviusisback/browser-plus-agent",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651798+00:00"
+  },
+  {
+    "repo": "SayyakuHajime/skillhearth",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651800+00:00"
+  },
+  {
+    "repo": "AiSolve-me/hermes-resend-mail",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651802+00:00"
+  },
+  {
+    "repo": "coduy96/parrotrank-skills",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651804+00:00"
+  },
+  {
+    "repo": "3angle4hedron/host-exec-rs",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651805+00:00"
+  },
+  {
+    "repo": "arahmed24/hermes-config",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651807+00:00"
+  },
+  {
+    "repo": "zeroclaw-labs/zeroclaw",
+    "score": 80,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-20T11:38:59.651809+00:00"
+  },
+  {
+    "repo": "13308410246/ds",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-20T11:38:59.651811+00:00"
   }
 ]

@@ -18929,5 +18929,41 @@
   "rejected_at": "2026-12-19",
   "rejection_reason": "copy of approved NousResearch/hermes-agent: same description (normalised), 0 stars vs 195064",
   "rejection_class": "no_signal"
+ },
+ {
+  "name": "Hermes-cli-rs/host-exec-rs",
+  "url": "https://github.com/Hermes-cli-rs/host-exec-rs",
+  "description": "Token-gated loopback HTTP bridge and CLI for host-only commands: argv allowlist, path jail, confirm-gated verbs, receipts; Hermes plugin, skill and screen",
+  "stars": 1,
+  "forks": 1,
+  "language": "Rust",
+  "topics": [
+   "ai-agent",
+   "allowlist",
+   "cli",
+   "hermes",
+   "http-server",
+   "plugin",
+   "rust",
+   "security",
+   "skill"
+  ],
+  "updated_at": "2026-12-19T02:52:40Z",
+  "category": "skills",
+  "score": 54,
+  "tier": "HIGH_PRIORITY",
+  "score_reasons": [
+   "hermes_mention",
+   "agent_ecosystem",
+   "detailed_description",
+   "active_week",
+   "niche_specialized"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-12-19T11:34:50.352257+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-20",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
  }
 ]
