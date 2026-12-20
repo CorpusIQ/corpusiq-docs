@@ -325,6 +325,18 @@
          <lastmod>2026-11-06</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-gohighlevel-to-chatgpt</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-gohighlevel-to-claude</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-gohighlevel-to-perplexity</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-google-ads-to-chatgpt</loc>
          <lastmod>2026-11-13</lastmod>
     </url>
@@ -1178,7 +1190,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/gohighlevel</loc>
-         <lastmod>2026-12-10</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/google-ads-for-agencies</loc>
@@ -3289,6 +3301,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/atlas-data-qa-mcp</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/atlas-verified-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -3343,6 +3359,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/auravms-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/aurgus-mcp</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/austin-mls-mcp</loc>
@@ -4423,6 +4443,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/effectsize-mcp</loc>
          <lastmod>2026-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/eikino-mcp</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/elasticsearch-mcp</loc>
@@ -8021,6 +8045,10 @@
          <lastmod>2026-12-18</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/thecardapi-mcp</loc>
+         <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/thedeskmonitor-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -9139,6 +9167,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december18-2026-night</loc>
          <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december19-2026-evening</loc>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december19-2026-midday</loc>
@@ -20706,7 +20738,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/troubleshooting</loc>
-         <lastmod>2026-11-16</lastmod>
+         <lastmod>2026-12-19</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/troubleshooting/corpusiq</loc>

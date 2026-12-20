@@ -111,8 +111,8 @@
     "description": "The six most common CorpusIQ problems and their fixes: connection errors, missing data, authentication failures, and assistants that cannot see your connectors.",
     "url": "https://www.corpusiq.io/docs/hermes/troubleshooting",
     
-    "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-16">
+  <meta name="last-updated" content="2026-12-19">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Troubleshooting", "url": "https://www.corpusiq.io/docs/hermes/troubleshooting", "image": "https://www.corpusiq.io/og?title=Troubleshooting&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/troubleshooting"}, "datePublished": "2026-11-01", "dateModified": "2026-11-16", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "The six most common CorpusIQ problems and their fixes: connection errors, missing data, authentication failures, and assistants that cannot see your connectors.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Troubleshooting", "url": "https://www.corpusiq.io/docs/hermes/troubleshooting", "image": "https://www.corpusiq.io/og?title=Troubleshooting&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/troubleshooting"}, "datePublished": "2026-11-01", "dateModified": "2026-12-19", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "The six most common CorpusIQ problems and their fixes: connection errors, missing data, authentication failures, and assistants that cannot see your connectors.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Troubleshooting", "item": "https://www.corpusiq.io/docs/hermes/troubleshooting"}]}</script>
 </head>
   
@@ -3426,6 +3426,8 @@
       
         
       
+        
+      
     
     
     
@@ -4873,6 +4875,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-gohighlevel-to-chatgpt" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect GoHighLevel to ChatGPT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4888,6 +4918,8 @@
   
     
     
+      
+        
       
         
       
@@ -6406,6 +6438,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-gohighlevel-to-claude" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect GoHighLevel to Claude
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -6421,6 +6481,8 @@
   
     
     
+      
+        
       
         
       
@@ -7956,6 +8018,34 @@
     
   
     Connect Postscript to Perplexity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.corpusiq.io/docs/connect-gohighlevel-to-perplexity" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connect GoHighLevel to Perplexity
   
 
     
@@ -15738,9 +15828,9 @@ ps<span class="w"> </span>aux<span class="w"> </span><span class="p">|</span><sp
 </thead>
 <tbody>
 <tr>
-<td>MCP server process crashed</td>
-<td><code>hermes mcp list</code> shows status "offline"</td>
-<td>Restart with <code>hermes gateway restart</code>, then re-run <code>hermes mcp test &lt;server&gt;</code></td>
+<td>MCP server process crashed or unreachable</td>
+<td><code>hermes mcp test &lt;server&gt;</code> reports the connection failure (the <code>hermes mcp list</code> status column only shows <code>✓ enabled</code> / <code>✗ disabled</code>)</td>
+<td>Fix the cause, then re-run <code>hermes mcp test &lt;server&gt;</code>; a failed server is retried automatically on its connect cooldown (30s, doubling up to 10 min)</td>
 </tr>
 <tr>
 <td>Port conflict</td>
@@ -15879,8 +15969,8 @@ hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> <
 <span class="c1"># Check a specific job's full execution log</span>
 hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">5</span><span class="w"> </span>&lt;job_id&gt;
 
-<span class="c1"># Look for jobs that "succeeded" but produced no output</span>
-hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">50</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"status: ok"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"output_lines: 0"</span>
+<span class="c1"># Look for runs that completed but sent nothing (silent tick, delivery=nothing sent)</span>
+hermes<span class="w"> </span>cron<span class="w"> </span>runs<span class="w"> </span>--limit<span class="w"> </span><span class="m">50</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"delivery=nothing sent"</span>
 </code></pre></div>
 <p><strong>Fix:</strong> Every cron job must include an outcome validation step:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Bad: Just tracks exit code</span>
