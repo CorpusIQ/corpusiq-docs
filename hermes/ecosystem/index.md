@@ -3558,7 +3558,7 @@ Pre-indexed code knowledge graph for Claude Code, Codex, Cursor, OpenCode, and H
 ### SebaWag/hermes-samskara
 ⭐ **0** · `Python` · [github.com/SebaWag/hermes-samskara](https://github.com/SebaWag/hermes-samskara)
 
-Relational memory plugin for Hermes Agent — merged in the NousResearch plugin catalog (PR #149823). Multi-hop recall over a knowledge graph, with provenance for every fact.
+Relational memory plugin for Hermes Agent - merged in the NousResearch plugin catalog (PR #149823). Multi-hop recall over a knowledge graph, with provenance for every fact.
 
 **Key capabilities:** agent-memory, ai-agents, graph-memory, hermes-agent, knowledge-graph, llm, memory, multi-hop-reasoning
 
@@ -13178,9 +13178,9 @@ Artigo técnico, evidências sintéticas e edição binária de laboratório par
 ### Invoker89/astra-ai-lab
 ⭐ **0** · `Python` · [github.com/Invoker89/astra-ai-lab](https://github.com/Invoker89/astra-ai-lab)
 
-Astra AI Lab: локальная AI-лаборатория на планшете (Termux + Hermes Agent + NPU + Telegram + Vision + SD) — инструкции, конфиги и скрипты
+Astra AI Lab: локальная AI-лаборатория на планшете (Termux + Hermes Agent + NPU + Telegram + Vision + SD) - инструкции, конфиги и скрипты
 
-**Key capabilities:** Astra AI Lab: локальная AI-лаборатория на планшете (Termux + Hermes Agent + NPU + Telegram + Vision + SD) — инструкции, 
+**Key capabilities:** Astra AI Lab: локальная AI-лаборатория на планшете (Termux + Hermes Agent + NPU + Telegram + Vision + SD) - инструкции, 
 
 ---
 
@@ -16397,7 +16397,7 @@ Notable forks and derivative projects building on Hermes Agent.
 ### zeroclaw-labs/zeroclaw
 ⭐ **33,836** · `Rust` · [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)
 
-Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
+Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform - deploy anywhere, swap anything 🦀
 
 **Key capabilities:** agent, agentic, ai, ai-assistant, hermes-agent, infra, llm, ml
 
