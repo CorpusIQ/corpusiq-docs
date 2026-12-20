@@ -3,7 +3,7 @@ title: "New Skills - December 19, 2026 Evening"
 description: "Skills.sh sweep (Dec 20 morning): 45 guides, 109,866 installs across 1020 listings, led by Open Artifacts Skills, Moo.md Skills."
 canonical: "https://www.corpusiq.io/docs/hermes/skills/marketplace/new-dec20-2026-morning-skills/"
 robots: "index,follow"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 tags: ["hermes skill", "agent skill", "skills.sh", "sweep", "marketplace", "hermes agent"]
 ---
 
