@@ -3,7 +3,7 @@ title: "Upgrading Hermes Agent - Breaking Changes and Migration"
 description: "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step."
 category: setup
 tags: [hermes-agent, upgrade, migration, breaking-changes, release-notes, browser-tools]
-last_updated: 2026-12-18
+last_updated: 2026-12-20
 canonical: "https://www.corpusiq.io/docs/hermes/setup/upgrading/"
 robots: "index,follow"
 
@@ -114,6 +114,7 @@ The patch releases in the v1.0 line change nothing in a config file and rename n
 | v1.0.5 | Patch rollup of 358 pull requests since v1.0.4, plus named SSH machines as agent devices and the `hermes machines` command | Nothing beyond the normal update |
 | v1.0.6 | Keeps Hermes Cloud mobile push notifications connected after pairing, and announces when Hermes has recovered from a crash | On Hermes Cloud, retry mobile setup once the gateway is on v1.0.6 |
 | v1.0.7 | Patch rollup of 148 pull requests since v1.0.6 | Nothing beyond the normal update |
+| v1.0.8 | Patch rollup of 416 pull requests since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud | Nothing beyond the normal update |
 
 ### Why did the Windows desktop update fail on v1.0.0 to v1.0.2?
 
