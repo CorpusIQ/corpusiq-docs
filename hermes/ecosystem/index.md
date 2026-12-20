@@ -3,7 +3,7 @@ title: "Hermes Ecosystem - Complete Resource Directory"
 description: "The definitive directory of Hermes Agent resources - 1736+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 ---
@@ -334,7 +334,7 @@ Complete official documentation: quickstart, CLI, configuration, messaging gatew
 ### Hermes Official Release Notes
 [github.com/NousResearch/hermes-agent/releases](https://github.com/NousResearch/hermes-agent/releases)
 
-Official changelog with feature highlights, migration notes, and fixes for each version. v1.0.7 is current (December 2026).
+Official changelog with feature highlights, migration notes, and fixes for each version. v1.0.8 is current (December 2026).
 
 ---
 
