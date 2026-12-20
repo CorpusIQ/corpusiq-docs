@@ -107,8 +107,8 @@
     "description": "The MCP roadmap\u0027s five priority areas, mapped to what CorpusIQ already ships. What each area means for governed business answers",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/mcp-roadmap-corpusiq",
     
-    "datePublished": "2026-11-11",
-    "dateModified": "2026-11-11",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-11">
+  <meta name="last-updated" content="2026-12-20">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "MCP Roadmap and CorpusIQ: Protocol Direction Explained", "url": "https://www.corpusiq.io/docs/hermes/mcp/mcp-roadmap-corpusiq", "image": "https://www.corpusiq.io/og?title=MCP%20Roadmap%20and%20CorpusIQ%3A%20Protocol%20Direction%20Explained&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/mcp-roadmap-corpusiq"}, "datePublished": "2026-11-01", "dateModified": "2026-11-11", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "The MCP roadmap's five priority areas, mapped to what CorpusIQ already ships. What each area means for governed business answers", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "MCP Roadmap and CorpusIQ: Protocol Direction Explained", "url": "https://www.corpusiq.io/docs/hermes/mcp/mcp-roadmap-corpusiq", "image": "https://www.corpusiq.io/og?title=MCP%20Roadmap%20and%20CorpusIQ%3A%20Protocol%20Direction%20Explained&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/mcp-roadmap-corpusiq"}, "datePublished": "2026-11-01", "dateModified": "2026-12-20", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "The MCP roadmap's five priority areas, mapped to what CorpusIQ already ships. What each area means for governed business answers", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "MCP Roadmap and CorpusIQ: Protocol Direction Explained", "item": "https://www.corpusiq.io/docs/hermes/mcp/mcp-roadmap-corpusiq"}]}</script>
 </head>
   
@@ -14964,12 +14964,12 @@
 
 <h1 id="mcp-roadmap-and-corpusiq">MCP Roadmap and CorpusIQ<a class="headerlink" href="#mcp-roadmap-and-corpusiq" title="Anchor link to this section">&para;</a></h1>
 <p>The Model Context Protocol team publishes a roadmap that sets the direction
-for protocol work. The updated roadmap (last revised 2026-08-22) organizes the
+for protocol work. The updated roadmap (last updated 2026-11-16) organizes the
 work into five priority areas: agentic messaging primitives, HTTP-native
-transport unification, agent identity and enterprise-ready security, improved
-primitives, and SDK developer experience. Several of them describe patterns
-CorpusIQ already shipped. This page maps each priority area to the CorpusIQ
-implementation.</p>
+transport unification and hardening, agent identity and enterprise-ready
+security, improved primitives, and improved SDK developer experience. Several
+of them describe patterns CorpusIQ already shipped. This page maps each
+priority area to the CorpusIQ implementation.</p>
 <h2 id="progressive-discovery">Progressive discovery<a class="headerlink" href="#progressive-discovery" title="Anchor link to this section">&para;</a></h2>
 <p>Progressive discovery is one of the three deliverables in the fourth priority
 area, improved primitives. The roadmap states that connecting to a server with
@@ -14992,7 +14992,9 @@ contract, every client.</p>
 <h2 id="stateless-servers">Stateless servers<a class="headerlink" href="#stateless-servers" title="Anchor link to this section">&para;</a></h2>
 <p>Statelessness is not an open roadmap item: it shipped. The 2026-07-28
 specification release removed protocol-level sessions and the
-initialization handshake, and 2026-07-28 remains the current revision. Servers
+initialization handshake, and 2026-07-28 remains the current revision. The
+roadmap's next specification release is targeted for March 30, 2027, replacing
+the earlier December 2026 target on a six-month release cycle. Servers
 can now scale horizontally without holding state.</p>
 <p>CorpusIQ builds on this: answers are self-contained. The rendered result is a
 direct function of the verified tool result, so the same question renders the
