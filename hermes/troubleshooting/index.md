@@ -3,7 +3,7 @@ title: "Troubleshooting Guide - CorpusIQ Docs"
 description: "The six most common CorpusIQ problems and their fixes: connection errors, missing data, authentication failures, and assistants that cannot see your connectors."
 canonical: "https://www.corpusiq.io/docs/hermes/troubleshooting/"
 robots: "index,follow"
-last_updated: "2026-11-16"
+last_updated: "2026-12-19"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -37,7 +37,7 @@ ps aux | grep mcp
 
 | Cause | Diagnosis | Fix |
 |---|---|---|
-| MCP server process crashed | `hermes mcp list` shows status "offline" | Restart with `hermes gateway restart`, then re-run `hermes mcp test <server>` |
+| MCP server process crashed or unreachable | `hermes mcp test <server>` reports the connection failure (the `hermes mcp list` status column only shows `✓ enabled` / `✗ disabled`) | Fix the cause, then re-run `hermes mcp test <server>`; a failed server is retried automatically on its connect cooldown (30s, doubling up to 10 min) |
 | Port conflict | Server starts then immediately exits | Check `lsof -i :<port>`, change port in config |
 | Python dependency conflict | Server fails to import modules | Check `pip list` in the MCP server's venv, resolve conflicts |
 | Memory exhaustion | Server runs but times out on requests | Check `htop`, increase swap or reduce concurrent connections |
@@ -165,8 +165,8 @@ hermes cron runs --limit 20
 # Check a specific job's full execution log
 hermes cron runs --limit 5 <job_id>
 
-# Look for jobs that "succeeded" but produced no output
-hermes cron runs --limit 50 | grep "status: ok" | grep "output_lines: 0"
+# Look for runs that completed but sent nothing (silent tick, delivery=nothing sent)
+hermes cron runs --limit 50 | grep "delivery=nothing sent"
 ```
 
 **Fix:** Every cron job must include an outcome validation step:
