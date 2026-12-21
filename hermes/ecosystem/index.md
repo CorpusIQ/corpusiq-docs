@@ -5364,7 +5364,7 @@ Chrome extension + native host + MCP server that lets Hermes drive your real Chr
 ### SayyakuHajime/skillhearth
 ⭐ **1** · `Rust` · [github.com/SayyakuHajime/skillhearth](https://github.com/SayyakuHajime/skillhearth)
 
-Fast Rust CLI to sync AI agent skills, memory & MCP across Hermes, T3 Code, Claude Code, Codex, Gemini, and OpenCode — with security audit & session search.
+Fast Rust CLI to sync AI agent skills, memory & MCP across Hermes, T3 Code, Claude Code, Codex, Gemini, and OpenCode - with security audit & session search.
 
 **Key capabilities:** agent-skills, agents, ai, ai-agents, claude-code, cli, codex, developer-tools
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -10779,7 +10779,7 @@ QuarScope Guard - local-first write-amplification guard for AI agent harnesses: 
 ### coduy96/parrotrank-skills
 ⭐ **0** · [github.com/coduy96/parrotrank-skills](https://github.com/coduy96/parrotrank-skills)
 
-ParrotRank MIT Plugin & Extension for Hermes Agent, Google Antigravity, Gemini CLI, Claude Code & OpenClaw — Live SERP, AI Citations, AEO Audits & Outcome SEO Skills
+ParrotRank MIT Plugin & Extension for Hermes Agent, Google Antigravity, Gemini CLI, Claude Code & OpenClaw - Live SERP, AI Citations, AEO Audits & Outcome SEO Skills
 
 **Key capabilities:** aeo, agent-skills, antigravity, antigravity-plugin, claude-code, claude-code-plugin, gemini-cli, gemini-cli-extension
 
