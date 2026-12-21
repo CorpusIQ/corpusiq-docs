@@ -2,4 +2,4 @@
 # Pinned to the major versions verified to build this repo's mkdocs.yml
 # (material theme + awesome-pages plugin; pymdownx ships with mkdocs-material).
 mkdocs-material>=9.5,<10
-mkdocs-awesome-pages-plugin>=2.9,<3
+mkdocs-awesome-pages-plugin>=2.10.1,<3
