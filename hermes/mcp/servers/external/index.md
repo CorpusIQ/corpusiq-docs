@@ -11,7 +11,13 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 21, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 21, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 21, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 1 Feed Card, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the **10:01 MST** midday capture (**17:01Z**). `/sitemap.xml` names **22** maps and **20** are server-bearing (eighteen numbered shards, priority and remote); all answered **200** for **50,246** shard `<loc>` rows (plus priority **246** and remote **15**). The locale- and fragment-normalised union is **34,843 on both bases, 0 additions and 0 removals**, with **0** `lastmod` rows at or after the **17:01Z** cutoff (newest **2026-12-21T10:49:48Z**). The **mcp.so** `/feed` rotated **1** in (**ganttpro**, held on the project-management shelf) and 1 out; the queue ran **#10419-#10421**, three filings: **ThumbnailTest** shipped, google-creative-cli held on the browser-session wrapper shelf, and DataFlow A-share Level2 recorded unreachable from this egress.
+
+- [ThumbnailTest MCP - YouTube Thumbnail A/B Testing](/hermes/mcp/servers/external/thumbnailtest-mcp/) - **YouTube thumbnail and title A/B testing behind OAuth 2.1: list channels and tests, read per-variation results, and start a new test.** Measured: `initialize` at `https://api.thumbnailtest.com/mcp` answered **401** with a `WWW-Authenticate` resource_metadata pointer; the protected-resource document answered **200** on both well-known routes (scopes `tests.read`, `analytics.read`, `tests.create`); the authorization-server document answered **200** on `app.thumbnailtest.com` (S256, authorization code plus refresh token, dynamic registration); `https://api.thumbnailtest.com/openapi` answered **200**: "ThumbnailTest API" 1.0.0, **8** paths, `POST /tests` with `THUMBNAIL`, `TITLE` and `THUMBNAIL_TITLE` types; API Access on Pro ($49) and Business ($99) only; filing #10421; no registry record at this pass.
 
 ## 🆕 December 21, 2026 - Midday (383 Directory Additions, 32 Removed, 4 Feed Cards, 4 Guides)
 
