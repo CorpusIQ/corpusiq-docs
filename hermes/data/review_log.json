@@ -28844,5 +28844,110 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-20T11:38:59.651811+00:00"
+  },
+  {
+    "repo": "xtianowner/llm-wiki-ytplus",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145781+00:00"
+  },
+  {
+    "repo": "DrewGGM/hestia",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145792+00:00"
+  },
+  {
+    "repo": "yungSNAT/BigSister",
+    "score": 61,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145795+00:00"
+  },
+  {
+    "repo": "8ven0m8/agents-for-all",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145798+00:00"
+  },
+  {
+    "repo": "jesperandersen-pixel/hermes-app-plugin",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145800+00:00"
+  },
+  {
+    "repo": "michaltomco/ai-activity-profile",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145802+00:00"
+  },
+  {
+    "repo": "meerlinconrad-ops/local-skydive-mac",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145803+00:00"
+  },
+  {
+    "repo": "gilakamukamuyangila/colab-re-mcp",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145805+00:00"
+  },
+  {
+    "repo": "supercollective-studio/superdivide-mcp",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145807+00:00"
+  },
+  {
+    "repo": "GuillemefrancAdmin/hermeUqacPlugin",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145809+00:00"
+  },
+  {
+    "repo": "likw99/agent-plugins",
+    "score": 31,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145811+00:00"
+  },
+  {
+    "repo": "nissohq/nisso",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145813+00:00"
+  },
+  {
+    "repo": "deathvenom-qvp/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145814+00:00"
+  },
+  {
+    "repo": "miguel17693/hermes-model-keeper",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145816+00:00"
+  },
+  {
+    "repo": "alexbmsw/Skill-de-Especialista-em-Purple-Team-para-Hermes.",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-21T11:36:37.145818+00:00"
   }
 ]
