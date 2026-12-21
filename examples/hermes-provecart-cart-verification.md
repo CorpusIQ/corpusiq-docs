@@ -1,7 +1,7 @@
 ---
 title: "Verify an agent-proposed cart with Hermes and ProveCart"
 description: "Configure a separate transaction verification MCP server in an existing Hermes profile and exercise a synthetic cart before an authorized checkout."
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 ---
 
 # Example: verify an agent-proposed cart before checkout
