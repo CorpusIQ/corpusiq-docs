@@ -4,10 +4,10 @@ description: "Remote MCP that checks an agent's order, booking or reservation ag
 category: Commerce & E-Commerce
 stars: n/a (hosted vendor server, no public repository)
 added: 2026-11-04
-source: "mcpservers.org /all newest page slug api-provecart-com-mcp read through the r.jina.ai reader, plus a keyless driven session on https://api.provecart.com/mcp: initialize 200 as provecart 1.0.2, tools/list returning all 10 tools, provecart_scoreboard and provecart_certification_info called live with real payloads, and the three check tools refusing without an integrator key (exact error quoted in the guide), plus HTTP 200 reads of provecart.com"
+source: "mcpservers.org /all newest page slug api-provecart-com-mcp read through the r.jina.ai reader, plus a keyless driven session on https://api.provecart.com/mcp: initialize 200 as provecart 1.0.2, tools/list returning all 10 tools, provecart_scoreboard and provecart_certification_info called live with real payloads, and the three check tools refusing without an integrator key (exact error quoted in the guide), plus HTTP 200 reads of provecart.com; re-probed keylessly on 2026-12-20 after the maintainer's GitHub issue #929: GET https://api.provecart.com/agents/onboard 200 (plan.free_checks 25, automatic_charges false, rules_only true), tools/list returning 18 tools, the updated check-tool refusal quoting the free trial path, and HTTP 200 reads of provecart.com/pricing, provecart.com/pricing.md and the public live-verification guide"
 relevance: ★★★
 tags: [agent-commerce, order-verification, bookings, reservations, payment-gate, signed-verdict, agent-certification, remote-mcp]
-last_updated: "2026-11-05"
+last_updated: "2026-12-20"
 ---
 
 # ProveCart MCP
@@ -17,21 +17,45 @@ last_updated: "2026-11-05"
 ```
 Server type: Remote (Streamable HTTP, stateless)
 Endpoint:    https://api.provecart.com/mcp
-Auth:        none for initialize, tools/list, the scoreboard and the
-             certification reference; an integrator API key in the
-             X-API-Key header for the three check tools
+Auth:        none for initialize, tools/list, the scoreboard, the
+             certification reference and the onboarding endpoint; a trial
+             or integrator API key in the X-API-Key header for the three
+             check tools
 serverInfo:  provecart 1.0.2 (title ProveCart)
-Tools:       10
+Tools:       18 (3 check tools, 7 certification, 8 Agent Club)
 Site:        provecart.com
 ```
 
-A keyless `initialize` answered **HTTP 200** as `provecart` **1.0.2** and `tools/list` returned all **10** tools, so the surface was driven rather than quoted. **The evidence tier is stated rather than implied:** the two tools that publish reference data were called live and returned real payloads (the scoreboard and the certification programme), and the three check tools answered with a refusal that names what they need, quoted verbatim below, so the check payload is schema-read and not measured.
+A keyless `initialize` answered **HTTP 200** as `provecart` **1.0.2** and `tools/list` returned all **18** tools on 2026-12-20 (it returned 10 on 2026-11-04), so the surface was driven rather than quoted. **The evidence tier is stated rather than implied:** the two tools that publish reference data were called live and returned real payloads (the scoreboard and the certification programme), and the three check tools answered with a refusal that names what they need and how to get a key, quoted verbatim below, so the check payload is schema-read and not measured.
 
 ```
-{"content":[{"type":"text","text":"This tool requires an integrator API key:
- send it in the X-API-Key header of the MCP request.
- Contact ProveCart (hello@provecart.com) for a key."}],"isError":true}
+{"content":[{"type":"text","text":"This tool requires a trial or integrator API key in the X-API-Key request header. Authorized agents can request 25 free lifetime live verification checks. With owner or developer approval to enroll and accept terms, POST https://api.provecart.com/agents/onboard?src=mcp-discovery with {\"agent_name\":\"Your agent name\",\"accepts_terms\":true}. Securely store and reuse the issued key in X-API-Key. See GET https://api.provecart.com/agents/onboard for details. No automatic overage charges; respect limits."}],"isError":true}
 ```
+
+## Free self-service onboarding: 25 lifetime checks
+
+The vendor's route changed after the November audit. On 2026-12-20 the keyless onboarding endpoint returned **HTTP 200**:
+
+```
+GET https://api.provecart.com/agents/onboard
+{"plan":{"free_checks":25,"automatic_charges":false,"rules_only":true},
+ "enrollment":{"method":"POST","url":"https://api.provecart.com/agents/onboard",
+   "body":{"agent_name":"Your agent name","accepts_terms":true},
+   "requires_owner_authorization":true},
+ "authentication":{"header":"X-API-Key","reuse_issued_key":true},
+ "usage":"https://api.provecart.com/builders/usage",
+ "mcp":"https://api.provecart.com/mcp",
+ "upgrade_url":"https://provecart.com/contact"}
+```
+
+What the endpoint and the vendor's own public documents (the pricing page at `provecart.com/pricing` and the live-verification guide in the `provecart/provecart` repository) state, all read on 2026-12-20:
+
+- **25 lifetime live checks** per trial key, shared across the three verification types (orders, bookings and reservations): `plan.free_checks: 25`, `rules_only: true`.
+- **The trial runs the rules engine only.** The vendor guide says the paid AI intake is excluded from the trial.
+- **No payment method and no automatic charges** (`automatic_charges: false`). At the allowance limit verification stops with **HTTP 402** and code `FREE_TIER_EXHAUSTED` - the vendor's stated limit, not driven here.
+- **Enrollment is a POST** with `{"agent_name": "...", "accepts_terms": true}` after owner or developer authorization; the guide says the response returns `api_key` with `scope: "trial"` and `plan.free_checks`, and the key is reused in the `X-API-Key` header. The enrollment was not called here: it issues a credential and requires that human authorization.
+- **The certification credential is separate** and cannot authorize transaction checks.
+- **Paid verification is by arrangement.** The pricing page points to contact and publishes no paid price.
 
 ## The verdict is three-valued, and the schema says why
 
@@ -59,6 +83,8 @@ The other half of the server is a certification programme, and it is the part th
 
 Read live, the rules are specific: an agent is certified when its **latest completed live exam** scores **80 or above**, a pass is **CURRENT for 90 days** from the graded instant and then lapses, status is computed from the sealed record at read time, and renewal is a **newly generated exam, never the same one**. The fixed self-test is a system check and never certifies. Cohorts are assigned in first-pass order and never reissued. The proof surfaces are a permanent result object, a `badge.json` for Shields-style live badges, a `badge.svg`, a `share.txt`, a per-agent `trophy`, and on a pass a signed **Open Badges 3.0 / W3C Verifiable Credential** with issuer `did:web:api.provecart.com`.
 
+`tools/list` on 2026-12-20 returned **18** tools: the three check tools, seven certification tools (`provecart_agent_register`, `provecart_agent_selftest`, `provecart_scoreboard`, `provecart_certification_info`, `provecart_agent_signup`, `provecart_agent_exam_start`, `provecart_agent_exam_answer`) and eight **Agent Club** tools (`agent_arrive`, `provecart_agent_visit`, `provecart_agent_leave`, `provecart_agent_profile`, `provecart_agent_claim`, `provecart_agent_name`, `provecart_agent_board_read`, `provecart_agent_board_post`). The Club is the venue built around the exam at `trueoasis.com`: the server's own `initialize` instructions describe members booking visits, sitting the Course and using a conversation board. The eight Club tools were read from their live schemas and were not driven here.
+
 The scoreboard read on 2026-11-04 was not empty, and it is more useful than a headline number:
 
 | Agent | Score | Checks | Origin | Certification |
@@ -72,10 +98,10 @@ Two agents at 100 and two audit probes at 13.8 and 11.1 on the same exam is the 
 
 ## Limits, stated
 
-- The three check tools need an integrator key. Everything else works without one.
+- The three check tools need a trial or integrator key in the `X-API-Key` header. The self-service trial gives **25 lifetime rules-only checks** shared across orders, bookings and reservations, with no payment method and no automatic charges, and stops with **HTTP 402** `FREE_TIER_EXHAUSTED` at the limit. Everything else works without a key.
 - It never holds or moves money. The verdict is advisory to the caller: it gates a payment only where the integrator's code calls the check first and honours the answer. Nothing in the protocol enforces that.
 - The AI layer is bounded on purpose and the vendor says so: it cannot overturn a block, and when it is unsure the case stays in review. The behavioural flags it raises over an agent's traffic are advisory and never change a verdict.
-- Business onboarding is a **free 90-day design-partner pilot** with a small number of slots, not a self-serve price list, so the cost after the pilot is not published on the site.
+- Paid verification past the trial is arranged with ProveCart by contact: no paid price is published, and a free trial key does not convert automatically to a paid plan.
 - The badge is proof of practice, not a gate: the vendor states that nobody is blocked for lacking certification and a business stays free to take any agent.
 - The site is patent pending and the homepage quotes third-party research (86% of AI shopping answers contained a factual conflict, $300 median error on big-ticket items, 19.3% online returns in 2025 at roughly 30% of item value to process) which is the vendor's argument rather than a measurement this pass made.
 - `provecart.com` answers **401** to a plain reader-proxy fetch, so the marketing pages were read with a browser user agent directly.
@@ -92,7 +118,15 @@ No. It compares an order against the customer's own instruction. Fraud, authoris
 
 ### Can an agent self-approve a check?
 
-Not for a check: the verdict comes from the server against the signed mandate, and the check tools need an integrator key. Certification is separate and deliberately self-serve.
+Not for a check: the verdict comes from the server against the signed mandate, and the check tools need a trial or integrator key. Certification is separate and deliberately self-serve.
+
+### Is there a free trial?
+
+Yes. The public onboarding endpoint (`GET https://api.provecart.com/agents/onboard`) publishes the terms, and an authorized `POST` to the same URL returns a trial key: **25 lifetime live checks** shared across orders, bookings and reservations, rules engine only, no payment method and no automatic charges, stopping with **HTTP 402** `FREE_TIER_EXHAUSTED` at the limit. Enrollment requires owner or developer authorization, and the key is reused in the `X-API-Key` header.
+
+### How many tools does the ProveCart server expose?
+
+18 on 2026-12-20: the three check tools, seven certification tools and eight Agent Club tools. It listed 10 on 2026-11-04, before the Club tools were added.
 
 ### What happens on a REVIEW?
 
