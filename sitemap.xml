@@ -1322,7 +1322,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/examples</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/examples/claude-desktop-config</loc>
@@ -1331,6 +1331,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/examples/cross-source-roas-analysis</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/examples/hermes-provecart-cart-verification</loc>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/examples/support-triage-hubspot-stripe</loc>
@@ -2174,7 +2178,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external</loc>
-         <lastmod>2026-12-20</lastmod>
+         <lastmod>2026-12-21</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/1clickreport-mcp</loc>
@@ -4197,6 +4201,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/datatoai-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/datatoll-mcp</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
@@ -5683,6 +5691,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/level-jobs-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/lexargo-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/license-guard-mcp</loc>
@@ -7797,6 +7809,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stackwatch-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/staddress-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8870,7 +8886,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps</loc>
-         <lastmod>2026-12-20</lastmod>
+         <lastmod>2026-12-21</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-aug26-2026-afternoon</loc>
@@ -9255,6 +9271,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december20-2026-night</loc>
          <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december21-2026-night</loc>
+         <lastmod>2026-12-21</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december3-2026-evening</loc>
