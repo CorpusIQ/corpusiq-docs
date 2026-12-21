@@ -15087,7 +15087,7 @@ pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </s
 <span class="c1"># Configure</span>
 <span class="nb">export</span><span class="w"> </span><span class="nv">NEO4J_URI</span><span class="o">=</span><span class="s2">&quot;bolt://localhost:7687&quot;</span>
 <span class="nb">export</span><span class="w"> </span><span class="nv">NEO4J_USER</span><span class="o">=</span><span class="s2">&quot;neo4j&quot;</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">NEO4J_PASSWORD</span><span class="o">=</span><span class="s2">&quot;password&quot;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">NEO4J_PASSWORD</span><span class="o">=</span><span class="s2">&quot;&lt;your-password&gt;&quot;</span>
 
 <span class="c1"># Add to Hermes</span>
 hermes<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>memory<span class="w"> </span>--command<span class="w"> </span><span class="s2">&quot;python&quot;</span><span class="w"> </span>--args<span class="w"> </span><span class="s2">&quot;server.py&quot;</span><span class="w"> </span>--workdir<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">&quot;</span><span class="w"> </span><span class="se">\</span>
@@ -15103,7 +15103,7 @@ hermes<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </s
 <span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nt">&quot;NEO4J_URI&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;bolt://localhost:7687&quot;</span><span class="p">,</span>
 <span class="w">        </span><span class="nt">&quot;NEO4J_USER&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;neo4j&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">&quot;NEO4J_PASSWORD&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;password&quot;</span>
+<span class="w">        </span><span class="nt">&quot;NEO4J_PASSWORD&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&lt;your-password&gt;&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
