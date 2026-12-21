@@ -46,7 +46,7 @@ pip install -r requirements.txt
 # Configure
 export NEO4J_URI="bolt://localhost:7687"
 export NEO4J_USER="neo4j"
-export NEO4J_PASSWORD="password"
+export NEO4J_PASSWORD="<your-password>"
 
 # Add to Hermes
 hermes mcp add memory --command "python" --args "server.py" --workdir "$(pwd)" \
@@ -65,7 +65,7 @@ hermes mcp add memory --command "python" --args "server.py" --workdir "$(pwd)" \
       "env": {
         "NEO4J_URI": "bolt://localhost:7687",
         "NEO4J_USER": "neo4j",
-        "NEO4J_PASSWORD": "password"
+        "NEO4J_PASSWORD": "<your-password>"
       }
     }
   }
