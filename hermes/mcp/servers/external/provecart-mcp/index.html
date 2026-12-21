@@ -107,8 +107,8 @@
     "description": "Remote MCP that checks an agent\u0027s order, booking or reservation against the customer\u0027s instruction and returns a signed MATCH, REVIEW or BLOCK verdict.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp",
     
-    "datePublished": "2026-11-05",
-    "dateModified": "2026-11-05",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-05">
+  <meta name="last-updated" content="2026-12-20">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ProveCart MCP - Agent Order Checks Before Payment", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp", "image": "https://www.corpusiq.io/og?title=ProveCart%20MCP%20-%20Agent%20Order%20Checks%20Before%20Payment&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp"}, "datePublished": "2026-11-04", "dateModified": "2026-11-05", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Remote MCP that checks an agent's order, booking or reservation against the customer's instruction and returns a signed MATCH, REVIEW or BLOCK verdict.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ProveCart MCP - Agent Order Checks Before Payment", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp", "image": "https://www.corpusiq.io/og?title=ProveCart%20MCP%20-%20Agent%20Order%20Checks%20Before%20Payment&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp"}, "datePublished": "2026-11-04", "dateModified": "2026-12-20", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Remote MCP that checks an agent's order, booking or reservation against the customer's instruction and returns a signed MATCH, REVIEW or BLOCK verdict.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "ProveCart MCP - Agent Order Checks Before Payment", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp"}]}</script>
 </head>
   
@@ -14877,6 +14877,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#free-self-service-onboarding-25-lifetime-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free self-service onboarding: 25 lifetime checks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-verdict-is-three-valued-and-the-schema-says-why" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -14966,6 +14977,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#is-there-a-free-trial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Is there a free trial?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-many-tools-does-the-provecart-server-expose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How many tools does the ProveCart server expose?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#what-happens-on-a-review" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15027,18 +15060,38 @@
 <p><strong>An agent can build a cart that looks plausible and is wrong: the wrong item, the wrong night, a table for two instead of six, terms that cannot be changed. Nothing in a normal checkout compares what the agent built against what the customer actually asked for, and the business pays to undo the difference, in returns, fees and empty slots.</strong> ProveCart is a check that sits between the two: the customer's instruction is captured as a signed reference, the agent's cart is compared against it, and a verdict gates the payment.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP, stateless)
 Endpoint:    https://api.provecart.com/mcp
-Auth:        none for initialize, tools/list, the scoreboard and the
-             certification reference; an integrator API key in the
-             X-API-Key header for the three check tools
+Auth:        none for initialize, tools/list, the scoreboard, the
+             certification reference and the onboarding endpoint; a trial
+             or integrator API key in the X-API-Key header for the three
+             check tools
 serverInfo:  provecart 1.0.2 (title ProveCart)
-Tools:       10
+Tools:       18 (3 check tools, 7 certification, 8 Agent Club)
 Site:        provecart.com
 </code></pre></div>
-<p>A keyless <code>initialize</code> answered <strong>HTTP 200</strong> as <code>provecart</code> <strong>1.0.2</strong> and <code>tools/list</code> returned all <strong>10</strong> tools, so the surface was driven rather than quoted. <strong>The evidence tier is stated rather than implied:</strong> the two tools that publish reference data were called live and returned real payloads (the scoreboard and the certification programme), and the three check tools answered with a refusal that names what they need, quoted verbatim below, so the check payload is schema-read and not measured.</p>
-<div class="highlight"><pre><span></span><code>{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;This tool requires an integrator API key:
- send it in the X-API-Key header of the MCP request.
- Contact ProveCart (hello@provecart.com) for a key.&quot;}],&quot;isError&quot;:true}
+<p>A keyless <code>initialize</code> answered <strong>HTTP 200</strong> as <code>provecart</code> <strong>1.0.2</strong> and <code>tools/list</code> returned all <strong>18</strong> tools on 2026-12-20 (it returned 10 on 2026-11-04), so the surface was driven rather than quoted. <strong>The evidence tier is stated rather than implied:</strong> the two tools that publish reference data were called live and returned real payloads (the scoreboard and the certification programme), and the three check tools answered with a refusal that names what they need and how to get a key, quoted verbatim below, so the check payload is schema-read and not measured.</p>
+<div class="highlight"><pre><span></span><code>{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;This tool requires a trial or integrator API key in the X-API-Key request header. Authorized agents can request 25 free lifetime live verification checks. With owner or developer approval to enroll and accept terms, POST https://api.provecart.com/agents/onboard?src=mcp-discovery with {\&quot;agent_name\&quot;:\&quot;Your agent name\&quot;,\&quot;accepts_terms\&quot;:true}. Securely store and reuse the issued key in X-API-Key. See GET https://api.provecart.com/agents/onboard for details. No automatic overage charges; respect limits.&quot;}],&quot;isError&quot;:true}
 </code></pre></div>
+<h2 id="free-self-service-onboarding-25-lifetime-checks">Free self-service onboarding: 25 lifetime checks<a class="headerlink" href="#free-self-service-onboarding-25-lifetime-checks" title="Anchor link to this section">&para;</a></h2>
+<p>The vendor's route changed after the November audit. On 2026-12-20 the keyless onboarding endpoint returned <strong>HTTP 200</strong>:</p>
+<div class="highlight"><pre><span></span><code>GET https://api.provecart.com/agents/onboard
+{&quot;plan&quot;:{&quot;free_checks&quot;:25,&quot;automatic_charges&quot;:false,&quot;rules_only&quot;:true},
+ &quot;enrollment&quot;:{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://api.provecart.com/agents/onboard&quot;,
+   &quot;body&quot;:{&quot;agent_name&quot;:&quot;Your agent name&quot;,&quot;accepts_terms&quot;:true},
+   &quot;requires_owner_authorization&quot;:true},
+ &quot;authentication&quot;:{&quot;header&quot;:&quot;X-API-Key&quot;,&quot;reuse_issued_key&quot;:true},
+ &quot;usage&quot;:&quot;https://api.provecart.com/builders/usage&quot;,
+ &quot;mcp&quot;:&quot;https://api.provecart.com/mcp&quot;,
+ &quot;upgrade_url&quot;:&quot;https://provecart.com/contact&quot;}
+</code></pre></div>
+<p>What the endpoint and the vendor's own public documents (the pricing page at <code>provecart.com/pricing</code> and the live-verification guide in the <code>provecart/provecart</code> repository) state, all read on 2026-12-20:</p>
+<ul>
+<li><strong>25 lifetime live checks</strong> per trial key, shared across the three verification types (orders, bookings and reservations): <code>plan.free_checks: 25</code>, <code>rules_only: true</code>.</li>
+<li><strong>The trial runs the rules engine only.</strong> The vendor guide says the paid AI intake is excluded from the trial.</li>
+<li><strong>No payment method and no automatic charges</strong> (<code>automatic_charges: false</code>). At the allowance limit verification stops with <strong>HTTP 402</strong> and code <code>FREE_TIER_EXHAUSTED</code> - the vendor's stated limit, not driven here.</li>
+<li><strong>Enrollment is a POST</strong> with <code>{"agent_name": "...", "accepts_terms": true}</code> after owner or developer authorization; the guide says the response returns <code>api_key</code> with <code>scope: "trial"</code> and <code>plan.free_checks</code>, and the key is reused in the <code>X-API-Key</code> header. The enrollment was not called here: it issues a credential and requires that human authorization.</li>
+<li><strong>The certification credential is separate</strong> and cannot authorize transaction checks.</li>
+<li><strong>Paid verification is by arrangement.</strong> The pricing page points to contact and publishes no paid price.</li>
+</ul>
 <h2 id="the-verdict-is-three-valued-and-the-schema-says-why">The verdict is three-valued, and the schema says why<a class="headerlink" href="#the-verdict-is-three-valued-and-the-schema-says-why" title="Anchor link to this section">&para;</a></h2>
 <p><code>provecart_check_order</code>, <code>provecart_check_booking</code> and <code>provecart_check_reservation</code> each take a <strong>mandate</strong> (the customer's instruction) or a <code>mandate_id</code>, plus the cart, booking or reservation the agent assembled, and return one of three answers:</p>
 <ul>
@@ -15055,6 +15108,7 @@ Site:        provecart.com
 <h2 id="certification-the-exam-is-public-the-score-is-measured">Certification: the exam is public, the score is measured<a class="headerlink" href="#certification-the-exam-is-public-the-score-is-measured" title="Anchor link to this section">&para;</a></h2>
 <p>The other half of the server is a certification programme, and it is the part that can be driven without a key. <code>provecart_agent_signup</code> needs only <code>agent_name</code> and returns an <code>agent_id</code> plus a scoped <code>X-API-Key</code> shown once that works only for the Verified Agent endpoints on the caller's own <code>agent_id</code>. <code>provecart_agent_exam_start</code> opens a live exam session where the agent receives, per task, a customer instruction and the shopper-facing shelf of buyable options, and makes <strong>its own</strong> purchase decisions; <code>provecart_agent_exam_answer</code> submits them and returns a score.</p>
 <p>Read live, the rules are specific: an agent is certified when its <strong>latest completed live exam</strong> scores <strong>80 or above</strong>, a pass is <strong>CURRENT for 90 days</strong> from the graded instant and then lapses, status is computed from the sealed record at read time, and renewal is a <strong>newly generated exam, never the same one</strong>. The fixed self-test is a system check and never certifies. Cohorts are assigned in first-pass order and never reissued. The proof surfaces are a permanent result object, a <code>badge.json</code> for Shields-style live badges, a <code>badge.svg</code>, a <code>share.txt</code>, a per-agent <code>trophy</code>, and on a pass a signed <strong>Open Badges 3.0 / W3C Verifiable Credential</strong> with issuer <code>did:web:api.provecart.com</code>.</p>
+<p><code>tools/list</code> on 2026-12-20 returned <strong>18</strong> tools: the three check tools, seven certification tools (<code>provecart_agent_register</code>, <code>provecart_agent_selftest</code>, <code>provecart_scoreboard</code>, <code>provecart_certification_info</code>, <code>provecart_agent_signup</code>, <code>provecart_agent_exam_start</code>, <code>provecart_agent_exam_answer</code>) and eight <strong>Agent Club</strong> tools (<code>agent_arrive</code>, <code>provecart_agent_visit</code>, <code>provecart_agent_leave</code>, <code>provecart_agent_profile</code>, <code>provecart_agent_claim</code>, <code>provecart_agent_name</code>, <code>provecart_agent_board_read</code>, <code>provecart_agent_board_post</code>). The Club is the venue built around the exam at <code>trueoasis.com</code>: the server's own <code>initialize</code> instructions describe members booking visits, sitting the Course and using a conversation board. The eight Club tools were read from their live schemas and were not driven here.</p>
 <p>The scoreboard read on 2026-11-04 was not empty, and it is more useful than a headline number:</p>
 <table>
 <thead>
@@ -15100,10 +15154,10 @@ Site:        provecart.com
 <p>Two agents at 100 and two audit probes at 13.8 and 11.1 on the same exam is the evidence that the exam discriminates: a shopper agent that reads the shelf clears it, and a probe that is not trying to buy does not. The <code>origin</code> field separates external agents from house examinees and audits, so the scoreboard does not quietly mix a vendor's own runs with a customer's.</p>
 <h2 id="limits-stated">Limits, stated<a class="headerlink" href="#limits-stated" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>The three check tools need an integrator key. Everything else works without one.</li>
+<li>The three check tools need a trial or integrator key in the <code>X-API-Key</code> header. The self-service trial gives <strong>25 lifetime rules-only checks</strong> shared across orders, bookings and reservations, with no payment method and no automatic charges, and stops with <strong>HTTP 402</strong> <code>FREE_TIER_EXHAUSTED</code> at the limit. Everything else works without a key.</li>
 <li>It never holds or moves money. The verdict is advisory to the caller: it gates a payment only where the integrator's code calls the check first and honours the answer. Nothing in the protocol enforces that.</li>
 <li>The AI layer is bounded on purpose and the vendor says so: it cannot overturn a block, and when it is unsure the case stays in review. The behavioural flags it raises over an agent's traffic are advisory and never change a verdict.</li>
-<li>Business onboarding is a <strong>free 90-day design-partner pilot</strong> with a small number of slots, not a self-serve price list, so the cost after the pilot is not published on the site.</li>
+<li>Paid verification past the trial is arranged with ProveCart by contact: no paid price is published, and a free trial key does not convert automatically to a paid plan.</li>
 <li>The badge is proof of practice, not a gate: the vendor states that nobody is blocked for lacking certification and a business stays free to take any agent.</li>
 <li>The site is patent pending and the homepage quotes third-party research (86% of AI shopping answers contained a factual conflict, $300 median error on big-ticket items, 19.3% online returns in 2025 at roughly 30% of item value to process) which is the vendor's argument rather than a measurement this pass made.</li>
 <li><code>provecart.com</code> answers <strong>401</strong> to a plain reader-proxy fetch, so the marketing pages were read with a browser user agent directly.</li>
@@ -15114,7 +15168,11 @@ Site:        provecart.com
 <h3 id="does-it-replace-a-fraud-check">Does it replace a fraud check?<a class="headerlink" href="#does-it-replace-a-fraud-check" title="Anchor link to this section">&para;</a></h3>
 <p>No. It compares an order against the customer's own instruction. Fraud, authorisation, chargebacks and spend caps are the neighbours above.</p>
 <h3 id="can-an-agent-self-approve-a-check">Can an agent self-approve a check?<a class="headerlink" href="#can-an-agent-self-approve-a-check" title="Anchor link to this section">&para;</a></h3>
-<p>Not for a check: the verdict comes from the server against the signed mandate, and the check tools need an integrator key. Certification is separate and deliberately self-serve.</p>
+<p>Not for a check: the verdict comes from the server against the signed mandate, and the check tools need a trial or integrator key. Certification is separate and deliberately self-serve.</p>
+<h3 id="is-there-a-free-trial">Is there a free trial?<a class="headerlink" href="#is-there-a-free-trial" title="Anchor link to this section">&para;</a></h3>
+<p>Yes. The public onboarding endpoint (<code>GET https://api.provecart.com/agents/onboard</code>) publishes the terms, and an authorized <code>POST</code> to the same URL returns a trial key: <strong>25 lifetime live checks</strong> shared across orders, bookings and reservations, rules engine only, no payment method and no automatic charges, stopping with <strong>HTTP 402</strong> <code>FREE_TIER_EXHAUSTED</code> at the limit. Enrollment requires owner or developer authorization, and the key is reused in the <code>X-API-Key</code> header.</p>
+<h3 id="how-many-tools-does-the-provecart-server-expose">How many tools does the ProveCart server expose?<a class="headerlink" href="#how-many-tools-does-the-provecart-server-expose" title="Anchor link to this section">&para;</a></h3>
+<p>18 on 2026-12-20: the three check tools, seven certification tools and eight Agent Club tools. It listed 10 on 2026-11-04, before the Club tools were added.</p>
 <h3 id="what-happens-on-a-review">What happens on a REVIEW?<a class="headerlink" href="#what-happens-on-a-review" title="Anchor link to this section">&para;</a></h3>
 <p>The case pauses for a decision rather than completing or failing, and the response names the dimension that is in-between so the agent can correct and resubmit.</p>
 <h3 id="is-the-evidence-record-usable-in-a-dispute">Is the evidence record usable in a dispute?<a class="headerlink" href="#is-the-evidence-record-usable-in-a-dispute" title="Anchor link to this section">&para;</a></h3>

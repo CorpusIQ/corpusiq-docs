@@ -3133,6 +3133,10 @@
          <lastmod>2026-11-26</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/amply-mcp</loc>
+         <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/amz-vault-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -3819,6 +3823,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/clauseai-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/claytoncyber-mcp</loc>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/clearcut-mcp</loc>
@@ -4739,6 +4747,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/fleets</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/flight-scout-mcp</loc>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/flint-network-mcp</loc>
@@ -6918,7 +6930,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/provecart-mcp</loc>
-         <lastmod>2026-11-05</lastmod>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/ptdata-mcp</loc>
@@ -9233,6 +9245,10 @@
          <lastmod>2026-12-02</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december20-2026-evening</loc>
+         <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december20-2026-midday</loc>
          <lastmod>2026-12-20</lastmod>
     </url>
@@ -10734,7 +10750,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/upgrading</loc>
-         <lastmod>2026-12-18</lastmod>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/windows-wsl</loc>
@@ -19782,7 +19798,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/guizang-social-card-skill-setup</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/hermes-agent-self-evolution-setup</loc>
@@ -19798,7 +19814,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/hermes-agentmesh-async-bus</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-20</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/hermes-bible-skill-setup</loc>
