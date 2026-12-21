@@ -2,7 +2,7 @@
 title: "CorpusIQ vs Viktor Pricing: Flat Plans vs Credit Metering"
 description: "Viktor charges by credits on top of a monthly plan. CorpusIQ uses flat monthly plans. Compare the real costs of AI business assistants"
 tags: [compare, pricing, viktor, ai employee]
-last_updated: 2026-11-11
+last_updated: 2026-12-21
 ---
 
 # CorpusIQ vs Viktor Pricing
@@ -14,7 +14,7 @@ Viktor sells an AI employee that lives in Slack, Microsoft Teams, and email, and
 Viktor uses credit-based pricing. Every plan includes all features and all integrations; the only variable is how many credits you buy.
 
 - Free tier: up to $100 in credits, no credit card; free credits never expire
-- Team: $100/month with 40,000 shared credits monthly, selectable in tiers from $50 to $500/month as usage grows
+- Team: $100/month with 40,000 shared credits monthly, selectable in monthly tiers from $50 (20,000 credits) up to $120,000/month (48,000,000 credits) as usage grows
 - Enterprise: custom pricing, with volume credit discounts and invoiced terms
 
 Credits are consumed per task. A quick task costs 100-300 credits. A complex workflow costs 500-1,500 credits. A full project can cost 2,000-5,000 credits.
@@ -35,7 +35,7 @@ CorpusIQ is a flat monthly subscription. Same price whether you ask 10 questions
 | | Viktor | CorpusIQ |
 |---|---|---|
 | Billing model | Credits, consumed per task | Flat monthly |
-| Price range | $0 to $500/month, Enterprise custom | $29.95 to $189.95/month |
+| Price range | $0 to $120,000/month, Enterprise custom | $29.95 to $189.95/month |
 | Cost per question | Unknown until you run it | Zero marginal cost |
 | Plan ceiling | Usage caps every tier | Usage is included |
 | Predictability | Meter-based | Fixed |
