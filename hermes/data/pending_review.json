@@ -122504,5 +122504,44 @@
     ],
     "discovered_at": "2026-12-21T11:36:06.384261+00:00",
     "status": "pending"
+  },
+  {
+    "name": "SiftingIO/siftingio-mcp",
+    "url": "https://github.com/SiftingIO/siftingio-mcp",
+    "description": "Official TypeScript MCP server for SiftingIO market data. Live prices, historical OHLCV, fundamentals and market hours for AI assistants.",
+    "stars": 1,
+    "forks": 0,
+    "language": "TypeScript",
+    "topics": [
+      "crypto",
+      "financial-data",
+      "fintech",
+      "forex",
+      "market-data",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "siftingio",
+      "stocks",
+      "typescript",
+      "websocket"
+    ],
+    "updated_at": "2026-10-05T13:37:35Z",
+    "category": "mcp",
+    "score": 30,
+    "tier": "REVIEW",
+    "score_reasons": [
+      "agent_ecosystem",
+      "detailed_description",
+      "active_quarter",
+      "has_homepage"
+    ],
+    "near_duplicates": [],
+    "discovered_at": "2026-12-21T16:24:14.018545+00:00",
+    "status": "pending",
+    "submission_issue": 938,
+    "submitter": "aprsn",
+    "submitted_at": "2026-12-21T15:02:16Z",
+    "review_note": "Community submission #938; score 30 REVIEW (rubric reads name/description/topics only). Manual look: TypeScript MCP server (siftingio-mcp v1.0.2, npm registry 200, mcpName io.sifting/mcp, server.json stdio entry), 36 tool registrations across prices/fundamentals/reference, stdio and Streamable HTTP (src/http.ts) transports, requires SIFTING_API_KEY, MIT, 1 star 0 forks, updated 2026-10-05. No Hermes reference anywhere in the repo (code search hermes: 0 hits), so queued for review rather than promoted."
   }
 ]
