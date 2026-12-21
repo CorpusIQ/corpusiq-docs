@@ -28949,5 +28949,14 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-21T11:36:37.145818+00:00"
+  },
+  {
+    "repo": "SiftingIO/siftingio-mcp",
+    "action": "pending_review",
+    "score": 30,
+    "tier": "REVIEW",
+    "source": "community_submission",
+    "issue": 938,
+    "timestamp": "2026-12-21T16:24:14.018545+00:00"
   }
 ]
