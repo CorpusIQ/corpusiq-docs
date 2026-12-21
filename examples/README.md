@@ -1,7 +1,7 @@
 ---
 title: "Examples and Templates - CorpusIQ Docs"
 description: "Runnable examples and templates: Claude Desktop config, cross-source ROAS analysis, and the MCP starter for developers building on CorpusIQ."
-last_updated: "2026-11-07"
+last_updated: "2026-12-20"
 ---
 # Examples
 
@@ -18,6 +18,7 @@ and gives you working code or configuration you can run immediately.
 | [Claude Desktop Config](claude-desktop-config.md) | Add CorpusIQ MCP server to Claude Desktop |
 | [Support Triage with HubSpot + Stripe](support-triage-hubspot-stripe.md) | Find open HubSpot tickets from customers with past-due Stripe invoices and prioritize by revenue at risk |
 | [MCP Starter Kit](mcp-starter/README.md) | Minimal MCP server project scaffold for developers building on CorpusIQ |
+| [Verify an agent-proposed cart with Hermes and ProveCart](hermes-provecart-cart-verification.md) | Test transaction conformity before an authorized checkout using a separate MCP server |
 
 ## Submitting an Example
 
