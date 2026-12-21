@@ -3,7 +3,7 @@ title: Guizang Social Card Skill - Setup Guide for Hermes Agents
 description: Generate polished social card images for Xiaohongshu, WeChat, and platform thumbnails - 3.7K+ installs
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/guizang-social-card-skill-setup/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-20"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
@@ -11,7 +11,7 @@ tags: ["hermes skill", "agent skill", "skill setup"]
 # Guizang Social Card Skill - Setup Guide
 
 **Source:** [op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) (Community)
-**Skill:** `guizang-social-card-skill` · **Installs:** 3,700+ · **Category:** Content & Media
+**Skill:** `guizang-social-card-skill` · **Installs:** 6,000+ · **Category:** Content & Media
 **Platform:** Linux, macOS, Windows
 
 The Guizang Social Card Skill creates polished social card packages for Xiaohongshu (Rednote), WeChat Official Accounts, article covers, and platform thumbnails. It produces carousel image sets, Live Photo motion cards, triple-collage layouts, and WeChat cover pairs - all with Swiss-style editorial design. Perfect for Hermes agents managing social media content pipelines.
@@ -19,7 +19,7 @@ The Guizang Social Card Skill creates polished social card packages for Xiaohong
 ## Installation
 
 ```bash
-npx skills add op7418/guizang-social-card-skill@guizang-social-card-skill
+npx skills add https://github.com/op7418/guizang-social-card-skill --skill guizang-social-card-skill
 ```
 
 ## What It Does
