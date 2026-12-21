@@ -36073,7 +36073,7 @@ Store the token securely. Never embed it in client-side code or commit it to ver
 
 ```bash
 # Store in an environment variable
-export CORPUSIQ_TOKEN="your_token_here"
+export CORPUSIQ_TOKEN="<your-token>"
 ```
 
 ## Step 4: Make Your First Query

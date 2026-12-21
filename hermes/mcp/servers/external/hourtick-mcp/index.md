@@ -75,7 +75,7 @@ Cursor (`~/.cursor/mcp.json`):
 Codex (`~/.codex/config.toml`):
 
 ```toml
-# export HOURTICK_TOKEN="ht_your_token"
+# export HOURTICK_TOKEN="<your-token>"
 [mcp_servers.hourtick]
 url = "https://hourtick.com/api/mcp"
 bearer_token_env_var = "HOURTICK_TOKEN"

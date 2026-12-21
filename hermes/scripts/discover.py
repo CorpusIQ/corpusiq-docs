@@ -32,6 +32,7 @@ if not (REPO_ROOT / "ecosystem" / "index.md").exists():
     REPO_ROOT = Path("/tmp/corpusiq-docs/hermes")
 DATA_DIR = REPO_ROOT / "data"
 TOKEN_PATH = Path(os.path.expanduser("~/.hermes/profiles/corpusiq/secrets/github.token"))
+UNAUTH_MODE = "UNAUTHENTICATED"
 
 # Database files
 APPROVED_DB = DATA_DIR / "approved_repos.json"
@@ -496,7 +497,7 @@ def discover_repos(token, dry_run=False):
             "Accept": "application/vnd.github.v3+json",
             "User-Agent": "CorpusIQ-Hermes-Discovery/1.0"
         }
-        if token and token != "UNAUTHENTICATED":
+        if token and token != UNAUTH_MODE:
             headers["Authorization"] = f"token {token}"
         req = urllib.request.Request(url, headers=headers)
 
@@ -506,14 +507,14 @@ def discover_repos(token, dry_run=False):
         except urllib.error.HTTPError as e:
             # GitHub flags high-frequency search tokens as "spammy" (422) or rate-limits
             # them (403). Fall back to unauthenticated search for the rest of the run.
-            if token and token != "UNAUTHENTICATED" and e.code in (403, 422):
+            if token and token != UNAUTH_MODE and e.code in (403, 422):
                 try:
                     unauth_headers = dict(headers)
                     unauth_headers.pop("Authorization", None)
                     req2 = urllib.request.Request(url, headers=unauth_headers)
                     data = json.loads(urllib.request.urlopen(req2).read())
                     items = data.get("items", [])
-                    token = "UNAUTHENTICATED"  # switch auth mode for rest of run
+                    token = UNAUTH_MODE  # switch auth mode for rest of run
                     print(f"\n🔁 {category:15s}: authenticated search blocked ({e.code}) - switched to unauthenticated")
                 except Exception as e2:
                     print(f"  ❌ Search failed: {e} | fallback also failed: {e2}")
@@ -711,7 +712,7 @@ if __name__ == "__main__":
     token = open(TOKEN_PATH).read().strip()
 
     if len(sys.argv) > 1 and sys.argv[1] == "--no-auth":
-        discover_repos("UNAUTHENTICATED")
+        discover_repos(UNAUTH_MODE)
     elif len(sys.argv) > 1 and sys.argv[1] == "--dry-run":
         discover_repos(token, dry_run=True)
     elif len(sys.argv) > 2 and sys.argv[1] == "--score-only":
