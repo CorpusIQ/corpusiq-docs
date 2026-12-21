@@ -366,6 +366,7 @@ nav:
   - Cross-Source ROAS Analysis: examples/cross-source-roas-analysis.md
   - Claude Desktop Config: examples/claude-desktop-config.md
   - MCP Starter Kit: examples/mcp-starter/README.md
+  - Verify an agent-proposed cart with Hermes and ProveCart: examples/hermes-provecart-cart-verification.md
 - Recipes:
   - Overview: recipes/README.md
   - AI Agent MCP Setup: recipes/ai-agent-mcp-setup.md
