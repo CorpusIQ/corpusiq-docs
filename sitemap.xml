@@ -4961,6 +4961,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/getmovingto-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/gex-live-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -6273,6 +6277,10 @@
          <lastmod>2026-12-14</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/network-lab-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/neuralverge-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -7251,6 +7259,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/ruleswatch-mcp</loc>
          <lastmod>2026-11-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/runner-relay-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/rus-sh-mcp</loc>
@@ -8677,6 +8689,10 @@
          <lastmod>2026-11-24</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/welltrainer-mcp</loc>
+         <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/west-kite-mcp</loc>
          <lastmod>2026-11-07</lastmod>
     </url>
@@ -9271,6 +9287,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december20-2026-night</loc>
          <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december21-2026-midday</loc>
+         <lastmod>2026-12-21</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december21-2026-night</loc>
