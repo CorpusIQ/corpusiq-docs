@@ -7,7 +7,7 @@ added: 2026-12-20
 source: "chatmcp/mcpso issue #10354 read 2026-12-21; https://api.amply.tools/mcp answered initialize with HTTP 401 while its protected-resource document answered 200 with 8 scopes; https://docs.amply.tools/reference/mcp-tools.md read the same day (40 tool names across five groups); registry tools.amply/amply 0.84.1 published 2026-12-20T18:58:39Z"
 relevance: "★★★☆☆"
 tags: [mcp, discovery, sweep, evening, mobile, app-campaigns, in-app, app-store, google-play, pricing, oauth]
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 ---
 
 # Amply MCP
@@ -64,7 +64,7 @@ The endpoint is OAuth-gated, so the tool list was read from the vendor's publish
 
 ## Where this earns its place
 
-The catalog's app-store shelf carried [App Store Connect MCP](/hermes/mcp/servers/external/app-store-connect-mcp/) (Apple sales, reviews and releases behind an App Store Connect key) and [AppSigma App Store Data MCP](/hermes/mcp/servers/external/appsigma-app-store-data-mcp/) (public ASO and analytics). Amply is the first server in the tree for owned-account in-app campaigns and App Store and Google Play price management over one OAuth grant, with campaign activation and price dispatch behind separate scopes.
+The catalog's app-store shelf carried [App Store Connect MCP](/hermes/mcp/servers/external/app-store-connect-mcp/) (Apple sales, reviews and releases behind an App Store Connect key) and [AppSigma App Store Data MCP](/hermes/mcp/servers/external/appsigma-app-store-data-mcp) (public ASO and analytics). Amply is the first server in the tree for owned-account in-app campaigns and App Store and Google Play price management over one OAuth grant, with campaign activation and price dispatch behind separate scopes.
 
 ## Verification
 
@@ -101,4 +101,4 @@ The filing lists the category as Marketing; Amply is a paid in-app campaign plat
 - [External MCP Server Catalog](/hermes/mcp/servers/external/)
 - [MCP Server Discovery - December 20, 2026 (Evening)](/hermes/mcp/sweeps/sweep-december20-2026-evening)
 - [App Store Connect MCP - Sales, Reviews and Releases](/hermes/mcp/servers/external/app-store-connect-mcp/)
-- [AppSigma App Store Data MCP - ASO and App Analytics](/hermes/mcp/servers/external/appsigma-app-store-data-mcp/)
+- [AppSigma App Store Data MCP - ASO and App Analytics](/hermes/mcp/servers/external/appsigma-app-store-data-mcp)
