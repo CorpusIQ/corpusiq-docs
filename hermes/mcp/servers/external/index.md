@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,17 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 20, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 21, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 21, 2026 - Night (0 Directory Additions, 0 Removed, 1 Feed Card, 3 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the **21:01 MST** evening capture (**04:01Z**). `/sitemap.xml` names **22** maps and **20** are server-bearing (eighteen numbered shards, priority and remote); all answered **200** for **49,902** shard `<loc>` rows (plus priority **236** and remote **15**), every per-map distinct count identical to the 04:01Z capture and the raw shard count unchanged, and the locale- and fragment-normalised key set at **34,492 on both bases**: **0 additions, 0 removals**; **0** `lastmod` rows at or after the **04:01Z** cutoff (newest **2026-12-20T23:29:01Z**). The **mcp.so** `/feed` rotated **1** in and 1 out; the queue ran **#10369-#10387**, **19** filings, and three were driven to guides: **LEX ARGO**, **Data to AI** and **Stackwatch**.
+
+- [LEX ARGO MCP - Argentine Case Law and Legislation](/hermes/mcp/servers/external/lexargo-mcp/) - **three keyless Spanish-language tools: 1.55 million Argentine court rulings, 556,000 laws, and the corpus statistics, with official links on every result.** Measured: keyless `initialize` **200** on **2025-06-18** as `lex-argo` mcp-externo 1.0.0; `tools/list` **3**; `estadisticas_corpus` counter **1,554,408** rulings and **556,758** laws, Jujuy **383,654**, Buenos Aires **346,775**, Chubut **319,323**; `buscar_jurisprudencia` `despido laboral` **3** results, first CUIJ **13-06844639-7** dated **2023-02-15**; `buscar_normativa` `IVA` returned Ley **23.349** at **21%**; registry `io.github.lujanpedrojoaquin-spec/lex-argo-mcp` 1.0.0 isLatest.
+- [Data to AI MCP - 25-Platform Social and Commerce Data](/hermes/mcp/servers/external/datatoai-mcp/) - **five progressive tools over 285 social, creator, ad-library and commerce capabilities across 25 platforms, from $0.002 a call, with free discovery and quotes.** Measured: keyless `initialize` **200** on **2025-06-18** as Data to AI MCP (datatoai.app) **1.1.0**; `tools/list` **5**; `find` `xiaohongshu` **5** capabilities at **$0.002** and **$0.02**; `find` platform `tiktok` **5** at **$0.002**; `describe` returned the schema and price of `xiaohongshu.notes.comments.list`; `call` with `quote_only` returned **$0.02** over **200** credits at 10,000 per USD; `account` `authenticated: false`.
+- [Stackwatch MCP - Vulnerability Alerts Triage for Agents](/hermes/mcp/servers/external/stackwatch-mcp/) - **OAuth-gated alerts and stack search for a vulnerability-monitoring service over code and servers, included in every plan including the trial.** Measured: `initialize` **401** with `WWW-Authenticate` resource_metadata; protected-resource document **200** with scope `mcp` and a docs link; authorization-server document **200** with S256 and authorization code plus refresh token grants; vendor help page names alert triage, stack search and fix lookup; registry `de.stackwatch/stackwatch` 1.0.0 isLatest.
+
+**Also held, with the shelf named.** **17 queue filings**: StrataParse Labs #10369 (AI-visibility shelf; keyless 2 tools), CelebMakerAI #10371 (AI video shelf; 401 API key), DeutschPrep #10372 (exam-prep shelf; keyless 7 tools), SupaSEO #10373 (SEO audit shelf), TrainingLoad.ai #10374 (training-plan shelf; 401 PRM), IELTS Pathway #10375 (exam-prep shelf; keyless 9 tools), Viralytics #10376 (creator-analytics shelf; 401 PRM), soupup.ai #10378 (video-asset shelf; keyless 4 tools), Datailo #10379 (tender shelf; 401 PRM), REAL #10380 (developer-tool shelf; stdio), MidasLoot #10381 (price-comparison shelf; keyless 4 tools), Avokata #10382 (legal-research shelf; 401 PRM), CryptoIA #10383 (crypto shelf; keyless 6 tools), Vehicle Imagery #10384 (vehicle-data shelf; API key), HanziWorksheet #10385 (language-learning shelf; npm stdio), now8 Storefront #10386 (website-builder shelf; 401 PRM), Noidium #10387 (crypto shelf; 45 public tools). **1 feed arrival** (Stackwatch) shipped above; **1 feed removal**: phoneburner.
 
 ## 🆕 December 20, 2026 - Evening (0 Directory Additions, 0 Removed, 2 Feed Cards, 3 Guides)
 
