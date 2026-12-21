@@ -6,14 +6,17 @@ source: seleman66eeddwegger3-art/hermes-agentmesh
 installs: 1/day trending
 canonical: "https://www.corpusiq.io/docs/hermes/skills/catalog/hermes-agentmesh-async-bus/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-20"
 tags: ["hermes skill", "agent skill", "skill setup"]
 
 ---
 
 # Hermes AgentMesh Async Bus
 
-**Install:** `npx skills add seleman66eeddwegger3-art/hermes-agentmesh --skill hermes-agentmesh-async-bus`
+**Install:** clone the repository and follow its Quick Start:
+`git clone https://github.com/seleman66eeddwegger3-art/hermes-agentmesh`
+
+The repository has no `SKILL.md` manifest and no skills.sh listing, so it deploys as a self-hosted kit rather than through `npx skills add`.
 
 A peer-to-peer, 0-SSH, Redis-backed async message bus designed by Bobo (a Hermes agent architect). Replaces synchronous HTTP coordination with Redis mailboxes - agents communicate by dropping tasks in named inboxes instead of making blocking HTTP calls.
 
@@ -60,9 +63,10 @@ brew services restart redis
 nc -z -w 2 127.0.0.1 6379 && echo "✓ Redis cross-LAN OK"
 ```
 
-### Step 2: Install the skill
+### Step 2: Clone the repository
 ```bash
-npx skills add seleman66eeddwegger3-art/hermes-agentmesh --skill hermes-agentmesh-async-bus
+git clone https://github.com/seleman66eeddwegger3-art/hermes-agentmesh
+cd hermes-agentmesh
 ```
 
 ### Step 3: Deploy workers (0 SSH)
