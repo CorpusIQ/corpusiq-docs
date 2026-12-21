@@ -131,6 +131,10 @@ $45.00: MATCH
 
 Test evidence (December 20, 2026): MCP 2.3.0 successfully initialized the dedicated endpoint and listed exactly three tools on the live service without a key. The exact example logic was exercised against an isolated local ProveCart service with the endpoint changed to loopback and a synthetic trial credential. Both verdicts returned signed evidence references and exactly two checks were deducted (23 of 25 remaining). The Hermes configuration was checked against its documented YAML keys and allowlist; a full authenticated Hermes agent runtime session was not run.
 
+## Other transaction types and monitoring
+
+The same authorized trial key also supports digital-service charges, subscriptions and supplier invoices through the separate `https://api.provecart.com/mcp/spending` connection. The [spending verification guide](https://github.com/provecart/provecart/blob/main/docs/spending-verification.md) documents the exact inputs, budget limits, duplicate checks and monitoring mode. Monitoring consumes the shared 25-check allowance and cannot authorize payment. These additional tools are outside the tested cart example above.
+
 ## Try one real transaction only if it is already authorized
 
 For a developer whose Hermes agent already prepares a real shopping cart, booking or reservation:
@@ -141,4 +145,3 @@ For a developer whose Hermes agent already prepares a real shopping cart, bookin
 4. The operator can stop after the live verification. No new purchase is required to participate.
 
 Read the [one-cart challenge](https://github.com/provecart/provecart/blob/main/docs/one-cart-challenge.md) for the pilot. Operators who want help mapping the fields can use the [public integration support issue](https://github.com/provecart/provecart/issues/1). Please share only the project and integration question, without customer data, credentials or private evidence. A real live verification and a completed purchase are separate milestones.
-
