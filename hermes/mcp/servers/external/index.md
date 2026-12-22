@@ -11,7 +11,13 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 22, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 22, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 22, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 1 Feed Card, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the **10:01 MST** midday capture (**17:01Z**). `/sitemap.xml` names **22** maps and **20** are server-bearing (eighteen numbered shards, priority and remote); all answered **200** for **50,615** shard `<loc>` rows (plus priority **230** and remote **15**). The locale- and fragment-normalised union is **35,264 on both bases, 0 additions and 0 removals**, and the raw-form key set was also identical, with **0** `lastmod` rows at or after the **17:01Z** cutoff (newest **2026-12-22T14:38:57.989Z**). The **mcp.so** `/feed` rotated **1** in (**vitalsentinel**, held on the SEO and site-monitoring shelf) and 1 out (**scrt-link**); the queue ran one filing, **#10487**, shipped as **Eos Programmer**.
+
+- [Eos Programmer MCP - Stage Lighting Console Control](/hermes/mcp/servers/external/eos-programmer-mcp/) - **natural-language programming for ETC Eos stage lighting consoles over OSC, with AI cues in a sandbox cue list until a person promotes them.** Measured: cloned at **0.1.2** (MIT, Python 3.12+); `initialize` **2025-06-18** as `eos-programmer`, **51** tools, **2** prompts, **11** resources; `load_show` on the `nomad_export.asc` fixture returned **9 channels**, **3 groups**, **0 cues**; against the repository's OSC test double `create_scene_in_sandbox` recorded cue **1.0** in sandbox list **99** with `Record Cue 99 / 1 # #`, and every command was read back from the `/eos/newcmd` log; registry `io.github.hufcat05/eos-programmer` publication pending; filing #10487.
 
 ## 🆕 December 22, 2026 - Midday (8 Directory Additions, 2 Removed, 5 Feed Cards, 2 Guides)
 
