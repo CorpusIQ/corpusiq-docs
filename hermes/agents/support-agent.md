@@ -8,7 +8,7 @@ tags:
   - sla-monitoring
   - customer-support
   - ai-support-assistant
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 canonical: "https://www.corpusiq.io/docs/hermes/agents/support-agent/"
 robots: "index,follow"
 

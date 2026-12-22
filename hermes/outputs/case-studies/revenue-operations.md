@@ -10,7 +10,7 @@ tags:
   - commission
   - revenue reconciliation
   - AI agent
-last_updated: "2026-11-07"
+last_updated: "2026-12-22"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/revenue-operations/"
 robots: "index,follow"
 
@@ -136,7 +136,7 @@ Different systems report different revenue numbers, and they should agree (or at
 
 The skill:
 1. Pulls closed-won revenue from the CRM for the period
-2. Pulls recognized revenue from the billing system (Stripe, QuickBooks, Chargebee)
+2. Pulls recognized revenue from the billing system (Stripe, QuickBooks)
 3. Pulls invoiced amounts from the accounting system
 4. Identifies gaps: CRM deals with no corresponding invoice, invoices with no matching CRM deal, amounts that differ between systems
 5. Produces a reconciliation report with specific items to investigate
@@ -186,7 +186,7 @@ The outcome: cleaner pipeline data, more accurate forecasts, faster commission c
 
 ### What CRM and billing systems does Hermes connect to for RevOps?
 
-Hermes connects to HubSpot, Close CRM, LeadConnector for pipeline data, and Stripe, QuickBooks, and Chargebee for billing and revenue data. Custom systems with SQL or API access are also supported.
+Hermes connects to HubSpot, Close CRM, and LeadConnector (HighLevel) for pipeline data, and to Stripe and QuickBooks for billing and revenue data. Custom systems with SQL or API access are also supported.
 
 ### How does Hermes improve forecast accuracy?
 

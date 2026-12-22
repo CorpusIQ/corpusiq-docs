@@ -10,7 +10,7 @@ tags:
   - invoicing
   - client onboarding
   - AI agent
-last_updated: "2026-11-07"
+last_updated: "2026-12-22"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services/"
 robots: "index,follow"
 
@@ -102,7 +102,7 @@ The skill:
 1. Queries time tracking for unbilled entries (by client, by project)
 2. Applies client-specific rates (blended rate, role-based, fixed fee)
 3. Adds any unbilled expenses
-4. Generates draft invoices in the accounting system (QuickBooks, Xero, or custom)
+4. Assembles draft invoices for the accounting system (QuickBooks, or a custom system through a database connector)
 5. Produces a review summary: total by client, notable items (large line items, new expense categories, rate changes)
 6. Delivers to the billing manager for review with a single approval action
 
@@ -172,7 +172,7 @@ Hermes supports blended rates, role-based rates, fixed-fee arrangements, and cli
 
 ### Can Hermes generate invoices in QuickBooks?
 
-Yes. Hermes pulls unbilled time and expenses, applies client rates, and creates draft invoices directly in QuickBooks or Xero through the accounting connectors. Invoices route for billing manager review before sending.
+Hermes pulls unbilled time and expenses, applies client rates, and assembles the draft invoice for the billing manager to review and enter. The QuickBooks connector is read-only - Hermes reads invoices, payments, and balances from your books and never writes to them.
 
 ### Does Hermes track agency retainers?
 

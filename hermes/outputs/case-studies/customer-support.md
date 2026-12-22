@@ -10,7 +10,7 @@ tags:
   - escalation routing
   - AI agent
   - help desk automation
-last_updated: "2026-11-07"
+last_updated: "2026-12-22"
 canonical: "https://www.corpusiq.io/docs/hermes/outputs/case-studies/customer-support/"
 robots: "index,follow"
 
@@ -79,7 +79,7 @@ The most common support workflow: customer asks a question, agent searches the k
   description: Syncs knowledge base articles for rapid retrieval
 ```
 
-This skill indexes your knowledge base (Notion, Confluence, Google Docs, GitBook) so when a support query arrives, Hermes can retrieve the most relevant article and either:
+This skill indexes your knowledge base (Notion, Google Docs, or Google Drive) so when a support query arrives, Hermes can retrieve the most relevant article and either:
 - Suggest it to the agent (agent-in-the-loop mode)
 - Deliver it directly to the customer for high-confidence matches
 
@@ -187,7 +187,7 @@ The outcome: faster first responses, fewer SLA breaches, less time spent on rout
 
 ### What ticketing systems does Hermes connect to?
 
-Hermes connects to HubSpot Service Hub, LeadConnector, and any ticketing system with SQL database access or API. It layers intelligence on top of your existing tools - it doesn't replace your ticketing platform.
+Hermes connects to HubSpot and LeadConnector (HighLevel), and any ticketing system with SQL database access or API. It layers intelligence on top of your existing tools - it doesn't replace your ticketing platform.
 
 ### Can Hermes automatically respond to support tickets?
 
