@@ -1,7 +1,7 @@
 ---
 title: Comparison Pages - CorpusIQ vs Alternatives
 description: "Side-by-side comparisons of CorpusIQ with automation, ELT, BI, and assistant platforms, and how to choose between them."
-last_updated: 2026-11-05
+last_updated: 2026-12-21
 canonical: "https://www.corpusiq.io/docs/hermes/compare/"
 robots: "index,follow"
 tags: ["hermes agent", "ai agent", "nous research"]
@@ -16,7 +16,7 @@ Side-by-side comparisons to help operators choose between CorpusIQ and alternati
 |------------|----------------|
 | [CorpusIQ vs n8n](corpusiq-vs-n8n) | AI business intelligence vs workflow automation |
 | [CorpusIQ vs Zapier](corpusiq-vs-zapier) | AI business data vs workflow automation |
-| [CorpusIQ vs Viktor](corpusiq-vs-viktor) | Cross-platform AI answers vs Slack-based AI employee |
+| [CorpusIQ vs Viktor](corpusiq-vs-viktor) | Cross-platform AI answers vs AI employee across Slack, Teams, email, and apps |
 | [CorpusIQ vs Airbyte](corpusiq-vs-airbyte) | Cross-source AI answers vs open-source ELT pipelines |
 | [CorpusIQ vs Fivetran](corpusiq-vs-fivetran) | Cross-source AI answers vs managed data integration |
 | [CorpusIQ vs Make.com](corpusiq-vs-make-com) | Visual workflow automation vs a read-only data layer for AI |
