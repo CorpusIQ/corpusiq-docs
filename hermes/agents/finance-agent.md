@@ -8,7 +8,7 @@ tags:
   - invoice-processing
   - reconciliation
   - ai-finance-assistant
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 canonical: "https://www.corpusiq.io/docs/hermes/agents/finance-agent/"
 robots: "index,follow"
 
