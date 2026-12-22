@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-21"
+last_updated: "2026-12-22"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 21, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 22, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 22, 2026 - Night (0 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the **21:01 MST** evening capture (**04:01Z**). `/sitemap.xml` names **22** maps and **20** are server-bearing (eighteen numbered shards, priority and remote); all answered **200** for **50,675** shard `<loc>` rows (plus priority **239** and remote **15**). Every per-map distinct count held, and the locale- and fragment-normalised union is **35,257 on both bases, 0 additions and 0 removals**: the only movement was 7 raw fragment-form keys in and 6 out on slugs that stay in the union. **0** `lastmod` rows at or after the **04:01Z** cutoff (newest **2026-12-22T03:59:43.521Z**). The **mcp.so** `/feed` rotated nothing; the queue ran **#10455-#10471**, **17** filings, and two were driven to guides: **Process Scout #10455** and **NuclearSimulator Physics MCP #10470**.
+
+- [Process Scout MCP - 102 Business Processes in Chat](/hermes/mcp/servers/external/process-scout-mcp/) - **keyless read-only Gami Lab server that maps a company against 102 business processes in 8 areas through a five-question chat diagnosis, scores documented coverage and drafts teammate questions.** Measured: keyless `initialize` **200** on **2025-03-26** as `company-process-map` (title Process Scout) **1.0.0**, stateless; `tools/list` **5** tools, all read-only annotated; `list_process_areas` returned 8 areas and 102 processes (catalog v1.8.0); `diagnose_company_processes` returned **0.4% documented** with 2 traces spotted and Finance and Accounting as the bottleneck; `get_process_guide` returned the Client invoicing guide and a clean `isError` on an unknown id; registry `ai.gamilab/process-scout` **1.0.0** published **2026-12-06T18:31:00Z**; filing #10455.
+- [NuclearSimulator Physics MCP - Blast Scaling Reference](/hermes/mcp/servers/external/nuclearsim-physics-mcp/) - **MIT-licensed local stdio server that returns Glasstone and Dolan nuclear effects radii offline from a 240-point lookup table: four tools, two resources and one prompt.** Measured: npm `nuclearsim-physics-mcp` **1.0.0** installed and driven over stdio, `initialize` on **2025-06-18** as `nuclearsim-physics-mcp` **1.0.0**; 15 kt airburst fireball **266 m**, 5 psi **1.65 km**, thermal **1.84 km**; 1000 kt surface 5 psi **4.65 km**, thermal **12.3 km**; `compare_yields` Tsar Bomba **13.08x** the 5 psi radius and **26.028x** the thermal radius at **3333.333x** the yield; 12 historical devices and 36 reference locations; registry `io.github.kstling/nuclearsim-physics-mcp` **1.0.0** published **2026-12-22T09:24:56Z**; filing #10470.
+
+**Also held, with the shelf named.** **15 queue filings**: Mirtung B2B Intel #10456, Growth Sales #10457 and SEO Media #10458 as one Apify-actor fleet (three npm packages answered 200), Sinkto.Link #10459 (short-link shelf), MeeAww #10460 (AI video and image generation shelf), Davinci3D #10461 (platform-bound: Blender 5.2 LTS and Apple Silicon only), Xianshe Auto-Earn #10462 (GPU compute marketplace shelf), Faktuma #10463 (invoice shelf, keyless 200 with one create_invoice tool), ChannelSync Master #10464 (e-commerce operations shelf), Yarrow Eastern Metaphysics #10465 (astrology shelf, 13 tools, 11 free), PostNext #10466 (social scheduling shelf), Sajel #10467 (no-code workspace shelf), Lift Agent #10468 (consumer fitness shelf), igel-mcp #10469 (platform-bound: requires an IGEL UMS estate) and DesignPod #10471 (design shelf).
 
 ## 🆕 December 21, 2026 - Evening (416 Directory Additions, 1 Removed, 2 Feed Cards, 3 Guides)
 
