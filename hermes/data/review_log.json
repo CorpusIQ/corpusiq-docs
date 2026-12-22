@@ -28958,5 +28958,145 @@
     "source": "community_submission",
     "issue": 938,
     "timestamp": "2026-12-21T16:24:14.018545+00:00"
+  },
+  {
+    "repo": "Zacaria/hermes-metrics",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817453+00:00"
+  },
+  {
+    "repo": "DarRahman/hermes-discord-presence",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817463+00:00"
+  },
+  {
+    "repo": "unang168/pakar-ai",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817465+00:00"
+  },
+  {
+    "repo": "Zacaria/hermes-pilotage",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817466+00:00"
+  },
+  {
+    "repo": "kryptokrates/nektar",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817467+00:00"
+  },
+  {
+    "repo": "Chayan2000/hermes-seo-bot-team",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817469+00:00"
+  },
+  {
+    "repo": "angganovryanputra/proxsynth",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817470+00:00"
+  },
+  {
+    "repo": "saldraykee22/rasat-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817471+00:00"
+  },
+  {
+    "repo": "jmoskaliuk/hermes-bloom",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817472+00:00"
+  },
+  {
+    "repo": "avalon-relaydesk/relaydesk",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817473+00:00"
+  },
+  {
+    "repo": "eternitytx/Recall",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817474+00:00"
+  },
+  {
+    "repo": "FabioCamin8/taskbridge",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817475+00:00"
+  },
+  {
+    "repo": "andrexibiza/hermes-verdict",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817477+00:00"
+  },
+  {
+    "repo": "luckrucksack/hermes-fleet-survey",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817478+00:00"
+  },
+  {
+    "repo": "kijan007/hermes-agent",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817479+00:00"
+  },
+  {
+    "repo": "robert19001-cmyk/afterhours-agents",
+    "score": 46,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817480+00:00"
+  },
+  {
+    "repo": "michaelzm/hermes-improvement-kit",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817481+00:00"
+  },
+  {
+    "repo": "BeatAPI/beatapi-hermes",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817482+00:00"
+  },
+  {
+    "repo": "Geky25/ha-hermes-addon",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817483+00:00"
+  },
+  {
+    "repo": "mihirhbhatt/grcskillssuite",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-22T11:39:53.817484+00:00"
   }
 ]
