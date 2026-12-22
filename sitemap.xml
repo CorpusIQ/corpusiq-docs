@@ -5493,6 +5493,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/jointlib-mcp</loc>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/jp-payroll-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -6683,6 +6687,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/passportcraft-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/patchguard-mcp</loc>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/patchwell-mcp</loc>
@@ -9327,6 +9335,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december21-2026-night</loc>
          <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december22-2026-midday</loc>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december22-2026-night</loc>
