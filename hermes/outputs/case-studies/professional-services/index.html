@@ -111,8 +111,8 @@
     "description": "Automate client onboarding, time tracking, invoice generation, and project status reporting with Hermes Agent AI workflows for agencies and consultancies.",
     "url": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services",
     
-    "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-07">
+  <meta name="last-updated" content="2026-12-22">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Professional Services", "url": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services", "image": "https://www.corpusiq.io/og?title=Professional%20Services&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services"}, "datePublished": "2026-11-01", "dateModified": "2026-11-07", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Automate client onboarding, time tracking, invoice generation, and project status reporting with Hermes Agent AI workflows for agencies and consultancies.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Professional Services", "url": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services", "image": "https://www.corpusiq.io/og?title=Professional%20Services&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services"}, "datePublished": "2026-11-01", "dateModified": "2026-12-22", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Automate client onboarding, time tracking, invoice generation, and project status reporting with Hermes Agent AI workflows for agencies and consultancies.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Outputs", "item": "https://www.corpusiq.io/docs/hermes/outputs"}, {"@type": "ListItem", "position": 4, "name": "Case Studies", "item": "https://www.corpusiq.io/docs/hermes/outputs/case-studies"}, {"@type": "ListItem", "position": 5, "name": "Professional Services", "item": "https://www.corpusiq.io/docs/hermes/outputs/case-studies/professional-services"}]}</script>
 </head>
   
@@ -15411,7 +15411,7 @@
 1. Queries time tracking for unbilled entries (by client, by project)
 2. Applies client-specific rates (blended rate, role-based, fixed fee)
 3. Adds any unbilled expenses
-4. Generates draft invoices in the accounting system (QuickBooks, Xero, or custom)
+4. Assembles draft invoices for the accounting system (QuickBooks, or a custom system through a database connector)
 5. Produces a review summary: total by client, notable items (large line items, new expense categories, rate changes)
 6. Delivers to the billing manager for review with a single approval action</p>
 <h3 id="project-status-reporting">Project Status Reporting<a class="headerlink" href="#project-status-reporting" title="Anchor link to this section">&para;</a></h3>
@@ -15461,7 +15461,7 @@
 <h3 id="how-does-hermes-handle-different-billing-rates">How does Hermes handle different billing rates?<a class="headerlink" href="#how-does-hermes-handle-different-billing-rates" title="Anchor link to this section">&para;</a></h3>
 <p>Hermes supports blended rates, role-based rates, fixed-fee arrangements, and client-specific rate cards. Rate rules are configurable per client and project.</p>
 <h3 id="can-hermes-generate-invoices-in-quickbooks">Can Hermes generate invoices in QuickBooks?<a class="headerlink" href="#can-hermes-generate-invoices-in-quickbooks" title="Anchor link to this section">&para;</a></h3>
-<p>Yes. Hermes pulls unbilled time and expenses, applies client rates, and creates draft invoices directly in QuickBooks or Xero through the accounting connectors. Invoices route for billing manager review before sending.</p>
+<p>Hermes pulls unbilled time and expenses, applies client rates, and assembles the draft invoice for the billing manager to review and enter. The QuickBooks connector is read-only - Hermes reads invoices, payments, and balances from your books and never writes to them.</p>
 <h3 id="does-hermes-track-agency-retainers">Does Hermes track agency retainers?<a class="headerlink" href="#does-hermes-track-agency-retainers" title="Anchor link to this section">&para;</a></h3>
 <p>Yes. Hermes compares hours delivered against retainer commitments weekly, flags under-delivery (client may question value) and over-delivery (scope creep without compensation), and alerts account managers to adjust.</p>
 <h2 id="related-pages">Related Pages<a class="headerlink" href="#related-pages" title="Anchor link to this section">&para;</a></h2>
