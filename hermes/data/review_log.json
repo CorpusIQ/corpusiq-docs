@@ -29107,5 +29107,68 @@
     "source": "community_submission",
     "issue": 960,
     "timestamp": "2026-12-22T13:04:26.540097+00:00"
+  },
+  {
+    "repo": "zekiworks/agent-hub",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039527+00:00"
+  },
+  {
+    "repo": "leogodnik/leo-godnik-sheets-skill",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039538+00:00"
+  },
+  {
+    "repo": "Cavalry-Collective/astack-template-base",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039541+00:00"
+  },
+  {
+    "repo": "Cavalry-Collective/agent-stack",
+    "score": 56,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039543+00:00"
+  },
+  {
+    "repo": "NikolayGusev-astra/kto-ty-voin",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039545+00:00"
+  },
+  {
+    "repo": "praxstack/claude-mem",
+    "score": 38,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039547+00:00"
+  },
+  {
+    "repo": "lacioris/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039549+00:00"
+  },
+  {
+    "repo": "DungNguyen2203/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039551+00:00"
+  },
+  {
+    "repo": "ai-xps/agent-reliability-benchmark",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-23T11:40:33.039553+00:00"
   }
 ]
