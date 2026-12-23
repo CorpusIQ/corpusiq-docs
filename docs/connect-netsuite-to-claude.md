@@ -1,124 +1,41 @@
 ---
-title: "Connect NetSuite to Claude via MCP - Live Data, No Code"
-description: "Connect your NetSuite account to Claude through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
+title: "Connect NetSuite to Claude - Planned CorpusIQ Connector"
+description: "NetSuite is a planned CorpusIQ connector, not a live one. There is no connect flow yet; demand sets the priority."
 category: Claude Integrations
 tags: ["connect NetSuite to Claude", "NetSuite Claude integration", "MCP NetSuite connector", "NetSuite data to Claude", "AI for NetSuite", "CorpusIQ MCP"]
-last_updated: "2026-11-07"
+last_updated: "2026-12-23"
 canonical: https://www.corpusiq.io/docs/connect-netsuite-to-claude
 robots: index,follow
 ---
 
-# How to Connect NetSuite to Claude with CorpusIQ MCP
+# Connect NetSuite to Claude with CorpusIQ MCP
 
-Oracle NetSuite is the ERP backbone for thousands of enterprises - managing financials, inventory, orders, procurement, and CRM in one platform. But accessing NetSuite data for analysis typically requires SuiteScript developers, saved searches, or expensive BI integrations. Connecting NetSuite to Claude via CorpusIQ's MCP platform eliminates those barriers.
+**Status: planned. Not available today.**
 
-Ask Claude "What's our inventory position across all warehouses?", "Show me open purchase orders by vendor", or "What's our consolidated P&L by subsidiary?" and receive instant, accurate answers from your live NetSuite data. No SuiteScript. No saved searches. No consultant engagement.
+NetSuite is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no NetSuite tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-### Why Connect NetSuite to Claude?
+The date is unconfirmed and will be driven by customer demand. If NetSuite is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which records and questions matter. That demand is what moves it up the list.
 
-NetSuite is powerful but notoriously difficult to query - especially for non-technical users. Claude becomes the natural language interface that makes NetSuite data accessible to every department.
+## What it will do when available
 
-**Key benefits:**
+- Read-only questions across the invoices, sales orders, customers and inventory you authorize, asked in plain English.
+- Answers that name the record and report behind each number.
+- Questions that combine NetSuite with the connectors you already have, so an ERP question can sit beside payments or pipeline data.
 
-- **Financial intelligence for everyone.** Finance, operations, and executive teams can query P&L, balance sheet, and financial reports without NetSuite training.
-- **Inventory visibility.** "Which SKUs are below reorder point across all warehouses?" - answered in seconds.
-- **Order and procurement tracking.** "Show me all purchase orders that haven't been received."
-- **Cross-subsidiary consolidation.** Query data across multiple subsidiaries in a single Claude conversation.
-- **Cross-source enterprise intelligence.** Combine NetSuite financials with Salesforce pipeline, Stripe payments, or Shopify orders.
-- **Read-only security.** Token-based authentication with read-only access. Claude can never modify your ERP data.
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-### How It Works
+## Live connectors for these questions today
 
-1. **Connect NetSuite** using Token-Based Authentication (TBA) with read-only permissions.
-2. **Ask Claude** any business question related to your ERP data.
-3. **CorpusIQ translates** your question into NetSuite SuiteTalk REST API calls.
-4. **Claude presents** the results with analysis and context.
+- [QuickBooks](/connectors/quickbooks) - profit and loss, invoices, payments and aging
+- [Odoo](/connectors/odoo) - invoices, sales orders, partners and inventory
+- [Stripe](/connectors/stripe) - charges, payouts, refunds and balance
 
-### Setup Steps
-
-1. In NetSuite, create an **integration record** and generate read-only TBA tokens.
-2. In CorpusIQ, navigate to **Connectors** and select **NetSuite**.
-3. Enter your **Account ID, Consumer Key, Consumer Secret, Token ID, and Token Secret.**
-4. Configure which record types Claude can access.
-5. Start asking Claude ERP questions.
-
-### Example Claude Queries
-
-**Financial Management:**
-- "Show me our P&L by subsidiary for the last quarter."
-- "What's our current balance sheet position?"
-- "Which departments are over budget this month?"
-- "What's our AP aging and which vendors are we paying late?"
-
-**Inventory & Supply Chain:**
-- "Which SKUs have inventory below their reorder point?"
-- "What's our inventory turnover rate by product category?"
-- "Show me open purchase orders by expected delivery date."
-- "Which warehouse locations have excess inventory?"
-
-**Order Management:**
-- "What's our order backlog by status?"
-- "Show me all sales orders that haven't been fulfilled."
-- "What's our average order-to-cash cycle time?"
-
-**Customer Analysis:**
-- "Who are our top 20 customers by revenue this year?"
-- "Show me customers with outstanding balances over 60 days."
-- "What's the geographic distribution of our customer base?"
-
-### Security
-
-- **TBA with read-only role.** Create a dedicated NetSuite role with only read permissions.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **Token encryption.** All credentials encrypted at rest.
-
-### Comparison: MCP vs. NetSuite API Direct
-
-| Aspect | CorpusIQ MCP | NetSuite API Direct |
-|---|---|---|
-| Setup | TBA token entry (15 min with admin) | Developer + SuiteTalk integration |
-| Natural language | Yes | No - REST/SOAP queries only |
-| Cross-source | Built-in | Custom data warehouse |
-| Saved search equivalent | Automatic query construction | Must build saved searches |
-| Non-technical access | Anyone | NetSuite admins only |
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Does this work with NetSuite SuiteTax and multi-currency?</strong></summary>
-
-Yes. The API returns transaction-level data in original currencies. Claude can present multi-currency analysis.
-</details>
-
-<details>
-<summary><strong>Can Claude create transactions or modify records?</strong></summary>
-
-No. The integration uses a read-only role. Zero write capability.
-</details>
-
-<details>
-<summary><strong>What NetSuite modules are supported?</strong></summary>
-
-The integration accesses standard record types accessible via SuiteTalk REST API: financials, inventory, orders, customers, vendors, and employees.
-</details>
-
-<details>
-<summary><strong>Does this work across multiple subsidiaries?</strong></summary>
-
-Yes, provided your TBA role has access to the relevant subsidiaries.
-</details>
-
-<details>
-<summary><strong>Can I restrict which subsidiaries Claude can see?</strong></summary>
-
-Yes. Configure your NetSuite role's subsidiary restrictions - CorpusIQ honors them.
-</details>
-
----
-
-**Next steps:** [Connect NetSuite to Claude now →](https://corpusiq.io/connect/netsuite)
-
-*[CorpusIQ](https://www.corpusiq.io) - AI answers grounded in your business data. 30-day free trial.*
+See the full list on [Connectors](/connectors).
 
 ---
 

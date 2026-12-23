@@ -3,7 +3,7 @@ title: "MCP for Operations: AI-Powered Data Access"
 description: "How operations teams use MCP servers to connect QuickBooks, CRMs, and analytics to AI assistants like ChatGPT and Claude."
 category: MCP Education
 tags: ["MCP for operations", "operations AI analytics", "AI for operations teams", "connect business data to ChatGPT", "no-code AI business intelligence", "operations data integration"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-23"
 canonical: https://www.corpusiq.io/docs/mcp-for-operations
 robots: index,follow
 ---
@@ -15,7 +15,7 @@ robots: index,follow
 ## The Operations Data Landscape
 
 Operations teams juggle data from:
-- **Project management** (Monday.com, Asana, Jira, Notion)
+- **Project management** (Monday.com, Notion)
 - **Communication** (Slack, Microsoft Teams, email)
 - **Calendars** (Google Calendar, Outlook)
 - **HR systems** (for resource allocation and capacity planning)
@@ -111,7 +111,7 @@ MCP doesn't automate workflows itself (that's the domain of Zapier or Make), but
 <details>
 <summary><strong>Can MCP replace our project management tool?</strong></summary>
 
-No. MCP provides a query interface to your project management tool, not a replacement for it. You still manage projects in Monday.com, Asana, or Jira. MCP lets you query project data across tools and correlate it with data from other systems.
+No. MCP provides a query interface to your project management tool, not a replacement for it. You still manage projects in Monday.com or Notion. MCP lets you query project data across tools and correlate it with data from other systems.
 </details>
 
 <details>
@@ -129,7 +129,7 @@ MCP queries data from your project management and calendar systems to show who's
 <details>
 <summary><strong>Can I connect multiple project management tools if different teams use different platforms?</strong></summary>
 
-Yes. Connect Monday.com for the marketing team, Notion for engineering, and Asana for operations. MCP queries across all of them for unified project visibility.
+Yes. Connect Monday.com for the marketing team and Notion for engineering. MCP queries across both for unified project visibility.
 </details>
 
 <details>

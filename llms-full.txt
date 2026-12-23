@@ -7743,473 +7743,118 @@ Yes. Amazon Seller is exposed to ChatGPT, Claude and Perplexity through the same
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
-# How to Connect Asana to ChatGPT with CorpusIQ MCP
+# Connect Asana to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-asana-to-chatgpt
 
 
-# How to Connect Asana to ChatGPT with CorpusIQ MCP
+# Connect Asana to ChatGPT with CorpusIQ MCP
 
-Your **Asana** account holds critical business data - but accessing insights usually means logging in, navigating dashboards, and running manual reports. **Connecting Asana to ChatGPT through CorpusIQ MCP** eliminates all that friction. Once connected via a secure OAuth flow, ChatGPT can query your live Asana data directly - you ask questions in plain English, and get cited answers drawn from your actual account, not outdated exports or screenshots.
+**Status: planned. Not available today.**
 
-Once connected, ChatGPT can query your live Asana data - projects, tasks, sections, assignees, due dates, custom fields, and milestones. You ask questions in plain English and get cited answers from your actual Asana workspace in real time.
+Asana is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Asana tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-This page covers the connection architecture, what you can ask, team collaboration use cases, security, and how MCP compares to direct Asana API integration.
+The date is unconfirmed and will be driven by customer demand. If Asana is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which projects and questions matter. That demand is what moves it up the list.
 
-## FAQ: Common Questions
+## What it will do when available
 
-<details>
-<summary><strong>What project questions can I ask ChatGPT about Asana?</strong></summary>
+- Read-only questions across the projects, tasks, sections and custom fields you authorize, asked in plain English.
+- Answers that name the project, task and section behind each number.
+- Questions that combine Asana with the connectors you already have, so a project question can sit beside revenue or time data.
 
-Task questions: "What tasks are assigned to me this week?", "Show me all overdue tasks across my projects", "Which tasks are blocked and waiting on someone else?" Project questions: "What's the completion percentage for Project X?", "Show me all active projects and their status", "Which projects are behind schedule?" Assignee questions: "Who has the most open tasks?", "Show me tasks by team member for this sprint." Milestone questions: "What milestones are coming up this month?", "Which milestones have been missed?" Custom field questions: "Show me all high-priority tasks across all projects", "Which tasks are tagged 'Client Review'?"
-</details>
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-<details>
-<summary><strong>How does the connection work?</strong></summary>
+## Live connectors for these questions today
 
-CorpusIQ connects to your Asana account via OAuth 2.0. You authorize read-only access to your workspace, then connect the CorpusIQ MCP server to ChatGPT. ChatGPT discovers the available Asana tools - project listing, task search, section retrieval, and metadata access - and calls them when you ask a question. The MCP server handles the Asana REST API, including pagination, rate limiting, and field expansion.
-</details>
+- [Monday.com](/connectors/monday) - boards, groups, columns and items
+- [Notion](/connectors/notion) - pages, databases and blocks
+- [Odoo](/connectors/odoo) - projects and project tasks
 
-<details>
-<summary><strong>Is the connection read-only?</strong></summary>
-
-Yes. CorpusIQ requests read-only external-source retrieval scopes from Asana. ChatGPT can see projects, tasks, sections, assignees, and custom fields. It cannot create tasks, reassign work, change due dates, modify projects, or alter anything in your Asana workspace. The read-only guarantee is enforced at both the OAuth permission and MCP tool layers.
-</details>
-
-<details>
-<summary><strong>What Asana data can ChatGPT access?</strong></summary>
-
-Projects with status, owner, and timeline information. Tasks with assignee, due date, status, section, custom fields, and dependencies. Sections within projects. Workspace and organization metadata. All accessed through read-only operations - ChatGPT reads your project data, never writes to it.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT combine Asana data with data from other tools?</strong></summary>
-
-Absolutely. "Show me Asana tasks for projects that correspond to HubSpot deals closing this month" combines project management with CRM. "Which overdue Asana tasks are for clients who emailed us this week in Gmail?" combines tasks with email. "Show me Asana project completion rates vs. our sprint velocity in Jira" compares project management across platforms. Cross-source context is the defining advantage of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
-</details>
-
-<details>
-<summary><strong>How is this different from Asana's built-in reporting?</strong></summary>
-
-Asana's reporting features - Portfolios, Goals, Dashboards, Universal Reporting - are powerful for structured, recurring reports. But they require configuration and don't answer ad-hoc questions: "Show me all tasks that were due last week, are still incomplete, and are assigned to designers who also have high-priority tasks due this week." That's a ChatGPT question, and it would require building and combining multiple Asana reports to replicate.
-</details>
-
-<details>
-<summary><strong>Can I query across multiple Asana projects and teams?</strong></summary>
-
-Yes. "Show me all open tasks across the Engineering portfolio." "What's the workload distribution across the Design and Content teams this week?" "Which projects across the entire organization have the most overdue tasks?" Cross-project and cross-team queries work naturally through ChatGPT.
-</details>
-
-<details>
-<summary><strong>What about Asana's custom fields?</strong></summary>
-
-Custom fields are fully supported. If you use custom fields for priority, effort estimation, sprint assignment, or client name, ChatGPT can filter and group by these fields. "Show me all tasks where the custom field 'Story Points' is greater than 8" works as naturally as asking about built-in fields.
-</details>
-
-<details>
-<summary><strong>How does this handle task dependencies?</strong></summary>
-
-Task dependency information (blocked by, blocking, dependent on) is accessible. "Which tasks are blocked and what's blocking them?" "Show me tasks that are blocking other high-priority work." Dependency chains that would require clicking through multiple task views are summarized in one response.
-</details>
-
-<details>
-<summary><strong>Can I get a daily or weekly summary?</strong></summary>
-
-Yes. "Give me a summary of what my team accomplished this week, what's overdue, and what's due next week." "What's the status of all projects in the Marketing portfolio?" These summaries replace manually compiling status from multiple Asana views and projects.
-</details>
-
-## How It Works
-
-1. **Connect Asana to CorpusIQ.** Dashboard → Connections → Asana → sign into Asana → select workspace → authorize read-only access. Takes 2 minutes.
-
-2. **Connect CorpusIQ to ChatGPT.** Add the CorpusIQ MCP server. ChatGPT discovers tools for querying projects, tasks, sections, and metadata across your Asana workspace.
-
-3. **Ask project questions.** ChatGPT maps your question to the appropriate Asana API calls, retrieves data through the MCP server, and returns cited answers.
-
-4. **Drill down conversationally.** "Now show me just the ones assigned to the design team" or "Which of those are the highest priority?" - follow-ups maintain context.
-
-No Asana login. No project navigation. No manual status compilation.
-
-## Benefits
-
-**Instant project visibility.** "What's the status of the Q3 Website Redesign project?" replaces navigating to the project, scrolling through sections, and mentally summarizing progress. One question, one complete answer.
-
-**Automated status reporting.** Instead of manually compiling weekly status from multiple Asana projects, ask ChatGPT: "Summarize this week's progress across all active projects - tasks completed, tasks in progress, blockers, and milestones achieved." Status reporting becomes a conversation, not a manual data gathering exercise.
-
-**Resource and workload insights.** "Who has more than 10 open tasks?" "Show me workload distribution across the team this sprint." "Which team members have availability based on their current task load?" Resource planning insights without building custom Asana dashboards.
-
-**Cross-project risk identification.** "Which projects across the organization have the most overdue tasks?" "Show me all high-priority tasks that are past their due date." Risk identification that spans your entire Asana workspace - not limited to a single project view.
-
-**Connected project context.** "Show me Asana tasks for the HubSpot deals in the negotiation stage" or "Which project tasks are related to Shopify products with low inventory?" Project management becomes connected to your CRM, ecommerce, and communication tools - not isolated in Asana.
-
-## Use Cases
-
-### Daily Standup and Sprint Tracking
-
-"Give me today's standup summary - what moved yesterday, what's planned for today, blockers." "How many sprint tasks are complete vs. remaining?" "Show me tasks that were added mid-sprint." Sprint management becomes conversational.
-
-### Project Portfolio Management
-
-"Show me the health dashboard for our active projects - completion percentages, overdue tasks, upcoming milestones." "Which projects are at risk of missing their deadlines?" Portfolio-level visibility without navigating between multiple projects.
-
-### Team Capacity Planning
-
-"Show me assigned tasks per team member for the next two weeks." "Who has capacity for a new project based on current task load?" "Which team has the most overdue work?" Capacity planning insights from live task data.
-
-### Client Project Reporting
-
-"What's the status of Client X's project? Tasks completed, remaining, and upcoming milestones." "Show me all tasks tagged for Client X across all projects." Client reporting becomes one question instead of compiling from multiple sources.
-
-### Cross-Source Project Intelligence
-
-"Show me all Asana tasks for customers with open HubSpot opportunities." "Which project tasks correspond to products with declining Shopify sales?" "Are there overdue design tasks for the email campaigns Klaviyo is sending this week?" Project context enriched by business data from every connected tool.
-
-## Security: Read-Only by Design
-
-The Asana integration is read-only at every layer:
-
-- **OAuth 2.0** with read-only scopes. No write, create, update, or delete permissions are requested.
-- **Workspace Permission Respect.** ChatGPT can only access projects and tasks within workspaces the authenticated user has access to.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS 1.3 Encryption.** All data in transit is encrypted.
-
-For teams handling sensitive project data, Asana remains the authoritative source. CorpusIQ retrieves permitted project records through direct MCP; the retention classes and lifecycles described above still apply.
-
-## Comparison: MCP vs. Direct Asana API Integration
-
-| Aspect | Direct API Integration | CorpusIQ MCP |
-|--------|----------------------|--------------|
-| **Setup** | Asana API client, OAuth, pagination, rate limiting | 2-minute OAuth authorization |
-| **Query interface** | REST endpoints with JSON parameters | Natural language |
-| **Multi-project queries** | Multiple API calls with manual aggregation | One question across all projects |
-| **Custom fields** | Must handle field metadata and value parsing manually | Automatic - reference fields by name |
-| **Cross-source** | Asana-only | Combine with CRM, email, ecommerce, other PM tools |
-| **Pagination** | Must implement offset-based pagination and rate limit backoff | Handled automatically |
-| **Maintenance** | API deprecation schedule, field schema changes | CorpusIQ handles all updates |
-
-Direct API integration is right for building custom Asana apps, workflow automations, and deep platform integrations. For project visibility, status reporting, and work management Q&A, MCP eliminates the development effort and ongoing maintenance.
-
-## Setup Guide
-
-1. **Sign up** at [corpusiq.io](https://www.corpusiq.io) - free 30-day trial.
-2. **Connect Asana.** Dashboard → Connections → Asana → sign into Asana → select workspace → authorize read-only access.
-3. **Connect ChatGPT.** Add the CorpusIQ MCP server. See our [Quick Start guide](quick-start.md).
-4. **Verify.** Ask "What projects are in my Asana workspace?" to confirm.
-5. **Explore.** Try "Show me my open tasks" or "What's due this week?"
-
-Under 5 minutes from signup to your first project management query in ChatGPT.
-
-[Content truncated; see the canonical page for the complete text.]
-
----
-# How to Connect Asana to Claude with CorpusIQ MCP
-URL: https://www.corpusiq.io/docs/connect-asana-to-claude
-
-
-# How to Connect Asana to Claude with CorpusIQ MCP
-
-Asana tells you what is on a board. It is slower at telling you what is late, what is blocked, and who is carrying more than their share across four projects at once. Those answers mean opening each project, filtering, and reading the list.
-
-Connecting Asana to Claude through CorpusIQ MCP replaces that with a question. You ask in plain language, Claude reads your live workspace, and the answer names the project, the task, and the owner it used.
-
-### Why Connect Asana to Claude?
-
-- **Overdue work, across every project.** "Show me all overdue tasks across my projects." One question instead of four filtered views.
-- **Blocked items.** "Which tasks are blocked and waiting on someone else?" That list is usually the real status of a project.
-- **Workload.** "Who has the most open tasks this week?" Useful before a planning call, not after.
-- **Milestones.** "Which milestones are coming up this month, and which were missed?" The second half is the part nobody reports.
-- **Custom fields as answers.** "Show me every task tagged Client Review" works because custom fields are readable, not just the built-in ones.
-- **Cross-source context.** Pair the task list with the email thread, the CRM record, or the support queue in one conversation, so the commitment and the work line up.
-
-### How It Works
-
-1. **Connect Asana to CorpusIQ** through OAuth and authorize read-only access to the workspace.
-2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
-3. **CorpusIQ retrieves** projects, tasks, sections, assignees, due dates, custom fields, and milestones, handling pagination and field expansion behind the scenes.
-4. **Claude answers** from that retrieved content, with the projects and tasks it used named.
-
-CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-
-### Setup Steps
-
-**In CorpusIQ**
-
-1. Log in and open **Connectors**.
-2. Select **Asana**.
-3. Sign in to Asana and approve the read-only scopes for the workspace you want to read.
-4. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
-
-**In Claude Desktop**
-
-5. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
-6. Add the CorpusIQ entry:
-
-```json
-{
-  "mcpServers": {
-    "corpusiq": {
-      "command": "npx",
-      "args": [
-        "-y", "mcp-remote",
-        "https://mcp2.corpusiq.io/mcp"
-      ]
-    }
-  }
-}
-```
-
-7. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
-8. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
-
-If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
-
-### Example Claude Questions
-
-**Tasks**
-
-- "What tasks are assigned to me this week?"
-- "Show me all overdue tasks across my projects."
-- "Which tasks are blocked and waiting on someone else?"
-- "Which tasks have no assignee?"
-
-**Projects**
-
-- "What is the completion percentage for the launch project?"
-- "Which projects are behind schedule?"
-- "Show me every active project and its status."
-
-**Milestones and fields**
-
-- "What milestones are coming up this month?"
-- "Which milestones were missed?"
-- "Show me every task tagged Client Review across all projects."
-- "List the high-priority tasks in the current sprint."
-
-**People and cross-source**
-
-- "Who has the most open tasks?"
-- "Which overdue tasks belong to customers with an open support ticket?" (requires the support or CRM connector)
-- "Which deliverables promised in email this month have no Asana task?" (requires the email connector)
-
-### Security
-
-- **Read-only by scope.** The connection requests read access to projects, tasks, sections, assignees, custom fields, and milestones. It cannot create tasks, reassign work, change due dates, or modify a project.
-- **Enforced in two places.** The OAuth scope and the MCP tool set both refuse writes, so a write attempt fails rather than silently succeeding.
-- **Revocable at any time.** Removing the CorpusIQ application in Asana ends the connection.
-- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Asana, CorpusIQ, and Claude.
-
-### Comparison: Asana Views vs Asana Through Claude
-
-| Aspect | Asana boards and search | CorpusIQ MCP with Claude |
-|---|---|---|
-| Input | Filters per project | A question in plain language |
-| Across projects | One project at a time | Every project in one answer |
-| Overdue and blocked work | A filtered list you build | Asked directly |
-| Custom fields | Column-by-column reading | Referenced by name in the question |
-| Mixing sources | Export and join elsewhere | Tasks plus email, CRM, or support in one answer |
-| Write access | Yes, by you | None, read-only |
-
-Boards are the right tool when you want to run the work. Claude is the right tool when you want to know the state of it.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Does Claude see every workspace?</strong></summary>
-
-Only the workspace you authorize. Access follows the account that approves the consent screen, so a workspace the account cannot open in Asana is not reachable from Claude either.
-</details>
-
-<details>
-<summary><strong>Can Claude create or reassign a task?</strong></summary>
-
-No. Every Asana tool exposed to Claude is read-only. Creating, assigning, completing, and editing tasks are not available through this connection.
-</details>
-
-<details>
-<summary><strong>Are custom fields included?</strong></summary>
-
-Yes. Custom fields come back with each task and can be named in a question, which is what makes answers such as "every task tagged Client Review" possible.
-</details>
-
-<details>
-<summary><strong>Does it read subtasks and comments?</strong></summary>
-
-Task detail includes the fields Asana exposes for the task, so subtask relationships and the descriptive fields come through. The connection is for reading work state, not for transcribing discussion threads.
-</details>
-
-<details>
-<summary><strong>How current is the data?</strong></summary>
-
-Every question is answered against the workspace at the moment you ask. There is no nightly copy of your projects behind the answers.
-</details>
-
-<details>
-<summary><strong>Can I connect Asana and Jira at the same time?</strong></summary>
-
-Yes. Each connector authorizes independently, so a question can compare delivery work across both systems without either one being the source of truth for the other.
-</details>
-
----
-
-**Next steps:** [Connect Asana to Claude now](https://www.corpusiq.io/connectors)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+See the full list on [Connectors](/connectors).
 
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
-# How to Connect Asana to Perplexity with CorpusIQ MCP
+# Connect Asana to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-asana-to-claude
+
+
+# Connect Asana to Claude with CorpusIQ MCP
+
+**Status: planned. Not available today.**
+
+Asana is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Asana tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
+
+The date is unconfirmed and will be driven by customer demand. If Asana is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which projects and questions matter. That demand is what moves it up the list.
+
+## What it will do when available
+
+- Read-only questions across the projects, tasks, sections and custom fields you authorize, asked in plain English.
+- Answers that name the project, task and section behind each number.
+- Questions that combine Asana with the connectors you already have, so a project question can sit beside revenue or time data.
+
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
+
+## Live connectors for these questions today
+
+- [Monday.com](/connectors/monday) - boards, groups, columns and items
+- [Notion](/connectors/notion) - pages, databases and blocks
+- [Odoo](/connectors/odoo) - projects and project tasks
+
+See the full list on [Connectors](/connectors).
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# Connect Asana to Perplexity with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-asana-to-perplexity
 
 
-# How to Connect Asana to Perplexity with CorpusIQ MCP
+# Connect Asana to Perplexity with CorpusIQ MCP
 
-Asana knows the state of the work and shows it one project at a time. The question that matters is rarely about one project: who is carrying too much this week, what is overdue across everything, which milestone is about to slip. Building that view means a portfolio report, a filter and a spreadsheet, every time. **Connecting Asana to Perplexity through CorpusIQ MCP** turns it into a question.
+**Status: planned. Not available today.**
 
-Perplexity is strong on the public record and blind to your workspaces. Once Asana is connected, Perplexity reads projects, tasks, sections, assignees, custom fields, dependencies and milestones through CorpusIQ, and answers with the task or project named.
+Asana is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Asana tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-### Why Connect Asana to Perplexity?
+The date is unconfirmed and will be driven by customer demand. If Asana is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which projects and questions matter. That demand is what moves it up the list.
 
-- **Workload.** "Who has the most open tasks this week, and is anything assigned that has no due date?"
-- **Overdue work.** "Show me all overdue tasks across my projects, with the assignee and the section each sits in."
-- **Blocked work.** "Which tasks are blocked and what is blocking them?"
-- **Milestones.** "Which milestones are due this month, and which have already slipped?"
-- **Custom fields.** "Show me every task where Story Points is above 8 that is still open."
-- **Read-only by capability.** The retrieval tools documented on this page return project and task data to the assistant. They never create a task, reassign work or change a due date.
+## What it will do when available
 
-### How It Works
+- Read-only questions across the projects, tasks, sections and custom fields you authorize, asked in plain English.
+- Answers that name the project, task and section behind each number.
+- Questions that combine Asana with the connectors you already have, so a project question can sit beside revenue or time data.
 
-1. **Connect Asana to CorpusIQ.** Approve the consent screen for the workspace you want visible. The connection covers projects, tasks, sections and the metadata around them.
-2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
-3. **Ask a work question.** CorpusIQ searches tasks and projects across the workspace, follows pagination and expands the fields the question needs.
-4. **Perplexity answers** with the task, project and section named, so the number can be checked in Asana itself.
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-Direct MCP retrieval is read-only. It does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+## Live connectors for these questions today
 
-### Setup Steps
+- [Monday.com](/connectors/monday) - boards, groups, columns and items
+- [Notion](/connectors/notion) - pages, databases and blocks
+- [Odoo](/connectors/odoo) - projects and project tasks
 
-**In CorpusIQ**
-
-1. Log in and open **Connectors**.
-2. Select **Asana** and click Connect.
-3. Sign in to Asana and choose the workspace to authorise.
-4. Approve the consent screen and wait for the connector to turn green.
-
-**In Perplexity**
-
-5. Open **Settings** and find the **MCP servers** section.
-6. Add a custom MCP server and paste the endpoint:
-
-```
-https://mcp2.corpusiq.io/mcp
-```
-
-Then ask something the workspace can answer, for example what is due this week. Which workspaces are reachable is decided by the authorisation you approved; nothing outside it is read.
-
-### Example Perplexity Questions
-
-**Workload and priority**
-
-- "Who has the most open tasks this week?"
-- "Which high-priority tasks have no owner and a due date inside seven days?"
-- "Show me tasks assigned to the design team that are also blocking something."
-
-**Status and slippage**
-
-- "Which projects are behind schedule, and by how much?"
-- "What is the completion percentage for each active project?"
-- "Show me every task that was due last week and is still incomplete."
-
-**Structure**
-
-- "Which milestones are coming up this month?"
-- "Which sections hold the most unfinished work?"
-- "List tasks where the custom field Sprint equals the current sprint."
-
-**Cross-source**
-
-- "Show me Asana tasks for the accounts that close this month in the CRM." (requires a CRM connector)
-- "Which overdue Asana tasks belong to clients who emailed this week?" (requires a mail connector)
-- "Compare Asana project completion with what the team reported in Slack." (requires a messaging connector)
-
-### Security
-
-- **Retrieval tools only.** The tools documented on this page read projects, tasks, sections, assignees, custom fields, dependencies, milestones and workspace metadata.
-- **The workspace is not modified.** No task is created, reassigned, rescheduled or completed, and no project setting changes through these tools.
-- **Asana authorisation stays yours.** CorpusIQ holds the encrypted grant; revoking it from Asana ends the connection's reach.
-- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text, tool-call metadata and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Asana, CorpusIQ and Perplexity.
-
-### Comparison: Asana reporting and a work question
-
-| Aspect | Asana reporting and portfolios | CorpusIQ MCP with Perplexity |
-|---|---|---|
-| Input | A saved report or a filter you build first | A question asked in the thread |
-| Scope | One project or one portfolio | Every project the workspace carries |
-| Ad-hoc questions | Rebuild the filter each time | Follow-up changes the question, not the setup |
-| Custom fields | Filterable inside a project view | Grouped and compared across projects |
-| Cross-system | Copy the list into another tool | Asked beside CRM, mail or finance |
-| Write access | Yes, by your users in Asana | None through the retrieval tools |
-
-Asana reports answer the question the report was built for. The operating question changes every week.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Can Perplexity create or reassign tasks?</strong></summary>
-
-No. The retrieval tools documented on this page read project and task data. Creating, assigning, rescheduling, commenting and completing happen in Asana.
-</details>
-
-<details>
-<summary><strong>Does it read custom fields?</strong></summary>
-
-Yes. Priority, effort, sprint, client name and any other custom field can be filtered and grouped, which is usually how the real question is phrased.
-</details>
-
-<details>
-<summary><strong>Can it see task dependencies?</strong></summary>
-
-Yes. Dependency information is readable, so blocked work and blocking work can be listed together instead of clicked through one task at a time.
-</details>
-
-<details>
-<summary><strong>Does it cover every workspace?</strong></summary>
-
-It covers the workspaces you authorised at connect time. A second workspace needs its own authorisation.
-</details>
-
-<details>
-<summary><strong>How current is the data?</strong></summary>
-
-Read live at question time. A task edited a moment ago appears in the next answer.
-</details>
-
-<details>
-<summary><strong>Does this work in ChatGPT or Claude too?</strong></summary>
-
-Yes. Asana is exposed to ChatGPT, Claude and Perplexity through the same endpoint on the same subscription.
-</details>
-
-### See Also
-
-- [Connect Asana to ChatGPT](connect-asana-to-chatgpt.md) - the same project questions, asked in ChatGPT
-- [Connect Monday.com to Perplexity](connect-monday-com-to-perplexity.md) - the same questions on the other board
-- [Connect Jira to Perplexity](connect-jira-to-perplexity.md) - the engineering side of the same work
-- [Connect Slack to Perplexity](connect-slack-to-perplexity.md) - what was decided, and where it was said
-- [Browse all CorpusIQ connectors](connectors.md) - the full list
+See the full list on [Connectors](/connectors).
 
 ---
 
-**Next steps:** [Add CorpusIQ to Perplexity now](https://www.corpusiq.io/connectors/perplexity)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
-
----
-
-*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Axonaut to ChatGPT with CorpusIQ MCP
@@ -17000,487 +16645,115 @@ CorpusIQ does not retain raw customer files or full connector response payloads.
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
-# How to Connect Jira to ChatGPT with CorpusIQ MCP
+# Connect Jira to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-jira-to-chatgpt
 
 
-# How to Connect Jira to ChatGPT with CorpusIQ MCP
+# Connect Jira to ChatGPT with CorpusIQ MCP
 
-Your **Jira** account holds critical business data - but accessing insights usually means logging in, navigating dashboards, and running manual reports. **Connecting Jira to ChatGPT through CorpusIQ MCP** eliminates all that friction. Once connected via a secure OAuth flow, ChatGPT can query your live Jira data directly - you ask questions in plain English, and get cited answers drawn from your actual account, not outdated exports or screenshots.
+**Status: planned. Not available today.**
 
-Once connected, ChatGPT can query your live Jira data - issues, sprints, epics, assignees, status transitions, and project velocity. You ask questions in plain English and get cited answers from your Jira instance - no JQL required.
+Jira is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Jira tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-This page covers the connection architecture, what you can ask, agile workflow use cases, security, and how MCP compares to JQL queries and direct Jira API integration.
+The date is unconfirmed and will be driven by customer demand. If Jira is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which projects and questions matter. That demand is what moves it up the list.
 
-## FAQ: Common Questions
+## What it will do when available
 
-<details>
-<summary><strong>What development questions can I ask ChatGPT about Jira?</strong></summary>
+- Read-only questions across the issues, projects, sprints and boards you authorize, asked in plain English.
+- Answers that name the issue, sprint and status behind each number.
+- Questions that combine Jira with the connectors you already have, so a delivery question can sit beside revenue or time data.
 
-Issue questions: "Show me all open bugs in the current sprint", "What issues are assigned to me?", "Which issues have been in 'In Progress' for more than 5 days?" Sprint questions: "What's the status of Sprint 42?", "How many story points have we completed this sprint?", "What's our velocity over the last 5 sprints?" Epic questions: "What's the status of the Authentication Epic?", "Show me all unresolved issues in Epic X." Release questions: "What issues are targeted for the next release?", "How many bugs are open for the current release?" Team questions: "Who has the most open issues?", "Show me issue distribution by assignee this sprint."
-</details>
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-<details>
-<summary><strong>How does the connection work?</strong></summary>
+## Live connectors for these questions today
 
-CorpusIQ connects to your Jira instance (Cloud or Data Center) via OAuth 2.0 or personal access token. You authorize read-only access, then connect the CorpusIQ MCP server to ChatGPT. ChatGPT discovers the available Jira tools - issue search, sprint reporting, project listing, and issue retrieval - and calls them when you ask a question. The MCP server handles JQL construction, pagination, and field mapping behind the scenes.
-</details>
+- [Monday.com](/connectors/monday) - boards, groups, columns and items
+- [Notion](/connectors/notion) - pages, databases and blocks
 
-<details>
-<summary><strong>Is the connection read-only?</strong></summary>
-
-Yes. CorpusIQ requests read-only permissions from Jira. ChatGPT can see issues, projects, sprints, and reports. It cannot create issues, transition statuses, assign work, comment on issues, or modify anything in your Jira instance. The read-only guarantee is enforced at the Jira permission and MCP tool levels.
-</details>
-
-<details>
-<summary><strong>What Jira data can ChatGPT access?</strong></summary>
-
-Projects and their metadata. Issues with summary, description, status, assignee, priority, labels, components, and custom fields. Sprints with start/end dates, goal, and completion status. Epics with linked issues and progress. All standard and custom fields are accessible - just reference them by name.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT write JQL for me?</strong></summary>
-
-ChatGPT doesn't just write JQL - it eliminates the need for JQL entirely. Instead of writing `project = "PLATFORM" AND status = "In Progress" AND assignee = currentUser() ORDER BY priority DESC`, you ask "Show me my in-progress issues in the Platform project, sorted by priority." ChatGPT translates your natural language into the appropriate JQL, executes it, and returns the results. You get JQL-level precision without learning JQL syntax.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT combine Jira data with other development tools?</strong></summary>
-
-Yes. "Show me Jira issues linked to recent GitHub pull requests" or "Which Jira bugs correspond to production incidents in our monitoring dashboard?" Cross-source development visibility connects your issue tracker with your code repository, CI/CD pipeline, and monitoring tools.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT combine Jira with business tools?</strong></summary>
-
-This is where MCP truly differentiates from Jira-native reporting. "Which Jira epics are associated with HubSpot deals closing this quarter?" "Show me open customer-reported bugs and their corresponding Salesforce cases." "Which features being built this sprint map to the highest-value Shopify products?" Connecting development data to business data provides context that isolated Jira reports cannot.
-</details>
-
-<details>
-<summary><strong>How is this different from Jira's built-in dashboards?</strong></summary>
-
-Jira dashboards are excellent for recurring team-level metrics - burndown charts, velocity, issue distributions. But they answer the questions you anticipate, not the questions you discover. "Show me all issues that were reopened more than twice in the last 30 days" is a JQL query and chart you'd need to build specifically - or a ChatGPT question that takes seconds. MCP complements Jira dashboards with ad-hoc analytical capability.
-</details>
-
-<details>
-<summary><strong>Does this work with Jira Cloud and Jira Data Center?</strong></summary>
-
-Yes. CorpusIQ supports both Jira Cloud (via OAuth 2.0) and Jira Data Center (via personal access tokens). Connection setup differs slightly (OAuth for Cloud, PAT for Data Center), but the ChatGPT experience is identical.
-</details>
-
-<details>
-<summary><strong>Can I query across multiple Jira projects and boards?</strong></summary>
-
-Yes. "Show me all open issues across the Frontend, Backend, and DevOps projects." "What's the combined velocity across all engineering teams this quarter?" "Which projects have the most unresolved bugs?" Multi-project queries work naturally - no need to run separate JQL queries and combine results manually.
-</details>
-
-## How It Works
-
-1. **Connect Jira to CorpusIQ.** Dashboard → Connections → Jira → authenticate via OAuth (Cloud) or enter instance URL and PAT (Data Center) → authorize read-only access.
-
-2. **Connect CorpusIQ to ChatGPT.** Add the CorpusIQ MCP server. ChatGPT discovers tools for searching issues, listing projects, retrieving sprints, and accessing reports.
-
-3. **Ask development questions.** ChatGPT translates your natural language into JQL, executes the query through the MCP server, and returns results in readable format.
-
-4. **Iterate.** "Now show me just the P0 and P1 bugs" or "Group those by assignee" - follow-ups maintain context across your Jira data.
-
-No JQL. No board switching. No manual issue compilation.
-
-## Benefits
-
-**Development visibility for non-developers.** Product managers, executives, and customer-facing teams can ask Jira questions without learning Jira's interface or JQL. "What's the status of Feature X?" is a ChatGPT question anyone can ask.
-
-**Faster sprint and standup preparation.** "Give me a sprint summary - completed issues, remaining work, blockers, and burndown status." Sprint preparation that normally requires navigating multiple Jira views becomes one question.
-
-**Cross-team development insights.** "Show me issues that span both the Frontend and Backend teams." "Which epics have work distributed across the most teams?" Cross-team visibility that's difficult to achieve within Jira's project-oriented structure.
-
-**Business-connected development.** "Which features in the current sprint map to HubSpot deals with Q3 close dates?" "Show me Jira issues for bugs reported by our top 10 revenue customers." Connecting development work to business impact is the unique advantage of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
-
-**Automated status reporting.** "Summarize engineering progress this week - what shipped, what's blocked, what's at risk." Weekly status becomes a conversation instead of compiling Jira data into a slide deck.
-
-## Use Cases
-
-### Daily Engineering Standup
-
-"Give me the standup summary for my team - what moved to Done yesterday, what's In Progress, any blockers." Standup preparation in seconds.
-
-### Sprint Planning and Retrospective
-
-"What's our velocity trend over the last 6 sprints?" "Show me carry-over items from the last 3 sprints." "Which types of issues (bugs vs. stories vs. tasks) take the longest to resolve?" Data-driven retrospectives without JQL.
-
-### Release Management
-
-"What issues are in the Release 3.2 scope?" "How many open bugs are blocking the release?" "Show me all unresolved issues with the release label." Release readiness becomes a conversational check.
-
-### Bug Triage
-
-"Show me all unassigned P0 and P1 bugs." "Which bugs have been open the longest?" "Show me bugs by component - where are we seeing the most issues?" Bug triage prioritization with live data.
-
-### Cross-Source Development Intelligence
-
-"Show me Jira issues for features that support HubSpot deals in the final negotiation stage." "Which customer-reported bugs correspond to accounts with open Salesforce cases?" "Are there outstanding Jira tasks for products with declining Shopify inventory?" Development work connected to business context.
-
-## Security: Read-Only by Design
-
-The Jira integration is read-only at every layer:
-
-- **OAuth 2.0 / PAT** with read-only permissions. No write, create, transition, or delete permissions.
-- **Project Permission Respect.** ChatGPT can only see projects and issues the authenticated user has permission to view in Jira.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS 1.3 Encryption.** All data in transit is encrypted.
-
-For engineering organizations with sensitive project data, Jira remains the authoritative source. CorpusIQ retrieves permitted Jira records through direct MCP; the retention classes and lifecycles described above still apply.
-
-## Comparison: MCP vs. JQL and Jira API
-
-| Aspect | JQL + Jira Interface | CorpusIQ MCP + ChatGPT |
-|--------|---------------------|------------------------|
-| **Query method** | JQL syntax with field reference knowledge | Natural language |
-| **Learning curve** | JQL syntax, field names, operators | No JQL syntax to learn |
-| **Multi-project** | Separate queries with manual combination | One question across all projects |
-| **Cross-source** | Jira-only data | Combine with CRM, ecommerce, support tools |
-| **Ad-hoc queries** | Write and run each JQL query individually | Conversational - ask and get answers |
-| **Sharing** | Share JQL links or screenshots | Share ChatGPT conversation context |
-
-| Aspect | Direct Jira API Integration | CorpusIQ MCP |
-|--------|---------------------------|--------------|
-| **Setup** | API client, OAuth, JQL construction, pagination | 2-minute authentication |
-| **Field mapping** | Must handle custom field IDs and schemas | Automatic - reference fields by name |
-| **Rate limiting** | Must implement backoff and retry logic | Built-in |
-| **Maintenance** | API version migrations, custom field changes | CorpusIQ handles updates |
-
-JQL and the Jira API are essential for power users and integrations. For day-to-day status, reporting, and cross-functional visibility, MCP democratizes Jira access across the entire organization.
-
-## Setup Guide
-
-1. **Sign up** at [corpusiq.io](https://www.corpusiq.io) - free 30-day trial.
-2. **Connect Jira.** Dashboard → Connections → Jira → authenticate (OAuth for Cloud, PAT for Data Center) → authorize read-only access.
-3. **Connect ChatGPT.** Add the CorpusIQ MCP server. See our [Quick Start guide](quick-start.md).
-4. **Verify.** Ask "What Jira projects do I have access to?" to confirm.
-5. **Explore.** Try "Show me my open issues" or "What's the status of the current sprint?"
-
-Under 5 minutes from signup to Jira answers in ChatGPT. No JQL required.
-
-[Content truncated; see the canonical page for the complete text.]
-
----
-# How to Connect Jira to Claude with CorpusIQ MCP
-URL: https://www.corpusiq.io/docs/connect-jira-to-claude
-
-
-# How to Connect Jira to Claude with CorpusIQ MCP
-
-Jira answers one question well: what is in this board right now. It answers the harder questions badly. How much did we finish this sprint compared with the last five. Which issue has been sitting in review longer than the rest of the queue. Why the release slipped. Getting those answers means building a filter, choosing fields, and squinting at a chart.
-
-Connecting Jira to Claude through CorpusIQ MCP replaces the filter builder with a question. You ask in plain language, Claude reads your live Jira instance, and the answer comes back with the project, the sprint, and the issues it used named in the reply. No JQL. No export.
-
-### Why Connect Jira to Claude?
-
-Jira is where engineering work is recorded, and it is the system least read by the people who pay for it. Claude gives you a way to read it without learning the query language.
-
-- **Sprint status without a dashboard.** "What is still open in the current sprint, and who owns each item?" One question instead of a board filter.
-- **Velocity over time.** "How many story points did we complete in each of the last five sprints?" Claude reads the closed sprints and returns the numbers side by side.
-- **Aging work.** "Which issues have been in review for more than five days?" The queue is usually the answer to why a date slipped.
-- **Release readiness.** "Which issues targeted at the next release are still unresolved, and what is the highest priority among them?"
-- **Workload distribution.** "Who has the most open issues this sprint?" Useful before a planning meeting, not after.
-- **Cross-source context.** Pair the Jira answer with the pull request, the incident note, or the customer ticket in the same conversation, so the delivery story and the record agree.
-
-### How It Works
-
-1. **Connect Jira to CorpusIQ.** Authorize read-only access to your instance, either through OAuth for Jira Cloud or a personal access token for Jira Data Center.
-2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
-3. **CorpusIQ translates** your question into Jira searches, handles pagination and field mapping, and retrieves the matching issues, sprints, and projects.
-4. **Claude answers** from that retrieved content, with the issues it used attached to the answer.
-
-CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-
-### Setup Steps
-
-**In CorpusIQ**
-
-1. Log in and open **Connectors**.
-2. Select **Jira**.
-3. Authorize read-only access. On Jira Cloud this is an OAuth consent screen. On Data Center it is a personal access token bound to the account you want read.
-4. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
-
-**In Claude Desktop**
-
-5. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
-6. Add the CorpusIQ entry:
-
-```json
-{
-  "mcpServers": {
-    "corpusiq": {
-      "command": "npx",
-      "args": [
-        "-y", "mcp-remote",
-        "https://mcp2.corpusiq.io/mcp"
-      ]
-    }
-  }
-}
-```
-
-7. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
-8. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
-
-If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
-
-### Example Claude Questions
-
-**Sprint and planning**
-
-- "What is still open in the current sprint?"
-- "How many story points have we completed this sprint, and what is our velocity over the last five sprints?"
-- "Show me unresolved issues in the current sprint sorted by priority."
-- "Which issues moved to done since Monday?"
-
-**Board hygiene**
-
-- "Which issues have been in In Progress for more than five days?"
-- "Show me issues with no assignee in the active sprint."
-- "Which bugs were reopened more than once?"
-
-**Epics and releases**
-
-- "What is the status of the authentication epic?"
-- "Which issues targeted at the next release are still unresolved?"
-- "How many open bugs belong to the current release?"
-
-**People and workload**
-
-- "Who has the most open issues this sprint?"
-- "Show me issue distribution by assignee."
-- "Which issues are blocked, and what are they waiting on?"
-
-**Cross-source**
-
-- "Which open Jira issues correspond to customers who reported a problem this week?" (requires the CRM or email connector)
-- "Show me issues that shipped after the incident was opened." (requires the incident or monitoring source)
-
-### Security
-
-- **Read-only by permission.** The connection requests read access to projects, issues, sprints, and reports. There is no path for Claude to create an issue, transition a status, assign work, or comment.
-- **Enforced in two places.** The Jira permission scope and the MCP tool set both refuse writes, so a write attempt fails rather than silently succeeding.
-- **Revocable at any time.** Removing the CorpusIQ application in Jira, or revoking the personal access token, ends the connection immediately.
-- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Jira, CorpusIQ, and Claude.
-
-### Comparison: JQL and Dashboards vs Jira Through Claude
-
-| Aspect | Jira boards and JQL | CorpusIQ MCP with Claude |
-|---|---|---|
-| Input | Filters, JQL, saved searches | A question in plain language |
-| Setup per question | Choose project, fields, date range | None |
-| Cross-sprint view | A separate report or dashboard | Asked directly, returned as text |
-| Reading history | You open each issue | Claude reads the issues and summarizes |
-| Mixing sources | Export and join elsewhere | Jira plus CRM, code, or incidents in one answer |
-| Write access | Yes, by you | None, read-only |
-
-Filters are the right tool when you know exactly which issues you want. Claude is the right tool when you know the question and not the query.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Does this work with Jira Data Center, or only Cloud?</strong></summary>
-
-Both. Jira Cloud authorizes through OAuth. Data Center authorizes with a personal access token issued to the account you want read. In both cases the access is read-only.
-</details>
-
-<details>
-<summary><strong>Do I need to know JQL?</strong></summary>
-
-No. Ask in plain language and CorpusIQ builds the underlying search. If you already know JQL, you can paste a query into your question and it is used directly.
-</details>
-
-<details>
-<summary><strong>Can Claude change an issue status or assign work?</strong></summary>
-
-No. Every Jira tool exposed to Claude is read-only. Creating issues, transitioning statuses, assigning, commenting, and editing fields are not available through this connection.
-</details>
-
-<details>
-<summary><strong>Which Jira projects can Claude see?</strong></summary>
-
-Only the projects the authorizing account can already see in Jira. Permissions are inherited from the account, so Claude cannot reach a project that the human who connected it could not open.
-</details>
-
-<details>
-<summary><strong>Are custom fields available?</strong></summary>
-
-Yes. Standard fields come back with each issue, and custom fields can be referenced by name in your question. Story point fields, team fields, and internal priority fields all work.
-</details>
-
-<details>
-<summary><strong>How current is the data?</strong></summary>
-
-Every question is answered against the instance at the moment you ask. There is no nightly copy of your Jira project behind the answers.
-</details>
-
----
-
-**Next steps:** [Connect Jira to Claude now](https://www.corpusiq.io/connectors)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+See the full list on [Connectors](/connectors).
 
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
-# How to Connect Jira to Perplexity with CorpusIQ MCP
+# Connect Jira to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-jira-to-claude
+
+
+# Connect Jira to Claude with CorpusIQ MCP
+
+**Status: planned. Not available today.**
+
+Jira is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Jira tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
+
+The date is unconfirmed and will be driven by customer demand. If Jira is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which projects and questions matter. That demand is what moves it up the list.
+
+## What it will do when available
+
+- Read-only questions across the issues, projects, sprints and boards you authorize, asked in plain English.
+- Answers that name the issue, sprint and status behind each number.
+- Questions that combine Jira with the connectors you already have, so a delivery question can sit beside revenue or time data.
+
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
+
+## Live connectors for these questions today
+
+- [Monday.com](/connectors/monday) - boards, groups, columns and items
+- [Notion](/connectors/notion) - pages, databases and blocks
+
+See the full list on [Connectors](/connectors).
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# Connect Jira to Perplexity with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-jira-to-perplexity
 
 
-# How to Connect Jira to Perplexity with CorpusIQ MCP
+# Connect Jira to Perplexity with CorpusIQ MCP
 
-Jira answers one question well: what is in this board right now. It answers the harder questions badly. How much did we finish this sprint compared with the last five. Which issue has been sitting in review longest. Why the release slipped.
+**Status: planned. Not available today.**
 
-Getting those answers means building a filter, choosing fields, and reading a chart. Or writing JQL if you happen to know it.
+Jira is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Jira tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-Connecting Jira through CorpusIQ MCP replaces the filter builder with a question. Perplexity reads your live instance, read-only, and names the project, the sprint and the issues it used.
+The date is unconfirmed and will be driven by customer demand. If Jira is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which projects and questions matter. That demand is what moves it up the list.
 
-### Why Connect Jira to Perplexity?
+## What it will do when available
 
-- **Sprint status without a dashboard.** "What is still open in the current sprint, and who owns each item?"
-- **Velocity over time.** "How many story points did we complete in each of the last five sprints?"
-- **Aging work.** "Which issues have been in review for more than five days?"
-- **Release readiness.** "Which issues targeted at the next release are still unresolved, and what is the highest priority among them?"
-- **Workload distribution.** "Who has the most open issues this sprint?"
-- **Read-only by capability.** The retrieval tools documented on this page are read-only, and the access granted is read access: an OAuth consent on Jira Cloud or a read-scoped personal access token on Data Center.
+- Read-only questions across the issues, projects, sprints and boards you authorize, asked in plain English.
+- Answers that name the issue, sprint and status behind each number.
+- Questions that combine Jira with the connectors you already have, so a delivery question can sit beside revenue or time data.
 
-### How It Works
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-1. **Connect Jira to CorpusIQ.** Authorise read-only access to your instance, either through OAuth for Jira Cloud or a personal access token for Jira Data Center.
-2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
-3. **CorpusIQ translates** your question into Jira searches, handles pagination and field mapping, and retrieves the matching issues, sprints and projects.
-4. **Perplexity answers** from that retrieved content, with the issues it used attached to the answer.
+## Live connectors for these questions today
 
-Direct MCP retrieval is read-only. It does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+- [Monday.com](/connectors/monday) - boards, groups, columns and items
+- [Notion](/connectors/notion) - pages, databases and blocks
 
-### Setup Steps
-
-**In CorpusIQ**
-
-1. Log in and open **Connectors**.
-2. Select **Jira**.
-3. Authorize read-only access. On Jira Cloud this is an OAuth consent screen. On Data Center it is a personal access token bound to the account you want read.
-4. The connector turns green and the issue and sprint tools become available.
-
-**In Perplexity**
-
-5. Open **Settings** and find the **MCP servers** section.
-6. Add a custom MCP server and paste the endpoint:
-
-```
-https://mcp2.corpusiq.io/mcp
-```
-
-7. Connect and approve the CorpusIQ authorization page once. Then start a new thread and ask about a board, a sprint or a release.
-
-A Jira token reads what its account can read. On Data Center, the account you issue the token for is the boundary; on Cloud, the consent screen lists the projects the authorising user can already open.
-
-### Example Perplexity Questions
-
-**Sprint and board**
-
-- "What is still open in the current sprint, and who owns each item?"
-- "Which issues moved to Done this week, grouped by assignee?"
-- "What is in the ready-for-qa column right now?"
-
-**Delivery health**
-
-- "How many story points did we complete in each of the last five sprints?"
-- "Which issues have been in review for more than five days?"
-- "What is our average cycle time this quarter against last quarter?"
-
-**Release and scope**
-
-- "Which issues targeted at the next release are unresolved?"
-- "What was added to this release after the scope freeze?"
-- "Which epics have no issue in progress?"
-
-**Cross-source**
-
-- "Do the epics closed in Jira match the projects marked done in Notion?" (requires the Notion connector)
-- "Which Jira incidents have a matching thread in Slack?" (requires the Slack connector)
-- "Compare the sprint commitment with the hours logged in the sheet." (requires Google Sheets)
-
-### Security
-
-- **Read-only retrieval tools.** The tools documented on this page search and read issues, sprints and projects. They do not create, transition, assign or comment on an issue.
-- **Scoped credentials.** Cloud access is an OAuth consent for the authorising user; Data Center access is a personal access token you can revoke on its own.
-- **No stored credentials on your side.** CorpusIQ holds the encrypted token, and revocation takes effect on the next call.
-- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text, tool-call metadata and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Jira, CorpusIQ and Perplexity.
-
-### Comparison: Jira filters, dashboards and JQL
-
-| Aspect | Jira filters, dashboards and JQL | CorpusIQ MCP with Perplexity |
-|---|---|---|
-| Input | A filter builder, or a JQL query | A question in plain language |
-| Skill needed | Know the fields and the operators | None |
-| Across time | Build a report per sprint | Asked across the last five sprints |
-| Outside context | Open a second tab | Same thread, same answer |
-| Cross-system | Export to a sheet | Asked across connectors |
-| Write access | Yes, by your users | None through the retrieval tools |
-
-A board shows the current state. The question is usually about the trend.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Do I need to know JQL?</strong></summary>
-
-No. You ask in plain language and CorpusIQ builds the searches. JQL is not part of the path.
-</details>
-
-<details>
-<summary><strong>Can Perplexity change an issue?</strong></summary>
-
-No. The retrieval tools documented on this page read issues, sprints and projects. No create, transition or comment path exists on them.
-</details>
-
-<details>
-<summary><strong>Does it work with Jira Data Center?</strong></summary>
-
-Yes. Cloud connects through an OAuth consent screen, and Data Center through a personal access token.
-</details>
-
-<details>
-<summary><strong>Which projects can it see?</strong></summary>
-
-The projects the authorising account can already open. Nothing wider is reachable.
-</details>
-
-<details>
-<summary><strong>How current is the data?</strong></summary>
-
-Live. Each question reads Jira as it stands, so an issue moved a minute ago shows in the next answer.
-</details>
-
-<details>
-<summary><strong>Does this work only in Perplexity?</strong></summary>
-
-No. Jira is exposed to ChatGPT, Claude and Perplexity through the same endpoint on the same subscription.
-</details>
-
-### See Also
-
-- [Connect Jira to ChatGPT](connect-jira-to-chatgpt.md) - the same sprint and velocity questions, asked from ChatGPT
-- [Connect Jira to Claude](connect-jira-to-claude.md) - the same questions with the Claude Desktop config block
-- [Connect Monday.com to Perplexity](connect-monday-com-to-perplexity.md) - work management boards read the same way
+See the full list on [Connectors](/connectors).
 
 ---
 
-**Next steps:** [Add CorpusIQ to Perplexity now](https://www.corpusiq.io/connectors/perplexity)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
-
----
-
-*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Klaviyo to ChatGPT with CorpusIQ MCP
@@ -19641,435 +18914,118 @@ Yes. SQL Server is exposed to ChatGPT, Claude and Perplexity through the same en
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
 
 ---
-# How to Connect NetSuite to ChatGPT with CorpusIQ MCP
+# Connect NetSuite to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-netsuite-to-chatgpt
 
 
-# How to Connect NetSuite to ChatGPT with CorpusIQ MCP
+# Connect NetSuite to ChatGPT with CorpusIQ MCP
 
-Your **NetSuite** account holds critical business data - but accessing insights usually means logging in, navigating dashboards, and running manual reports. **Connecting NetSuite to ChatGPT through CorpusIQ MCP** eliminates all that friction. Once connected via a secure OAuth flow, ChatGPT can query your live NetSuite data directly - you ask questions in plain English, and get cited answers drawn from your actual account, not outdated exports or screenshots.
+**Status: planned. Not available today.**
 
-Once connected, ChatGPT can query your live NetSuite data - financial reports, sales orders, customer records, inventory levels, and project status. You ask questions in plain English and get answers from your live ERP, without touching the NetSuite UI or writing a single line of SuiteScript.
+NetSuite is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no NetSuite tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-This page covers the architecture, what you can ask, enterprise security, and how MCP compares to direct NetSuite API integration and SuiteScript development.
+The date is unconfirmed and will be driven by customer demand. If NetSuite is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which records and questions matter. That demand is what moves it up the list.
 
-## FAQ: Common Questions
+## What it will do when available
 
-<details>
-<summary><strong>What NetSuite data can ChatGPT access?</strong></summary>
+- Read-only questions across the invoices, sales orders, customers and inventory you authorize, asked in plain English.
+- Answers that name the record and report behind each number.
+- Questions that combine NetSuite with the connectors you already have, so an ERP question can sit beside payments or pipeline data.
 
-CorpusIQ's NetSuite integration provides access to core ERP objects: sales orders, customers, invoices, inventory, items, financial reports, and project data. ChatGPT can retrieve individual records, list records with filters, and aggregate data across objects. NetSuite connector retrieval is read-only - no record creation, editing, or deletion in that source.
-</details>
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-<details>
-<summary><strong>What questions can I ask ChatGPT about NetSuite?</strong></summary>
+## Live connectors for these questions today
 
-Financial questions: "What's our P&L by subsidiary this month?", "Show me open invoices by aging bucket." Order questions: "What sales orders are scheduled to ship this week?", "Show me orders on hold." Customer questions: "Who are our top 20 customers by revenue YTD?", "Which customers haven't ordered in 90 days?" Inventory questions: "What items are below reorder point?", "Show me inventory by warehouse." Project questions: "What's the status of active projects?", "Which projects are over budget?"
-</details>
+- [QuickBooks](/connectors/quickbooks) - profit and loss, invoices, payments and aging
+- [Odoo](/connectors/odoo) - invoices, sales orders, partners and inventory
+- [Stripe](/connectors/stripe) - charges, payouts, refunds and balance
 
-<details>
-<summary><strong>How does CorpusIQ connect NetSuite to ChatGPT?</strong></summary>
-
-CorpusIQ connects to NetSuite using token-based authentication (TBA) - the enterprise-standard method for NetSuite API access. You create an integration record, generate access tokens with read-only permissions, and configure the connection in CorpusIQ. Once connected, the CorpusIQ MCP server exposes NetSuite data as tools that ChatGPT can call. The MCP server handles SuiteTalk/SOAP web services, RESTlet calls, or SuiteQL queries behind the scenes.
-</details>
-
-<details>
-<summary><strong>Is the connection read-only?</strong></summary>
-
-Yes. The NetSuite integration uses token-based authentication with a role that has read-only permissions. ChatGPT can query records, run saved searches, and retrieve reports. It cannot create, edit, or delete any NetSuite records. The read-only guarantee is enforced by the NetSuite role permissions assigned to the integration.
-</details>
-
-<details>
-<summary><strong>How does this handle NetSuite's complexity - subsidiaries, custom fields, workflows?</strong></summary>
-
-NetSuite is highly customizable, and CorpusIQ's MCP layer is designed to work with that complexity. Custom fields are accessible - just reference them in your question. Subsidiary data can be queried per-subsidiary or consolidated. Saved searches can be referenced by name. The MCP layer adapts to your NetSuite configuration, not the other way around.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT combine NetSuite data with other tools?</strong></summary>
-
-Yes - cross-source queries are where MCP delivers the most value. "Does this month's NetSuite revenue match our Stripe processing volume?" "Show me NetSuite customers who have open HubSpot deals." "Which NetSuite inventory items have corresponding Shopify listings that are out of stock?" These multi-system questions combine your ERP with your CRM, ecommerce, and payment platforms in one ChatGPT response.
-</details>
-
-<details>
-<summary><strong>How is this different from NetSuite's built-in reporting?</strong></summary>
-
-NetSuite's reporting tools - saved searches, reports, SuiteAnalytics - are powerful and essential for formal financial reporting. But they require NetSuite expertise to build and maintain. ChatGPT with MCP provides ad-hoc access: questions that don't fit into a pre-built saved search but matter for daily operations. It's a complement to NetSuite's reporting, not a replacement.
-</details>
-
-<details>
-<summary><strong>What about SuiteScript - do I still need it?</strong></summary>
-
-SuiteScript remains essential for custom business logic, automation, and integrations that require write operations or complex workflows. But for data access - the most common reason people write SuiteScript - ChatGPT with MCP eliminates the need. Instead of writing a script to pull customer order history, you ask "Show me order history for Customer X" and get the answer immediately.
-</details>
-
-<details>
-<summary><strong>What permissions do I need in NetSuite?</strong></summary>
-
-You need a NetSuite account with permissions to create an integration record and generate access tokens. The integration role should have read-only access to the record types you want to query. A NetSuite administrator typically handles this setup, which takes about 5-10 minutes one time.
-</details>
-
-<details>
-<summary><strong>How does this handle multi-subsidiary NetSuite instances?</strong></summary>
-
-CorpusIQ can query across subsidiaries. Specify the subsidiary in your question ("Show me Q2 revenue for the EMEA subsidiary") or ask for consolidated views ("Show me consolidated revenue across all subsidiaries this quarter"). The MCP layer handles subsidiary context transparently.
-</details>
-
-## How It Works
-
-1. **Set up NetSuite integration.** In NetSuite, create an integration record, assign a read-only role, and generate consumer key/secret and token ID/secret. This is a one-time setup by your NetSuite admin.
-
-2. **Connect NetSuite to CorpusIQ.** In your CorpusIQ dashboard, click Connections → NetSuite → enter your account ID and token credentials. CorpusIQ validates the connection and confirms available record types.
-
-3. **Connect CorpusIQ to ChatGPT.** Add the CorpusIQ MCP server. ChatGPT discovers available ERP tools for financials, orders, customers, inventory, and more.
-
-4. **Ask ERP questions.** ChatGPT maps your natural language question to the appropriate NetSuite records, executes the query through the MCP server, and returns a cited answer.
-
-5. **Combine with other data.** Ask questions that span NetSuite and your other connected tools - CRM, ecommerce, payment platforms, and analytics.
-
-No SuiteScript. No saved searches to build. No CSV exports to analyze in Excel.
-
-## Benefits
-
-**ERP data democratization.** Your sales team, operations team, and executives can get NetSuite answers without NetSuite licenses or training. Natural language is the only interface required.
-
-**Faster operational decisions.** "Do we have enough inventory to fulfill this week's open orders?" - a question that could require checking three NetSuite screens - becomes one ChatGPT query.
-
-**Cross-department visibility.** "Show me NetSuite customers with open opportunities in HubSpot" combines ERP and CRM data. "Match NetSuite revenue against Stripe payouts" combines ERP and payment data. Only [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) provide this cross-source context.
-
-**Reduced SuiteScript dependency.** Every ad-hoc data question that would normally require a custom SuiteScript becomes a ChatGPT conversation. Free your NetSuite developers for higher-value work.
-
-**Enterprise governance.** Read-only by role design with an audit trail. Direct MCP avoids a raw-file/full-payload warehouse; scoped operational logs may persist for up to 30 days.
-
-## Use Cases
-
-### Financial Operations
-
-"Show me this month's P&L by department." "What's our AR aging summary?" "Which vendors have invoices due this week?" "Show me cash position across all bank accounts." Financial operations teams get ERP answers instantly.
-
-### Order Management
-
-"What orders are scheduled to ship today?" "Show me orders on hold and why." "Which customers have backordered items?" "What's our order-to-cash cycle this quarter?" Order management questions become conversational.
-
-### Inventory Planning
-
-"Which items are below reorder point?" "Show me inventory turnover by category." "What's our stock-out risk for the top 50 SKUs?" "Show me slow-moving inventory - no sales in 90 days." Inventory planners get live data without running saved searches.
-
-### Customer Operations
-
-"Give me a full view of Customer X - orders YTD, open invoices, credit limit, and last order date." "Which customers are approaching their credit limit?" "Show me customers with overdue invoices over 30 days." Customer-facing teams get account 360s in seconds.
-
-### Cross-System Reconciliation
-
-"Does NetSuite revenue match our Stripe processing volume for the month?" "Show me Shopify orders that shipped but aren't invoiced in NetSuite." "Which HubSpot deals closed this month don't have corresponding NetSuite sales orders?" These reconciliation questions catch discrepancies that would otherwise surface at month-end close.
-
-## Security: Enterprise ERP Security
-
-The NetSuite integration's security model is enforced by NetSuite's own permission system:
-
-- **Token-Based Authentication (TBA).** Industry-standard NetSuite API authentication. No passwords, no session cookies.
-- **Role-Based Permissions.** The NetSuite role assigned to the integration determines exactly which records and fields are accessible. Create a read-only role and grant only the record types you need.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS 1.3 Encryption.** All data in transit is encrypted.
-- **Audit Trail.** NetSuite's built-in audit trail logs all API access, providing visibility into exactly what data was queried and when.
-
-For enterprises with strict compliance requirements, NetSuite remains the authoritative source. CorpusIQ retrieves permitted ERP records through direct MCP; the retention classes and lifecycles described above still apply.
-
-## Comparison: MCP vs. SuiteScript Development
-
-| Aspect | SuiteScript Development | CorpusIQ MCP |
-|--------|------------------------|--------------|
-| **Time to first answer** | Days to weeks per script | Minutes from connection |
-| **Query flexibility** | Each script answers one specific question | Any question you can ask |
-| **Developer dependency** | Requires NetSuite developer for every query | No developer needed |
-| **Cross-source** | NetSuite-only | Combine with CRM, ecommerce, payments |
-| **Maintenance** | Script updates for NetSuite releases, customizations | CorpusIQ handles updates |
-| **Cost** | Developer time + ongoing maintenance | Subscription-based, no dev cost |
-
-SuiteScript is the right tool for custom business logic, automation, and deep NetSuite integration. For data access - the most common use case - MCP provides the same data with zero code and zero ongoing development.
-
-[Content truncated; see the canonical page for the complete text.]
-
----
-# How to Connect NetSuite to Claude with CorpusIQ MCP
-URL: https://www.corpusiq.io/docs/connect-netsuite-to-claude
-
-
-# How to Connect NetSuite to Claude with CorpusIQ MCP
-
-Oracle NetSuite is the ERP backbone for thousands of enterprises - managing financials, inventory, orders, procurement, and CRM in one platform. But accessing NetSuite data for analysis typically requires SuiteScript developers, saved searches, or expensive BI integrations. Connecting NetSuite to Claude via CorpusIQ's MCP platform eliminates those barriers.
-
-Ask Claude "What's our inventory position across all warehouses?", "Show me open purchase orders by vendor", or "What's our consolidated P&L by subsidiary?" and receive instant, accurate answers from your live NetSuite data. No SuiteScript. No saved searches. No consultant engagement.
-
-### Why Connect NetSuite to Claude?
-
-NetSuite is powerful but notoriously difficult to query - especially for non-technical users. Claude becomes the natural language interface that makes NetSuite data accessible to every department.
-
-**Key benefits:**
-
-- **Financial intelligence for everyone.** Finance, operations, and executive teams can query P&L, balance sheet, and financial reports without NetSuite training.
-- **Inventory visibility.** "Which SKUs are below reorder point across all warehouses?" - answered in seconds.
-- **Order and procurement tracking.** "Show me all purchase orders that haven't been received."
-- **Cross-subsidiary consolidation.** Query data across multiple subsidiaries in a single Claude conversation.
-- **Cross-source enterprise intelligence.** Combine NetSuite financials with Salesforce pipeline, Stripe payments, or Shopify orders.
-- **Read-only security.** Token-based authentication with read-only access. Claude can never modify your ERP data.
-
-### How It Works
-
-1. **Connect NetSuite** using Token-Based Authentication (TBA) with read-only permissions.
-2. **Ask Claude** any business question related to your ERP data.
-3. **CorpusIQ translates** your question into NetSuite SuiteTalk REST API calls.
-4. **Claude presents** the results with analysis and context.
-
-### Setup Steps
-
-1. In NetSuite, create an **integration record** and generate read-only TBA tokens.
-2. In CorpusIQ, navigate to **Connectors** and select **NetSuite**.
-3. Enter your **Account ID, Consumer Key, Consumer Secret, Token ID, and Token Secret.**
-4. Configure which record types Claude can access.
-5. Start asking Claude ERP questions.
-
-### Example Claude Queries
-
-**Financial Management:**
-- "Show me our P&L by subsidiary for the last quarter."
-- "What's our current balance sheet position?"
-- "Which departments are over budget this month?"
-- "What's our AP aging and which vendors are we paying late?"
-
-**Inventory & Supply Chain:**
-- "Which SKUs have inventory below their reorder point?"
-- "What's our inventory turnover rate by product category?"
-- "Show me open purchase orders by expected delivery date."
-- "Which warehouse locations have excess inventory?"
-
-**Order Management:**
-- "What's our order backlog by status?"
-- "Show me all sales orders that haven't been fulfilled."
-- "What's our average order-to-cash cycle time?"
-
-**Customer Analysis:**
-- "Who are our top 20 customers by revenue this year?"
-- "Show me customers with outstanding balances over 60 days."
-- "What's the geographic distribution of our customer base?"
-
-### Security
-
-- **TBA with read-only role.** Create a dedicated NetSuite role with only read permissions.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **Token encryption.** All credentials encrypted at rest.
-
-### Comparison: MCP vs. NetSuite API Direct
-
-| Aspect | CorpusIQ MCP | NetSuite API Direct |
-|---|---|---|
-| Setup | TBA token entry (15 min with admin) | Developer + SuiteTalk integration |
-| Natural language | Yes | No - REST/SOAP queries only |
-| Cross-source | Built-in | Custom data warehouse |
-| Saved search equivalent | Automatic query construction | Must build saved searches |
-| Non-technical access | Anyone | NetSuite admins only |
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Does this work with NetSuite SuiteTax and multi-currency?</strong></summary>
-
-Yes. The API returns transaction-level data in original currencies. Claude can present multi-currency analysis.
-</details>
-
-<details>
-<summary><strong>Can Claude create transactions or modify records?</strong></summary>
-
-No. The integration uses a read-only role. Zero write capability.
-</details>
-
-<details>
-<summary><strong>What NetSuite modules are supported?</strong></summary>
-
-The integration accesses standard record types accessible via SuiteTalk REST API: financials, inventory, orders, customers, vendors, and employees.
-</details>
-
-<details>
-<summary><strong>Does this work across multiple subsidiaries?</strong></summary>
-
-Yes, provided your TBA role has access to the relevant subsidiaries.
-</details>
-
-<details>
-<summary><strong>Can I restrict which subsidiaries Claude can see?</strong></summary>
-
-Yes. Configure your NetSuite role's subsidiary restrictions - CorpusIQ honors them.
-</details>
-
----
-
-**Next steps:** [Connect NetSuite to Claude now →](https://corpusiq.io/connect/netsuite)
-
-*[CorpusIQ](https://www.corpusiq.io) - AI answers grounded in your business data. 30-day free trial.*
+See the full list on [Connectors](/connectors).
 
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
-# How to Connect NetSuite to Perplexity with CorpusIQ MCP
+# Connect NetSuite to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-netsuite-to-claude
+
+
+# Connect NetSuite to Claude with CorpusIQ MCP
+
+**Status: planned. Not available today.**
+
+NetSuite is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no NetSuite tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
+
+The date is unconfirmed and will be driven by customer demand. If NetSuite is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which records and questions matter. That demand is what moves it up the list.
+
+## What it will do when available
+
+- Read-only questions across the invoices, sales orders, customers and inventory you authorize, asked in plain English.
+- Answers that name the record and report behind each number.
+- Questions that combine NetSuite with the connectors you already have, so an ERP question can sit beside payments or pipeline data.
+
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
+
+## Live connectors for these questions today
+
+- [QuickBooks](/connectors/quickbooks) - profit and loss, invoices, payments and aging
+- [Odoo](/connectors/odoo) - invoices, sales orders, partners and inventory
+- [Stripe](/connectors/stripe) - charges, payouts, refunds and balance
+
+See the full list on [Connectors](/connectors).
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# Connect NetSuite to Perplexity with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-netsuite-to-perplexity
 
 
-# How to Connect NetSuite to Perplexity with CorpusIQ MCP
+# Connect NetSuite to Perplexity with CorpusIQ MCP
 
-Perplexity is good at the world outside the ERP: supply chain news, freight rates, the announcement from a vendor you depend on.
+**Status: planned. Not available today.**
 
-It cannot see your inventory position, your open purchase orders, or your P&L by subsidiary, because none of that is public.
+NetSuite is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no NetSuite tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-Connecting NetSuite through CorpusIQ MCP puts both in one thread. Perplexity answers the ERP question from your own account, read-only, and names the records it read.
+The date is unconfirmed and will be driven by customer demand. If NetSuite is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which records and questions matter. That demand is what moves it up the list.
 
-### Why Connect NetSuite to Perplexity?
+## What it will do when available
 
-- **Margin in context.** "Our gross margin by subsidiary for the quarter is on screen. What moved in our input costs this quarter?" Both halves answered in one thread.
-- **Inventory versus demand.** "Which SKUs are below their reorder point, and which of those suppliers had lead time warnings this month?"
-- **Procurement.** "Which purchase orders are open past their expected delivery date, by vendor?"
-- **Subsidiary consolidation.** Ask across entities without a saved search for each one.
-- **Order to cash.** "What is our order to cash cycle by subsidiary?" instead of a workbook built by hand.
-- **Read-only by role.** Token-based authentication with a read-only role. The retrieval tools documented on this page are read-only.
+- Read-only questions across the invoices, sales orders, customers and inventory you authorize, asked in plain English.
+- Answers that name the record and report behind each number.
+- Questions that combine NetSuite with the connectors you already have, so an ERP question can sit beside payments or pipeline data.
 
-### How It Works
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-1. **Create a read-only integration role in NetSuite** and generate token-based authentication tokens.
-2. **Connect NetSuite to CorpusIQ** with the account ID, consumer key, consumer secret, token ID and token secret.
-3. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
-4. **CorpusIQ reads** the records that answer the question through the SuiteTalk REST API.
-5. **Perplexity answers** from that result, with the surrounding market context you asked for.
+## Live connectors for these questions today
 
-Direct MCP retrieval is read-only. It does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+- [QuickBooks](/connectors/quickbooks) - profit and loss, invoices, payments and aging
+- [Odoo](/connectors/odoo) - invoices, sales orders, partners and inventory
+- [Stripe](/connectors/stripe) - charges, payouts, refunds and balance
 
-### Setup Steps
-
-**In NetSuite**
-
-1. Ask a NetSuite administrator to create an **integration record** for CorpusIQ.
-2. Build a role that carries read permissions only, on the record types you want answerable.
-3. Generate the **token-based authentication** credentials for that role: consumer key, consumer secret, token ID and token secret.
-
-**In CorpusIQ**
-
-4. Open your dashboard and go to **Connectors**.
-5. Select **NetSuite** and enter the **Account ID**, **Consumer Key**, **Consumer Secret**, **Token ID** and **Token Secret**.
-6. Choose which record types are reachable. The connector turns green.
-
-**In Perplexity**
-
-7. Open **Settings** and find the **MCP servers** section.
-8. Add a custom MCP server and paste the endpoint:
-
-```
-https://mcp2.corpusiq.io/mcp
-```
-
-9. Connect and approve the CorpusIQ authorization page once.
-10. Start a new thread and ask a question about your ERP data.
-
-The setup is a one-time token entry with a NetSuite admin. There is no SuiteScript to write and no saved search to maintain.
-
-### Example Perplexity Questions
-
-**Financials**
-
-- "Show me the P&L by subsidiary for last quarter, and tell me which line moved most against the same quarter last year."
-- "What is our AP aging, and which vendors are we paying late?"
-- "Which departments are over budget this month?"
-
-**Inventory and supply chain**
-
-- "Which SKUs are below their reorder point across all warehouses, sorted by how far below?"
-- "What is inventory turnover by product category?"
-- "Which locations hold excess inventory relative to the last 90 days of movement?"
-
-**Orders and procurement**
-
-- "Show me open purchase orders by expected delivery date."
-- "Which sales orders have not been fulfilled, and how old are they?"
-- "What is our average order to cash cycle time?"
-
-**Cross-source**
-
-- "Compare NetSuite revenue by month to Stripe collections for the same months." (requires the Stripe connector)
-- "Which NetSuite customers also have open Salesforce opportunities this quarter?" (requires the Salesforce connector)
-- "Does the demand we see in Google Analytics match the order volume in NetSuite?" (requires the Google Analytics connector)
-
-### Security
-
-- **Read-only role.** A dedicated NetSuite role limited to read permissions decides what the connector can reach. It never sees a record type you did not grant.
-- **No stored credentials on your side.** CorpusIQ holds the encrypted token credentials; you can revoke the tokens in NetSuite at any time.
-- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text, tool-call metadata and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between NetSuite, CorpusIQ and Perplexity.
-
-### Comparison: NetSuite Saved Searches vs NetSuite in Perplexity
-
-| Aspect | NetSuite saved searches | CorpusIQ MCP with Perplexity |
-|---|---|---|
-| Who builds it | A NetSuite admin or consultant | Anyone with the connector |
-| Input | Search criteria in NetSuite | A question in plain language |
-| Outside context | Leave NetSuite and search separately | Same thread, same answer |
-| Cross-system | Export and reconcile by hand | Asked across connectors |
-| Change the question | Edit the search | Ask it again |
-| Write access | Yes, for a role that has it | None through the retrieval tools |
-
-A saved search is a good answer to a question that will be asked the same way every month. It is no help to the question that has never been asked before.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Can Perplexity change anything in NetSuite?</strong></summary>
-
-No. The retrieval tools documented on this page are read-only, and the integration role carries read permissions. Transactions, inventory and vendor records are untouched.
-</details>
-
-<details>
-<summary><strong>Does this cover multi-currency and multi-subsidiary accounts?</strong></summary>
-
-Yes. Transactions return at line level with their original currencies, and answers can be scoped to a subsidiary or asked across all of them.
-</details>
-
-<details>
-<summary><strong>Which NetSuite API does the connector use?</strong></summary>
-
-The SuiteTalk REST API with token-based authentication. OneWorld accounts consolidate through the same path.
-</details>
-
-<details>
-<summary><strong>How current is the data?</strong></summary>
-
-Live. Each question reads the current state of the account, so a receipt posted this morning appears in the next answer. Verify time-sensitive figures against the cited record.
-</details>
-
-<details>
-<summary><strong>Does this work only in Perplexity?</strong></summary>
-
-No. NetSuite is exposed to ChatGPT, Claude and Perplexity through the same endpoint on the same subscription.
-</details>
-
-<details>
-<summary><strong>What happens when the tokens rotate?</strong></summary>
-
-Rotate the tokens in NetSuite and re-enter them in CorpusIQ. Questions stop working until the new credentials are in, so keep the rotation on a known schedule.
-</details>
-
-<details>
-<summary><strong>Where is the NetSuite data stored?</strong></summary>
-
-CorpusIQ does not retain raw customer files or full connector response payloads. Operational logs may persist for up to 30 days. See the [read-only and security documentation](/hermes/security/read-only-and-security).
-</details>
+See the full list on [Connectors](/connectors).
 
 ---
 
-**Next steps:** [Connect NetSuite to Perplexity now](https://www.corpusiq.io/connectors/perplexity)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
-
----
-
-*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Notion to ChatGPT with CorpusIQ MCP
@@ -28044,7 +27000,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 
 Looking for something not in this list? See [how to connect a new data source](#how-do-i-connect-a-new-data-source) or browse the [full connector directory](https://corpusiq.io/connectors).
 
-Planned, not live yet: [MongoDB](/connectors/mongodb). Status is driven by customer demand, so the page documents the intended scope rather than a shipping integration.
+Planned, not live yet: [MongoDB](/connectors/mongodb), [Asana](connect-asana-to-chatgpt.md), [Jira](connect-jira-to-chatgpt.md) and [NetSuite](connect-netsuite-to-chatgpt.md). Status is driven by customer demand, so those pages document the intended scope rather than a shipping integration.
 
 <script type="application/ld+json">
 {
@@ -34704,7 +33660,7 @@ URL: https://www.corpusiq.io/docs/mcp-for-operations
 ## The Operations Data Landscape
 
 Operations teams juggle data from:
-- **Project management** (Monday.com, Asana, Jira, Notion)
+- **Project management** (Monday.com, Notion)
 - **Communication** (Slack, Microsoft Teams, email)
 - **Calendars** (Google Calendar, Outlook)
 - **HR systems** (for resource allocation and capacity planning)
@@ -34800,7 +33756,7 @@ MCP doesn't automate workflows itself (that's the domain of Zapier or Make), but
 <details>
 <summary><strong>Can MCP replace our project management tool?</strong></summary>
 
-No. MCP provides a query interface to your project management tool, not a replacement for it. You still manage projects in Monday.com, Asana, or Jira. MCP lets you query project data across tools and correlate it with data from other systems.
+No. MCP provides a query interface to your project management tool, not a replacement for it. You still manage projects in Monday.com or Notion. MCP lets you query project data across tools and correlate it with data from other systems.
 </details>
 
 <details>
@@ -34818,7 +33774,7 @@ MCP queries data from your project management and calendar systems to show who's
 <details>
 <summary><strong>Can I connect multiple project management tools if different teams use different platforms?</strong></summary>
 
-Yes. Connect Monday.com for the marketing team, Notion for engineering, and Asana for operations. MCP queries across all of them for unified project visibility.
+Yes. Connect Monday.com for the marketing team and Notion for engineering. MCP queries across both for unified project visibility.
 </details>
 
 <details>
