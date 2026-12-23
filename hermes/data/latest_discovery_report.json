@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-22T11:39:53.913303+00:00",
+  "run_time": "2026-12-23T11:40:33.218399+00:00",
   "new_approved": [],
   "integration": {
     "published_file": "hermes/ecosystem/index.md",
     "note": "Add every approved repo to hermes/ecosystem/index.md - it is the page users see at /hermes/ecosystem/. The old ecosystem.md twin is gone (collision closed Nov 3 2026); there is no mirror to keep."
   },
   "stats": {
-    "total_found": 20,
+    "total_found": 9,
     "auto_approved": 0,
-    "pending_review": 20,
-    "total_approved": 1518,
-    "total_pending": 3751
+    "pending_review": 9,
+    "total_approved": 1528,
+    "total_pending": 3761
   }
 }
