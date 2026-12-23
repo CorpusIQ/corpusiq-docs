@@ -3,7 +3,7 @@ title: "Connectors - CorpusIQ Docs"
 description: "Complete directory of 40+ CorpusIQ connectors: QuickBooks, Shopify, Stripe, HubSpot, GA4, Google Ads, Meta Ads, Salesforce, Slack, Gmail, Notion, and more"
 category: "Documentation"
 tags: ["corpusiq connectors", "business tools ai", "chatgpt business data", "oauth connectors", "crm integration", "accounting integration", "analytics connectors", "connect business data to chatgpt", "mcp connectors"]
-last_updated: "2026-12-22"
+last_updated: "2026-12-23"
 canonical: "https://www.corpusiq.io/docs/connectors"
 robots: "index,follow"
 ---
@@ -191,7 +191,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 
 Looking for something not in this list? See [how to connect a new data source](#how-do-i-connect-a-new-data-source) or browse the [full connector directory](https://corpusiq.io/connectors).
 
-Planned, not live yet: [MongoDB](/connectors/mongodb). Status is driven by customer demand, so the page documents the intended scope rather than a shipping integration.
+Planned, not live yet: [MongoDB](/connectors/mongodb), [Asana](connect-asana-to-chatgpt.md), [Jira](connect-jira-to-chatgpt.md) and [NetSuite](connect-netsuite-to-chatgpt.md). Status is driven by customer demand, so those pages document the intended scope rather than a shipping integration.
 
 <script type="application/ld+json">
 {
