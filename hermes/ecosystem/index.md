@@ -4390,7 +4390,7 @@ StalkChain crypto research plugin for Claude Code, ChatGPT, Codex, Cursor and He
 ### kryptokrates/nektar
 ⭐ **4** · `Go` · [github.com/kryptokrates/nektar](https://github.com/kryptokrates/nektar)
 
-Every important agent task automatically becomes a verifiable, reusable memory — with 1-click offline Proof Cards and pre-tool safety rules for Claude Code, Cursor, Codex, OpenBot & Hermes.
+Every important agent task automatically becomes a verifiable, reusable memory - with 1-click offline Proof Cards and pre-tool safety rules for Claude Code, Cursor, Codex, OpenBot & Hermes.
 
 **Key capabilities:** a2a, agent-memory, ai-agents, ai-safety, bitcoin, blockchain, bsv, claude-code
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -13386,9 +13386,9 @@ Astra AI Lab: локальная AI-лаборатория на планшете
 ### unang168/pakar-ai
 ⭐ **0** · `Dart` · [github.com/unang168/pakar-ai](https://github.com/unang168/pakar-ai)
 
-PAKAR — Portal Asisten Kerja & Analisis Realtime (Flutter AI Workspace + Odoo 18 Middleware + Hermes Agent)
+PAKAR - Portal Asisten Kerja & Analisis Realtime (Flutter AI Workspace + Odoo 18 Middleware + Hermes Agent)
 
-**Key capabilities:** PAKAR — Portal Asisten Kerja & Analisis Realtime (Flutter AI Workspace + Odoo 18 Middleware + Hermes Agent)
+**Key capabilities:** PAKAR - Portal Asisten Kerja & Analisis Realtime (Flutter AI Workspace + Odoo 18 Middleware + Hermes Agent)
 
 ---
 
