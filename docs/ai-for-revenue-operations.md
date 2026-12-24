@@ -5,7 +5,7 @@ description: "Transform Revenue Operations with AI. Connect CRM, marketing, bill
 url: /docs/ai-for-revenue-operations
 h1: 'AI for Revenue Operations: Unify Your Revenue Data'
 category: Business Use Cases
-last_updated: '2026-11-19'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-revenue-operations
 keywords:
@@ -61,8 +61,8 @@ The CorpusIQ platform provides the connective tissue that makes unified RevOps p
 
 - **CRM connectors:** Salesforce, HubSpot, Close CRM, LeadConnector.
 - **Marketing connectors:** Google Ads, Facebook Ads, LinkedIn Ads, Google Analytics, Klaviyo, Mailchimp.
-- **Billing connectors:** Stripe, QuickBooks, NetSuite.
-- **Analytics connectors:** GA4, PostHog, database connectors (PostgreSQL, MSSQL, MongoDB).
+- **Billing connectors:** Stripe, QuickBooks, Odoo.
+- **Analytics connectors:** GA4, PostHog, database connectors (PostgreSQL, MSSQL).
 - **Unified querying:** Ask one question that spans five tools.
 - **Explicit tool boundaries:** Retrieval tools are marked read-only; write-capable management/control-plane tools are separately named and annotated.
 

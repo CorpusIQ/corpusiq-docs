@@ -3,7 +3,7 @@ title: "MCP for Finance: AI-Powered Data Access"
 description: "How finance teams use MCP servers to connect QuickBooks, CRMs, and analytics to AI assistants like ChatGPT and Claude."
 category: MCP Education
 tags: ["MCP for finance", "finance AI analytics", "AI for finance teams", "connect business data to ChatGPT", "no-code AI business intelligence", "finance data integration"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/mcp-for-finance
 robots: index,follow
 ---
@@ -88,7 +88,7 @@ Finance teams carry the compliance burden. MCP helps:
 
 ## How CorpusIQ Supports Finance Teams
 
-**Accounting platform connectors.** Direct integration with QuickBooks, with NetSuite and other platforms expanding. Query financial data without navigating accounting software interfaces.
+**Accounting platform connectors.** Direct integration with QuickBooks and Odoo. Query financial data without navigating accounting software interfaces.
 
 **Payment processor integration.** Connect Stripe for real-time payment data, refunds, disputes, and reconciliation against accounting records.
 

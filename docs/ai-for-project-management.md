@@ -5,7 +5,7 @@ description: "Transform project management with AI. Query Monday.com, Notion, Sl
 url: /docs/ai-for-project-management
 h1: 'AI for Project Management: From Status Meetings to Instant Answers'
 category: Business Use Cases
-last_updated: '2026-11-19'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-project-management
 keywords:
@@ -109,7 +109,7 @@ Status meetings can be shorter and more productive when AI has already gathered 
 ## FAQ
 
 **Q: Which project management tools are supported?**
-A: Monday.com is supported natively. Jira, Asana, and Linear can be accessed via database connectors or API. Direct connectors for additional PM tools are in development.
+A: Monday.com is supported natively, and Notion covers project pages and databases. Jira, Asana, and Linear are planned connectors, not live ones today; their intended scope is documented on their connector pages, and customer demand sets the priority. Direct connectors for more project management tools are in development.
 
 **Q: Can AI create or update tasks?**
 A: The project-management retrieval tools documented here analyze and report on project data; they do not create or update source tasks. Separately named CorpusIQ control-plane tools can update user-declared CorpusIQ state.

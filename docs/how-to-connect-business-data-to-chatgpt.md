@@ -9,7 +9,7 @@ category: "How-To Guide"
 tags: ["chatgpt-integration", "connect-data-to-ai", "mcp-setup", "business-data"]
 canonical: "https://www.corpusiq.io/docs/how-to-connect-business-data-to-chatgpt/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-24"
 ---
 
 # How to Connect Business Data to ChatGPT
@@ -134,7 +134,7 @@ A: CorpusIQ supports 40+ connectors, and you can connect as many as you need. Mu
 A: Each team member should create their own CorpusIQ account and connect their own data sources. This ensures proper permission inheritance.
 
 **Q: Does this work with custom databases?**  
-A: Yes. CorpusIQ supports PostgreSQL, MSSQL, MongoDB, and Azure Cosmos DB connections.
+A: Yes. CorpusIQ supports PostgreSQL, MSSQL, and Azure Cosmos DB connections.
 
 **Q: What if my data source isn't supported?**  
 A: CorpusIQ adds new connectors regularly. You can request new connectors through the dashboard.

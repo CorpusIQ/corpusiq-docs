@@ -3,7 +3,7 @@ title: "Connect SharePoint to ChatGPT via MCP - Live Data"
 description: "Connect your SharePoint account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: ChatGPT Integrations
 tags: ["connect SharePoint to ChatGPT", "SharePoint ChatGPT integration", "MCP SharePoint connector", "SharePoint data to ChatGPT", "AI for SharePoint", "CorpusIQ MCP"]
-last_updated: "2026-11-21"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-sharepoint-to-chatgpt
 robots: index,follow
 ---
@@ -100,7 +100,7 @@ No SharePoint site navigation. No document library browsing. No manual content r
 
 **Enterprise-wide visibility.** "What SharePoint sites are active in our tenant?" "Show me recently modified documents across the organization." "Which document libraries have the most content?" IT and knowledge management teams get tenant-level visibility.
 
-**Business-connected knowledge.** "Find the contract document for Acme Corp and cross-reference with their HubSpot deal status." "Show me project plans for initiatives with open Jira epics." SharePoint documents become connected to CRM, project management, and business data. This is the unique capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
+**Business-connected knowledge.** "Find the contract document for Acme Corp and cross-reference with their HubSpot deal status." "Show me project plans for initiatives with open Monday.com items." SharePoint documents become connected to CRM, project management, and business data. This is the unique capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
 
 ## Use Cases
 
@@ -122,7 +122,7 @@ No SharePoint site navigation. No document library browsing. No manual content r
 
 ### Cross-Source Research
 
-"Find the contract for Client X in SharePoint and show me their current deal status in HubSpot." "Show me project documentation for initiatives with overdue Jira tasks." "What SharePoint documents reference the product that Stripe is showing payment issues for?" Connecting enterprise documents with live business data creates complete context.
+"Find the contract for Client X in SharePoint and show me their current deal status in HubSpot." "Show me project documentation for initiatives with overdue Monday.com items." "What SharePoint documents reference the product that Stripe is showing payment issues for?" Connecting enterprise documents with live business data creates complete context.
 
 ## Security: Enterprise-Grade Read-Only Access
 

@@ -3,7 +3,7 @@ title: "Connect Notion to Perplexity via MCP"
 description: "Connect Notion to Perplexity through CorpusIQ MCP. Ask what your own wiki says about a policy, a process or a project, with cited answers from live pages."
 category: Perplexity Integrations
 tags: ["connect Notion to Perplexity", "Notion Perplexity integration", "MCP Notion connector", "Notion data to AI", "ask Notion in plain English", "CorpusIQ MCP"]
-last_updated: "2026-11-15"
+last_updated: "2026-12-24"
 canonical: "https://www.corpusiq.io/docs/connect-notion-to-perplexity"
 robots: "index,follow"
 ---
@@ -84,7 +84,7 @@ Sharing is the real access boundary. A page that is not shared with the integrat
 
 **Cross-source**
 
-- "Do the projects marked done in Notion match the epics closed in Jira?" (requires the Jira connector)
+- "Do the projects marked done in Notion match the items completed in Monday.com?" (requires the Monday.com connector)
 - "Which accounts mentioned in the CRM also have a Notion page, and does the status agree?" (requires a CRM connector)
 - "Compare the hiring plan in Notion with the headcount figures in the finance system." (requires a finance connector)
 

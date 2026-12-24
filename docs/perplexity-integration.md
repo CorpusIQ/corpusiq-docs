@@ -3,7 +3,7 @@ title: "Perplexity Integration - CorpusIQ Docs"
 description: "Connect CorpusIQ to Perplexity through the MCP server endpoint. Ask business questions about revenue, customers, orders, and marketing from live data"
 canonical: "https://www.corpusiq.io/docs/perplexity-integration"
 robots: "index,follow"
-last_updated: "2026-11-23"
+last_updated: "2026-12-24"
 tags: ["perplexity", "mcp", "perplexity mcp server", "connect data to perplexity", "business data", "ai business intelligence"]
 ---
 
@@ -107,7 +107,7 @@ A: Same endpoint, different client. This guide is for using Perplexity as the MC
 - **[Connect TikTok to Perplexity](connect-tiktok-to-perplexity.md)** - per-video performance and channel trend
 - **[Connect Gmail to Perplexity](connect-gmail-to-perplexity.md)** - commitments, vendor terms and unanswered threads read from your own mailbox
 - **[Connect Salesforce to Perplexity](connect-salesforce-to-perplexity.md)** - pipeline by region, accounts gone quiet and deals stuck in one stage
-- **[Connect NetSuite to Perplexity](connect-netsuite-to-perplexity.md)** - P&L by subsidiary, inventory below reorder point and open purchase orders
+- **[Connect NetSuite to Perplexity](connect-netsuite-to-perplexity.md)** - P&L by subsidiary, inventory below reorder point and open purchase orders (planned, not live yet)
 - **[Connect PostgreSQL to Perplexity](connect-postgresql-to-perplexity.md)** - orders, customers and revenue from your own tables, with the tables named
 - **[Connect Slack to Perplexity](connect-slack-to-perplexity.md)** - what was decided, who owns the action and where a thread went quiet
 - **[Connect Notion to Perplexity](connect-notion-to-perplexity.md)** - your own policies, processes and trackers read from live pages
@@ -116,13 +116,13 @@ A: Same endpoint, different client. This guide is for using Perplexity as the MC
 - **[Connect LinkedIn Ads to Perplexity](connect-linkedin-ads-to-perplexity.md)** - campaign cost, engagement and lead quality from the professional feed
 
 - **[Connect Google Docs to Perplexity](connect-google-docs-to-perplexity.md)** - what a policy, contract or memo actually says, cited to the document
-- **[Connect Jira to Perplexity](connect-jira-to-perplexity.md)** - sprints, blockers and velocity in plain English, with no JQL
+- **[Connect Jira to Perplexity](connect-jira-to-perplexity.md)** - sprints, blockers and velocity in plain English, with no JQL (planned, not live yet)
 - **[Connect Monday.com to Perplexity](connect-monday-com-to-perplexity.md)** - which projects are blocked and what is slipping, read from live boards
 - **[Connect SharePoint to Perplexity](connect-sharepoint-to-perplexity.md)** - policies, board decks and close packs read from your site libraries
 - **[Connect PostHog to Perplexity](connect-posthog-to-perplexity.md)** - funnels, retention and event questions answered from your own project
 - **[Connect YouTube to Perplexity](connect-youtube-to-perplexity.md)** - watch time, viewer geography and what the comments ask
 - **[Connect Amazon Seller to Perplexity](connect-amazon-seller-to-perplexity.md)** - orders, FBA inventory and payouts across marketplaces
-- **[Connect Asana to Perplexity](connect-asana-to-perplexity.md)** - what is overdue, who is overloaded and which milestone slipped
+- **[Connect Asana to Perplexity](connect-asana-to-perplexity.md)** - what is overdue, who is overloaded and which milestone slipped (planned, not live yet)
 - **[Connect Bing Webmaster Tools to Perplexity](connect-bing-webmaster-tools-to-perplexity.md)** - the second index's queries, crawl errors and inbound links
 - **[Connect CallRail to Perplexity](connect-callrail-to-perplexity.md)** - which sources drove calls, how long they lasted and when they landed
 - **[Connect Azure Cosmos DB to Perplexity](connect-cosmosdb-to-perplexity.md)** - containers, event types and event volume from your own database

@@ -3,7 +3,7 @@ title: "Connect Monday.com to ChatGPT via MCP - Live Data"
 description: "Connect your Monday.com account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: ChatGPT Integrations
 tags: ["connect Monday.com to ChatGPT", "Monday.com ChatGPT integration", "MCP Monday.com connector", "Monday.com data to ChatGPT", "AI for Monday.com", "CorpusIQ MCP"]
-last_updated: "2026-11-18"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-monday-com-to-chatgpt
 robots: index,follow
 ---
@@ -163,8 +163,8 @@ Setup takes under 5 minutes. No API keys to manage. No GraphQL to write.
 
 - [Connect Monday.com to Perplexity](connect-monday-com-to-perplexity.md) - the same questions asked from Perplexity
 - [Connect Monday.com to Claude](connect-monday-com-to-claude.md) - the same connector in Claude
-- [Connect Asana to ChatGPT](connect-asana-to-chatgpt.md) - alternative work management in ChatGPT
-- [Connect Jira to ChatGPT](connect-jira-to-chatgpt.md) - software development tracking in ChatGPT
+- [Connect Asana to ChatGPT](connect-asana-to-chatgpt.md) - alternative work management in ChatGPT (planned, not live yet)
+- [Connect Jira to ChatGPT](connect-jira-to-chatgpt.md) - software development tracking in ChatGPT (planned, not live yet)
 - [Connect Notion to ChatGPT](connect-notion-to-chatgpt.md) - documentation and wiki in ChatGPT
 - [Connect Slack to ChatGPT](connect-slack-to-chatgpt.md) - team communication in ChatGPT
 - [Connect HubSpot to ChatGPT](connect-hubspot-to-chatgpt.md) - CRM data in ChatGPT

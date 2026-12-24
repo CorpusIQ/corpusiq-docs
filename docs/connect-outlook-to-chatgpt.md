@@ -3,7 +3,7 @@ title: "Connect Outlook to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Outlook account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: ChatGPT Integrations
 tags: ["connect Outlook to ChatGPT", "Outlook ChatGPT integration", "MCP Outlook connector", "Outlook data to ChatGPT", "AI for Outlook", "CorpusIQ MCP"]
-last_updated: "2026-11-15"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-outlook-to-chatgpt
 robots: index,follow
 ---
@@ -69,7 +69,7 @@ Absolutely. "Extract all meeting dates proposed in emails from the last week." "
 <details>
 <summary><strong>Can ChatGPT combine Outlook data with other Microsoft 365 and business tools?</strong></summary>
 
-Yes - this is the core value of MCP. "Show me Outlook conversations with people who have upcoming meetings on my calendar" combines email with calendar. "Find vendor emails that reference the SharePoint contract document" spans email and document management. "Show me emails from HubSpot deal contacts and their current deal status" connects email with CRM. "What Outlook discussions reference the Jira tickets blocking this sprint?" links email with project management. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) turns email from an isolated communication channel into a connected business intelligence source.
+Yes - this is the core value of MCP. "Show me Outlook conversations with people who have upcoming meetings on my calendar" combines email with calendar. "Find vendor emails that reference the SharePoint contract document" spans email and document management. "Show me emails from HubSpot deal contacts and their current deal status" connects email with CRM. "What Outlook discussions reference the Monday.com items blocking this sprint?" links email with project management. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) turns email from an isolated communication channel into a connected business intelligence source.
 </details>
 
 <details>

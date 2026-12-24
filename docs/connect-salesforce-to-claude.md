@@ -3,7 +3,7 @@ title: "Connect Salesforce to Claude via MCP - Live Data"
 description: "Connect your Salesforce account to Claude through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: Claude Integrations
 tags: ["connect Salesforce to Claude", "Salesforce Claude integration", "MCP Salesforce connector", "Salesforce data to Claude", "AI for Salesforce", "CorpusIQ MCP"]
-last_updated: "2026-11-07"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-salesforce-to-claude
 robots: index,follow
 ---
@@ -22,7 +22,7 @@ Salesforce is powerful but complex. The average enterprise Salesforce org has hu
 
 - **Universal CRM access.** Marketing, finance, and operations teams can query Salesforce data without knowing how to build a report.
 - **Instant pipeline visibility.** Executives can ask "What's our total pipeline?" and get an answer in seconds.
-- **Cross-source enterprise intelligence.** Combine Salesforce pipeline with NetSuite financials, Stripe billing, or Snowflake analytics.
+- **Cross-source enterprise intelligence.** Combine Salesforce pipeline with QuickBooks financials or Stripe billing.
 - **Meeting intelligence.** Before any customer call, ask Claude for the account's full history - opportunities, cases, recent activity.
 - **Forecasting support.** Claude can analyze pipeline velocity, historical close rates, and current opportunities to support forecast discussions.
 - **Operation-level safety.** Retrieval tools are marked read-only; write-capable tools, when present, are separately named and annotated.

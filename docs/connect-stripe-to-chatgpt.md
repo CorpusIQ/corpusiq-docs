@@ -3,7 +3,7 @@ title: "Connect Stripe to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Stripe account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers"
 category: ChatGPT Integrations
 tags: ["connect Stripe to ChatGPT", "Stripe ChatGPT integration", "MCP Stripe connector", "Stripe data to ChatGPT", "AI for Stripe", "CorpusIQ MCP"]
-last_updated: "2026-11-29"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-stripe-to-chatgpt
 robots: index,follow
 ---
@@ -196,7 +196,7 @@ Setup takes under 5 minutes. No code. No data exports.
 - [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - financial data in ChatGPT
 - [Connect Shopify to ChatGPT](connect-shopify-to-chatgpt.md) - ecommerce data in ChatGPT
 - [Connect HubSpot to ChatGPT](connect-hubspot-to-chatgpt.md) - CRM data in ChatGPT
-- [Connect NetSuite to ChatGPT](connect-netsuite-to-chatgpt.md) - enterprise ERP data in ChatGPT
+- [Connect NetSuite to ChatGPT](connect-netsuite-to-chatgpt.md) - enterprise ERP data in ChatGPT (planned, not live yet)
 - [Connect Google Analytics to ChatGPT](connect-google-analytics-to-chatgpt.md) - web analytics in ChatGPT
 - [ChatGPT Integration Overview](chatgpt-integration.md) - the full integration
 - [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - why MCP wins

@@ -5,7 +5,7 @@ description: "Transform executive reporting with AI. Generate board-ready report
 url: /docs/ai-for-executive-reporting
 h1: 'AI for Executive Reporting: Instant Board-Ready Intelligence'
 category: Business Use Cases
-last_updated: '2026-11-19'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-executive-reporting
 keywords:
@@ -63,7 +63,7 @@ When board members or investors ask follow-up questions, executives traditionall
 
 The key to AI-powered executive reporting is comprehensive data access:
 
-- **Financial:** QuickBooks, NetSuite, Stripe - revenue, margins, cash flow, burn rate.
+- **Financial:** QuickBooks, Odoo, Stripe - revenue, margins, cash flow, burn rate.
 - **Sales:** Salesforce, HubSpot - pipeline, bookings, quota attainment, win rates.
 - **Marketing:** Google Ads, Facebook Ads, GA4 - spend, ROAS, customer acquisition.
 - **Customer:** CRM, billing - churn, NRR, LTV, customer count, NPS.

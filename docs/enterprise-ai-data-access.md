@@ -3,7 +3,7 @@ title: "Enterprise AI Data Access: Security, SSO & Audit"
 description: How enterprises give AI secure access to business data. SSO/SAML, read-only retrieval, audit trails and scoped retention, without the jargon.
 category: Enterprise Security
 tags: [Enterprise AI Data Access, SSO, SAML, SOC 2, CASA Tier 2, Data Residency, Audit Trails, Read-Only External-Source Retrieval, Scoped Data Retention]
-last_updated: "2026-11-12"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/enterprise-ai-data-access
 robots: index,follow
 ---
@@ -40,7 +40,7 @@ CorpusIQ's enterprise AI data access architecture is built on five pillars:
 
 **SAML 2.0 and OpenID Connect.** CorpusIQ integrates with every major enterprise identity provider - Okta, Azure AD (Entra ID), Ping Identity, OneLogin, Google Workspace, and any SAML 2.0 or OIDC-compatible IdP. Employees sign in with their corporate credentials. No separate CorpusIQ passwords to manage, no credentials to phish, no shadow IT accounts.
 
-**Role-based access control (RBAC).** Administrators define roles mapped to directory groups. A "Marketing Analyst" role might have access to Google Analytics, Meta Ads, and HubSpot marketing tools. A "Finance Analyst" role might have access to QuickBooks, Stripe, and NetSuite. A "Sales Operations" role might access Salesforce, HubSpot CRM, and LinkedIn Ads. Users only see and can query the data sources their role permits.
+**Role-based access control (RBAC).** Administrators define roles mapped to directory groups. A "Marketing Analyst" role might have access to Google Analytics, Meta Ads, and HubSpot marketing tools. A "Finance Analyst" role might have access to QuickBooks, Stripe, and Odoo. A "Sales Operations" role might access Salesforce, HubSpot CRM, and LinkedIn Ads. Users only see and can query the data sources their role permits.
 
 **Just-in-time provisioning.** When a new employee joins a directory group with CorpusIQ access, their account is automatically provisioned. When they leave the group - or leave the organization - access is automatically revoked. No manual account management. No lingering access for departed employees.
 

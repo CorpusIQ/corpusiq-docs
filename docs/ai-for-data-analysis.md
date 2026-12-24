@@ -5,7 +5,7 @@ description: "Transform data analysis with AI. Query databases, spreadsheets, an
 url: /docs/ai-for-data-analysis
 h1: 'AI for Data Analysis: From SQL Queries to Natural Conversations'
 category: Business Use Cases
-last_updated: '2026-11-19'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-data-analysis
 keywords:
@@ -57,7 +57,7 @@ In traditional analytics, ad-hoc questions require filing a ticket and waiting d
 
 ## How CorpusIQ MCP Enables AI Data Analysis
 
-- **Database connectors:** PostgreSQL, MSSQL, MongoDB, Azure Cosmos DB - direct query access.
+- **Database connectors:** PostgreSQL, MSSQL, Azure Cosmos DB - direct query access.
 - **Spreadsheets:** Google Sheets, Excel files in Drive/OneDrive/SharePoint - structured data access.
 - **Business systems:** 40+ pre-built connectors to CRM, ERP, analytics, marketing, and billing tools.
 - **Cross-source analysis:** Query multiple systems in a single natural language request.
@@ -97,7 +97,7 @@ In traditional analytics, ad-hoc questions require filing a ticket and waiting d
 
 ## Implementation Steps
 
-1. **Connect databases** - PostgreSQL, MSSQL, MongoDB, or data warehouse.
+1. **Connect databases** - PostgreSQL, MSSQL, Cosmos DB, or data warehouse.
 2. **Connect business systems** - CRM, billing, analytics for cross-source analysis.
 3. **Define canonical metrics** - standardize how key metrics are calculated.
 4. **Start with high-impact questions** - the analyses your team has been wanting to do but couldn't.
@@ -119,7 +119,7 @@ A: Claude can perform regression analysis, correlation analysis, cohort analysis
 A: CorpusIQ queries databases directly using SQL. Claude designs efficient queries. For very large datasets, database-level aggregation and sampling ensure reasonable performance.
 
 **Q: What databases are supported?**
-A: PostgreSQL, Microsoft SQL Server, MongoDB, and Azure Cosmos DB natively. Other databases accessible via standardized connection strings may work through the PostgreSQL connector.
+A: PostgreSQL, Microsoft SQL Server, and Azure Cosmos DB natively. Other databases accessible via standardized connection strings may work through the PostgreSQL connector.
 
 **Q: Can AI modify data in my databases?**
 A: No. All database connections are read-only. Claude can query and analyze data but can never insert, update, or delete records.

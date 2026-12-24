@@ -3,7 +3,7 @@ title: "MCP for Procurement: AI Access to Vendor and Spend Data"
 description: "How procurement teams use MCP servers to connect vendor, contract, and spend data to ChatGPT and Claude, read-only and source-cited."
 category: MCP Education
 tags: ["MCP for procurement", "procurement AI analytics", "AI for purchasing teams", "connect vendor data to ChatGPT", "spend analysis with AI", "supplier risk tracking"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/mcp-for-procurement
 robots: index,follow
 ---
@@ -91,7 +91,7 @@ Access follows the credentials each user connects. A user only sees what their o
 <details>
 <summary><strong>What if our spend data is in a system with no connector?</strong></summary>
 
-If it exposes PostgreSQL, SQL Server, MySQL, MongoDB, or Cosmos DB, the database bridge reads it with SQL. For API-only systems, CorpusIQ builds custom connectors.
+If it exposes PostgreSQL, SQL Server, or Cosmos DB, the database bridge reads it with SQL. For API-only systems, CorpusIQ builds custom connectors.
 
 </details>
 

@@ -3,7 +3,7 @@ title: "Connect Monday.com to Perplexity via MCP"
 description: "Connect Monday.com to Perplexity through CorpusIQ MCP. Ask which projects are blocked and what is slipping, with cited answers from live boards."
 category: Perplexity Integrations
 tags: ["connect Monday.com to Perplexity", "Monday.com Perplexity integration", "MCP Monday connector", "Monday.com data to AI", "ask Monday boards in plain English", "CorpusIQ MCP"]
-last_updated: "2026-11-18"
+last_updated: "2026-12-24"
 canonical: "https://www.corpusiq.io/docs/connect-monday-com-to-perplexity"
 robots: "index,follow"
 ---
@@ -22,7 +22,7 @@ Connecting Monday.com through CorpusIQ MCP turns the board into a question. Perp
 - **Ownership load.** "Who has the most open items this week, and in which boards?"
 - **Slipping dates.** "List every item with a due date in the past that is not marked Done."
 - **Board summaries.** "Summarise the Q1 roadmap board by group and status."
-- **Cross-board agreement.** "Do the items marked Done in the product board match the epics closed in Jira?"
+- **Cross-board agreement.** "Do the items marked Done in the product board match the projects marked complete in Notion?"
 - **Read-only by capability.** The retrieval tools documented on this page are read-only, and the connection is an OAuth grant to an account that carries View access.
 
 ### How It Works
@@ -78,7 +78,7 @@ A board appears only when the connected Monday account has at least View access 
 
 **Cross-source**
 
-- "Do the items marked Done in the product board match the epics closed in Jira?" (requires the Jira connector)
+- "Do the items marked Done in the product board match the projects marked complete in Notion?" (requires the Notion connector)
 - "Which accounts mentioned on this board are also in the CRM, and does the status agree?" (requires a CRM connector)
 - "Compare this quarter's deliverables on the board with the revenue in the sheet." (requires Google Sheets)
 

@@ -50,7 +50,7 @@ CorpusIQ is a private AI acceleration layer that connects 40+ business tools (Hu
 CorpusIQ uses MCP (Model Context Protocol) - an open standard that lets AI assistants discover and use external tools. Connect your data sources through their documented authorization flows, and the AI can invoke CorpusIQ tools with operation-specific names and safety annotations.
 
 ### What data sources does CorpusIQ support?
-CorpusIQ supports 40+ business tools including HubSpot, Salesforce, QuickBooks, Stripe, Shopify, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, Notion, PostgreSQL, MSSQL, MongoDB, and more - see the full connectors directory.
+CorpusIQ supports 40+ business tools including HubSpot, Salesforce, QuickBooks, Stripe, Shopify, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, Notion, PostgreSQL, MSSQL, and more - see the full connectors directory.
 
 ### Is my data secure with CorpusIQ?
 Yes. External-source connector tools use read-only retrieval, while explicit CorpusIQ control-plane tools are separately annotated. Direct MCP does not retain raw customer files or full connector response payloads, uses TLS encryption, and follows a SOC 2 aligned posture. Operational query and audit logs are retained for up to 30 days. Data-source connections use documented OAuth scopes.
@@ -68,7 +68,7 @@ CorpusIQ works with any MCP-compatible AI assistant including ChatGPT, Claude De
   "mainEntity": [
     {"@type": "Question", "name": "What is CorpusIQ?", "acceptedAnswer": {"@type": "Answer", "text": "CorpusIQ is a private AI acceleration layer that connects 40+ business tools (HubSpot, QuickBooks, Stripe, Shopify, GA4, Slack, and more) to ChatGPT, Claude, and AI agents via the Model Context Protocol (MCP). It enables real-time, natural-language queries across your data stack without storing raw customer files or full connector response payloads."}},
     {"@type": "Question", "name": "How does CorpusIQ connect my business data to AI?", "acceptedAnswer": {"@type": "Answer", "text": "CorpusIQ uses MCP (Model Context Protocol), an open standard that lets AI assistants discover and use external tools. Connect your data sources through their documented authorization flows, and the AI can invoke CorpusIQ tools with operation-specific names and safety annotations."}},
-    {"@type": "Question", "name": "What data sources does CorpusIQ support?", "acceptedAnswer": {"@type": "Answer", "text": "CorpusIQ supports 40+ business tools including HubSpot, Salesforce, QuickBooks, Stripe, Shopify, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, Notion, PostgreSQL, MSSQL, MongoDB, and more. See the full connectors directory."}},
+    {"@type": "Question", "name": "What data sources does CorpusIQ support?", "acceptedAnswer": {"@type": "Answer", "text": "CorpusIQ supports 40+ business tools including HubSpot, Salesforce, QuickBooks, Stripe, Shopify, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, Notion, PostgreSQL, MSSQL, and more. See the full connectors directory."}},
     {"@type": "Question", "name": "Is my data secure with CorpusIQ?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. External-source connector tools use read-only retrieval, while explicit CorpusIQ control-plane tools are separately annotated. Direct MCP does not retain raw customer files or full connector response payloads, uses TLS encryption, and follows a SOC 2 aligned posture. Operational query and audit logs are retained for up to 30 days."}},
     {"@type": "Question", "name": "How quickly can I start using CorpusIQ?", "acceptedAnswer": {"@type": "Answer", "text": "Sign up at corpusiq.io, connect your first data source via OAuth (60 seconds), and start asking natural-language questions. Full setup takes under 5 minutes. See the Quick Start guide for step-by-step instructions."}},
     {"@type": "Question", "name": "Which AI assistants work with CorpusIQ?", "acceptedAnswer": {"@type": "Answer", "text": "CorpusIQ works with any MCP-compatible AI assistant including ChatGPT, Claude Desktop, Cursor, Hermes, Windsurf, Roo Code, and OpenClaw. It also provides a built-in AI chat at demo.corpusiq.io."}}
@@ -137,7 +137,7 @@ You don't need a ChatGPT Plus subscription. You don't need a Claude account. Cor
     │ 38 Business Data Sources                 │
     │ Shopify · QuickBooks · Stripe · HubSpot  │
     │ GA4 · Gmail · Google Ads · Meta Ads      │
-    │ PostgreSQL · MSSQL · MongoDB · +29 more  │
+    │ PostgreSQL · MSSQL · CosmosDB · +29 more │
     └──────────────────────────────────────────┘
 ```
 
@@ -199,7 +199,6 @@ Your AI can query across 40+ connectors through the MCP endpoint:
 
 **Database:**
 - Execute PostgreSQL and MSSQL queries
-- Query MongoDB collections
 - Query Azure CosmosDB
 
 **Full connector list: 34 total - view in your [CorpusIQ dashboard](https://www.corpusiq.io/dashboard) after signing up.**
@@ -456,7 +455,7 @@ Many audit controls can be tested through data: "Verify that no user has both th
 
 ## How CorpusIQ MCP Enables Audit Readiness
 
-- **Financial:** QuickBooks, NetSuite, Stripe - transaction populations, approval records, financial reports.
+- **Financial:** QuickBooks, Odoo, Stripe - transaction populations, approval records, financial reports.
 - **Documents:** SharePoint, Google Drive - control documentation, policies, evidence files.
 - **CRM:** Salesforce, HubSpot - revenue recognition evidence, contract records.
 - **Communication:** Slack, email - approval communications, decision records.
@@ -518,7 +517,7 @@ A: All data is pulled from live systems via read-only API connections. Evidence 
 ## Internal Links
 
 - [Connect QuickBooks to Claude](/connect/quickbooks-with-claude)
-- [Connect NetSuite to Claude](/connectors)
+- [Connect Odoo to Claude](/connectors)
 - [Connect SharePoint to Claude](/connectors)
 - [AI for Compliance](https://www.corpusiq.io/private-ai-for-business)
 - [AI for Financial Analysis](https://www.corpusiq.io/private-ai-for-business)
@@ -652,7 +651,7 @@ A: No - it amplifies them. AI handles routine queries, freeing analysts to focus
 A: CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
 
 **Q: What if my data sources don't have APIs?**
-A: CorpusIQ supports 40+ pre-built connectors. If a source isn't available, database connectors (PostgreSQL, MSSQL, MongoDB) and file storage connectors (Google Drive, OneDrive, SharePoint) provide alternative access paths.
+A: CorpusIQ supports 40+ pre-built connectors. If a source isn't available, database connectors (PostgreSQL, MSSQL) and file storage connectors (Google Drive, OneDrive, SharePoint) provide alternative access paths.
 
 **Q: Can I define custom metrics that span multiple sources?**
 A: Yes. CorpusIQ's metric specs let you define canonical calculations (MRR, CAC, etc.) that pull from multiple data sources with a single query.
@@ -713,7 +712,7 @@ When an auditor asks "Show me the approval chain for this transaction," finding 
 
 ## How CorpusIQ MCP Enables Compliance
 
-- **Financial systems:** QuickBooks, NetSuite, Stripe - transaction records, approval workflows, financial controls.
+- **Financial systems:** QuickBooks, Odoo, Stripe - transaction records, approval workflows, financial controls.
 - **Document repositories:** SharePoint, Google Drive, OneDrive - policies, procedures, contracts, evidence.
 - **Communication:** Slack, Gmail, Outlook - decision records, approval communications, audit trail.
 - **CRM:** Salesforce, HubSpot - customer data handling, consent records, data subject requests.
@@ -775,7 +774,7 @@ A: No. AI provides data and analysis to support compliance decisions, but compli
 ## Internal Links
 
 - [Connect QuickBooks to Claude](/connect/quickbooks-with-claude)
-- [Connect NetSuite to Claude](/connectors)
+- [Connect Odoo to Claude](/connectors)
 - [Connect SharePoint to Claude](/connectors)
 - [AI for Audit Readiness](https://www.corpusiq.io/private-ai-for-business)
 - [AI for Financial Analysis](https://www.corpusiq.io/private-ai-for-business)
@@ -948,7 +947,7 @@ In traditional analytics, ad-hoc questions require filing a ticket and waiting d
 
 ## How CorpusIQ MCP Enables AI Data Analysis
 
-- **Database connectors:** PostgreSQL, MSSQL, MongoDB, Azure Cosmos DB - direct query access.
+- **Database connectors:** PostgreSQL, MSSQL, Azure Cosmos DB - direct query access.
 - **Spreadsheets:** Google Sheets, Excel files in Drive/OneDrive/SharePoint - structured data access.
 - **Business systems:** 40+ pre-built connectors to CRM, ERP, analytics, marketing, and billing tools.
 - **Cross-source analysis:** Query multiple systems in a single natural language request.
@@ -988,7 +987,7 @@ In traditional analytics, ad-hoc questions require filing a ticket and waiting d
 
 ## Implementation Steps
 
-1. **Connect databases** - PostgreSQL, MSSQL, MongoDB, or data warehouse.
+1. **Connect databases** - PostgreSQL, MSSQL, Cosmos DB, or data warehouse.
 2. **Connect business systems** - CRM, billing, analytics for cross-source analysis.
 3. **Define canonical metrics** - standardize how key metrics are calculated.
 4. **Start with high-impact questions** - the analyses your team has been wanting to do but couldn't.
@@ -1010,7 +1009,7 @@ A: Claude can perform regression analysis, correlation analysis, cohort analysis
 A: CorpusIQ queries databases directly using SQL. Claude designs efficient queries. For very large datasets, database-level aggregation and sampling ensure reasonable performance.
 
 **Q: What databases are supported?**
-A: PostgreSQL, Microsoft SQL Server, MongoDB, and Azure Cosmos DB natively. Other databases accessible via standardized connection strings may work through the PostgreSQL connector.
+A: PostgreSQL, Microsoft SQL Server, and Azure Cosmos DB natively. Other databases accessible via standardized connection strings may work through the PostgreSQL connector.
 
 **Q: Can AI modify data in my databases?**
 A: No. All database connections are read-only. Claude can query and analyze data but can never insert, update, or delete records.
@@ -1203,7 +1202,7 @@ When board members or investors ask follow-up questions, executives traditionall
 
 The key to AI-powered executive reporting is comprehensive data access:
 
-- **Financial:** QuickBooks, NetSuite, Stripe - revenue, margins, cash flow, burn rate.
+- **Financial:** QuickBooks, Odoo, Stripe - revenue, margins, cash flow, burn rate.
 - **Sales:** Salesforce, HubSpot - pipeline, bookings, quota attainment, win rates.
 - **Marketing:** Google Ads, Facebook Ads, GA4 - spend, ROAS, customer acquisition.
 - **Customer:** CRM, billing - churn, NRR, LTV, customer count, NPS.
@@ -1302,7 +1301,7 @@ Imagine asking "What's our gross margin by product line for the last 6 months?" 
 
 **Instant Financial Answers**
 
-The most immediate impact AI brings to finance is speed. Questions that previously required pulling reports from QuickBooks or NetSuite, exporting to Excel, and manually calculating metrics can now be answered in seconds through natural language. "What was our net income for Q2?", "Show me our AR aging summary", "What's our working capital ratio?" - all answered instantly from live data.
+The most immediate impact AI brings to finance is speed. Questions that previously required pulling reports from QuickBooks or Odoo, exporting to Excel, and manually calculating metrics can now be answered in seconds through natural language. "What was our net income for Q2?", "Show me our AR aging summary", "What's our working capital ratio?" - all answered instantly from live data.
 
 **Automated Variance Analysis**
 
@@ -1326,8 +1325,8 @@ CorpusIQ connects AI to your financial systems through the Model Context Protoco
 
 - **QuickBooks integration:** P&L, balance sheet, invoices, AR/AP aging, customer/vendor data - all queryable in natural language.
 - **Stripe integration:** Charges, subscriptions, MRR, refunds, disputes, payouts, balance - your payment data becomes conversational.
-- **NetSuite integration:** Enterprise ERP data - financials, inventory, orders, procurement - accessible through AI.
-- **Cross-source correlation:** Compare QuickBooks to Stripe, NetSuite to Salesforce, Shopify to your accounting system - all in one conversation.
+- **Odoo integration:** ERP data - financials, inventory, orders, procurement - accessible through AI.
+- **Cross-source correlation:** Compare QuickBooks to Stripe, Odoo to Salesforce, Shopify to your accounting system - all in one conversation.
 - **Operation-level safety:** Retrieval tools are marked read-only; write-capable connector and control-plane tools are separately named and annotated.
 
 ## Example Financial Analysis Queries
@@ -1360,7 +1359,7 @@ CorpusIQ connects AI to your financial systems through the Model Context Protoco
 
 ## Implementation Steps
 
-1. **Connect your financial systems** to CorpusIQ - QuickBooks, Stripe, NetSuite, or your database.
+1. **Connect your financial systems** to CorpusIQ - QuickBooks, Stripe, Odoo, or your database.
 2. **Define your key metrics** using CorpusIQ's metric specs (MRR, ARR, gross margin, CAC, burn rate).
 3. **Start asking questions** in natural language through Claude or ChatGPT.
 4. **Integrate into financial workflows** - month-end close, board preparation, investor updates, budget reviews.
@@ -1394,7 +1393,7 @@ A: Upload spreadsheets and financial models to Google Drive, OneDrive, or ShareP
 
 - [Connect QuickBooks to Claude](/connect/quickbooks-with-claude) - Financial data in AI.
 - [Connect Stripe to Claude](/connect/stripe-with-claude) - Payment analytics.
-- [Connect NetSuite to Claude](/connectors) - Enterprise ERP.
+- [Connect Odoo to Claude](/connectors) - ERP data.
 - [AI for Executive Reporting](https://www.corpusiq.io/private-ai-for-business) - Board-ready intelligence.
 - [AI for Forecasting](https://www.corpusiq.io/private-ai-for-business) - Predictive finance.
 - [AI for Compliance](https://www.corpusiq.io/private-ai-for-business) - Financial compliance.
@@ -1447,7 +1446,7 @@ Instead of quarterly or monthly forecast cycles, AI enables continuous forecasti
 ## How CorpusIQ MCP Enables AI Forecasting
 
 - **CRM:** Salesforce, HubSpot - pipeline, historical close rates, deal velocity, seasonality.
-- **Financial:** QuickBooks, NetSuite, Stripe - historical revenue, expenses, cash flow.
+- **Financial:** QuickBooks, Odoo, Stripe - historical revenue, expenses, cash flow.
 - **Marketing:** Google Ads, Facebook Ads - spend trends, conversion trends, CAC trends.
 - **Operations:** Monday.com, inventory data, supply chain - demand signals, lead times.
 - **Database connectors:** Access to data warehouses and custom data for advanced forecasting models.
@@ -1979,7 +1978,7 @@ Status meetings can be shorter and more productive when AI has already gathered 
 ## FAQ
 
 **Q: Which project management tools are supported?**
-A: Monday.com is supported natively. Jira, Asana, and Linear can be accessed via database connectors or API. Direct connectors for additional PM tools are in development.
+A: Monday.com is supported natively, and Notion covers project pages and databases. Jira, Asana, and Linear are planned connectors, not live ones today; their intended scope is documented on their connector pages, and customer demand sets the priority. Direct connectors for more project management tools are in development.
 
 **Q: Can AI create or update tasks?**
 A: The project-management retrieval tools documented here analyze and report on project data; they do not create or update source tasks. Separately named CorpusIQ control-plane tools can update user-declared CorpusIQ state.
@@ -2049,8 +2048,8 @@ The CorpusIQ platform provides the connective tissue that makes unified RevOps p
 
 - **CRM connectors:** Salesforce, HubSpot, Close CRM, LeadConnector.
 - **Marketing connectors:** Google Ads, Facebook Ads, LinkedIn Ads, Google Analytics, Klaviyo, Mailchimp.
-- **Billing connectors:** Stripe, QuickBooks, NetSuite.
-- **Analytics connectors:** GA4, PostHog, database connectors (PostgreSQL, MSSQL, MongoDB).
+- **Billing connectors:** Stripe, QuickBooks, Odoo.
+- **Analytics connectors:** GA4, PostHog, database connectors (PostgreSQL, MSSQL).
 - **Unified querying:** Ask one question that spans five tools.
 - **Explicit tool boundaries:** Retrieval tools are marked read-only; write-capable management/control-plane tools are separately named and annotated.
 
@@ -3776,7 +3775,7 @@ We evaluated the top AI data connector platforms across six criteria to help you
 CorpusIQ is purpose-built for AI data connectivity. Its MCP-native architecture means AI assistants automatically discover, understand, and query connected data sources. No configuration, no custom code, no data warehousing.
 
 **Standout Features:**
-- **40+ MCP-native connectors:** HubSpot, QuickBooks, Stripe, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, PostgreSQL, MSSQL, MongoDB, and more
+- **40+ MCP-native connectors:** HubSpot, QuickBooks, Stripe, GA4, Google Ads, Meta Ads, Slack, Gmail, Google Drive, PostgreSQL, MSSQL, and more
 - **2-minute OAuth setup:** Per connector. No API keys, no config files.
 - **AI-optimized responses:** Each connector returns typed, structured JSON designed for LLM consumption
 - **Real-time queries:** Live API calls on every request - no stale batch data
@@ -12183,7 +12182,7 @@ Yes. "Extract all dates, amounts, and vendor names from the invoices in my inbox
 <details>
 <summary><strong>Can ChatGPT combine Gmail data with other business tools?</strong></summary>
 
-Absolutely - this is where MCP transforms email from an isolated communication tool to a connected business intelligence source. "Show me Gmail conversations with customers who have open HubSpot deals." "Find vendor emails about invoices that match overdue QuickBooks bills." "Search for client feedback emails and cross-reference with their recent Shopify orders." "What internal Gmail discussions reference the Jira issues that are blocking the current sprint?" Email becomes connected to your CRM, financials, ecommerce, and project tools. This cross-source capability is unique to [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
+Absolutely - this is where MCP transforms email from an isolated communication tool to a connected business intelligence source. "Show me Gmail conversations with customers who have open HubSpot deals." "Find vendor emails about invoices that match overdue QuickBooks bills." "Search for client feedback emails and cross-reference with their recent Shopify orders." "What internal Gmail discussions reference the Monday.com items that are blocking the current sprint?" Email becomes connected to your CRM, financials, ecommerce, and project tools. This cross-source capability is unique to [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
 </details>
 
 <details>
@@ -12242,7 +12241,7 @@ No Gmail search syntax required. No inbox scrolling. No manual thread reading.
 
 ### Cross-Source Intelligence
 
-"Find emails from HubSpot deal contacts and show me their current deal status." "Show me customer emails about refunds and cross-reference with Stripe refund data." "What email discussions reference the Jira issues in the current sprint?" Email connected to your business data stack.
+"Find emails from HubSpot deal contacts and show me their current deal status." "Show me customer emails about refunds and cross-reference with Stripe refund data." "What email discussions reference the Monday.com items in the current sprint?" Email connected to your business data stack.
 
 ## Security: Read-Only by Google Scope Design
 
@@ -18313,7 +18312,7 @@ Connecting Monday.com through CorpusIQ MCP turns the board into a question. Perp
 - **Ownership load.** "Who has the most open items this week, and in which boards?"
 - **Slipping dates.** "List every item with a due date in the past that is not marked Done."
 - **Board summaries.** "Summarise the Q1 roadmap board by group and status."
-- **Cross-board agreement.** "Do the items marked Done in the product board match the epics closed in Jira?"
+- **Cross-board agreement.** "Do the items marked Done in the product board match the projects marked complete in Notion?"
 - **Read-only by capability.** The retrieval tools documented on this page are read-only, and the connection is an OAuth grant to an account that carries View access.
 
 ### How It Works
@@ -18369,7 +18368,7 @@ A board appears only when the connected Monday account has at least View access 
 
 **Cross-source**
 
-- "Do the items marked Done in the product board match the epics closed in Jira?" (requires the Jira connector)
+- "Do the items marked Done in the product board match the projects marked complete in Notion?" (requires the Notion connector)
 - "Which accounts mentioned on this board are also in the CRM, and does the status agree?" (requires a CRM connector)
 - "Compare this quarter's deliverables on the board with the revenue in the sheet." (requires Google Sheets)
 
@@ -19229,7 +19228,7 @@ Notion is where your company's written knowledge lives. But Notion's search, whi
 - "What holidays are observed this year?"
 
 **Cross-Source:**
-- "Cross-reference our Notion product roadmap with Jira tickets." (requires Jira)
+- "Cross-reference our Notion product roadmap with Monday.com board items." (requires the Monday.com connector)
 - "Compare our documented sales process in Notion with actual HubSpot pipeline stages." (requires HubSpot)
 
 ## Security
@@ -19367,7 +19366,7 @@ Sharing is the real access boundary. A page that is not shared with the integrat
 
 **Cross-source**
 
-- "Do the projects marked done in Notion match the epics closed in Jira?" (requires the Jira connector)
+- "Do the projects marked done in Notion match the items completed in Monday.com?" (requires the Monday.com connector)
 - "Which accounts mentioned in the CRM also have a Notion page, and does the status agree?" (requires a CRM connector)
 - "Compare the hiring plan in Notion with the headcount figures in the finance system." (requires a finance connector)
 
@@ -19545,7 +19544,7 @@ Direct MCP retrieval is read-only. Raw customer files and full connector respons
 - [Odoo connector reference](connectors/odoo.md) - what the connection can see and the credential setup
 - [Connect Odoo to Perplexity](connect-odoo-to-perplexity.md) - the same modules inside a Perplexity thread
 - [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - the accounting side of the same question
-- [Connect NetSuite to ChatGPT](connect-netsuite-to-chatgpt.md) - the other ERP, same shape
+- [Connect NetSuite to ChatGPT](connect-netsuite-to-chatgpt.md) - planned ERP connector, same intended shape
 - [Connect Salesforce to ChatGPT](connect-salesforce-to-chatgpt.md) - the CRM record beside the ERP record
 - [Browse all CorpusIQ connectors](connectors.md) - the full list
 - [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup
@@ -20371,7 +20370,7 @@ Absolutely. "Extract all meeting dates proposed in emails from the last week." "
 <details>
 <summary><strong>Can ChatGPT combine Outlook data with other Microsoft 365 and business tools?</strong></summary>
 
-Yes - this is the core value of MCP. "Show me Outlook conversations with people who have upcoming meetings on my calendar" combines email with calendar. "Find vendor emails that reference the SharePoint contract document" spans email and document management. "Show me emails from HubSpot deal contacts and their current deal status" connects email with CRM. "What Outlook discussions reference the Jira tickets blocking this sprint?" links email with project management. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) turns email from an isolated communication channel into a connected business intelligence source.
+Yes - this is the core value of MCP. "Show me Outlook conversations with people who have upcoming meetings on my calendar" combines email with calendar. "Find vendor emails that reference the SharePoint contract document" spans email and document management. "Show me emails from HubSpot deal contacts and their current deal status" connects email with CRM. "What Outlook discussions reference the Monday.com items blocking this sprint?" links email with project management. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) turns email from an isolated communication channel into a connected business intelligence source.
 </details>
 
 <details>
@@ -23163,7 +23162,7 @@ Salesforce is powerful but complex. The average enterprise Salesforce org has hu
 
 - **Universal CRM access.** Marketing, finance, and operations teams can query Salesforce data without knowing how to build a report.
 - **Instant pipeline visibility.** Executives can ask "What's our total pipeline?" and get an answer in seconds.
-- **Cross-source enterprise intelligence.** Combine Salesforce pipeline with NetSuite financials, Stripe billing, or Snowflake analytics.
+- **Cross-source enterprise intelligence.** Combine Salesforce pipeline with QuickBooks financials or Stripe billing.
 - **Meeting intelligence.** Before any customer call, ask Claude for the account's full history - opportunities, cases, recent activity.
 - **Forecasting support.** Claude can analyze pipeline velocity, historical close rates, and current opportunities to support forecast discussions.
 - **Operation-level safety.** Retrieval tools are marked read-only; write-capable tools, when present, are separately named and annotated.
@@ -23940,7 +23939,7 @@ No SharePoint site navigation. No document library browsing. No manual content r
 
 **Enterprise-wide visibility.** "What SharePoint sites are active in our tenant?" "Show me recently modified documents across the organization." "Which document libraries have the most content?" IT and knowledge management teams get tenant-level visibility.
 
-**Business-connected knowledge.** "Find the contract document for Acme Corp and cross-reference with their HubSpot deal status." "Show me project plans for initiatives with open Jira epics." SharePoint documents become connected to CRM, project management, and business data. This is the unique capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
+**Business-connected knowledge.** "Find the contract document for Acme Corp and cross-reference with their HubSpot deal status." "Show me project plans for initiatives with open Monday.com items." SharePoint documents become connected to CRM, project management, and business data. This is the unique capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
 
 ## Use Cases
 
@@ -23962,7 +23961,7 @@ No SharePoint site navigation. No document library browsing. No manual content r
 
 ### Cross-Source Research
 
-"Find the contract for Client X in SharePoint and show me their current deal status in HubSpot." "Show me project documentation for initiatives with overdue Jira tasks." "What SharePoint documents reference the product that Stripe is showing payment issues for?" Connecting enterprise documents with live business data creates complete context.
+"Find the contract for Client X in SharePoint and show me their current deal status in HubSpot." "Show me project documentation for initiatives with overdue Monday.com items." "What SharePoint documents reference the product that Stripe is showing payment issues for?" Connecting enterprise documents with live business data creates complete context.
 
 ## Security: Enterprise-Grade Read-Only Access
 
@@ -25170,7 +25169,7 @@ Public channels and their metadata. Messages (in public channels and private cha
 <details>
 <summary><strong>Can ChatGPT combine Slack data with data from other tools?</strong></summary>
 
-Yes - and this is where MCP creates workflows that isolated Slack search cannot. "Show me Slack discussions about Customer X and cross-reference with HubSpot deal data" combines communication with CRM. "What Slack decisions were made about projects that have overdue Jira issues?" spans communication and project management. "Summarize this week's Slack activity about our product launch and compare with GA4 traffic data" crosses communication with analytics. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) connects team conversations to business data.
+Yes - and this is where MCP creates workflows that isolated Slack search cannot. "Show me Slack discussions about Customer X and cross-reference with HubSpot deal data" combines communication with CRM. "What Slack decisions were made about projects that have overdue Monday.com items?" spans communication and project management. "Summarize this week's Slack activity about our product launch and compare with GA4 traffic data" crosses communication with analytics. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) connects team conversations to business data.
 </details>
 
 <details>
@@ -25243,7 +25242,7 @@ No Slack search syntax to learn. No scrolling through message history. No manual
 
 ### Cross-Functional Context
 
-"Show me Slack discussions about the Q3 product launch alongside the corresponding Jira epic status." Product managers connect team communication with development progress.
+"Show me Slack discussions about the Q3 product launch alongside the corresponding Monday.com board status." Product managers connect team communication with project progress.
 
 ### Customer Context
 
@@ -25461,7 +25460,7 @@ A workspace owner may need to approve the app for the workspace before the grant
 
 **Cross-source**
 
-- "Which Slack decisions match the Jira tickets that are still blocked?" (requires the Jira connector)
+- "Which Slack decisions match the Notion pages where the project plan lives?" (requires the Notion connector)
 - "Compare what the sales channel said about pipeline this month with the HubSpot figures." (requires the HubSpot connector)
 - "Did the traffic spike GA4 recorded come up in Slack, and in which channel?" (requires the Google Analytics connector)
 
@@ -27941,7 +27940,7 @@ CorpusIQ is a business data layer, not a marketing connector. One secure, read-o
 | CRM | Not available | HubSpot, LeadConnector, Close |
 | Email marketing | Not available | Klaviyo, Mailchimp, ActiveCampaign |
 | Analytics | GA4 | GA4, Search Console, Semrush |
-| Databases | Not available | PostgreSQL, MSSQL, MongoDB, CosmosDB |
+| Databases | Not available | PostgreSQL, MSSQL, CosmosDB |
 | Pre-built skills | Not available | 133+ reasoning chains |
 | Cross-source analysis | Limited | Full across any combination |
 | Price | Higher tiers | From $29.95/mo |
@@ -28149,7 +28148,7 @@ CorpusIQ's enterprise AI data access architecture is built on five pillars:
 
 **SAML 2.0 and OpenID Connect.** CorpusIQ integrates with every major enterprise identity provider - Okta, Azure AD (Entra ID), Ping Identity, OneLogin, Google Workspace, and any SAML 2.0 or OIDC-compatible IdP. Employees sign in with their corporate credentials. No separate CorpusIQ passwords to manage, no credentials to phish, no shadow IT accounts.
 
-**Role-based access control (RBAC).** Administrators define roles mapped to directory groups. A "Marketing Analyst" role might have access to Google Analytics, Meta Ads, and HubSpot marketing tools. A "Finance Analyst" role might have access to QuickBooks, Stripe, and NetSuite. A "Sales Operations" role might access Salesforce, HubSpot CRM, and LinkedIn Ads. Users only see and can query the data sources their role permits.
+**Role-based access control (RBAC).** Administrators define roles mapped to directory groups. A "Marketing Analyst" role might have access to Google Analytics, Meta Ads, and HubSpot marketing tools. A "Finance Analyst" role might have access to QuickBooks, Stripe, and Odoo. A "Sales Operations" role might access Salesforce, HubSpot CRM, and LinkedIn Ads. Users only see and can query the data sources their role permits.
 
 **Just-in-time provisioning.** When a new employee joins a directory group with CorpusIQ access, their account is automatically provisioned. When they leave the group - or leave the organization - access is automatically revoked. No manual account management. No lingering access for departed employees.
 
@@ -30050,7 +30049,7 @@ A: CorpusIQ supports 40+ connectors, and you can connect as many as you need. Mu
 A: Each team member should create their own CorpusIQ account and connect their own data sources. This ensures proper permission inheritance.
 
 **Q: Does this work with custom databases?**  
-A: Yes. CorpusIQ supports PostgreSQL, MSSQL, MongoDB, and Azure Cosmos DB connections.
+A: Yes. CorpusIQ supports PostgreSQL, MSSQL, and Azure Cosmos DB connections.
 
 **Q: What if my data source isn't supported?**  
 A: CorpusIQ adds new connectors regularly. You can request new connectors through the dashboard.
@@ -30321,7 +30320,7 @@ List every system that contains business data your AI should access:
 | **Marketing** | Google Ads, Meta Ads, Klaviyo | Spend, impressions, clicks, conversions |
 | **Communication** | Gmail, Outlook, Slack | Messages, threads, channels |
 | **Documents** | Google Drive, OneDrive, Notion | Files, spreadsheets, documentation |
-| **Databases** | PostgreSQL, MSSQL, MongoDB | Custom application data |
+| **Databases** | PostgreSQL, MSSQL, Cosmos DB | Custom application data |
 
 ### Step 2: Prioritize by Value
 
@@ -30419,7 +30418,7 @@ A: A data warehouse stores copies for analytics. A direct-query AI data layer us
 A: For formal BI reporting, historical analysis, and ML - yes. For AI-powered business queries - the AI data layer may be sufficient.
 
 **Q: Can I add custom data sources?**  
-A: CorpusIQ supports custom database connections (PostgreSQL, MSSQL, MongoDB). For unsupported APIs, request a new connector or use the database connector as a bridge.
+A: CorpusIQ supports custom database connections (PostgreSQL, MSSQL, Cosmos DB). For unsupported APIs, request a new connector or use the database connector as a bridge.
 
 **Q: How do I handle data that changes frequently?**  
 A: The AI data layer queries live sources, so changes are reflected immediately. No sync lag, no stale data.
@@ -32799,7 +32798,7 @@ Finance teams carry the compliance burden. MCP helps:
 
 ## How CorpusIQ Supports Finance Teams
 
-**Accounting platform connectors.** Direct integration with QuickBooks, with NetSuite and other platforms expanding. Query financial data without navigating accounting software interfaces.
+**Accounting platform connectors.** Direct integration with QuickBooks and Odoo. Query financial data without navigating accounting software interfaces.
 
 **Payment processor integration.** Connect Stripe for real-time payment data, refunds, disputes, and reconciliation against accounting records.
 
@@ -33036,7 +33035,7 @@ The value is not a better ticket dashboard. It is the cross-system question: tic
 
 **Licence spend.** "What are we paying per seat for each tool, and how many seats are actually in use?" connects finance data to usage data.
 
-**Database systems.** CorpusIQ supports PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, and Azure Cosmos DB through read-only queries, so a configuration management database or a logging store is queryable without a custom integration.
+**Database systems.** CorpusIQ supports PostgreSQL, Microsoft SQL Server, and Azure Cosmos DB through read-only queries, so a configuration management database or a logging store is queryable without a custom integration.
 
 ## Incident and audit timelines
 
@@ -33061,9 +33060,9 @@ IT owns a long tail of vendor relationships. Connecting finance, documents, and 
 CorpusIQ is the connector layer. It links the systems IT already runs to the AI assistant the team already uses, and it returns answers read-only with the source named.
 
 - **Communication data.** Connect Slack for incident and request context.
-- **Ticketing and change.** Connect the issue tracker the team uses, including Jira.
+- **Work tracking and delivery.** Connect Monday.com for boards, items and statuses, and Notion for project pages and databases.
 - **Identity and documents.** Connect Google Workspace or Microsoft 365 to reach directory, mail, and document content.
-- **Databases.** Connect PostgreSQL, SQL Server, MySQL, MongoDB, or Cosmos DB with read-only SQL.
+- **Databases.** Connect PostgreSQL, SQL Server, or Cosmos DB with read-only SQL.
 - **Finance and spend.** Connect QuickBooks for invoices and vendor spend.
 - **Product analytics.** Connect PostHog for usage and funnel data behind internal tools.
 
@@ -33088,7 +33087,7 @@ No. You authorize each connection yourself through the provider's own OAuth flow
 <details>
 <summary><strong>How do you reach a system that has no connector?</strong></summary>
 
-If the system exposes a supported database, use the database bridge: PostgreSQL, SQL Server, MySQL, MongoDB, and Cosmos DB all work with read-only queries. CorpusIQ also builds custom connectors, so a proprietary system is a conversation rather than a dead end.
+If the system exposes a supported database, use the database bridge: PostgreSQL, SQL Server and Cosmos DB all work with read-only queries. CorpusIQ also builds custom connectors, so a proprietary system is a conversation rather than a dead end.
 
 </details>
 
@@ -33308,7 +33307,7 @@ CorpusIQ is the connector layer between the systems you already run and the AI a
 - **Orders and fulfilment.** Connect Shopify, Amazon Seller Central, eBay, or Etsy for order and fulfilment data.
 - **Financial cost.** Connect QuickBooks for freight, supplier invoices, and cost of goods.
 - **Rate cards and planning sheets.** Connect Google Sheets or Airtable for rate cards, lane plans, and exception logs.
-- **Warehouse and transport systems.** Where a WMS or TMS exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, or Azure Cosmos DB.
+- **Warehouse and transport systems.** Where a WMS or TMS exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, or Azure Cosmos DB.
 - **Documents.** Connect Google Drive or OneDrive for packing specs, contracts, and supplier terms.
 - **Communication.** Connect Slack or email for the promise made and the exception raised.
 
@@ -33317,7 +33316,7 @@ CorpusIQ is the connector layer between the systems you already run and the AI a
 <details>
 <summary><strong>Our TMS has no MCP connector. Is this still usable?</strong></summary>
 
-Often yes. If the system exposes PostgreSQL, SQL Server, MySQL, MongoDB, or Cosmos DB, the database bridge reaches it with read-only queries. CorpusIQ also builds custom connectors, so a system with an API is a scoped project rather than a dead end.
+Often yes. If the system exposes PostgreSQL, SQL Server, or Cosmos DB, the database bridge reaches it with read-only queries. CorpusIQ also builds custom connectors, so a system with an API is a scoped project rather than a dead end.
 
 </details>
 
@@ -33426,7 +33425,7 @@ The supplier-to-defect question is the one that changes purchasing decisions, an
 CorpusIQ is the connector layer between the systems you already run and the AI assistant your team already uses. Retrieval is read-only and cited, and nobody at CorpusIQ can access your accounts.
 
 - **ERP.** Connect Odoo for products, inventory, sale orders, purchase data, and projects in one place.
-- **Production and quality systems.** Where a manufacturing execution, quality, or warehouse system exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, or Azure Cosmos DB.
+- **Production and quality systems.** Where a manufacturing execution, quality, or warehouse system exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, or Azure Cosmos DB.
 - **Finance.** Connect QuickBooks for cost of goods, invoices, and vendor spend.
 - **Registers and plans.** Connect Airtable, Google Sheets, or Excel-based plans held in OneDrive for schedules and inspection logs.
 - **Documents.** Connect Google Drive or OneDrive for drawings, specifications, and supplier terms.
@@ -33887,7 +33886,7 @@ Access follows the credentials each user connects. A user only sees what their o
 <details>
 <summary><strong>What if our spend data is in a system with no connector?</strong></summary>
 
-If it exposes PostgreSQL, SQL Server, MySQL, MongoDB, or Cosmos DB, the database bridge reads it with SQL. For API-only systems, CorpusIQ builds custom connectors.
+If it exposes PostgreSQL, SQL Server, or Cosmos DB, the database bridge reads it with SQL. For API-only systems, CorpusIQ builds custom connectors.
 
 </details>
 
@@ -35378,7 +35377,7 @@ A: Same endpoint, different client. This guide is for using Perplexity as the MC
 - **[Connect TikTok to Perplexity](connect-tiktok-to-perplexity.md)** - per-video performance and channel trend
 - **[Connect Gmail to Perplexity](connect-gmail-to-perplexity.md)** - commitments, vendor terms and unanswered threads read from your own mailbox
 - **[Connect Salesforce to Perplexity](connect-salesforce-to-perplexity.md)** - pipeline by region, accounts gone quiet and deals stuck in one stage
-- **[Connect NetSuite to Perplexity](connect-netsuite-to-perplexity.md)** - P&L by subsidiary, inventory below reorder point and open purchase orders
+- **[Connect NetSuite to Perplexity](connect-netsuite-to-perplexity.md)** - P&L by subsidiary, inventory below reorder point and open purchase orders (planned, not live yet)
 - **[Connect PostgreSQL to Perplexity](connect-postgresql-to-perplexity.md)** - orders, customers and revenue from your own tables, with the tables named
 - **[Connect Slack to Perplexity](connect-slack-to-perplexity.md)** - what was decided, who owns the action and where a thread went quiet
 - **[Connect Notion to Perplexity](connect-notion-to-perplexity.md)** - your own policies, processes and trackers read from live pages
@@ -35387,13 +35386,13 @@ A: Same endpoint, different client. This guide is for using Perplexity as the MC
 - **[Connect LinkedIn Ads to Perplexity](connect-linkedin-ads-to-perplexity.md)** - campaign cost, engagement and lead quality from the professional feed
 
 - **[Connect Google Docs to Perplexity](connect-google-docs-to-perplexity.md)** - what a policy, contract or memo actually says, cited to the document
-- **[Connect Jira to Perplexity](connect-jira-to-perplexity.md)** - sprints, blockers and velocity in plain English, with no JQL
+- **[Connect Jira to Perplexity](connect-jira-to-perplexity.md)** - sprints, blockers and velocity in plain English, with no JQL (planned, not live yet)
 - **[Connect Monday.com to Perplexity](connect-monday-com-to-perplexity.md)** - which projects are blocked and what is slipping, read from live boards
 - **[Connect SharePoint to Perplexity](connect-sharepoint-to-perplexity.md)** - policies, board decks and close packs read from your site libraries
 - **[Connect PostHog to Perplexity](connect-posthog-to-perplexity.md)** - funnels, retention and event questions answered from your own project
 - **[Connect YouTube to Perplexity](connect-youtube-to-perplexity.md)** - watch time, viewer geography and what the comments ask
 - **[Connect Amazon Seller to Perplexity](connect-amazon-seller-to-perplexity.md)** - orders, FBA inventory and payouts across marketplaces
-- **[Connect Asana to Perplexity](connect-asana-to-perplexity.md)** - what is overdue, who is overloaded and which milestone slipped
+- **[Connect Asana to Perplexity](connect-asana-to-perplexity.md)** - what is overdue, who is overloaded and which milestone slipped (planned, not live yet)
 - **[Connect Bing Webmaster Tools to Perplexity](connect-bing-webmaster-tools-to-perplexity.md)** - the second index's queries, crawl errors and inbound links
 - **[Connect CallRail to Perplexity](connect-callrail-to-perplexity.md)** - which sources drove calls, how long they lasted and when they landed
 - **[Connect Azure Cosmos DB to Perplexity](connect-cosmosdb-to-perplexity.md)** - containers, event types and event volume from your own database
@@ -35821,7 +35820,7 @@ Traditional BI tools require you to build data pipelines, model data, and create
 No warehouse is required for direct MCP queries. CorpusIQ calls QuickBooks, HubSpot, Shopify, and other source APIs live without retaining raw customer files or full connector response payloads; scoped operational logs may persist for up to 30 days.
 
 ### What sources can I connect alongside QuickBooks?
-CorpusIQ supports 40+ business platforms including CRM (HubSpot, Close, LeadConnector), ecommerce (Shopify, Amazon Seller, eBay), marketing (Google Ads, Meta Ads, Klaviyo, Mailchimp, Constant Contact, ActiveCampaign, LinkedIn Ads), payments (Stripe), analytics (GA4, PostHog), project management (Monday.com, Notion), databases (PostgreSQL, MSSQL, MongoDB, Cosmos DB), and communication (Slack, Gmail, Outlook, Google Calendar).
+CorpusIQ supports 40+ business platforms including CRM (HubSpot, Close, LeadConnector), ecommerce (Shopify, Amazon Seller, eBay), marketing (Google Ads, Meta Ads, Klaviyo, Mailchimp, Constant Contact, ActiveCampaign, LinkedIn Ads), payments (Stripe), analytics (GA4, PostHog), project management (Monday.com, Notion), databases (PostgreSQL, MSSQL, Cosmos DB), and communication (Slack, Gmail, Outlook, Google Calendar).
 
 ### How does cross-source data accuracy work?
 CorpusIQ applies a data accuracy contract to every query: the AI must trace every figure back to its source. When comparing QuickBooks to Shopify, for example, the AI notes that QuickBooks revenue is recognized revenue (accrual basis) while Shopify order value is gross sales - and the AI explains the reconciliation logic. You always know where numbers come from.
@@ -37814,7 +37813,7 @@ An MCP platform provides MCP servers - the infrastructure that exposes tools and
 CorpusIQ is the premier MCP platform for connecting business data to AI. With 40+ pre-built connectors covering CRM, accounting, analytics, marketing, payments, communications, and document storage, it provides the most comprehensive business data connectivity in the MCP ecosystem.
 
 **Key Strengths:**
-- **40+ business connectors:** HubSpot, QuickBooks, Stripe, GA4, Google Ads, Meta Ads, Slack, Gmail, Drive, Notion, PostgreSQL, MSSQL, MongoDB
+- **40+ business connectors:** HubSpot, QuickBooks, Stripe, GA4, Google Ads, Meta Ads, Slack, Gmail, Drive, Notion, PostgreSQL, MSSQL
 - **2-minute OAuth setup per source:** No configuration, no code
 - **Cross-source queries:** One natural-language question queries multiple live business systems
 - **Universal AI compatibility:** Works with ChatGPT, Claude, and custom MCP clients

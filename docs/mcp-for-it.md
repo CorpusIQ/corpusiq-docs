@@ -3,7 +3,7 @@ title: "MCP for IT: AI Access to Ticket and Systems Data"
 description: "How IT teams use MCP servers to connect ticketing, identity, asset, and database data to ChatGPT and Claude, read-only and source-cited."
 category: MCP Education
 tags: ["MCP for IT", "IT AI analytics", "AI for IT teams", "connect IT data to ChatGPT", "helpdesk ticket insights", "no-code IT reporting"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/mcp-for-it
 robots: index,follow
 ---
@@ -42,7 +42,7 @@ The value is not a better ticket dashboard. It is the cross-system question: tic
 
 **Licence spend.** "What are we paying per seat for each tool, and how many seats are actually in use?" connects finance data to usage data.
 
-**Database systems.** CorpusIQ supports PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, and Azure Cosmos DB through read-only queries, so a configuration management database or a logging store is queryable without a custom integration.
+**Database systems.** CorpusIQ supports PostgreSQL, Microsoft SQL Server, and Azure Cosmos DB through read-only queries, so a configuration management database or a logging store is queryable without a custom integration.
 
 ## Incident and audit timelines
 
@@ -67,9 +67,9 @@ IT owns a long tail of vendor relationships. Connecting finance, documents, and 
 CorpusIQ is the connector layer. It links the systems IT already runs to the AI assistant the team already uses, and it returns answers read-only with the source named.
 
 - **Communication data.** Connect Slack for incident and request context.
-- **Ticketing and change.** Connect the issue tracker the team uses, including Jira.
+- **Work tracking and delivery.** Connect Monday.com for boards, items and statuses, and Notion for project pages and databases.
 - **Identity and documents.** Connect Google Workspace or Microsoft 365 to reach directory, mail, and document content.
-- **Databases.** Connect PostgreSQL, SQL Server, MySQL, MongoDB, or Cosmos DB with read-only SQL.
+- **Databases.** Connect PostgreSQL, SQL Server, or Cosmos DB with read-only SQL.
 - **Finance and spend.** Connect QuickBooks for invoices and vendor spend.
 - **Product analytics.** Connect PostHog for usage and funnel data behind internal tools.
 
@@ -94,7 +94,7 @@ No. You authorize each connection yourself through the provider's own OAuth flow
 <details>
 <summary><strong>How do you reach a system that has no connector?</strong></summary>
 
-If the system exposes a supported database, use the database bridge: PostgreSQL, SQL Server, MySQL, MongoDB, and Cosmos DB all work with read-only queries. CorpusIQ also builds custom connectors, so a proprietary system is a conversation rather than a dead end.
+If the system exposes a supported database, use the database bridge: PostgreSQL, SQL Server and Cosmos DB all work with read-only queries. CorpusIQ also builds custom connectors, so a proprietary system is a conversation rather than a dead end.
 
 </details>
 

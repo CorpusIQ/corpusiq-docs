@@ -5,7 +5,7 @@ description: "Connect Notion to Claude using CorpusIQ's MCP platform. Search pag
 url: /docs/connect-notion-to-claude
 h1: 'Connect Notion to Claude: Your Wiki as an AI Knowledge Base'
 category: Claude Integrations
-last_updated: '2026-11-19'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/connect-notion-to-claude
 keywords:
@@ -87,7 +87,7 @@ Notion is where your company's written knowledge lives. But Notion's search, whi
 - "What holidays are observed this year?"
 
 **Cross-Source:**
-- "Cross-reference our Notion product roadmap with Jira tickets." (requires Jira)
+- "Cross-reference our Notion product roadmap with Monday.com board items." (requires the Monday.com connector)
 - "Compare our documented sales process in Notion with actual HubSpot pipeline stages." (requires HubSpot)
 
 ## Security

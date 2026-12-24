@@ -3,7 +3,7 @@ title: "Connect Notion to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Notion account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: ChatGPT Integrations
 tags: ["connect Notion to ChatGPT", "Notion ChatGPT integration", "MCP Notion connector", "Notion data to ChatGPT", "AI for Notion", "CorpusIQ MCP"]
-last_updated: "2026-11-15"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-notion-to-chatgpt
 robots: index,follow
 ---
@@ -167,7 +167,7 @@ Notion's built-in search is excellent for navigating a known workspace. MCP with
 - [Connect Google Drive to ChatGPT](https://www.corpusiq.io/docs) - file storage data (available via CorpusIQ MCP)
 - [Connect Slack to ChatGPT](connect-slack-to-chatgpt.md) - team communication in ChatGPT
 - [Connect Notion to Perplexity](connect-notion-to-perplexity.md) - policies, processes and trackers read from live pages, with the outside view beside them
-- [Connect Asana to ChatGPT](connect-asana-to-chatgpt.md) - project management in ChatGPT
+- [Connect Asana to ChatGPT](connect-asana-to-chatgpt.md) - project management in ChatGPT (planned, not live yet)
 - [Connect Monday.com to ChatGPT](connect-monday-com-to-chatgpt.md) - work management in ChatGPT
 - [ChatGPT Integration Overview](chatgpt-integration.md) - the full integration
 - [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - why MCP wins

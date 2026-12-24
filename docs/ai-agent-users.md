@@ -3,7 +3,7 @@ title: "MCP Direct Connection - CorpusIQ Docs"
 description: "Connect any AI model - Claude, ChatGPT, Perplexity, local LLMs, or API-only models - to 40+ business data sources through one CorpusIQ MCP endpoint."
 category: "Documentation"
 tags: ["mcp direct connection", "connect any llm to business data", "local llm business data", "mcp endpoint", "oauth device flow", "claude mcp", "chatgpt mcp", "ollama mcp", "openrouter mcp"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 canonical: "https://www.corpusiq.io/docs/ai-agent-users"
 robots: "index,follow"
 ---
@@ -40,7 +40,7 @@ You don't need a ChatGPT Plus subscription. You don't need a Claude account. Cor
     │ 38 Business Data Sources                 │
     │ Shopify · QuickBooks · Stripe · HubSpot  │
     │ GA4 · Gmail · Google Ads · Meta Ads      │
-    │ PostgreSQL · MSSQL · MongoDB · +29 more  │
+    │ PostgreSQL · MSSQL · CosmosDB · +29 more │
     └──────────────────────────────────────────┘
 ```
 
@@ -102,7 +102,6 @@ Your AI can query across 40+ connectors through the MCP endpoint:
 
 **Database:**
 - Execute PostgreSQL and MSSQL queries
-- Query MongoDB collections
 - Query Azure CosmosDB
 
 **Full connector list: 34 total - view in your [CorpusIQ dashboard](https://www.corpusiq.io/dashboard) after signing up.**

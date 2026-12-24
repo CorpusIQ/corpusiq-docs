@@ -3,7 +3,7 @@ title: Connect Odoo to ChatGPT via MCP
 description: "Connect Odoo to ChatGPT through CorpusIQ MCP. Ask about open quotations, overdue invoices, stock on hand and pipeline across modules."
 category: ChatGPT Integrations
 tags: ["connect Odoo to ChatGPT", "Odoo MCP", "Odoo ChatGPT integration", "ask ChatGPT about ERP data", "Odoo inventory in ChatGPT", "CorpusIQ MCP"]
-last_updated: "2026-11-08"
+last_updated: "2026-12-24"
 canonical: "https://www.corpusiq.io/docs/connect-odoo-to-chatgpt"
 robots: "index,follow"
 ---
@@ -102,7 +102,7 @@ Direct MCP retrieval is read-only. Raw customer files and full connector respons
 - [Odoo connector reference](connectors/odoo.md) - what the connection can see and the credential setup
 - [Connect Odoo to Perplexity](connect-odoo-to-perplexity.md) - the same modules inside a Perplexity thread
 - [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - the accounting side of the same question
-- [Connect NetSuite to ChatGPT](connect-netsuite-to-chatgpt.md) - the other ERP, same shape
+- [Connect NetSuite to ChatGPT](connect-netsuite-to-chatgpt.md) - planned ERP connector, same intended shape
 - [Connect Salesforce to ChatGPT](connect-salesforce-to-chatgpt.md) - the CRM record beside the ERP record
 - [Browse all CorpusIQ connectors](connectors.md) - the full list
 - [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup

@@ -5,7 +5,7 @@ category: "Comparison"
 tags: ["corpusiq vs windsor.ai", "windsor.ai alternative", "marketing data connectors", "mcp data connector", "ai business intelligence"]
 canonical: "https://www.corpusiq.io/docs/corpusiq-vs-windsor-ai"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 ---
 
 # CorpusIQ vs Windsor.ai: Marketing Data vs the Whole Business
@@ -28,7 +28,7 @@ CorpusIQ is a business data layer, not a marketing connector. One secure, read-o
 | CRM | Not available | HubSpot, LeadConnector, Close |
 | Email marketing | Not available | Klaviyo, Mailchimp, ActiveCampaign |
 | Analytics | GA4 | GA4, Search Console, Semrush |
-| Databases | Not available | PostgreSQL, MSSQL, MongoDB, CosmosDB |
+| Databases | Not available | PostgreSQL, MSSQL, CosmosDB |
 | Pre-built skills | Not available | 133+ reasoning chains |
 | Cross-source analysis | Limited | Full across any combination |
 | Price | Higher tiers | From $29.95/mo |
