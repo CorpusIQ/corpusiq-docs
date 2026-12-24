@@ -1558,7 +1558,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog</loc>
-         <lastmod>2026-12-20</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v0.10.0</loc>
@@ -1807,6 +1807,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.0.8</loc>
          <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.1.0</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/commander</loc>
@@ -4561,6 +4565,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/endpoint-factory-mcp</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/envoapi-linkedin-data-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -5457,6 +5465,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/invoice-receipt-qa-mcp</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/invoices-to-spreadsheets-mcp</loc>
          <lastmod>2026-11-13</lastmod>
     </url>
@@ -6135,6 +6147,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/merito-mcp</loc>
          <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/merkle-proof-of-reserves-mcp</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/mermail-mcp</loc>
@@ -7817,6 +7833,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/specforge-mcp</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/specsource-mcp</loc>
          <lastmod>2026-12-19</lastmod>
     </url>
@@ -9397,6 +9417,10 @@
          <lastmod>2026-12-22</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december23-2026-evening</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december23-2026-midday</loc>
          <lastmod>2026-12-23</lastmod>
     </url>
@@ -10858,7 +10882,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup</loc>
-         <lastmod>2026-12-20</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/backup-and-restore</loc>
