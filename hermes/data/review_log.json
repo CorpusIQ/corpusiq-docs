@@ -29170,5 +29170,142 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-23T11:40:33.039553+00:00"
+  },
+  {
+    "repo": "Ja-Wise/hermes-agent-railway-template",
+    "score": 47,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "timestamp": "2026-12-24T11:38:58.206270+00:00"
+  },
+  {
+    "repo": "alienhasan/hermes-skill-facebook-browser",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133248+00:00"
+  },
+  {
+    "repo": "eticastudio/agents-in-production",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133261+00:00"
+  },
+  {
+    "repo": "kay-pcplace/upallnight",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133264+00:00"
+  },
+  {
+    "repo": "0t2/hermes-talaria-focus",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133266+00:00"
+  },
+  {
+    "repo": "Limbeckx/KarooMCP",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133268+00:00"
+  },
+  {
+    "repo": "datagrowth/sobre-abierto",
+    "score": 61,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133270+00:00"
+  },
+  {
+    "repo": "loopling-ai/loopling-plugins",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133272+00:00"
+  },
+  {
+    "repo": "stoak11/ple-hermes-glm",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133274+00:00"
+  },
+  {
+    "repo": "fly-tzuyu/rag-chatbot-cs-support",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133276+00:00"
+  },
+  {
+    "repo": "culfin/hermes-dev",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133281+00:00"
+  },
+  {
+    "repo": "MarosValter/hermes-workshop",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133283+00:00"
+  },
+  {
+    "repo": "madronis/mad-hermes-agent-self-evolution",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133285+00:00"
+  },
+  {
+    "repo": "TFOjojo/scope-recall-hermes",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133287+00:00"
+  },
+  {
+    "repo": "TFOjojo/hermes-agent",
+    "score": 36,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133289+00:00"
+  },
+  {
+    "repo": "cosmosambassador/americancommunicationsonline.github.io",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133291+00:00"
+  },
+  {
+    "repo": "HiddenDestroyer/vrewwb",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133292+00:00"
+  },
+  {
+    "repo": "aminebazar-cmyk/HermesAgent-Windows-Offline",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133294+00:00"
+  },
+  {
+    "repo": "linpeiming666-hash/hermes-agent-image",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-24T11:41:27.133296+00:00"
   }
 ]
