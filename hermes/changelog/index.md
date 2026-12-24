@@ -3,7 +3,7 @@ title: "Hermes Agent Changelog - CorpusIQ Docs"
 description: "Version history and release notes for NousResearch Hermes Agent. Track new features, breaking changes, and upgrades"
 canonical: "https://www.corpusiq.io/docs/hermes/changelog/"
 robots: "index,follow"
-last_updated: "2026-12-20"
+last_updated: "2026-12-23"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -16,6 +16,7 @@ Track every Hermes Agent release. New versions are auto-detected and documented 
 
 | Version | Date | Name | Highlights |
 |---------|------|------|------------|
+| [v1.1.0](/hermes/changelog/v1.1.0) | December 23, 2026 | Patch Release | | Platform | Installer | |
 | [v1.0.8](/hermes/changelog/v1.0.8) | December 19, 2026 | Patch Release | This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. |
 | [v1.0.7](/hermes/changelog/v1.0.7) | December 17, 2026 | Patch Release | Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
 | [v1.0.6](/hermes/changelog/v1.0.6) | December 16, 2026 | Patch Release | Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process takes over. |
@@ -97,7 +98,7 @@ When a new release is detected, a changelog page is generated, committed to `Cor
 
 ### What is the latest Hermes Agent version?
 
-v1.0.8, published December 19, 2026. See the release notes for the full changes.
+v1.1.0, published December 23, 2026. See the release notes for the full changes.
 
 ### How often is the Hermes changelog updated?
 
@@ -117,7 +118,7 @@ Run `hermes update` from the terminal, or install fresh with the official instal
       "name": "What is the latest Hermes Agent version?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "v1.0.8, published December 19, 2026. See the release notes for the full changes."
+        "text": "v1.1.0, published December 23, 2026. See the release notes for the full changes."
       }
     },
     {
