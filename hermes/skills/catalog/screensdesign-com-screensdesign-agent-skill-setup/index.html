@@ -15140,11 +15140,11 @@
 <div class="highlight"><pre><span></span><code>https://api.screensdesign.com/v1/mcp
 </code></pre></div>
 <p>Claude Code:</p>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>screensdesign<span class="w"> </span><span class="s2">&quot;https://api.screensdesign.com/v1/mcp&quot;</span><span class="w"> </span>--scope<span class="w"> </span>user
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>screensdesign<span class="w"> </span><span class="s2">"https://api.screensdesign.com/v1/mcp"</span><span class="w"> </span>--scope<span class="w"> </span>user
 claude<span class="w"> </span>mcp<span class="w"> </span>login<span class="w"> </span>screensdesign
 </code></pre></div>
 <p>Codex:</p>
-<div class="highlight"><pre><span></span><code>codex<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>screensdesign<span class="w"> </span>--url<span class="w"> </span><span class="s1">&#39;https://api.screensdesign.com/v1/mcp&#39;</span>
+<div class="highlight"><pre><span></span><code>codex<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>screensdesign<span class="w"> </span>--url<span class="w"> </span><span class="s1">'https://api.screensdesign.com/v1/mcp'</span>
 codex<span class="w"> </span>mcp<span class="w"> </span>login<span class="w"> </span>screensdesign
 </code></pre></div>
 <p>Cursor: add the endpoint as an <code>mcpServers</code> entry, then complete the browser sign-in when prompted.</p>
@@ -15211,7 +15211,7 @@ codex<span class="w"> </span>mcp<span class="w"> </span>login<span class="w"> </
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skill landed in your agent's skills directory, then probe the shipped SKILL.md on the <code>main</code> branch (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/screensdesign-com/screensdesign-agent-skill/main/screensdesign-data/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/screensdesign-com/screensdesign-agent-skill/main/screensdesign-data/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 14, 2026) - re-check the security pages on skills.sh before production use:</p>

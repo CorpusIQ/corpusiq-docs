@@ -15135,7 +15135,7 @@
 <p>The skill also manages event triggers, webhook destinations, and local <code>--exec</code> handlers, which are separate, higher-risk capabilities beyond a normal API call. Default to read and list calls; every write, connection, trigger, destination, or handler needs explicit user confirmation. The repository carries an MIT license, and the single sampled verdict is Pass on the Gen Agent Trust Hub with Warns on Socket and Snyk.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Set the API key first: sign in at maton.ai, open maton.ai/settings, and copy your API key.</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">MATON_API_KEY</span><span class="o">=</span><span class="s2">&quot;***&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">MATON_API_KEY</span><span class="o">=</span><span class="s2">"***"</span>
 </code></pre></div>
 <p>Install the skill directly into any supported agent:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>maton-ai/api-gateway-skill
@@ -15210,7 +15210,7 @@ codex<span class="w"> </span>plugin<span class="w"> </span>add<span class="w"> <
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skill landed in the agent skills directory after install, and probe the canonical SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/maton-ai/api-gateway-skill/main/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/maton-ai/api-gateway-skill/main/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified Dec 12, 2026) - re-check the security pages on skills.sh before production use:</p>

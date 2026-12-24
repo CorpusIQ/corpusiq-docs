@@ -15139,7 +15139,7 @@
 pip<span class="w"> </span>install<span class="w"> </span>google-adk
 
 <span class="c1"># Optional integrations</span>
-pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;google-adk[extensions]&quot;</span>
+pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"google-adk[extensions]"</span>
 
 <span class="c1"># Install the agent skills (Agent Skills format)</span>
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>google/adk-python
@@ -15262,7 +15262,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the framework installed, then review a shipped SKILL.md on <code>main</code> before relying on it (returns 200):</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>show<span class="w"> </span>google-adk<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-3
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/google/adk-python/main/.agents/skills/adk-agent-builder/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/google/adk-python/main/.agents/skills/adk-agent-builder/SKILL.md
 </code></pre></div>
 <p>The skills ship in the repo under <code>.agents/skills/</code>; after <code>npx skills add google/adk-python</code>, confirm they landed in your agent's skills directory.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

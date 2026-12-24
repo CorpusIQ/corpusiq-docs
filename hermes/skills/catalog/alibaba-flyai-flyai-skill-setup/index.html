@@ -15138,7 +15138,7 @@
 </code></pre></div>
 <p>OpenClaw users can instead run <code>clawhub install flyai</code>. Then install the CLI and verify it works:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>i<span class="w"> </span>-g<span class="w"> </span>@fly-ai/flyai-cli
-flyai<span class="w"> </span>keyword-search<span class="w"> </span>--query<span class="w"> </span><span class="s2">&quot;things to do in Tokyo&quot;</span>
+flyai<span class="w"> </span>keyword-search<span class="w"> </span>--query<span class="w"> </span><span class="s2">"things to do in Tokyo"</span>
 </code></pre></div>
 <p>The Claude Code path copies the skill folder manually: <code>cp -r /path/to/flyai-skill/skills/flyai ~/.claude/skills/flyai</code>. An optional API key enables enhanced results: <code>flyai config set FLYAI_API_KEY "your-key"</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15206,7 +15206,7 @@ flyai<span class="w"> </span>keyword-search<span class="w"> </span>--query<span 
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skill file exists on the <code>main</code> branch, then verify the CLI:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/alibaba-flyai/flyai-skill/main/skills/flyai/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
-flyai<span class="w"> </span>keyword-search<span class="w"> </span>--query<span class="w"> </span><span class="s2">&quot;things to do in Tokyo&quot;</span>
+flyai<span class="w"> </span>keyword-search<span class="w"> </span>--query<span class="w"> </span><span class="s2">"things to do in Tokyo"</span>
 </code></pre></div>
 <p>The second command should print structured JSON. After installing, confirm <code>~/.claude/skills/flyai</code> (Claude Code) or the agent's skills directory contains the skill folder.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

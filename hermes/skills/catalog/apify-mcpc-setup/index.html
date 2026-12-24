@@ -15218,7 +15218,7 @@ mcpc<span class="w"> </span><span class="nb">help</span><span class="w"> </span>
 <p>Confirm the binary installed and that the built-in skill resolves, then fetch the shipped SKILL.md to review before adopting:</p>
 <div class="highlight"><pre><span></span><code>mcpc<span class="w"> </span>--version
 mcpc<span class="w"> </span><span class="nb">help</span><span class="w"> </span>--skill
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/apify/mcpc/main/skills/mcpc/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/apify/mcpc/main/skills/mcpc/SKILL.md
 </code></pre></div>
 <p>The curl probe returns 200. Review the fetched SKILL.md before using it as a drop-in skill.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

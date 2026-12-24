@@ -15100,7 +15100,7 @@ Endpoint:      https://listingrail.com/mcp/feeds
 Auth:          none for 4 tools; X-API-Key or Bearer for the 3 account tools
 Tools:         7 (4 keyless, 3 keyed)
 Protocol:      2025-06-18
-Server:        listingrail-feeds 1.0.0, &quot;Listingrail Managed B2B Data Feeds&quot;
+Server:        listingrail-feeds 1.0.0, "Listingrail Managed B2B Data Feeds"
 Coverage:      24 portals, 13 countries, sale and rent
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
@@ -15158,7 +15158,7 @@ Coverage:      24 portals, 13 countries, sale and rent
 <p>This is a real-estate vertical rather than a general business surface, and that is the honest rating. The transferable lesson is the shape: <strong>a data feed whose free tier includes the diff, not just the sample</strong>. For a business watching a market - rental comps, listing churn, repricing velocity - the four keyless tools are enough to build a daily churn read, and a paid monitor turns it into a webhook at <strong>06:20 UTC</strong> with a JSON diff on each change.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Claude Code / Cursor / Codex</span>
-npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">&#39;https://listingrail.com/mcp/feeds&#39;</span>
+npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">'https://listingrail.com/mcp/feeds'</span>
 </code></pre></div>
 <p>The keyless four work immediately. The three account tools need <code>X-API-Key</code> or a bearer token, and the server names both on refusal.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>

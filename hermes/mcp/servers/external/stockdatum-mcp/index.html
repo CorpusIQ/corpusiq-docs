@@ -15100,7 +15100,7 @@ Endpoint:      https://api.stockdatum.com/mcp
 Auth:          none for probe and sample; x402 payment per call for the six data tools
 Tools:         8 (2 keyless, 6 metered)
 Protocol:      2025-06-18
-Server:        com.stockdatum/sec-filings 1.0.2, &quot;StockDatum SEC filings&quot;
+Server:        com.stockdatum/sec-filings 1.0.2, "StockDatum SEC filings"
 Datasets:      Form 4, Form 144, 8-K/6-K, 13F, fails-to-deliver, insider clusters
 Settlement:    x402 v2, USDC on eip155:8453 (Base), 60 second payment timeout
 </code></pre></div>
@@ -15164,7 +15164,7 @@ Settlement:    x402 v2, USDC on eip155:8453 (Base), 60 second payment timeout
 <p>The three useful shapes are all joins the raw filings do not make: a <strong>cluster</strong> screen that flags several insiders buying inside 30 days with a value floor, a <strong>Form 144</strong> watch that pairs a proposed sale with the insider's recent activity, and an <strong>8-K flag</strong> sweep across a competitor set to catch restructurings and delisting notices on the day they land. Each is a paid call. The free <code>sample</code> lane is enough to validate the field names before a single cent moves.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Claude Code / Cursor / Codex</span>
-npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">&#39;https://api.stockdatum.com/mcp&#39;</span>
+npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">'https://api.stockdatum.com/mcp'</span>
 </code></pre></div>
 <p>A keyless client can drive <code>probe</code> and <code>sample</code> immediately. A metered client needs an x402 wallet with USDC on Base; the invoice names the asset, the amount and the pay-to address on every refusal, so no key exchange is required.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>

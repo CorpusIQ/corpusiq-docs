@@ -15105,12 +15105,12 @@ Price:         30 days of Business free; then credits - Free 100, Pro 1,000, Bus
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>POST https://mcp.kaptionai.com/mcp</code> with a JSON-RPC <code>initialize</code> and no credential answered <strong>401</strong> with <code>content-type: application/problem+json</code>, a scope-bearing challenge and a complete body to bootstrap from:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm=&quot;OAuth&quot;,
-  resource_metadata=&quot;https://mcp.kaptionai.com/.well-known/oauth-protected-resource/mcp&quot;,
-  scope=&quot;kaption:access&quot;
-{&quot;error&quot;:&quot;invalid_request&quot;,&quot;error_description&quot;:&quot;Missing bearer token. Authorize via OAuth using the resource metadata URL.&quot;,
- &quot;resource_metadata&quot;:&quot;https://mcp.kaptionai.com/.well-known/oauth-protected-resource/mcp&quot;,
- &quot;type&quot;:&quot;https://mcp.kaptionai.com/docs/api#errors-authentication_required&quot;,&quot;status&quot;:401,&quot;code&quot;:&quot;authentication_required&quot;}
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer realm="OAuth",
+  resource_metadata="https://mcp.kaptionai.com/.well-known/oauth-protected-resource/mcp",
+  scope="kaption:access"
+{"error":"invalid_request","error_description":"Missing bearer token. Authorize via OAuth using the resource metadata URL.",
+ "resource_metadata":"https://mcp.kaptionai.com/.well-known/oauth-protected-resource/mcp",
+ "type":"https://mcp.kaptionai.com/docs/api#errors-authentication_required","status":401,"code":"authentication_required"}
 </code></pre></div>
 <p>The protected-resource document at that path answered <strong>200</strong> naming the resource <code>https://mcp.kaptionai.com/mcp</code>, the authorization server <code>https://mcp.kaptionai.com</code>, the one scope <code>kaption:access</code>, <code>bearer_methods_supported: ["header"]</code> and <code>resource_name: "Kaption AI"</code>.</p>
 <p>The authorization-server document answered <strong>200</strong> with authorization code plus refresh-token grants, PKCE <strong>S256</strong> only, a dynamic <strong>registration</strong> endpoint, a revocation endpoint sharing the <code>/token</code> path, <code>token_endpoint_auth_methods_supported</code> of <code>client_secret_basic</code>, <code>client_secret_post</code> and <code>none</code>, <code>authorization_response_iss_parameter_supported: true</code> and <code>client_id_metadata_document_supported: false</code>. That is a complete flow - a client can register, authorise, refresh and revoke without a support ticket.</p>

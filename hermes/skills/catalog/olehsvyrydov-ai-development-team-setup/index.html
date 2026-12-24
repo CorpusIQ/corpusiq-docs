@@ -15136,12 +15136,12 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>As a Claude Code plugin, declare it per project in <code>.claude/settings.json</code>:</p>
 <div class="highlight"><pre><span></span><code>{
-  &quot;extraKnownMarketplaces&quot;: {
-    &quot;aidevteam&quot;: {
-      &quot;source&quot;: { &quot;source&quot;: &quot;github&quot;, &quot;repo&quot;: &quot;olehsvyrydov/AI-development-team&quot; }
+  "extraKnownMarketplaces": {
+    "aidevteam": {
+      "source": { "source": "github", "repo": "olehsvyrydov/AI-development-team" }
     }
   },
-  &quot;enabledPlugins&quot;: { &quot;ai-dev-team@aidevteam&quot;: true }
+  "enabledPlugins": { "ai-dev-team@aidevteam": true }
 }
 </code></pre></div>
 <p>Trust the directory when prompted; verify with <code>claude plugin details ai-dev-team</code>. Skills arrive namespaced (<code>ai-dev-team:arch</code>) with short aliases (<code>/arch</code>) intact.</p>

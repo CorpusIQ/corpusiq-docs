@@ -15154,7 +15154,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>For the Python SDK skills, install the package and set your API key:</p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>scrapfly-sdk
-<span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPFLY_API_KEY</span><span class="o">=</span><span class="s2">&quot;scp-live-...&quot;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">SCRAPFLY_API_KEY</span><span class="o">=</span><span class="s2">"scp-live-..."</span>
 </code></pre></div>
 <p>For the other-language SDK skills and the CLI skill, install the matching package or the CLI:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>scrapfly-sdk
@@ -15277,7 +15277,7 @@ curl<span class="w"> </span>-fsSL<span class="w"> </span>https://scrapfly.io/scr
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in the agent skills directory, then probe one shipped SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-l<span class="w"> </span>.claude/skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/scrapfly/skills/main/plugin/skills/scrapfly-scraper/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/scrapfly/skills/main/plugin/skills/scrapfly-scraper/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 12, 2026) - re-check the security pages on skills.sh before production use:</p>
