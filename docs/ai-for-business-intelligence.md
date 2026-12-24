@@ -4,7 +4,7 @@ description: "How AI transforms business intelligence: query every tool in plain
 url: /docs/ai-for-business-intelligence
 h1: 'AI for Business Intelligence: From Dashboards to Conversations'
 category: Business Use Cases
-last_updated: '2026-11-07'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-business-intelligence
 keywords:
@@ -138,7 +138,7 @@ A: No - it amplifies them. AI handles routine queries, freeing analysts to focus
 A: CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
 
 **Q: What if my data sources don't have APIs?**
-A: CorpusIQ supports 40+ pre-built connectors. If a source isn't available, database connectors (PostgreSQL, MSSQL, MongoDB) and file storage connectors (Google Drive, OneDrive, SharePoint) provide alternative access paths.
+A: CorpusIQ supports 40+ pre-built connectors. If a source isn't available, database connectors (PostgreSQL, MSSQL) and file storage connectors (Google Drive, OneDrive, SharePoint) provide alternative access paths.
 
 **Q: Can I define custom metrics that span multiple sources?**
 A: Yes. CorpusIQ's metric specs let you define canonical calculations (MRR, CAC, etc.) that pull from multiple data sources with a single query.

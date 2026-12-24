@@ -3,7 +3,7 @@ title: "Connect Slack to Perplexity via MCP"
 description: "Connect Slack to Perplexity through CorpusIQ MCP. Ask what was decided, who owns the action and where a thread stalled, with cited answers from your workspace."
 category: Perplexity Integrations
 tags: ["connect Slack to Perplexity", "Slack Perplexity integration", "MCP Slack connector", "Slack data to AI", "ask Slack in plain English", "CorpusIQ MCP"]
-last_updated: "2026-11-15"
+last_updated: "2026-12-24"
 canonical: "https://www.corpusiq.io/docs/connect-slack-to-perplexity"
 robots: "index,follow"
 ---
@@ -80,7 +80,7 @@ A workspace owner may need to approve the app for the workspace before the grant
 
 **Cross-source**
 
-- "Which Slack decisions match the Jira tickets that are still blocked?" (requires the Jira connector)
+- "Which Slack decisions match the Notion pages where the project plan lives?" (requires the Notion connector)
 - "Compare what the sales channel said about pipeline this month with the HubSpot figures." (requires the HubSpot connector)
 - "Did the traffic spike GA4 recorded come up in Slack, and in which channel?" (requires the Google Analytics connector)
 

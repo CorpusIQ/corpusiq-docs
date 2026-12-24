@@ -1,11 +1,11 @@
 ---
 title: "AI for Financial Analysis - CorpusIQ Docs"
-description: "Transform financial analysis with AI. Query QuickBooks, Stripe, and NetSuite in natural language."
+description: "Transform financial analysis with AI. Query QuickBooks, Stripe, and Odoo in natural language."
 
 url: /docs/ai-for-financial-analysis
 h1: 'AI for Financial Analysis: Real-Time Finance Intelligence'
 category: Business Use Cases
-last_updated: '2026-11-19'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-financial-analysis
 keywords:
@@ -37,7 +37,7 @@ Imagine asking "What's our gross margin by product line for the last 6 months?" 
 
 **Instant Financial Answers**
 
-The most immediate impact AI brings to finance is speed. Questions that previously required pulling reports from QuickBooks or NetSuite, exporting to Excel, and manually calculating metrics can now be answered in seconds through natural language. "What was our net income for Q2?", "Show me our AR aging summary", "What's our working capital ratio?" - all answered instantly from live data.
+The most immediate impact AI brings to finance is speed. Questions that previously required pulling reports from QuickBooks or Odoo, exporting to Excel, and manually calculating metrics can now be answered in seconds through natural language. "What was our net income for Q2?", "Show me our AR aging summary", "What's our working capital ratio?" - all answered instantly from live data.
 
 **Automated Variance Analysis**
 
@@ -61,8 +61,8 @@ CorpusIQ connects AI to your financial systems through the Model Context Protoco
 
 - **QuickBooks integration:** P&L, balance sheet, invoices, AR/AP aging, customer/vendor data - all queryable in natural language.
 - **Stripe integration:** Charges, subscriptions, MRR, refunds, disputes, payouts, balance - your payment data becomes conversational.
-- **NetSuite integration:** Enterprise ERP data - financials, inventory, orders, procurement - accessible through AI.
-- **Cross-source correlation:** Compare QuickBooks to Stripe, NetSuite to Salesforce, Shopify to your accounting system - all in one conversation.
+- **Odoo integration:** ERP data - financials, inventory, orders, procurement - accessible through AI.
+- **Cross-source correlation:** Compare QuickBooks to Stripe, Odoo to Salesforce, Shopify to your accounting system - all in one conversation.
 - **Operation-level safety:** Retrieval tools are marked read-only; write-capable connector and control-plane tools are separately named and annotated.
 
 ## Example Financial Analysis Queries
@@ -95,7 +95,7 @@ CorpusIQ connects AI to your financial systems through the Model Context Protoco
 
 ## Implementation Steps
 
-1. **Connect your financial systems** to CorpusIQ - QuickBooks, Stripe, NetSuite, or your database.
+1. **Connect your financial systems** to CorpusIQ - QuickBooks, Stripe, Odoo, or your database.
 2. **Define your key metrics** using CorpusIQ's metric specs (MRR, ARR, gross margin, CAC, burn rate).
 3. **Start asking questions** in natural language through Claude or ChatGPT.
 4. **Integrate into financial workflows** - month-end close, board preparation, investor updates, budget reviews.
@@ -129,7 +129,7 @@ A: Upload spreadsheets and financial models to Google Drive, OneDrive, or ShareP
 
 - [Connect QuickBooks to Claude](/connect/quickbooks-with-claude) - Financial data in AI.
 - [Connect Stripe to Claude](/connect/stripe-with-claude) - Payment analytics.
-- [Connect NetSuite to Claude](/connectors) - Enterprise ERP.
+- [Connect Odoo to Claude](/connectors) - ERP data.
 - [AI for Executive Reporting](https://www.corpusiq.io/private-ai-for-business) - Board-ready intelligence.
 - [AI for Forecasting](https://www.corpusiq.io/private-ai-for-business) - Predictive finance.
 - [AI for Compliance](https://www.corpusiq.io/private-ai-for-business) - Financial compliance.

@@ -4,7 +4,7 @@ description: "Transform compliance operations with AI. Query records, policies, 
 url: /docs/ai-for-compliance
 h1: 'AI for Compliance: Real-Time Regulatory Intelligence'
 category: Business Use Cases
-last_updated: '2026-11-07'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-compliance
 keywords:
@@ -56,7 +56,7 @@ When an auditor asks "Show me the approval chain for this transaction," finding 
 
 ## How CorpusIQ MCP Enables Compliance
 
-- **Financial systems:** QuickBooks, NetSuite, Stripe - transaction records, approval workflows, financial controls.
+- **Financial systems:** QuickBooks, Odoo, Stripe - transaction records, approval workflows, financial controls.
 - **Document repositories:** SharePoint, Google Drive, OneDrive - policies, procedures, contracts, evidence.
 - **Communication:** Slack, Gmail, Outlook - decision records, approval communications, audit trail.
 - **CRM:** Salesforce, HubSpot - customer data handling, consent records, data subject requests.
@@ -118,7 +118,7 @@ A: No. AI provides data and analysis to support compliance decisions, but compli
 ## Internal Links
 
 - [Connect QuickBooks to Claude](/connect/quickbooks-with-claude)
-- [Connect NetSuite to Claude](/connectors)
+- [Connect Odoo to Claude](/connectors)
 - [Connect SharePoint to Claude](/connectors)
 - [AI for Audit Readiness](https://www.corpusiq.io/private-ai-for-business)
 - [AI for Financial Analysis](https://www.corpusiq.io/private-ai-for-business)

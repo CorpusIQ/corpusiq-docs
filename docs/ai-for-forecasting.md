@@ -4,7 +4,7 @@ description: "Transform business forecasting with AI. Combine historical data, p
 url: /docs/ai-for-forecasting
 h1: 'AI for Forecasting: Predictive Intelligence from Live Data'
 category: Business Use Cases
-last_updated: '2026-11-07'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-forecasting
 keywords:
@@ -57,7 +57,7 @@ Instead of quarterly or monthly forecast cycles, AI enables continuous forecasti
 ## How CorpusIQ MCP Enables AI Forecasting
 
 - **CRM:** Salesforce, HubSpot - pipeline, historical close rates, deal velocity, seasonality.
-- **Financial:** QuickBooks, NetSuite, Stripe - historical revenue, expenses, cash flow.
+- **Financial:** QuickBooks, Odoo, Stripe - historical revenue, expenses, cash flow.
 - **Marketing:** Google Ads, Facebook Ads - spend trends, conversion trends, CAC trends.
 - **Operations:** Monday.com, inventory data, supply chain - demand signals, lead times.
 - **Database connectors:** Access to data warehouses and custom data for advanced forecasting models.

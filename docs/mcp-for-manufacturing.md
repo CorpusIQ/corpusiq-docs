@@ -3,7 +3,7 @@ title: "MCP for Manufacturing: AI Access to Production Data"
 description: "How manufacturers use MCP servers to connect production, inventory, quality, and cost data to ChatGPT and Claude, read-only and source-cited."
 category: MCP Education
 tags: ["MCP for manufacturing", "manufacturing AI analytics", "AI for production teams", "connect ERP data to ChatGPT", "production KPI reporting", "quality data insights"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/mcp-for-manufacturing
 robots: index,follow
 ---
@@ -65,7 +65,7 @@ The supplier-to-defect question is the one that changes purchasing decisions, an
 CorpusIQ is the connector layer between the systems you already run and the AI assistant your team already uses. Retrieval is read-only and cited, and nobody at CorpusIQ can access your accounts.
 
 - **ERP.** Connect Odoo for products, inventory, sale orders, purchase data, and projects in one place.
-- **Production and quality systems.** Where a manufacturing execution, quality, or warehouse system exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, or Azure Cosmos DB.
+- **Production and quality systems.** Where a manufacturing execution, quality, or warehouse system exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, or Azure Cosmos DB.
 - **Finance.** Connect QuickBooks for cost of goods, invoices, and vendor spend.
 - **Registers and plans.** Connect Airtable, Google Sheets, or Excel-based plans held in OneDrive for schedules and inspection logs.
 - **Documents.** Connect Google Drive or OneDrive for drawings, specifications, and supplier terms.

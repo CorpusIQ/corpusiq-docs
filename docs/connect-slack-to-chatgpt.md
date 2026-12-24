@@ -3,7 +3,7 @@ title: "Connect Slack to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Slack account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: ChatGPT Integrations
 tags: ["connect Slack to ChatGPT", "Slack ChatGPT integration", "MCP Slack connector", "Slack data to ChatGPT", "AI for Slack", "CorpusIQ MCP"]
-last_updated: "2026-11-15"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-slack-to-chatgpt
 robots: index,follow
 ---
@@ -45,7 +45,7 @@ Public channels and their metadata. Messages (in public channels and private cha
 <details>
 <summary><strong>Can ChatGPT combine Slack data with data from other tools?</strong></summary>
 
-Yes - and this is where MCP creates workflows that isolated Slack search cannot. "Show me Slack discussions about Customer X and cross-reference with HubSpot deal data" combines communication with CRM. "What Slack decisions were made about projects that have overdue Jira issues?" spans communication and project management. "Summarize this week's Slack activity about our product launch and compare with GA4 traffic data" crosses communication with analytics. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) connects team conversations to business data.
+Yes - and this is where MCP creates workflows that isolated Slack search cannot. "Show me Slack discussions about Customer X and cross-reference with HubSpot deal data" combines communication with CRM. "What Slack decisions were made about projects that have overdue Monday.com items?" spans communication and project management. "Summarize this week's Slack activity about our product launch and compare with GA4 traffic data" crosses communication with analytics. The cross-source capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md) connects team conversations to business data.
 </details>
 
 <details>
@@ -118,7 +118,7 @@ No Slack search syntax to learn. No scrolling through message history. No manual
 
 ### Cross-Functional Context
 
-"Show me Slack discussions about the Q3 product launch alongside the corresponding Jira epic status." Product managers connect team communication with development progress.
+"Show me Slack discussions about the Q3 product launch alongside the corresponding Monday.com board status." Product managers connect team communication with project progress.
 
 ### Customer Context
 
@@ -166,7 +166,7 @@ Under 5 minutes from signup to Slack answers in ChatGPT.
 - [Connect Outlook to ChatGPT](connect-outlook-to-chatgpt.md) - Microsoft email in ChatGPT
 - [Connect Notion to ChatGPT](connect-notion-to-chatgpt.md) - documentation in ChatGPT
 - [Connect Slack to Perplexity](connect-slack-to-perplexity.md) - decisions and open threads with market context
-- [Connect Jira to ChatGPT](connect-jira-to-chatgpt.md) - development tracking in ChatGPT
+- [Connect Jira to ChatGPT](connect-jira-to-chatgpt.md) - development tracking in ChatGPT (planned, not live yet)
 - [Connect HubSpot to ChatGPT](connect-hubspot-to-chatgpt.md) - CRM data in ChatGPT
 - [ChatGPT Integration Overview](chatgpt-integration.md) - the full integration
 - [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - why MCP wins

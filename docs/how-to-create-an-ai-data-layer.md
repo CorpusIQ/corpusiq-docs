@@ -9,7 +9,7 @@ category: "How-To Guide"
 tags: ["ai-data-layer", "mcp-architecture", "data-fabric", "ai-infrastructure"]
 canonical: "https://www.corpusiq.io/docs/how-to-create-an-ai-data-layer/"
 robots: "index,follow"
-last_updated: "2026-11-07"
+last_updated: "2026-12-24"
 ---
 
 # How to Create an AI Data Layer
@@ -63,7 +63,7 @@ List every system that contains business data your AI should access:
 | **Marketing** | Google Ads, Meta Ads, Klaviyo | Spend, impressions, clicks, conversions |
 | **Communication** | Gmail, Outlook, Slack | Messages, threads, channels |
 | **Documents** | Google Drive, OneDrive, Notion | Files, spreadsheets, documentation |
-| **Databases** | PostgreSQL, MSSQL, MongoDB | Custom application data |
+| **Databases** | PostgreSQL, MSSQL, Cosmos DB | Custom application data |
 
 ### Step 2: Prioritize by Value
 
@@ -161,7 +161,7 @@ A: A data warehouse stores copies for analytics. A direct-query AI data layer us
 A: For formal BI reporting, historical analysis, and ML - yes. For AI-powered business queries - the AI data layer may be sufficient.
 
 **Q: Can I add custom data sources?**  
-A: CorpusIQ supports custom database connections (PostgreSQL, MSSQL, MongoDB). For unsupported APIs, request a new connector or use the database connector as a bridge.
+A: CorpusIQ supports custom database connections (PostgreSQL, MSSQL, Cosmos DB). For unsupported APIs, request a new connector or use the database connector as a bridge.
 
 **Q: How do I handle data that changes frequently?**  
 A: The AI data layer queries live sources, so changes are reflected immediately. No sync lag, no stale data.

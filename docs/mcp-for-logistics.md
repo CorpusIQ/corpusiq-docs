@@ -3,7 +3,7 @@ title: "MCP for Logistics: AI Access to Shipment and Cost Data"
 description: "How logistics teams use MCP servers to connect shipment, carrier, inventory, and cost data to ChatGPT and Claude, read-only and source-cited."
 category: MCP Education
 tags: ["MCP for logistics", "logistics AI analytics", "AI for supply chain", "connect logistics data to ChatGPT", "freight cost analysis", "shipment exception tracking"]
-last_updated: "2026-11-01"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/mcp-for-logistics
 robots: index,follow
 ---
@@ -73,7 +73,7 @@ CorpusIQ is the connector layer between the systems you already run and the AI a
 - **Orders and fulfilment.** Connect Shopify, Amazon Seller Central, eBay, or Etsy for order and fulfilment data.
 - **Financial cost.** Connect QuickBooks for freight, supplier invoices, and cost of goods.
 - **Rate cards and planning sheets.** Connect Google Sheets or Airtable for rate cards, lane plans, and exception logs.
-- **Warehouse and transport systems.** Where a WMS or TMS exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, or Azure Cosmos DB.
+- **Warehouse and transport systems.** Where a WMS or TMS exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, or Azure Cosmos DB.
 - **Documents.** Connect Google Drive or OneDrive for packing specs, contracts, and supplier terms.
 - **Communication.** Connect Slack or email for the promise made and the exception raised.
 
@@ -82,7 +82,7 @@ CorpusIQ is the connector layer between the systems you already run and the AI a
 <details>
 <summary><strong>Our TMS has no MCP connector. Is this still usable?</strong></summary>
 
-Often yes. If the system exposes PostgreSQL, SQL Server, MySQL, MongoDB, or Cosmos DB, the database bridge reaches it with read-only queries. CorpusIQ also builds custom connectors, so a system with an API is a scoped project rather than a dead end.
+Often yes. If the system exposes PostgreSQL, SQL Server, or Cosmos DB, the database bridge reaches it with read-only queries. CorpusIQ also builds custom connectors, so a system with an API is a scoped project rather than a dead end.
 
 </details>
 

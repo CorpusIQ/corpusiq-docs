@@ -4,7 +4,7 @@ description: "Transform audit preparation with AI. Query financial records, poli
 url: /docs/ai-for-audit-readiness
 h1: 'AI for Audit Readiness: Always Prepared, Never Scrambling'
 category: Business Use Cases
-last_updated: '2026-11-07'
+last_updated: '2026-12-24'
 author: CorpusIQ
 canonical: https://www.corpusiq.io/docs/ai-for-audit-readiness
 keywords:
@@ -56,7 +56,7 @@ Many audit controls can be tested through data: "Verify that no user has both th
 
 ## How CorpusIQ MCP Enables Audit Readiness
 
-- **Financial:** QuickBooks, NetSuite, Stripe - transaction populations, approval records, financial reports.
+- **Financial:** QuickBooks, Odoo, Stripe - transaction populations, approval records, financial reports.
 - **Documents:** SharePoint, Google Drive - control documentation, policies, evidence files.
 - **CRM:** Salesforce, HubSpot - revenue recognition evidence, contract records.
 - **Communication:** Slack, email - approval communications, decision records.
@@ -118,7 +118,7 @@ A: All data is pulled from live systems via read-only API connections. Evidence 
 ## Internal Links
 
 - [Connect QuickBooks to Claude](/connect/quickbooks-with-claude)
-- [Connect NetSuite to Claude](/connectors)
+- [Connect Odoo to Claude](/connectors)
 - [Connect SharePoint to Claude](/connectors)
 - [AI for Compliance](https://www.corpusiq.io/private-ai-for-business)
 - [AI for Financial Analysis](https://www.corpusiq.io/private-ai-for-business)

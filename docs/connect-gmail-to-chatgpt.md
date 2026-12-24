@@ -3,7 +3,7 @@ title: "Connect Gmail to ChatGPT via MCP - Live Data, No Code"
 description: "Connect your Gmail account to ChatGPT through CorpusIQ MCP. Ask plain-language questions and get real-time, source-cited answers."
 category: ChatGPT Integrations
 tags: ["connect Gmail to ChatGPT", "Gmail ChatGPT integration", "MCP Gmail connector", "Gmail data to ChatGPT", "AI for Gmail", "CorpusIQ MCP"]
-last_updated: "2026-11-15"
+last_updated: "2026-12-24"
 canonical: https://www.corpusiq.io/docs/connect-gmail-to-chatgpt
 robots: index,follow
 ---
@@ -63,7 +63,7 @@ Yes. "Extract all dates, amounts, and vendor names from the invoices in my inbox
 <details>
 <summary><strong>Can ChatGPT combine Gmail data with other business tools?</strong></summary>
 
-Absolutely - this is where MCP transforms email from an isolated communication tool to a connected business intelligence source. "Show me Gmail conversations with customers who have open HubSpot deals." "Find vendor emails about invoices that match overdue QuickBooks bills." "Search for client feedback emails and cross-reference with their recent Shopify orders." "What internal Gmail discussions reference the Jira issues that are blocking the current sprint?" Email becomes connected to your CRM, financials, ecommerce, and project tools. This cross-source capability is unique to [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
+Absolutely - this is where MCP transforms email from an isolated communication tool to a connected business intelligence source. "Show me Gmail conversations with customers who have open HubSpot deals." "Find vendor emails about invoices that match overdue QuickBooks bills." "Search for client feedback emails and cross-reference with their recent Shopify orders." "What internal Gmail discussions reference the Monday.com items that are blocking the current sprint?" Email becomes connected to your CRM, financials, ecommerce, and project tools. This cross-source capability is unique to [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
 </details>
 
 <details>
@@ -122,7 +122,7 @@ No Gmail search syntax required. No inbox scrolling. No manual thread reading.
 
 ### Cross-Source Intelligence
 
-"Find emails from HubSpot deal contacts and show me their current deal status." "Show me customer emails about refunds and cross-reference with Stripe refund data." "What email discussions reference the Jira issues in the current sprint?" Email connected to your business data stack.
+"Find emails from HubSpot deal contacts and show me their current deal status." "Show me customer emails about refunds and cross-reference with Stripe refund data." "What email discussions reference the Monday.com items in the current sprint?" Email connected to your business data stack.
 
 ## Security: Read-Only by Google Scope Design
 
