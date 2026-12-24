@@ -16,7 +16,7 @@ Track every Hermes Agent release. New versions are auto-detected and documented 
 
 | Version | Date | Name | Highlights |
 |---------|------|------|------------|
-| [v1.1.0](/hermes/changelog/v1.1.0) | December 23, 2026 | Patch Release | | Platform | Installer | |
+| [v1.1.0](/hermes/changelog/v1.1.0) | December 23, 2026 | Patch Release | The Marquee Release: v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose. |
 | [v1.0.8](/hermes/changelog/v1.0.8) | December 19, 2026 | Patch Release | This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. |
 | [v1.0.7](/hermes/changelog/v1.0.7) | December 17, 2026 | Patch Release | Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
 | [v1.0.6](/hermes/changelog/v1.0.6) | December 16, 2026 | Patch Release | Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process takes over. |

@@ -401,7 +401,7 @@ Also: Andrii Hermak, Ko Vial, lisp, MeshChiefOfficial, Nick Hodulik.
 
 ### What changed in Hermes Agent v1.1.0?
 
-| Platform | Installer |
+The Marquee Release: v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose.
 
 ### When was Hermes Agent v1.1.0 released?
 
