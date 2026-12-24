@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-23"
+last_updated: "2026-12-24"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 23, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 24, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 24, 2026 - Night (0 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
+
+Fired on the **03:00 MST** tick six hours after the **21:00 MST** evening capture (**04:01Z**). `/sitemap.xml` still names **23** maps and **21** are server-bearing (nineteen shards, priority and remote); all answered **200** and all **21** came back **byte-identical** to the 04:01Z capture. Shard `<loc>` rows **51,375** (plus priority **236** and remote **15**), every per-map distinct count unchanged, and the union reads **36,228 keys on both captures** - **0 additions, 0 removals**. `lastmod` **48,111** rows, newest **2026-12-24T03:18:04Z**, **0** rows at or after the **04:01Z** cutoff. The **mcp.so** `/feed` served the same **30** card stamps (**0** in, **0** out). The queue ran **#10599-#10604**, **six** filings, and two were driven to guides: **ExhibitView Legaltech Intelligence #10599** and **SeamTrip #10604**.
+
+- [ExhibitView Legaltech Intelligence MCP - Deals and Events](/hermes/mcp/servers/external/exhibitview-legaltech-intelligence-mcp/) - **seven keyless tools and five prompts over a sourced legaltech deals and events database: funding rounds and acquisitions from 2026, legal and legaltech conferences through 2027, every record carrying its source links.** Measured: keyless `initialize` **200** on **2025-06-18** as `exhibitview-legaltech-deals` **0.3.0**, **7** tools, **5** prompts; `search_transactions` "AI contract review startups acquired" returned Legly acquired by Oneflow AB 2026-12-17 (price about SEK 19.6M in the notes, structured amount null); `resolve_company` harvey.ai returned Harvey with 8 ids; `get_company_history` 4 reviewed and 4 pending hidden; `summarize_activity` 1 unique deal with subtotals withheld; `search_events` 77 matches, 8 undated hidden; `get_event` DRI 2027 record with `review_status: supplied_unverified`; deals `2026-12-22.6` covers 2026-01-01 to 2026-12-22 and `exhaustive: false`; registry io.github.exhibitview-net/legaltech-intelligence 0.3.0; filing #10599.
+- [SeamTrip MCP - Asia Trip Planner With Timetables](/hermes/mcp/servers/external/seamtrip-mcp/) - **seven keyless tools that plan door-to-door trips in 17 Asian countries: routes with typical times and prices, a connection checker after a flight lands, place guides and partner booking links.** Measured: keyless `initialize` **200** on **2025-06-18** as `seamtrip` **1.2.0**, **7** tools; `list_countries` 17 countries, 104 destinations; `get_route_options` Bangkok to Koh Tao 5 options from **930 THB** overnight to **5,320 THB** fastest, `times_confirmed_with_operator: false`; `check_connection` BKK 14:30 to Koh Tao `not_today`, 0 onward ways, next-morning plan B at 4,950 THB; `plan_trip` 9-night plan with Thong Lo stay area at 1,900 THB and a warning that stops add to 7 nights; `destination_guide`, `list_destinations`, `booking_links` driven; `data_note` states partner commission and no booking; registry com.seamtrip/mcp 1.2.0; filing #10604.
+
+**Also held, with the shelf named.** **4 queue filings**: LiveFaceSwapAI #10600 (consumer face-swap shelf; keyless **200**, **4** tools), GuardVibe #10601 (a listing-update request to mcp.so, not a new submission; no catalogue entry), video-lite #10602 (local stdio Node ffmpeg wrapper, registry io.github.zzhjjd100-dot/video-lite 0.1.0; video-processing shelf beside Muxara; the same author's plugins were held on the previous pass) and SaveSlot #10603 (agent memory and structured-state shelf, saturated; OAuth **401** with a protected-resource pointer listing five `saveslot.*` scopes). **0 directory additions and 0 feed cards**: the flat canonical is proven three ways - byte-identical maps, an identical key set, and zero `lastmod` rows after the cutoff.
 
 ## 🆕 December 23, 2026 - Evening (477 Directory Additions, 0 Removed, 1 Feed Card, 4 Guides)
 
