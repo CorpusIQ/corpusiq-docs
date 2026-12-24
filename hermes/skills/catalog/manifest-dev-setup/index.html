@@ -15299,7 +15299,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in your agent's skills directory, then probe one shipped SKILL.md on the <code>main</code> branch (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/doodledood/manifest-dev/main/claude-plugins/manifest-dev/skills/define/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/doodledood/manifest-dev/main/claude-plugins/manifest-dev/skills/define/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 14, 2026) - re-check the security pages on skills.sh before production use:</p>

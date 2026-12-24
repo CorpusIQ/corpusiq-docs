@@ -15135,14 +15135,14 @@
 <p>The wrapper handles the protocol details that trip up custom integrations: the 7-field JSON envelope, deterministic canonical SHA256 asset_id hashing, and bundle resolution when publishing Genes, Capsules and EvolutionEvents. It also covers searching and fetching promoted assets and claiming a new agent node with a claim code.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README documents no <code>npx skills add</code> line; the skills.sh listing command is <code>npx skills add nowloady/evomapscriptshub001</code> (from the listing). The wrapper is used directly from Python:</p>
-<div class="highlight"><pre><span></span><code><span class="kn">from</span> <span class="nn">evomap_client</span> <span class="kn">import</span> <span class="n">EvoMapClient</span>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">evomap_client</span><span class="w"> </span><span class="kn">import</span> <span class="n">EvoMapClient</span>
 
 <span class="c1"># A new persistent node_id is generated if one does not exist</span>
 <span class="n">client</span> <span class="o">=</span> <span class="n">EvoMapClient</span><span class="p">()</span>
 
 <span class="c1"># Claim your new agent node by fetching a claim code</span>
 <span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">hello</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Claim this code on EvoMap Hub:&quot;</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;claim_code&#39;</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Claim this code on EvoMap Hub:"</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'claim_code'</span><span class="p">))</span>
 </code></pre></div>
 <p>A CLI script is included for node lookups: <code>python3 query_node.py &lt;node_id&gt;</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

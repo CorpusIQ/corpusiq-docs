@@ -15216,7 +15216,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 <p>Confirm the skills landed in the agent skills directory after install, then probe one SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.claude/skills/
 
-curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/melvynx/aiblueprint/main/agents-config/skills/apex/SKILL.md
+curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/melvynx/aiblueprint/main/agents-config/skills/apex/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified Dec 12, 2026) - re-check the security pages on skills.sh before production use:</p>

@@ -15138,9 +15138,9 @@
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/citypaul/.dotfiles.git<span class="w"> </span>citypaul-dotfiles
 <span class="nb">cd</span><span class="w"> </span>citypaul-dotfiles
 <span class="nv">INSTALLER_REF</span><span class="o">=</span><span class="k">$(</span>git<span class="w"> </span>rev-parse<span class="w"> </span>HEAD<span class="k">)</span>
-git<span class="w"> </span>switch<span class="w"> </span>--detach<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$INSTALLER_REF</span><span class="s2">&quot;</span>
+git<span class="w"> </span>switch<span class="w"> </span>--detach<span class="w"> </span><span class="s2">"</span><span class="nv">$INSTALLER_REF</span><span class="s2">"</span>
 less<span class="w"> </span>install-claude.sh
-./install-claude.sh<span class="w"> </span>--version<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$INSTALLER_REF</span><span class="s2">&quot;</span>
+./install-claude.sh<span class="w"> </span>--version<span class="w"> </span><span class="s2">"</span><span class="nv">$INSTALLER_REF</span><span class="s2">"</span>
 </code></pre></div>
 <p><code>./install-claude.sh --skills-only</code> installs just the skills via skills.sh; <code>--claude-only</code> installs only CLAUDE.md; and <code>--agent codex --agent cursor</code> (repeatable) adds other targets alongside the default <code>claude-code</code>. The installer requires Node.js for the <code>npx</code> skills step.</p>
 <p>The README carries no bare <code>npx skills add</code> line; the skills.sh listing command is:</p>

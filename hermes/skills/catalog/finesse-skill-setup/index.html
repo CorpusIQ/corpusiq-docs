@@ -15135,7 +15135,7 @@
 <p>It routes every request into one of four registers - brand, product, commerce, or h5 - before doing anything, then turns three dials (SOUL, SPECTACLE, DENSITY), lays a premium physics layer (grain, vignette, type-weight tension, OKLCH color), and runs an anti-cheap blacklist plus a preflight self-check before delivering. A local detector, scripts/detect.mjs, mechanically scans for slop and for things claimed but not done.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/mouse-lin/finesse-skill
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/mouse-lin/finesse-skill<span class="w"> </span>--skill<span class="w"> </span><span class="s2">&quot;finesse-ui&quot;</span>
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/mouse-lin/finesse-skill<span class="w"> </span>--skill<span class="w"> </span><span class="s2">"finesse-ui"</span>
 </code></pre></div>
 <p>Claude Code reads the .claude-plugin/ plugin.json. Trae, CodeBuddy, and Doubao use copied mirrors of skills/finesse-ui/; Cursor reads .cursor/rules/finesse-ui.mdc; Codex reads AGENTS.md; Copilot reads .github/copilot-instructions.md.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15191,7 +15191,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/mouse-lin/finesse-skill/main/skills/finesse-ui/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}&quot;</span><span class="w"> </span>https://skills.sh/mouse-lin/finesse-skill
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}"</span><span class="w"> </span>https://skills.sh/mouse-lin/finesse-skill
 </code></pre></div>
 <p>The SKILL.md and the skills.sh source page both resolve (both return 200).</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

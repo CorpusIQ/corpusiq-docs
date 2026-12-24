@@ -15132,13 +15132,13 @@
 <strong>Category:</strong> Coding-agent workflows, code review and verification
 <strong>Quality Tier:</strong> 🟡 Yellow. 20 of 53 sampled skills, 3 scanners each: 57 Pass, 3 Warn, 0 Fail.</p>
 <p>pstack is a portable adaptation of Cursor's pstack plugin for Codex, Claude Code and OpenCode, published by painhardcore. The distribution ships 53 skills, 19 playbooks and host-specific agent definitions, with Cursor-only workflows intentionally omitted.</p>
-<p>Coverage spans delegation workflows (arena, swarm, interrogate), coding and review (tdd, blast-radius, architect, technical-writing), and a large set of principle-<em> rules that those workflows load. The top listings are unslop (215 installs), blast-radius (209) and why (207), with a long tail of principle-</em> rules below them.</p>
+<p>Coverage spans delegation workflows (arena, swarm, interrogate), coding and review (tdd, blast-radius, architect, technical-writing), and a large set of principle-* rules that those workflows load. The top listings are unslop (215 installs), blast-radius (209) and why (207), with a long tail of principle-* rules below them.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the whole repository with the skills CLI:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>painhardcore/pstack<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>painhardcore/pstack<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
 </code></pre></div>
 <p>Or pin a release tag:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>painhardcore/pstack@v1.2.1<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>painhardcore/pstack@v1.2.1<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
 </code></pre></div>
 <p>Pick your agent at the prompt, or pass <code>-a claude-code</code>, <code>-a codex</code> and so on; add <code>-g</code> to install for all projects. Codex users can instead run <code>codex plugin marketplace add painhardcore/pstack</code> then <code>codex plugin add pstack@pstack</code>; Claude Code users use the <code>/plugin marketplace add painhardcore/pstack</code> and <code>/plugin install pstack@pstack</code> slash commands.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

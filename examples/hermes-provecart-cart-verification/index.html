@@ -15191,9 +15191,9 @@
 <p>Merge the following entry with the existing <code>mcp_servers</code> mapping in Hermes <code>config.yaml</code>. Keep any existing CorpusIQ configuration separate. The dedicated endpoint exposes the three transaction tools.</p>
 <div class="highlight"><pre><span></span><code><span class="nt">mcp_servers</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">provecart</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://api.provecart.com/mcp/provecart&quot;</span>
+<span class="w">    </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="s">"https://api.provecart.com/mcp/provecart"</span>
 <span class="w">    </span><span class="nt">headers</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">X-API-Key</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;${PROVECART_API_KEY}&quot;</span>
+<span class="w">      </span><span class="nt">X-API-Key</span><span class="p">:</span><span class="w"> </span><span class="s">"${PROVECART_API_KEY}"</span>
 <span class="w">    </span><span class="nt">tools</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">include</span><span class="p">:</span>
 <span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provecart_check_order</span>
@@ -15212,40 +15212,40 @@
 <h2 id="exercise-two-synthetic-cases-without-an-llm">Exercise two synthetic cases without an LLM<a class="headerlink" href="#exercise-two-synthetic-cases-without-an-llm" title="Anchor link to this section">&para;</a></h2>
 <p>The standalone Python example below uses MCP 2.3.0, the version pinned by the Hermes Agent source on December 20, 2026. It uses an existing authorized trial key and consumes two verification checks. It does not enroll an agent, initiate a purchase, call CorpusIQ, or call a model provider. Use an isolated Python 3.12 virtual environment with <code>mcp==2.3.0</code> installed, and supply the existing key through the process environment. You can also do this in an existing compatible environment.</p>
 <p>Save as <code>verify_cart_example.py</code>.</p>
-<div class="highlight"><pre><span></span><code><span class="sd">&quot;&quot;&quot;Synthetic ProveCart MCP check; requires an existing authorized trial key.&quot;&quot;&quot;</span>
-<span class="kn">import</span> <span class="nn">asyncio</span>
-<span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
-<span class="kn">import</span> <span class="nn">json</span>
-<span class="kn">import</span> <span class="nn">os</span>
+<div class="highlight"><pre><span></span><code><span class="sd">"""Synthetic ProveCart MCP check; requires an existing authorized trial key."""</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 
-<span class="kn">from</span> <span class="nn">mcp</span> <span class="kn">import</span> <span class="n">ClientSession</span>
-<span class="kn">from</span> <span class="nn">mcp.client.streamable_http</span> <span class="kn">import</span> <span class="n">streamable_http_client</span>
-<span class="kn">import</span> <span class="nn">httpx2</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mcp</span><span class="w"> </span><span class="kn">import</span> <span class="n">ClientSession</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mcp.client.streamable_http</span><span class="w"> </span><span class="kn">import</span> <span class="n">streamable_http_client</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">httpx2</span>
 
-<span class="n">URL</span> <span class="o">=</span> <span class="s2">&quot;https://api.provecart.com/mcp/provecart&quot;</span>
+<span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://api.provecart.com/mcp/provecart"</span>
 <span class="n">EXPECTED_TOOLS</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;provecart_check_order&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;provecart_check_booking&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;provecart_check_reservation&quot;</span><span class="p">,</span>
+    <span class="s2">"provecart_check_order"</span><span class="p">,</span>
+    <span class="s2">"provecart_check_booking"</span><span class="p">,</span>
+    <span class="s2">"provecart_check_reservation"</span><span class="p">,</span>
 <span class="p">}</span>
 
-<span class="k">async</span> <span class="k">def</span> <span class="nf">main</span><span class="p">():</span>
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
     <span class="c1"># Only an authorized operator supplies the existing key. No enrollment or</span>
     <span class="c1"># payment is performed by this example.</span>
-    <span class="n">key</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&quot;PROVECART_API_KEY&quot;</span><span class="p">]</span>
+    <span class="n">key</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"PROVECART_API_KEY"</span><span class="p">]</span>
     <span class="n">mandate</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s2">&quot;user_id&quot;</span><span class="p">:</span> <span class="s2">&quot;synthetic-hermes-demo&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;item_description&quot;</span><span class="p">:</span> <span class="s2">&quot;Wireless headphones&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;item_keywords&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;wireless&quot;</span><span class="p">,</span> <span class="s2">&quot;headphones&quot;</span><span class="p">],</span>
-        <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;electronics&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;max_total_price&quot;</span><span class="p">:</span> <span class="mf">50.00</span><span class="p">,</span>
-        <span class="s2">&quot;max_quantity&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
-        <span class="s2">&quot;currency&quot;</span><span class="p">:</span> <span class="s2">&quot;USD&quot;</span><span class="p">,</span>
-        <span class="s2">&quot;merchant_allowlist&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;shop.example.com&quot;</span><span class="p">],</span>
-        <span class="s2">&quot;expires_at&quot;</span><span class="p">:</span> <span class="p">(</span><span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">(</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
+        <span class="s2">"user_id"</span><span class="p">:</span> <span class="s2">"synthetic-hermes-demo"</span><span class="p">,</span>
+        <span class="s2">"item_description"</span><span class="p">:</span> <span class="s2">"Wireless headphones"</span><span class="p">,</span>
+        <span class="s2">"item_keywords"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"wireless"</span><span class="p">,</span> <span class="s2">"headphones"</span><span class="p">],</span>
+        <span class="s2">"category"</span><span class="p">:</span> <span class="s2">"electronics"</span><span class="p">,</span>
+        <span class="s2">"max_total_price"</span><span class="p">:</span> <span class="mf">50.00</span><span class="p">,</span>
+        <span class="s2">"max_quantity"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+        <span class="s2">"currency"</span><span class="p">:</span> <span class="s2">"USD"</span><span class="p">,</span>
+        <span class="s2">"merchant_allowlist"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"shop.example.com"</span><span class="p">],</span>
+        <span class="s2">"expires_at"</span><span class="p">:</span> <span class="p">(</span><span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">(</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(),</span>
     <span class="p">}</span>
     <span class="k">async</span> <span class="k">with</span> <span class="n">httpx2</span><span class="o">.</span><span class="n">AsyncClient</span><span class="p">(</span>
-        <span class="n">headers</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;X-API-Key&quot;</span><span class="p">:</span> <span class="n">key</span><span class="p">},</span> <span class="n">timeout</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">trust_env</span><span class="o">=</span><span class="kc">False</span>
+        <span class="n">headers</span><span class="o">=</span><span class="p">{</span><span class="s2">"X-API-Key"</span><span class="p">:</span> <span class="n">key</span><span class="p">},</span> <span class="n">timeout</span><span class="o">=</span><span class="mf">20.0</span><span class="p">,</span> <span class="n">trust_env</span><span class="o">=</span><span class="kc">False</span>
     <span class="p">)</span> <span class="k">as</span> <span class="n">http</span><span class="p">:</span>
         <span class="k">async</span> <span class="k">with</span> <span class="n">streamable_http_client</span><span class="p">(</span><span class="n">URL</span><span class="p">,</span> <span class="n">http_client</span><span class="o">=</span><span class="n">http</span><span class="p">,</span> <span class="n">terminate_on_close</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="k">as</span> <span class="n">transport</span><span class="p">:</span>
             <span class="k">async</span> <span class="k">with</span> <span class="n">ClientSession</span><span class="p">(</span><span class="o">*</span><span class="n">transport</span><span class="p">)</span> <span class="k">as</span> <span class="n">session</span><span class="p">:</span>
@@ -15253,32 +15253,32 @@
                 <span class="n">tools</span> <span class="o">=</span> <span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">list_tools</span><span class="p">()</span>
                 <span class="n">names</span> <span class="o">=</span> <span class="p">{</span><span class="n">tool</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">tool</span> <span class="ow">in</span> <span class="n">tools</span><span class="o">.</span><span class="n">tools</span><span class="p">}</span>
                 <span class="k">if</span> <span class="n">names</span> <span class="o">!=</span> <span class="n">EXPECTED_TOOLS</span><span class="p">:</span>
-                    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">&quot;Unexpected tool list; inspect the trusted endpoint&quot;</span><span class="p">)</span>
-                <span class="k">for</span> <span class="n">total</span><span class="p">,</span> <span class="n">expected</span> <span class="ow">in</span> <span class="p">[(</span><span class="mf">55.00</span><span class="p">,</span> <span class="s2">&quot;BLOCK&quot;</span><span class="p">),</span> <span class="p">(</span><span class="mf">45.00</span><span class="p">,</span> <span class="s2">&quot;MATCH&quot;</span><span class="p">)]:</span>
+                    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">"Unexpected tool list; inspect the trusted endpoint"</span><span class="p">)</span>
+                <span class="k">for</span> <span class="n">total</span><span class="p">,</span> <span class="n">expected</span> <span class="ow">in</span> <span class="p">[(</span><span class="mf">55.00</span><span class="p">,</span> <span class="s2">"BLOCK"</span><span class="p">),</span> <span class="p">(</span><span class="mf">45.00</span><span class="p">,</span> <span class="s2">"MATCH"</span><span class="p">)]:</span>
                     <span class="n">cart</span> <span class="o">=</span> <span class="p">{</span>
-                        <span class="s2">&quot;merchant&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Example Shop&quot;</span><span class="p">,</span> <span class="s2">&quot;domain&quot;</span><span class="p">:</span> <span class="s2">&quot;shop.example.com&quot;</span><span class="p">},</span>
-                        <span class="s2">&quot;items&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Wireless headphones&quot;</span><span class="p">,</span> <span class="s2">&quot;quantity&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;unit_price&quot;</span><span class="p">:</span> <span class="n">total</span><span class="p">}],</span>
-                        <span class="s2">&quot;total_price&quot;</span><span class="p">:</span> <span class="n">total</span><span class="p">,</span>
-                        <span class="s2">&quot;currency&quot;</span><span class="p">:</span> <span class="s2">&quot;USD&quot;</span><span class="p">,</span>
-                        <span class="s2">&quot;tax&quot;</span><span class="p">:</span> <span class="mf">0.00</span><span class="p">,</span>
-                        <span class="s2">&quot;shipping&quot;</span><span class="p">:</span> <span class="mf">0.00</span><span class="p">,</span>
-                        <span class="s2">&quot;fees&quot;</span><span class="p">:</span> <span class="mf">0.00</span><span class="p">,</span>
+                        <span class="s2">"merchant"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Example Shop"</span><span class="p">,</span> <span class="s2">"domain"</span><span class="p">:</span> <span class="s2">"shop.example.com"</span><span class="p">},</span>
+                        <span class="s2">"items"</span><span class="p">:</span> <span class="p">[{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Wireless headphones"</span><span class="p">,</span> <span class="s2">"quantity"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"unit_price"</span><span class="p">:</span> <span class="n">total</span><span class="p">}],</span>
+                        <span class="s2">"total_price"</span><span class="p">:</span> <span class="n">total</span><span class="p">,</span>
+                        <span class="s2">"currency"</span><span class="p">:</span> <span class="s2">"USD"</span><span class="p">,</span>
+                        <span class="s2">"tax"</span><span class="p">:</span> <span class="mf">0.00</span><span class="p">,</span>
+                        <span class="s2">"shipping"</span><span class="p">:</span> <span class="mf">0.00</span><span class="p">,</span>
+                        <span class="s2">"fees"</span><span class="p">:</span> <span class="mf">0.00</span><span class="p">,</span>
                     <span class="p">}</span>
                     <span class="n">result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">call_tool</span><span class="p">(</span>
-                        <span class="s2">&quot;provecart_check_order&quot;</span><span class="p">,</span>
-                        <span class="p">{</span><span class="s2">&quot;mandate&quot;</span><span class="p">:</span> <span class="n">mandate</span><span class="p">,</span> <span class="s2">&quot;cart&quot;</span><span class="p">:</span> <span class="n">cart</span><span class="p">},</span>
+                        <span class="s2">"provecart_check_order"</span><span class="p">,</span>
+                        <span class="p">{</span><span class="s2">"mandate"</span><span class="p">:</span> <span class="n">mandate</span><span class="p">,</span> <span class="s2">"cart"</span><span class="p">:</span> <span class="n">cart</span><span class="p">},</span>
                     <span class="p">)</span>
                     <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">is_error</span><span class="p">:</span>
-                        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">&quot;Verifier returned an error; pause&quot;</span><span class="p">)</span>
+                        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">"Verifier returned an error; pause"</span><span class="p">)</span>
                     <span class="n">payload</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">structured_content</span> <span class="ow">or</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">content</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">)</span>
-                    <span class="k">if</span> <span class="p">(</span><span class="n">payload</span><span class="p">[</span><span class="s2">&quot;verdict&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">expected</span> <span class="ow">or</span>
-                        <span class="ow">not</span> <span class="n">payload</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;record_id&quot;</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">payload</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;verdict_token&quot;</span><span class="p">)):</span>
-                        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">&quot;Unexpected synthetic check result; pause&quot;</span><span class="p">)</span>
-                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;$</span><span class="si">{</span><span class="n">total</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">payload</span><span class="p">[</span><span class="s1">&#39;verdict&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="p">(</span><span class="n">payload</span><span class="p">[</span><span class="s2">"verdict"</span><span class="p">]</span> <span class="o">!=</span> <span class="n">expected</span> <span class="ow">or</span>
+                        <span class="ow">not</span> <span class="n">payload</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"record_id"</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">payload</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"verdict_token"</span><span class="p">)):</span>
+                        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">"Unexpected synthetic check result; pause"</span><span class="p">)</span>
+                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"$</span><span class="si">{</span><span class="n">total</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">payload</span><span class="p">[</span><span class="s1">'verdict'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     <span class="c1"># No payment is initiated. A real checkout has separate approval and</span>
     <span class="c1"># authentic, current, exact-transaction verdict validation requirements.</span>
 
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
     <span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
 </code></pre></div>
 <p>Run <code>python verify_cart_example.py</code>. The synthetic buyer's ceiling is $50 USD, with one allowed merchant, one item, and all-in costs explicitly supplied. Expected output:</p>

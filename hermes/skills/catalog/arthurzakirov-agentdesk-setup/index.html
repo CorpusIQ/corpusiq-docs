@@ -15136,11 +15136,11 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>List the skills, install all of them for Codex, or install one specific skill:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/ArthurZakirov/AgentDesk<span class="w"> </span>--list
-npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/ArthurZakirov/AgentDesk<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-a<span class="w"> </span>codex<span class="w"> </span>-g<span class="w"> </span>-y
+npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/ArthurZakirov/AgentDesk<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-a<span class="w"> </span>codex<span class="w"> </span>-g<span class="w"> </span>-y
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/ArthurZakirov/AgentDesk<span class="w"> </span>--skill<span class="w"> </span>wsl2-browser-setup<span class="w"> </span>-a<span class="w"> </span>codex<span class="w"> </span>-g<span class="w"> </span>-y
 </code></pre></div>
 <p>Install across Codex, Claude Code, and OpenCode together:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>ArthurZakirov/AgentDesk<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-a<span class="w"> </span>codex<span class="w"> </span>claude-code<span class="w"> </span>opencode<span class="w"> </span>-g<span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>ArthurZakirov/AgentDesk<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-a<span class="w"> </span>codex<span class="w"> </span>claude-code<span class="w"> </span>opencode<span class="w"> </span>-g<span class="w"> </span>-y
 </code></pre></div>
 <p>Install as a Claude Code plugin:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add ArthurZakirov/AgentDesk
@@ -15284,7 +15284,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm skills landed in the agent skills directory after install, and probe one SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/ArthurZakirov/AgentDesk/main/skills/wsl2-browser-setup/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/ArthurZakirov/AgentDesk/main/skills/wsl2-browser-setup/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified Dec 11, 2026) - re-check the security pages on skills.sh before production use:</p>

@@ -15134,10 +15134,10 @@
 <p>oxbshw/watch-skill gives an agent eyes, ears, and verifiable results. The collection turns video, audio, and screen activity into searchable, timestamped evidence (frames, transcripts, OCR text), then proves work with deterministic verification contracts evaluated by a separate process rather than a model's opinion. DeepWatch is the agent workspace built on DeepSeek Harness with Watch Skill composed in.</p>
 <p>The 10 skills split into two loops: perception (watch, watching-videos, video-memory, asking-with-evidence, extracting-structure, configuring-vision) and verification and improvement (the-loop, recovering-from-errors, learning-from-mistakes, sharing-results). Either half works on its own; the perception index answers follow-up questions from the persistent index without re-processing, and the verification contracts return VERIFIED, FAILED, UNVERIFIED, or INCONCLUSIVE.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s1">&#39;watch-skill[standard]&#39;</span><span class="w">   </span><span class="c1"># frames, retrieval and the MCP server</span>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s1">'watch-skill[standard]'</span><span class="w">   </span><span class="c1"># frames, retrieval and the MCP server</span>
 watch-skill<span class="w"> </span>doctor<span class="w">                    </span><span class="c1"># checks and repairs what it can</span>
 watch-skill<span class="w"> </span>watch<span class="w"> </span>&lt;video-url-or-file&gt;
-watch-skill<span class="w"> </span>ask<span class="w"> </span>&lt;id&gt;<span class="w"> </span><span class="s2">&quot;what changed at 3:12?&quot;</span>
+watch-skill<span class="w"> </span>ask<span class="w"> </span>&lt;id&gt;<span class="w"> </span><span class="s2">"what changed at 3:12?"</span>
 </code></pre></div>
 <p>Install the skills into 25+ agents at once:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>oxbshw/watch-skill<span class="w"> </span>-g
@@ -15245,7 +15245,7 @@ watch-skill<span class="w"> </span>ask<span class="w"> </span>&lt;id&gt;<span cl
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in the agent skills directory after install, and probe one SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/oxbshw/watch-skill/main/skills/watch/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/oxbshw/watch-skill/main/skills/watch/SKILL.md
 </code></pre></div>
 <p>Confirm the engine is healthy with <code>watch-skill doctor</code>, which reports and repairs missing dependencies.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

@@ -15138,10 +15138,10 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>@animate-ui/cli@latest<span class="w"> </span>animate<span class="w"> </span>all
 </code></pre></div>
 <p>Or swap a primitive's import yourself:</p>
-<div class="highlight"><pre><span></span><code>// Before
-import { Accordion as AccordionPrimitive } from &#39;radix-ui&#39;;
-// After
-import { Accordion as AccordionPrimitive } from &#39;@animate-ui/react/primitives/radix-ui&#39;;
+<div class="highlight"><pre><span></span><code><span class="c1">// Before</span>
+<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Accordion</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nx">AccordionPrimitive</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'radix-ui'</span><span class="p">;</span>
+<span class="c1">// After</span>
+<span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Accordion</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nx">AccordionPrimitive</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'@animate-ui/react/primitives/radix-ui'</span><span class="p">;</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -15206,7 +15206,7 @@ import { Accordion as AccordionPrimitive } from &#39;@animate-ui/react/primitive
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Review the skill's SKILL.md before installing, then animate every shadcn/ui component in one command (both confirmed against the repo):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/imskyleen/animate-ui/main/skills/animate-ui/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/imskyleen/animate-ui/main/skills/animate-ui/SKILL.md
 npx<span class="w"> </span>@animate-ui/cli@latest<span class="w"> </span>animate<span class="w"> </span>all
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

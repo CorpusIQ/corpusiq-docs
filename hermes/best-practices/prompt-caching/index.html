@@ -111,8 +111,8 @@
     "description": "How Hermes Agent holds a 96 to 98 percent prompt cache hit rate. The structural rules that produce it, the four events that break it, and the exact",
     "url": "https://www.corpusiq.io/docs/hermes/best-practices/prompt-caching",
     
-    "datePublished": "2026-12-23",
-    "dateModified": "2026-12-23",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-12-23">
+  <meta name="last-updated" content="2026-12-24">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Prompt Caching", "url": "https://www.corpusiq.io/docs/hermes/best-practices/prompt-caching", "image": "https://www.corpusiq.io/og?title=Prompt%20Caching&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/best-practices/prompt-caching"}, "datePublished": "2026-11-01", "dateModified": "2026-12-23", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "How Hermes Agent holds a 96 to 98 percent prompt cache hit rate. The structural rules that produce it, the four events that break it, and the exact", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Prompt Caching", "url": "https://www.corpusiq.io/docs/hermes/best-practices/prompt-caching", "image": "https://www.corpusiq.io/og?title=Prompt%20Caching&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/best-practices/prompt-caching"}, "datePublished": "2026-11-01", "dateModified": "2026-12-24", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "How Hermes Agent holds a 96 to 98 percent prompt cache hit rate. The structural rules that produce it, the four events that break it, and the exact", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Best Practices", "item": "https://www.corpusiq.io/docs/hermes/best-practices"}, {"@type": "ListItem", "position": 4, "name": "Prompt Caching", "item": "https://www.corpusiq.io/docs/hermes/best-practices/prompt-caching"}]}</script>
 </head>
   
@@ -15562,8 +15562,8 @@ cache read per API call       =  about 103,000 tokens
 <span class="k">limit</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>sqlite3<span class="w"> </span>-readonly<span class="w"> </span>~/.hermes/profiles/&lt;profile&gt;/state.db<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;select model, sum(api_call_count), sum(input_tokens), sum(cache_read_tokens) \</span>
-<span class="s2">   from session_model_usage group by model;&quot;</span>
+<span class="w">  </span><span class="s2">"select model, sum(api_call_count), sum(input_tokens), sum(cache_read_tokens) \</span>
+<span class="s2">   from session_model_usage group by model;"</span>
 </code></pre></div>
 <p>Three readings matter:</p>
 <ol>
