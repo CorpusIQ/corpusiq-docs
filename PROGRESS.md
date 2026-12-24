@@ -271,7 +271,7 @@ The repo is actively maintained with daily automated updates:
 
 ---
 
-*Last updated: December 22, 2026. This repo is updated daily via automated crons. Canonical connector count: 40+ per corpusiq.io.*
+*Last updated: December 24, 2026. This repo is updated daily via automated crons. Canonical connector count: 40+ per corpusiq.io.*
 
 ## FAQ
 
