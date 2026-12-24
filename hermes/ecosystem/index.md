@@ -10930,9 +10930,9 @@ One decision-model plugin for Hermes: typed questions (noul/choice/score), calib
 ### leogodnik/leo-godnik-sheets-skill
 ⭐ **0** · `Python` · [github.com/leogodnik/leo-godnik-sheets-skill](https://github.com/leogodnik/leo-godnik-sheets-skill)
 
-Leo Godnik Sheets Skill: таблицы .xlsx в вашем стиле — новые и готовые. Сборка для Hermes Agent.
+Leo Godnik Sheets Skill: таблицы .xlsx в вашем стиле - новые и готовые. Сборка для Hermes Agent.
 
-**Key capabilities:** Leo Godnik Sheets Skill: таблицы .xlsx в вашем стиле — новые и готовые. Сборка для Hermes Agent.
+**Key capabilities:** Leo Godnik Sheets Skill: таблицы .xlsx в вашем стиле - новые и готовые. Сборка для Hermes Agent.
 
 ---
 
