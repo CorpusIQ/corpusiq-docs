@@ -8,7 +8,7 @@ tags:
   - infrastructure-monitoring
   - incident-response
   - ai-devops-assistant
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 canonical: "https://www.corpusiq.io/docs/hermes/agents/devops-agent/"
 robots: "index,follow"
 
