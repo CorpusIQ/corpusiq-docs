@@ -15274,7 +15274,7 @@
 curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/atlassian/atlassian-mcp-server/main/README.md
 </code></pre></div>
 <p>Then confirm your client can reach the v2 endpoint (the README warns the legacy <code>/v1/sse</code> endpoint loses support after 30 June 2026):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s1">&#39;%{http_code}&#39;</span><span class="w"> </span>https://mcp.atlassian.com/v2/mcp
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s1">'%{http_code}'</span><span class="w"> </span>https://mcp.atlassian.com/v2/mcp
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified 2026-12-18) - re-check the security pages on skills.sh before production use:</p>

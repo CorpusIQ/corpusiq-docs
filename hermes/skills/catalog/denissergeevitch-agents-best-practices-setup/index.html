@@ -15139,14 +15139,14 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>Manual install paths:</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># Codex</span>
-mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills&quot;</span>
+mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills"</span>
 git<span class="w"> </span>clone<span class="w"> </span>https://github.com/DenisSergeevitch/agents-best-practices.git<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/agents-best-practices&quot;</span>
+<span class="w">  </span><span class="s2">"</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/agents-best-practices"</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="c1"># Claude Code, user-level</span>
-mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.claude/skills&quot;</span>
+mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.claude/skills"</span>
 git<span class="w"> </span>clone<span class="w"> </span>https://github.com/DenisSergeevitch/agents-best-practices.git<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.claude/skills/agents-best-practices&quot;</span>
+<span class="w">  </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.claude/skills/agents-best-practices"</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -15207,7 +15207,7 @@ git<span class="w"> </span>clone<span class="w"> </span>https://github.com/Denis
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skill landed in the agent skills directory after install, and probe the root SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/DenisSergeevitch/agents-best-practices/main/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/DenisSergeevitch/agents-best-practices/main/SKILL.md
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>DenisSergeevitch/agents-best-practices<span class="w"> </span>-g
 </code></pre></div>

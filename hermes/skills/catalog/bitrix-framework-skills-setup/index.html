@@ -15135,7 +15135,7 @@
 <p>The suite covers the full platform surface: ORM and database work, modules, cache, events, infoblocks, catalog and online store, plus Bitrix24 (REST API, CRM, tasks, portal customization) and server environments (BitrixEnv 9 and Docker). Skills install through <code>npx skills</code> or as a plugin for Claude Code, Codex, Antigravity and Cursor (Grok Build).</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install the full set in your project root:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>bxmaximum/bitrix-framework-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>bxmaximum/bitrix-framework-skills<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
 </code></pre></div>
 <p>Or a single skill (PHP skills depend on the shared <code>bitrix-framework</code> rules, so add it too):</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>bxmaximum/bitrix-framework-skills<span class="w"> </span>--skill<span class="w"> </span>bitrix-framework<span class="w"> </span>bitrix-orm
@@ -15293,7 +15293,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in your agent's skills directory, then probe one shipped SKILL.md on the <code>main</code> branch (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/bxmaximum/bitrix-framework-skills/main/skills/bitrix-orm/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/bxmaximum/bitrix-framework-skills/main/skills/bitrix-orm/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 14, 2026) - re-check the security pages on skills.sh before production use:</p>

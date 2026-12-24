@@ -15136,8 +15136,8 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README documents a clone-and-copy flow. Clone the repo, pick a skill folder from the catalog, and install the whole folder so its scripts, templates and references travel with <code>SKILL.md</code>:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/jdrhyne/agent-skills.git
-mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.agents/skills&quot;</span>
-<span class="nb">test</span><span class="w"> </span>!<span class="w"> </span>-e<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.agents/skills/ga4&quot;</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>cp<span class="w"> </span>-R<span class="w"> </span>skills/ga4<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.agents/skills/ga4&quot;</span>
+mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.agents/skills"</span>
+<span class="nb">test</span><span class="w"> </span>!<span class="w"> </span>-e<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.agents/skills/ga4"</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>cp<span class="w"> </span>-R<span class="w"> </span>skills/ga4<span class="w"> </span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.agents/skills/ga4"</span>
 </code></pre></div>
 <p>Install locations by host: Codex uses <code>~/.agents/skills/</code> (account) or <code>.agents/skills/</code> (project); Claude Code uses <code>~/.claude/skills/</code> or <code>.claude/skills/</code>; OpenClaw uses the <code>skills/</code> directory in the agent workspace. Open the selected package's <code>SKILL.md</code> for its prerequisites; services, plugins, credentials and delegation tools depend on your environment.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15284,7 +15284,7 @@ mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm a chosen skill folder exists and probe its SKILL.md on the <code>main</code> branch (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/jdrhyne/agent-skills/main/skills/ga4/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/jdrhyne/agent-skills/main/skills/ga4/SKILL.md
 </code></pre></div>
 <p>Several indexed listings (sysadmin-toolbox, parallel-task, nudocs, last30days, frontend-design) have no <code>skills/&lt;name&gt;/</code> directory in the current tree; check <code>COMPATIBILITY.md</code> and the README's replacement notes before installing them.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

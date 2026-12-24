@@ -15138,13 +15138,13 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--list<span class="w"> </span>--full-depth
 </code></pre></div>
 <p>Install all skills for Codex:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--yes<span class="w"> </span>--full-depth
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--yes<span class="w"> </span>--full-depth
 </code></pre></div>
 <p>Install all skills for Claude Code:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--yes<span class="w"> </span>--full-depth
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--yes<span class="w"> </span>--full-depth
 </code></pre></div>
 <p>Install all skills for Cursor:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>cursor<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>--yes<span class="w"> </span>--full-depth
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>cursor<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>--yes<span class="w"> </span>--full-depth
 </code></pre></div>
 <p>Install a single skill:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>allure-framework/skills<span class="w"> </span>--agent<span class="w"> </span>codex<span class="w"> </span>--skill<span class="w"> </span>allure-agent-mode<span class="w"> </span>--yes<span class="w"> </span>--full-depth
@@ -15226,7 +15226,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in your agent's skills directory, then probe one shipped SKILL.md on the <code>main</code> branch (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/allure-framework/skills/main/skills/allure-agent-mode/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/allure-framework/skills/main/skills/allure-agent-mode/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 13, 2026) - re-check the security pages on skills.sh before production use:</p>
