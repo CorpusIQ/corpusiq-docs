@@ -15140,8 +15140,8 @@
 <p>The README's clone-and-copy path targets the Codex skills directory:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/Meowa-AI/meowa-skills.git
 <span class="nb">cd</span><span class="w"> </span>meowa-skills
-mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/game-assets"</span>
-cp<span class="w"> </span>-R<span class="w"> </span>skills/game-assets/.<span class="w"> </span><span class="s2">"</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/game-assets/"</span>
+mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/game-assets&quot;</span>
+cp<span class="w"> </span>-R<span class="w"> </span>skills/game-assets/.<span class="w"> </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills/game-assets/&quot;</span>
 </code></pre></div>
 <p>Dependencies are optional and per-tool: Python 3 plus requests and Pillow for the cloud CLI, numpy/scipy/Pillow for normal-map.py, and Node.js 18+ for the offline VFX and SFX workshops. Verify the install with the zero-credit preflight check:</p>
 <div class="highlight"><pre><span></span><code>python3<span class="w"> </span>skills/game-assets/meowa.py<span class="w"> </span>check<span class="w"> </span>--offline

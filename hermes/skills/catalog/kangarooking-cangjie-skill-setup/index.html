@@ -15135,15 +15135,15 @@
 <p>The skills.sh index lists 22 skills from this repo, dominated by the naval-almanack distillation of Naval Ravikant's book into 18 standalone capability skills. The two top listings are the cangjie-skill meta-skill itself (1,909 installs) and the book2skill external reference (548); the remaining 20 listings range from 4 to 6 installs each.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The repo ships a release archive rather than a package-manager install. Download the refreshed v2.5.0 ZIP, verify the SHA256 checksum, and extract the complete <code>cangjie-skill/</code> directory into your agent's skills location:</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">"https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/cangjie-skill-2.5.0.zip"</span><span class="w"> </span>-o<span class="w"> </span>cangjie-skill-2.5.0.zip
-curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">"https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/cangjie-skill-2.5.0.zip.sha256"</span><span class="w"> </span>-o<span class="w"> </span>cangjie-skill-2.5.0.zip.sha256
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">&quot;https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/cangjie-skill-2.5.0.zip&quot;</span><span class="w"> </span>-o<span class="w"> </span>cangjie-skill-2.5.0.zip
+curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">&quot;https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/cangjie-skill-2.5.0.zip.sha256&quot;</span><span class="w"> </span>-o<span class="w"> </span>cangjie-skill-2.5.0.zip.sha256
 shasum<span class="w"> </span>-a<span class="w"> </span><span class="m">256</span><span class="w"> </span>-c<span class="w"> </span>cangjie-skill-2.5.0.zip.sha256
 unzip<span class="w"> </span>cangjie-skill-2.5.0.zip
 </code></pre></div>
 <p>For the DeepSeek Harness platform, install the adapter package from the release tarball:</p>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.dsh/packages
-curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">"https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/dsh-cangjie-skill-2.5.0.tgz"</span><span class="w"> </span>-o<span class="w"> </span>~/.dsh/packages/dsh-cangjie-skill-2.5.0.tgz
-curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">"https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/dsh-cangjie-skill-2.5.0.tgz.sha256"</span><span class="w"> </span>-o<span class="w"> </span>~/.dsh/packages/dsh-cangjie-skill-2.5.0.tgz.sha256
+curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">&quot;https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/dsh-cangjie-skill-2.5.0.tgz&quot;</span><span class="w"> </span>-o<span class="w"> </span>~/.dsh/packages/dsh-cangjie-skill-2.5.0.tgz
+curl<span class="w"> </span>-fL<span class="w"> </span><span class="s2">&quot;https://github.com/kangarooking/cangjie-skill/releases/download/v2.5.0/dsh-cangjie-skill-2.5.0.tgz.sha256&quot;</span><span class="w"> </span>-o<span class="w"> </span>~/.dsh/packages/dsh-cangjie-skill-2.5.0.tgz.sha256
 <span class="o">(</span><span class="nb">cd</span><span class="w"> </span>~/.dsh/packages<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>shasum<span class="w"> </span>-a<span class="w"> </span><span class="m">256</span><span class="w"> </span>-c<span class="w"> </span>dsh-cangjie-skill-2.5.0.tgz.sha256<span class="o">)</span>
 dsh<span class="w"> </span>plugin<span class="w"> </span>--profile<span class="w"> </span>web<span class="w"> </span>add<span class="w"> </span>~/.dsh/packages/dsh-cangjie-skill-2.5.0.tgz
 dsh<span class="w"> </span>web
@@ -15319,8 +15319,8 @@ dsh<span class="w"> </span>web
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the release archive downloaded and its checksum verified, then fetch the meta-skill definition and one generated skill pack to review before installing:</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>-l<span class="w"> </span>cangjie-skill-2.5.0.zip
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/kangarooking/cangjie-skill/main/SKILL.md
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/kangarooking/cangjie-skill/main/books/naval-almanack-skill/wealth-structure/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/kangarooking/cangjie-skill/main/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/kangarooking/cangjie-skill/main/books/naval-almanack-skill/wealth-structure/SKILL.md
 </code></pre></div>
 <p>Both raw SKILL.md probes above return 200. Review the fetched SKILL.md before installing; the second shows a generated skill pack's structure.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

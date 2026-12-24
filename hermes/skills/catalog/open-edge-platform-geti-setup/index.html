@@ -15139,8 +15139,8 @@
 </code></pre></div>
 <p>The README's own install targets the getitune library (CPU-only by default, or the xpu/cuda extras):</p>
 <div class="highlight"><pre><span></span><code>uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>getitune
-uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"getitune[xpu]"</span><span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/xpu
-uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"getitune[cuda]"</span><span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/cu128
+uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;getitune[xpu]&quot;</span><span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/xpu
+uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;getitune[cuda]&quot;</span><span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/cu128
 </code></pre></div>
 <p>The Geti application runs as a native Windows app (MSIX) or a pre-built Docker image for Linux; see application/docs/install.md for prerequisites and accelerator support.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15235,8 +15235,8 @@ uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </s
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/open-edge-platform/geti/develop/skills/getitune/getitune-training-a-model/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-12
 </code></pre></div>
 <p>After installing, confirm getitune is importable and lists models:</p>
-<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">getitune.engine</span><span class="w"> </span><span class="kn">import</span> <span class="n">create_engine</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">getitune.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">list_models</span>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span> <span class="nn">getitune.engine</span> <span class="kn">import</span> <span class="n">create_engine</span>
+<span class="kn">from</span> <span class="nn">getitune.utils</span> <span class="kn">import</span> <span class="n">list_models</span>
 <span class="n">all_models</span> <span class="o">=</span> <span class="n">list_models</span><span class="p">()</span>
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

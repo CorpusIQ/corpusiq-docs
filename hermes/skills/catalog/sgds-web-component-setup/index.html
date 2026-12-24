@@ -15135,14 +15135,14 @@
 <p>The skills cover both ends of the workflow. sgds-workflow is the mandatory entry point that routes every SGDS request to the right skill; sgds-getting-started bootstraps a new project with font setup, foundation CSS, utilities, components and framework integration (React, Next.js, Vue, Angular). The remaining skills are reference catalogs: sgds-components for the full component set, sgds-utilities for the sgds: utility classes, sgds-forms for validation, sgds-theming for brand colour and density, sgds-blocks and sgds-layouts for page structure, sgds-data-visualisation for ECharts, and sgds-patterns and sgds-writing for typography and copy.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Load via CDN (version pinning recommended):</p>
-<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@&lt;version&gt;"</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">&quot;https://cdn.jsdelivr.net/npm/@govtechsg/sgds-web-component@&lt;version&gt;&quot;</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
 </code></pre></div>
 <p>Install locally:</p>
 <div class="highlight"><pre><span></span><code>npm<span class="w"> </span>install<span class="w"> </span>@govtechsg/sgds-web-component<span class="w"> </span>@webcomponents/scoped-custom-element-registry
 </code></pre></div>
 <p>Import the polyfill first, then the library:</p>
-<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="s2">"@webcomponents/scoped-custom-element-registry"</span><span class="p">;</span>
-<span class="k">import</span><span class="w"> </span><span class="s2">"@govtechsg/sgds-web-component"</span><span class="p">;</span>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="s2">&quot;@webcomponents/scoped-custom-element-registry&quot;</span><span class="p">;</span>
+<span class="k">import</span><span class="w"> </span><span class="s2">&quot;@govtechsg/sgds-web-component&quot;</span><span class="p">;</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -15261,7 +15261,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/govtechsg/sgds-web-component/master/skills/sgds-components/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
 curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/govtechsg/sgds-web-component/master/skills/sgds-workflow/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}"</span><span class="w"> </span>https://skills.sh/govtechsg/sgds-web-component
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}&quot;</span><span class="w"> </span>https://skills.sh/govtechsg/sgds-web-component
 </code></pre></div>
 <p>Both SKILL.md paths and the skills.sh source page resolve (all three return 200).</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

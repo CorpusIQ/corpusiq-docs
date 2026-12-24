@@ -15135,10 +15135,10 @@
 <p>Skills are organized into three namespaces: meta (building and managing skills), product (PRDs, planning, requirements), and ops (CI, auditing, evidence capture). Each lives at <code>skills/&lt;namespace&gt;/&lt;skill-name&gt;/SKILL.md</code>, which is why the <code>--full-depth</code> flag is required for bulk installs.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install all skills:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>fellowship-dev/dogfooded-skills<span class="w"> </span>--full-depth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>fellowship-dev/dogfooded-skills<span class="w"> </span>--full-depth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-y
 </code></pre></div>
 <p>Install specific skills by name (repeat <code>--skill</code> per skill, not comma-separated):</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>fellowship-dev/dogfooded-skills<span class="w"> </span>--full-depth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'entropy-check'</span><span class="w"> </span>--skill<span class="w"> </span><span class="s1">'hookshot'</span><span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>fellowship-dev/dogfooded-skills<span class="w"> </span>--full-depth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;entropy-check&#39;</span><span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;hookshot&#39;</span><span class="w"> </span>-y
 </code></pre></div>
 <p><code>--full-depth</code> is required because skills sit in namespace subdirectories (ops/, product/, meta/); without it only top-level skills are discovered. Single-skill installs can use the subpath syntax with the full <code>skills/</code> prefix, for example <code>fellowship-dev/dogfooded-skills/skills/ops/entropy-check</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15243,9 +15243,9 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Install one skill, confirm it landed in the agent skills directory, then probe a shipped SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>fellowship-dev/dogfooded-skills<span class="w"> </span>--full-depth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'entropy-check'</span><span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>fellowship-dev/dogfooded-skills<span class="w"> </span>--full-depth<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;entropy-check&#39;</span><span class="w"> </span>-y
 ls<span class="w"> </span>-l<span class="w"> </span>.claude/skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/fellowship-dev/dogfooded-skills/main/skills/ops/entropy-check/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/fellowship-dev/dogfooded-skills/main/skills/ops/entropy-check/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 12, 2026) - re-check the security pages on skills.sh before production use:</p>

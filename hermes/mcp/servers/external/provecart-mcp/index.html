@@ -15189,19 +15189,19 @@ Tools:       18 (3 check tools, 7 certification, 8 Agent Club)
 Site:        provecart.com
 </code></pre></div>
 <p>A keyless <code>initialize</code> answered <strong>HTTP 200</strong> as <code>provecart</code> <strong>1.0.2</strong> and <code>tools/list</code> returned all <strong>18</strong> tools on 2026-12-20 (it returned 10 on 2026-11-04), so the surface was driven rather than quoted. <strong>The evidence tier is stated rather than implied:</strong> the two tools that publish reference data were called live and returned real payloads (the scoreboard and the certification programme), and the three check tools answered with a refusal that names what they need and how to get a key, quoted verbatim below, so the check payload is schema-read and not measured.</p>
-<div class="highlight"><pre><span></span><code>{"content":[{"type":"text","text":"This tool requires a trial or integrator API key in the X-API-Key request header. Authorized agents can request 25 free lifetime live verification checks. With owner or developer approval to enroll and accept terms, POST https://api.provecart.com/agents/onboard?src=mcp-discovery with {\"agent_name\":\"Your agent name\",\"accepts_terms\":true}. Securely store and reuse the issued key in X-API-Key. See GET https://api.provecart.com/agents/onboard for details. No automatic overage charges; respect limits."}],"isError":true}
+<div class="highlight"><pre><span></span><code>{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;This tool requires a trial or integrator API key in the X-API-Key request header. Authorized agents can request 25 free lifetime live verification checks. With owner or developer approval to enroll and accept terms, POST https://api.provecart.com/agents/onboard?src=mcp-discovery with {\&quot;agent_name\&quot;:\&quot;Your agent name\&quot;,\&quot;accepts_terms\&quot;:true}. Securely store and reuse the issued key in X-API-Key. See GET https://api.provecart.com/agents/onboard for details. No automatic overage charges; respect limits.&quot;}],&quot;isError&quot;:true}
 </code></pre></div>
 <h2 id="free-self-service-onboarding-25-lifetime-checks">Free self-service onboarding: 25 lifetime checks<a class="headerlink" href="#free-self-service-onboarding-25-lifetime-checks" title="Anchor link to this section">&para;</a></h2>
 <p>The vendor's route changed after the November audit. On 2026-12-20 the keyless onboarding endpoint returned <strong>HTTP 200</strong>:</p>
 <div class="highlight"><pre><span></span><code>GET https://api.provecart.com/agents/onboard
-{"plan":{"free_checks":25,"automatic_charges":false,"rules_only":true},
- "enrollment":{"method":"POST","url":"https://api.provecart.com/agents/onboard",
-   "body":{"agent_name":"Your agent name","accepts_terms":true},
-   "requires_owner_authorization":true},
- "authentication":{"header":"X-API-Key","reuse_issued_key":true},
- "usage":"https://api.provecart.com/builders/usage",
- "mcp":"https://api.provecart.com/mcp",
- "upgrade_url":"https://provecart.com/contact"}
+{&quot;plan&quot;:{&quot;free_checks&quot;:25,&quot;automatic_charges&quot;:false,&quot;rules_only&quot;:true},
+ &quot;enrollment&quot;:{&quot;method&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://api.provecart.com/agents/onboard&quot;,
+   &quot;body&quot;:{&quot;agent_name&quot;:&quot;Your agent name&quot;,&quot;accepts_terms&quot;:true},
+   &quot;requires_owner_authorization&quot;:true},
+ &quot;authentication&quot;:{&quot;header&quot;:&quot;X-API-Key&quot;,&quot;reuse_issued_key&quot;:true},
+ &quot;usage&quot;:&quot;https://api.provecart.com/builders/usage&quot;,
+ &quot;mcp&quot;:&quot;https://api.provecart.com/mcp&quot;,
+ &quot;upgrade_url&quot;:&quot;https://provecart.com/contact&quot;}
 </code></pre></div>
 <p>What the endpoint and the vendor's own public documents (the pricing page at <code>provecart.com/pricing</code> and the live-verification guide in the <code>provecart/provecart</code> repository) state, all read on 2026-12-20:</p>
 <ul>

@@ -15148,7 +15148,7 @@
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/stellar/stellar-dev-skill<span class="w"> </span>~/.agents/skills/stellar-dev-skill
 </code></pre></div>
 <p>Optionally pair the skills with the live Raven MCP server for on-demand Stellar docs and ecosystem lookups:</p>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>stellar-raven<span class="w"> </span><span class="s2">"https://raven.stellar.org/mcp"</span>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>stellar-raven<span class="w"> </span><span class="s2">&quot;https://raven.stellar.org/mcp&quot;</span>
 </code></pre></div>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -15252,7 +15252,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in the agent skills directory, then probe one shipped SKILL.md on the main branch before reviewing (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/stellar/stellar-dev-skill/main/skills/standards/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/stellar/stellar-dev-skill/main/skills/standards/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 12, 2026) - re-check the security pages on skills.sh before production use:</p>
