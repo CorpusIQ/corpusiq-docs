@@ -15254,7 +15254,7 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Review a skill before installing it by fetching its raw SKILL.md on the main branch (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/pratikshadake/claude-product-management-skills/main/skills/prd-critic/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/pratikshadake/claude-product-management-skills/main/skills/prd-critic/SKILL.md
 </code></pre></div>
 <p>After npx add-skill, confirm the installed skills appear in your agent's skills directory. Every skill lives at skills/<name>/SKILL.md, so probe any of the 15 by swapping the name in the URL.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

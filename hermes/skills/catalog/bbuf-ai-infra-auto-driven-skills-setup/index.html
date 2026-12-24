@@ -15144,9 +15144,9 @@
 <p>For a local checkout that previews links first, set <code>SKILL_DIR</code> to the directory your client reads (the example uses Codex; for a manual Claude Code install use <code>$HOME/.claude/skills</code>):</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS.git
 <span class="nb">cd</span><span class="w"> </span>AI-Infra-Auto-Driven-SKILLS
-<span class="nv">SKILL_DIR</span><span class="o">=</span><span class="s2">"</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills"</span>
-python3<span class="w"> </span>tools/link_skills.py<span class="w"> </span>--dest<span class="w"> </span><span class="s2">"</span><span class="nv">$SKILL_DIR</span><span class="s2">"</span>
-python3<span class="w"> </span>tools/link_skills.py<span class="w"> </span>--dest<span class="w"> </span><span class="s2">"</span><span class="nv">$SKILL_DIR</span><span class="s2">"</span><span class="w"> </span>--apply
+<span class="nv">SKILL_DIR</span><span class="o">=</span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">CODEX_HOME</span><span class="k">:-</span><span class="nv">$HOME</span><span class="p">/.codex</span><span class="si">}</span><span class="s2">/skills&quot;</span>
+python3<span class="w"> </span>tools/link_skills.py<span class="w"> </span>--dest<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$SKILL_DIR</span><span class="s2">&quot;</span>
+python3<span class="w"> </span>tools/link_skills.py<span class="w"> </span>--dest<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$SKILL_DIR</span><span class="s2">&quot;</span><span class="w"> </span>--apply
 </code></pre></div>
 <p>Keep the checkout in place; a fast-forward update changes linked skills immediately, and you run the helper again for new skills.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

@@ -15135,7 +15135,7 @@
 <p>The verification layer models six properties of the code, runs the real functions against that model, and keeps each check in a ledger that must fail on a planted bug before it counts. The repo is widely adopted and ships both a Claude Code plugin manifest and a <code>100x</code> command line tool that keeps the clock, takes screenshots, runs the judge and writes the report. Two smaller listings round out the index: prove-it, a done-claim checker, and unslop-text, a plain-language rewriter.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README installs the tool from a pinned, SHA-256 checked release and then copies the skills via skills.sh:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>DeadInternetStudios/100x-engineer-skill<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span><span class="w"> </span>-g
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>DeadInternetStudios/100x-engineer-skill<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span><span class="w"> </span>-g
 100x<span class="w"> </span>install
 </code></pre></div>
 <p>The <code>skills</code> tool copies the skills only, so the <code>100x</code> tool still comes from the release; <code>100x install</code> then sees the copies and leaves them alone. Then set up and give it a job:</p>

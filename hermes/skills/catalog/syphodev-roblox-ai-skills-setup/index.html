@@ -15135,7 +15135,7 @@
 <p>create-roblox-game is the front door that drives the build skills stage by stage, while roblox-build-orchestrator hands the asset stages to subagents that run in parallel. The skills went free when the channel hit 1,000 subscribers, and skills.sh records the license as NOASSERTION while the repo's own LICENSE.txt describes it as free to use including in commercial games.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install all 18 skills with one command (needs Node.js):</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>SyphoDev-yt/roblox-ai-skills<span class="w"> </span>-g<span class="w"> </span>--skill<span class="w"> </span><span class="s2">"*"</span><span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>-y
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>SyphoDev-yt/roblox-ai-skills<span class="w"> </span>-g<span class="w"> </span>--skill<span class="w"> </span><span class="s2">&quot;*&quot;</span><span class="w"> </span>--agent<span class="w"> </span>claude-code<span class="w"> </span>-y
 </code></pre></div>
 <p>Drop <code>--agent claude-code</code> to choose other agents (Codex, Cursor, Gemini CLI and more).</p>
 <p>Or a single skill:</p>
@@ -15291,7 +15291,7 @@
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed, then probe one shipped SKILL.md on the <code>main</code> branch (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/SyphoDev-yt/roblox-ai-skills/main/skills/roblox-code/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/SyphoDev-yt/roblox-ai-skills/main/skills/roblox-code/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 14, 2026) - re-check the security pages on skills.sh before production use:</p>

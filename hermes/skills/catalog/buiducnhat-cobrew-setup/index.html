@@ -15132,7 +15132,7 @@
 <strong>Category:</strong> Coding workflow / planning and review skills
 <strong>Quality Tier:</strong> 🟠 Orange. 17 of 17 sampled skills, 3 scanners each: 49 Pass, 1 Warn, 1 Fail.</p>
 <p>CoBrew installs standardized AI workflow skills for coding agents. It ships the same skills through two paths: plugin bundles for Codex and Claude Code, and a direct skills CLI install for every other agent. The README documents ten workflow skills (ask, fix, review, brainstorm, docs, execute-plan, git-commit, quick-implement, visualize and write-plan) and gives recommended sequences that chain them together.</p>
-<p>The skills.sh index lists 17 entries with a combined 4,346 installs. Nine of those have a directory in the current plugin tree; the other eight (bootstrap, git-commit, and the as-* and cb-* variants) carry install counts but no counterpart directory in the tree. The core loop is brainstorm to write-plan to execute-plan for ambiguous or high-risk work, and quick-implement or fix for small or broken tasks.</p>
+<p>The skills.sh index lists 17 entries with a combined 4,346 installs. Nine of those have a directory in the current plugin tree; the other eight (bootstrap, git-commit, and the as-<em> and cb-</em> variants) carry install counts but no counterpart directory in the tree. The core loop is brainstorm to write-plan to execute-plan for ambiguous or high-risk work, and quick-implement or fix for small or broken tasks.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README offers three install paths. The plugin marketplaces are recommended for Codex and Claude Code:</p>
 <div class="highlight"><pre><span></span><code>codex<span class="w"> </span>plugin<span class="w"> </span>marketplace<span class="w"> </span>add<span class="w"> </span>buiducnhat/cobrew
@@ -15418,7 +15418,7 @@ this one can be combined with a company's own business data in a single answer.<
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Snapshot data, verified 2026-12-20: 4,346 combined installs across 17 indexed listings; 49 GitHub stars; no LICENSE file; last pushed 2026-07-06. Counts drift over time.</li>
-<li>The skills.sh index outruns the tree: bootstrap, git-commit and the as-* and cb-* variants carry install counts but no directory under plugins/cobrew/skills/ in the current tree.</li>
+<li>The skills.sh index outruns the tree: bootstrap, git-commit and the as-<em> and cb-</em> variants carry install counts but no directory under plugins/cobrew/skills/ in the current tree.</li>
 <li>The README documents ten first-party skills, but the current tree holds nine directories; git-commit is documented without a directory.</li>
 <li>cb-review carries a Snyk Fail and visualize a Snyk Warn; the repository also ships no LICENSE file.</li>
 <li>There is no separate root skills/ source tree; the plugin bundle is checked in directly under plugins/cobrew/.</li>

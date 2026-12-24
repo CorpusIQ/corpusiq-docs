@@ -15137,7 +15137,7 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>https://github.com/Pippit-dev/pippit-skills.git<span class="w"> </span>--skill<span class="w"> </span>pippit-skill<span class="w"> </span>-y<span class="w"> </span>-g
 </code></pre></div>
 <p>Set an access key before using the skill:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PIPPIT_ACCESS_KEY</span><span class="o">=</span><span class="s2">"your-access-key"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PIPPIT_ACCESS_KEY</span><span class="o">=</span><span class="s2">&quot;your-access-key&quot;</span>
 </code></pre></div>
 <p>Requests use Bearer authentication (<code>Authorization: Bearer &lt;PIPPIT_ACCESS_KEY&gt;</code>), or you can store the key locally with the skill's save_access_key.py helper.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15202,7 +15202,7 @@
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-sL<span class="w"> </span>https://raw.githubusercontent.com/pippit-dev/pippit-skills/main/skills/pippit-skill/SKILL.md<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-20
-curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}"</span><span class="w"> </span>https://skills.sh/pippit-dev/pippit-skills
+curl<span class="w"> </span>-sL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}&quot;</span><span class="w"> </span>https://skills.sh/pippit-dev/pippit-skills
 </code></pre></div>
 <p>The SKILL.md path and the skills.sh source page resolve (both return 200).</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

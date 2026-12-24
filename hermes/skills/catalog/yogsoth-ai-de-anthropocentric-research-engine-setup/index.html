@@ -15136,7 +15136,7 @@
 <p>The design is notable for two commitments. First, an arsenal rather than a pipeline: tactics are loaded in any order and the spec records the conditions under which its sequence is abandoned. Second, contracts rather than prose: every node carries input contract, procedure, output contract, quality gates, and a failure clause, so a node finishes only when a stated condition is objectively satisfied, never because its steps were performed.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README documents one install path, which takes the whole graph:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>yogsoth-ai/de-anthropocentric-research-engine<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>yogsoth-ai/de-anthropocentric-research-engine<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
 </code></pre></div>
 <p>Run it from your own project directory, not from a clone of the repository. A partial install breaks call edges, because a tactic that loads a missing SOP has no fallback. Nothing else needs configuring: no <code>npm install</code>, no API keys, no MCP config file.</p>
 <p>Two entry points follow:</p>
