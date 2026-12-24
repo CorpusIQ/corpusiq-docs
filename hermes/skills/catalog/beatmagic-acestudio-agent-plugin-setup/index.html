@@ -15135,7 +15135,7 @@
 <p>The suite installs as a plugin in Claude Code or Codex, or through the skills CLI in any skills-capable agent. Three of the four sampled security verdicts are Pass; ace-studio-workflows carries one Warn on Snyk. The repository carries an MIT license.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Paste this prompt into your agent; it picks the right route for the harness it is running in:</p>
-<div class="highlight"><pre><span></span><code>Install ACE Studio agent plugin/skills from https://github.com/BeatMagic/acestudio_agent_plugin so I can connect ACE Studio with you. See its AGENTS.md for the instructions. Then help me set up the CLI/MCP connection if you didn't get it now.
+<div class="highlight"><pre><span></span><code>Install ACE Studio agent plugin/skills from https://github.com/BeatMagic/acestudio_agent_plugin so I can connect ACE Studio with you. See its AGENTS.md for the instructions. Then help me set up the CLI/MCP connection if you didn&#39;t get it now.
 </code></pre></div>
 <p>For Claude Code, install through the plugin marketplace:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add BeatMagic/acestudio_agent_plugin
@@ -15222,7 +15222,7 @@ codex plugin add acestudio@acestudio
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills landed in the agent skills directory after install, and probe one SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/BeatMagic/acestudio_agent_plugin/main/skills/ace-studio-features/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/BeatMagic/acestudio_agent_plugin/main/skills/ace-studio-features/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified Dec 12, 2026) - re-check the security pages on skills.sh before production use:</p>

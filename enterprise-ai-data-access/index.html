@@ -111,8 +111,8 @@
     "description": "How enterprises give AI secure access to business data. SSO/SAML, read-only retrieval, audit trails and scoped retention, without the jargon.",
     "url": "https://www.corpusiq.io/docs/enterprise-ai-data-access",
     
-    "datePublished": "2026-11-12",
-    "dateModified": "2026-11-12",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-12">
+  <meta name="last-updated" content="2026-12-24">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Enterprise AI Data Access", "url": "https://www.corpusiq.io/docs/enterprise-ai-data-access", "image": "https://www.corpusiq.io/og?title=Enterprise%20AI%20Data%20Access&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/enterprise-ai-data-access"}, "datePublished": "2026-11-01", "dateModified": "2026-11-12", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "How enterprises give AI secure access to business data. SSO/SAML, read-only retrieval, audit trails and scoped retention, without the jargon."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Enterprise AI Data Access", "url": "https://www.corpusiq.io/docs/enterprise-ai-data-access", "image": "https://www.corpusiq.io/og?title=Enterprise%20AI%20Data%20Access&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/enterprise-ai-data-access"}, "datePublished": "2026-11-01", "dateModified": "2026-12-24", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "How enterprises give AI secure access to business data. SSO/SAML, read-only retrieval, audit trails and scoped retention, without the jargon."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Enterprise AI Data Access", "item": "https://www.corpusiq.io/docs/enterprise-ai-data-access"}]}</script>
 </head>
   
@@ -15395,7 +15395,7 @@
 <p>CorpusIQ's enterprise AI data access architecture is built on five pillars:</p>
 <h3 id="1-identity-and-access-management">1. Identity and Access Management<a class="headerlink" href="#1-identity-and-access-management" title="Anchor link to this section">&para;</a></h3>
 <p><strong>SAML 2.0 and OpenID Connect.</strong> CorpusIQ integrates with every major enterprise identity provider - Okta, Azure AD (Entra ID), Ping Identity, OneLogin, Google Workspace, and any SAML 2.0 or OIDC-compatible IdP. Employees sign in with their corporate credentials. No separate CorpusIQ passwords to manage, no credentials to phish, no shadow IT accounts.</p>
-<p><strong>Role-based access control (RBAC).</strong> Administrators define roles mapped to directory groups. A "Marketing Analyst" role might have access to Google Analytics, Meta Ads, and HubSpot marketing tools. A "Finance Analyst" role might have access to QuickBooks, Stripe, and NetSuite. A "Sales Operations" role might access Salesforce, HubSpot CRM, and LinkedIn Ads. Users only see and can query the data sources their role permits.</p>
+<p><strong>Role-based access control (RBAC).</strong> Administrators define roles mapped to directory groups. A "Marketing Analyst" role might have access to Google Analytics, Meta Ads, and HubSpot marketing tools. A "Finance Analyst" role might have access to QuickBooks, Stripe, and Odoo. A "Sales Operations" role might access Salesforce, HubSpot CRM, and LinkedIn Ads. Users only see and can query the data sources their role permits.</p>
 <p><strong>Just-in-time provisioning.</strong> When a new employee joins a directory group with CorpusIQ access, their account is automatically provisioned. When they leave the group - or leave the organization - access is automatically revoked. No manual account management. No lingering access for departed employees.</p>
 <p><strong>Multi-factor authentication enforcement.</strong> MFA is enforced at the identity provider level. CorpusIQ inherits the MFA policies already configured in Okta or Azure AD - including hardware token requirements, biometric authentication, and conditional access policies.</p>
 <p><strong>Per-user OAuth scoping.</strong> When a user connects a data source through OAuth, CorpusIQ requests provider scopes required for the documented operations. Retrieval and write-capable tools remain separately named and annotated regardless of provider scope grouping. Each user authenticates individually - there are no shared service accounts that would obscure who accessed what data.</p>
@@ -15553,12 +15553,12 @@ A: Yes. CorpusIQ's enterprise offering includes support for custom MCP connector
 </ul>
 <h2 id="schema-markup">Schema Markup<a class="headerlink" href="#schema-markup" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"@context"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://schema.org"</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Article"</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"headline"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Enterprise AI Data Access: Security, SSO, Audit Trails, and Compliance"</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"How enterprises can securely give AI access to business data: SSO/SAML, SOC 2, CASA Tier 2, data residency, read-only external-source retrieval, audit trails, and scoped direct-MCP retention."</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"author"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"@type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Organization"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CorpusIQ"</span><span class="p">},</span>
-<span class="w">  </span><span class="nt">"datePublished"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-06-16"</span>
+<span class="w">  </span><span class="nt">&quot;@context&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://schema.org&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;@type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Article&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;headline&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Enterprise AI Data Access: Security, SSO, Audit Trails, and Compliance&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;How enterprises can securely give AI access to business data: SSO/SAML, SOC 2, CASA Tier 2, data residency, read-only external-source retrieval, audit trails, and scoped direct-MCP retention.&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;author&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">&quot;@type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Organization&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;CorpusIQ&quot;</span><span class="p">},</span>
+<span class="w">  </span><span class="nt">&quot;datePublished&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2026-06-16&quot;</span>
 <span class="p">}</span>
 </code></pre></div>
 <p><em><a href="https://www.corpusiq.io">CorpusIQ</a> - AI answers grounded in your business data. 30-day free trial.</em></p>

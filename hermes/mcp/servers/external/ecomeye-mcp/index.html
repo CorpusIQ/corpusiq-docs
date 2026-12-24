@@ -15202,7 +15202,7 @@ Listed on:     mcpservers.org as servers/ecomeye-mcp (sitemap addition, December
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p><code>initialize</code> answered <strong>401</strong> with a <code>WWW-Authenticate</code> header pointing at the protected-resource document:</p>
-<div class="highlight"><pre><span></span><code>Bearer resource_metadata="https://api.ecom-eye.com/.well-known/oauth-protected-resource/mcp"
+<div class="highlight"><pre><span></span><code>Bearer resource_metadata=&quot;https://api.ecom-eye.com/.well-known/oauth-protected-resource/mcp&quot;
 </code></pre></div>
 <p>and a JSON body in the vendor's uniform error shape: <code>{"code":"unauthorized","message":"This request needs an API key or access token.","hint":"Send it as</code>Authorization: Bearer ...<code>","requestId":"req_435307f95b264ca2b5931cf9b35e8d43"}</code>.</p>
 <p>The protected-resource document at that path answered <strong>200</strong>: <code>resource</code> = <code>https://api.ecom-eye.com/mcp</code>, <code>authorization_servers</code> = <code>["https://ecom-eye.com"]</code>, <code>scopes_supported</code> = <code>["read","pages:write","batches:write","stores:write","templates:write"]</code>, <code>bearer_methods_supported</code> = <code>["header"]</code>, <code>resource_name</code> = <code>EcomEye</code>.</p>

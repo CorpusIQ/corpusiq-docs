@@ -15279,7 +15279,7 @@ mkdir<span class="w"> </span>-p<span class="w"> </span>~/.claude/skills<span cla
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the skills copied into your agent's skills directory, then probe one shipped SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>~/.agents/skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/mojomast/open-higgsfield-skills/main/skills/audio-driven-motion/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/mojomast/open-higgsfield-skills/main/skills/audio-driven-motion/SKILL.md
 </code></pre></div>
 <p>Optionally dry-run the director without a GPU to confirm every route resolves:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>skills/video-director

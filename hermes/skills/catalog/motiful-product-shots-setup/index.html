@@ -15137,11 +15137,11 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>motiful/product-shots
 </code></pre></div>
 <p>Then configure the image backend that <code>product-shots-image-gen</code> reads its API key from:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">OMNIMAAS_API_KEY</span><span class="o">=</span><span class="s1">'sk-...'</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">OMNIMAAS_BASE_URL</span><span class="o">=</span><span class="s1">'https://api.omnimaas.com/v1'</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">OMNIMAAS_API_KEY</span><span class="o">=</span><span class="s1">&#39;sk-...&#39;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">OMNIMAAS_BASE_URL</span><span class="o">=</span><span class="s1">&#39;https://api.omnimaas.com/v1&#39;</span>
 </code></pre></div>
 <p>A file-based option exists for environments without environment variables:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s2">"sk-..."</span><span class="w"> </span>&gt;<span class="w"> </span>~/.product_shots_imagegen_api_key
+<div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;sk-...&quot;</span><span class="w"> </span>&gt;<span class="w"> </span>~/.product_shots_imagegen_api_key
 chmod<span class="w"> </span><span class="m">600</span><span class="w"> </span>~/.product_shots_imagegen_api_key
 </code></pre></div>
 <p>API keys are sent only through the Authorization header and are never logged or written to stdout. The README also documents a manual clone-and-symlink route for any Agent Skills harness root.</p>

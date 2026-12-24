@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://www.corpusiq.io/docs</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/CONTRIBUTING</loc>
@@ -10,7 +10,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-agent-users</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-chat-users</loc>
@@ -22,15 +22,15 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-audit-readiness</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-business-intelligence</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-compliance</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-customer-support</loc>
@@ -38,7 +38,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-data-analysis</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-document-search</loc>
@@ -46,15 +46,15 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-executive-reporting</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-financial-analysis</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-forecasting</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-knowledge-management</loc>
@@ -70,11 +70,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-project-management</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-revenue-operations</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/ai-for-sales-reporting</loc>
@@ -314,7 +314,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-gmail-to-chatgpt</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-gmail-to-claude</loc>
@@ -490,7 +490,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-monday-com-to-chatgpt</loc>
-         <lastmod>2026-11-18</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-monday-com-to-claude</loc>
@@ -498,7 +498,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-monday-com-to-perplexity</loc>
-         <lastmod>2026-11-18</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-mssql-to-chatgpt</loc>
@@ -526,19 +526,19 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-notion-to-chatgpt</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-notion-to-claude</loc>
-         <lastmod>2026-11-19</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-notion-to-perplexity</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-odoo-to-chatgpt</loc>
-         <lastmod>2026-11-08</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-odoo-to-claude</loc>
@@ -562,7 +562,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-outlook-to-chatgpt</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-outlook-to-claude</loc>
@@ -622,7 +622,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-quickbooks-to-chatgpt</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-quickbooks-to-claude</loc>
@@ -634,11 +634,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-salesforce-to-chatgpt</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-salesforce-to-claude</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-salesforce-to-perplexity</loc>
@@ -658,7 +658,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-sharepoint-to-chatgpt</loc>
-         <lastmod>2026-11-21</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-sharepoint-to-claude</loc>
@@ -694,7 +694,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-slack-to-chatgpt</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-slack-to-claude</loc>
@@ -702,11 +702,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-slack-to-perplexity</loc>
-         <lastmod>2026-11-15</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-stripe-to-chatgpt</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connect-stripe-to-claude</loc>
@@ -774,7 +774,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/corpusiq-vs-windsor-ai</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/corpusiq-vs-zapier</loc>
@@ -782,7 +782,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/enterprise-ai-data-access</loc>
-         <lastmod>2026-11-12</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/gemini-integration</loc>
@@ -838,7 +838,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/how-to-connect-business-data-to-chatgpt</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/how-to-connect-multiple-data-sources-to-ai</loc>
@@ -846,7 +846,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/how-to-create-an-ai-data-layer</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/how-to-query-business-data-in-natural-language</loc>
@@ -906,7 +906,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-finance</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-hr</loc>
@@ -914,7 +914,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-it</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-legal</loc>
@@ -922,11 +922,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-logistics</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-manufacturing</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-marketing</loc>
@@ -938,7 +938,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-procurement</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/mcp-for-real-estate</loc>
@@ -978,7 +978,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/perplexity-integration</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/quick-start</loc>
@@ -990,7 +990,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/quickbooks-business-intelligence</loc>
-         <lastmod>2026-11-12</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/quickbooks-dashboard-with-chatgpt</loc>
@@ -1030,7 +1030,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/top-mcp-platforms</loc>
-         <lastmod>2026-11-07</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/what-is-an-mcp-server</loc>
@@ -10970,7 +10970,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/01coder-agent-skills-setup</loc>
@@ -21770,7 +21770,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/marketplace/new-aug10-2026</loc>
