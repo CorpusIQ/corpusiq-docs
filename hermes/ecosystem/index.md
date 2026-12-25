@@ -8726,9 +8726,9 @@ Tools for setting up and running teams of Hermes agents, for Claude Code and Cod
 ### madronis/mad-hermes-agent-self-evolution
 ⭐ **1** · `Rust` · [github.com/madronis/mad-hermes-agent-self-evolution](https://github.com/madronis/mad-hermes-agent-self-evolution)
 
-Madronis Ruat Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA
+Madronis Ruat Evolutionary self-improvement for Hermes Agent - optimize skills, prompts, and code using DSPy + GEPA
 
-**Key capabilities:** Madronis Ruat Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA
+**Key capabilities:** Madronis Ruat Evolutionary self-improvement for Hermes Agent - optimize skills, prompts, and code using DSPy + GEPA
 
 ---
 
