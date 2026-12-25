@@ -119,6 +119,12 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **Google Sheets** | Read spreadsheet data from Google Sheets by sheet name and range. |
 | **Airtable** | Browse bases, list tables, search records, and retrieve structured data from Airtable databases. |
 
+## Developer Tools
+
+| Connector | Description |
+|-----------|-------------|
+| **[GitHub](connect-github-to-chatgpt.md)** | Repository delivery evidence: repository metadata, milestones, issues, pull requests and Actions runs, plus a deterministic milestone release forecast, code-quality trend and release-quality dashboard, all read-only. |
+
 ## Connecting a New Service
 
 Each connector requests the provider scopes needed for its documented operations. To connect a new service:
@@ -172,7 +178,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 [Close](/connectors/close) · [Constant Contact](/connectors/constantcontact)
 [Azure Cosmos DB](/connectors/cosmosdb) · [Dropbox](/connectors/dropbox)
 [eBay](/connectors/ebay) · [Etsy](/connectors/etsy) · [Meta (Facebook, Instagram, Ads)](/connectors/facebook_marketing)
-[GA4](/connectors/ga4) · [GoHighLevel (LeadConnector)](/connectors/gohighlevel)
+[GA4](/connectors/ga4) · [GitHub](/connectors/github) · [GoHighLevel (LeadConnector)](/connectors/gohighlevel)
 [Google Ads](/connectors/google_ads) · [Google Workspace](/connectors/google_workspace)
 [GunBroker](/connectors/gunbroker) · [HubSpot](/connectors/hubspot)
 [IMAP Email](/connectors/imap) · [IndexNow](/connectors/indexnow)

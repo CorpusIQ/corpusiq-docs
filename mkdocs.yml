@@ -192,6 +192,7 @@ nav:
   - Connect Postscript to ChatGPT: connect-postscript-to-chatgpt.md
   - Connect GoHighLevel to ChatGPT: connect-gohighlevel-to-chatgpt.md
   - Connect Podium to ChatGPT: connect-podium-to-chatgpt.md
+  - Connect GitHub to ChatGPT: connect-github-to-chatgpt.md
 - Claude Integrations:
   - Connect Shopify to Claude: connect-shopify-to-claude.md
   - Connect QuickBooks to Claude: connect-quickbooks-to-claude.md
@@ -244,6 +245,7 @@ nav:
   - Connect Postscript to Claude: connect-postscript-to-claude.md
   - Connect GoHighLevel to Claude: connect-gohighlevel-to-claude.md
   - Connect Podium to Claude: connect-podium-to-claude.md
+  - Connect GitHub to Claude: connect-github-to-claude.md
 - Perplexity Integrations:
   - Connect QuickBooks to Perplexity: connect-quickbooks-to-perplexity.md
   - Connect Shopify to Perplexity: connect-shopify-to-perplexity.md
@@ -297,6 +299,7 @@ nav:
   - Connect Postscript to Perplexity: connect-postscript-to-perplexity.md
   - Connect GoHighLevel to Perplexity: connect-gohighlevel-to-perplexity.md
   - Connect Podium to Perplexity: connect-podium-to-perplexity.md
+  - Connect GitHub to Perplexity: connect-github-to-perplexity.md
 - Business AI Use Cases:
   - AI for Business Intelligence: ai-for-business-intelligence.md
   - AI for Financial Analysis: ai-for-financial-analysis.md
