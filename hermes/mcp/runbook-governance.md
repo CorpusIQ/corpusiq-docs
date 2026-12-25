@@ -43,7 +43,7 @@ runbook.v1 is an application-layer contract. Zero changes to the MCP protocol. T
 - Schema: schema/runbook-v1-schema.json
 - Specification: spec/runbook-v1.md
 - Reference implementation (Python, against the Messages API): reference/python/runbook_host.py
-- Conformance suite: 24/24 passing
+- Conformance suite: 33/33 passing
 - Example: examples/executive-snapshot.json
 
 Repository: github.com/CorpusIQ/runbook-spec
