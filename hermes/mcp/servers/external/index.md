@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,17 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 24, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 25, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 25, 2026 - Night (481 Directory Additions, 2 Removed, 0 Feed Cards, 3 Guides)
+
+Fired on the **03:00 MST** tick six hours after the **21:00 MST** evening capture (**04:01Z**). `/sitemap.xml` names **23** maps and **21** are server-bearing (nineteen shards, priority and remote); all answered **200** for **51,913** shard `<loc>` rows (plus priority **249** and remote **15**). Every per-map distinct count held except `servers/19`, **359** to **838** (servers/1 **1,987**, servers/2 **1,990**, servers/3 **1,994**, servers/4 **1,999**, servers/5 **1,996**, servers/6 **1,999**, servers/7 to 18 **2,000** each, priority **34** keys). The union is **36,837** keys against 36,358: **481 additions and 2 removals**, every addition in `servers/19` with stamps from **00:15Z** to **07:03Z** (468 in the 00:15-00:59 hour, 474 before the cutoff, 7 after it) - a shard refill. The **120** lastmod rows at or after the 04:01Z cutoff cover **109** keys (7 new, 102 restamps; newest **07:06:44Z**). The mcp.so feed served the same **30** cards (**0** in, **0** out); the queue ran **#10667-#10692**, **26** filings, and **2** were shipped (plus one wave listing).
+
+- [US Crypto Law MCP - Bills, State Rules, Agency Actions](/hermes/mcp/servers/external/us-crypto-law-mcp/) - **keyless MCP over US crypto legislation: where 100 bills of the 119th Congress stand with vote counts, state bitcoin ATM and reserve rules read by hand, and agency actions with dates and comment deadlines.** Measured: keyless `initialize` **200** on **2025-06-18** as **us-crypto-law** **1.0.0**, **4** tools, five calls driven (H.R. 3633 at a **49-50** failed cloture vote, 51 reserve jurisdictions with 21 checked, 9 SEC documents, newest a December 17, 2026 proposed rule with comments until February 16, 2027).
+- [ExifTool.io MCP - Inspect, Strip and Verify Photo Metadata](/hermes/mcp/servers/external/exiftool-io-mcp/) - **free keyless MCP that reads every metadata tag in a photo, video, PDF or Office file, returns cleaned copies without GPS or privacy fields, and verifies C2PA signatures offline.** Measured: keyless `initialize` **200** on **2025-03-26** as **io.exiftool/mcp-docs** **1.0.0**, **8** tools, a 44,891-byte JPEG inspected in **283 ms** (**16** tags), `strip mode all` removed **4** tags, `check_c2pa` returned `absent` with `trustListChecked: true`.
+- [Baywick MCP - UK Sold Prices, Budget Search and Estimates](/hermes/mcp/servers/external/baywick-property-market-mcp/) - **no-key MCP over England and Wales sold prices from HM Land Registry Price Paid data: budget ranking across 2,282 postcode districts, district comparisons, resales and sourced home estimates.** Documented tier: the endpoint answered Cloudflare's managed challenge (**HTTP 403**) from the sweep host both raw and in a browser, so the **8** tools are the vendor's list; registry `uk.co.baywick.www/property-market` **1.0.0**.
+
+**Also held, with the shelf named.** **481 wave additions** (long-tail directory pages: 120 namespaced and 361 single-segment - 26 `www-*`, 21 Apify scraper pages, 10 `github-com-*`, 7 `mcpize-com-*`, 22 Czech site pages, 3 softwarereviews, 39 `*-app`, 31 docs/help pages; four detail pages read: TurboDocx, ProBettingHub, Verify MCP, ExifTool.io). **24 queue filings**: Apify scraping fleet 9 (`benthepythondev00`), `applecore2002-sketch` 3, two paid placements via promotedby.ai, and 10 others - SpeedyHub Residential Proxy (proxy shelf), portrait-photo-lint (photo-tooling shelf), Developer Profile (personal-profile shelf), MailConnect.ai (email shelf saturated), ArtifactHosting (page-sharing shelf), SignalForge (all five shelves covered), AgentPlace and Duomika Arcade (gaming shelf), AIVD.ai (video-pricing shelf), BhookFlix Recipes (recipes shelf).
 
 ## 🆕 December 24, 2026 - Evening (131 Directory Additions, 1 Removed, 0 Feed Cards, 3 Guides)
 
