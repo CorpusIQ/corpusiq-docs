@@ -3,7 +3,7 @@ title: "Hermes Agent Changelog - CorpusIQ Docs"
 description: "Version history and release notes for NousResearch Hermes Agent. Track new features, breaking changes, and upgrades"
 canonical: "https://www.corpusiq.io/docs/hermes/changelog/"
 robots: "index,follow"
-last_updated: "2026-12-23"
+last_updated: "2026-12-24"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -16,6 +16,7 @@ Track every Hermes Agent release. New versions are auto-detected and documented 
 
 | Version | Date | Name | Highlights |
 |---------|------|------|------------|
+| [v1.1.1](/hermes/changelog/v1.1.1) | December 24, 2026 | Patch Release | Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. |
 | [v1.1.0](/hermes/changelog/v1.1.0) | December 23, 2026 | Patch Release | The Marquee Release: v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose. |
 | [v1.0.8](/hermes/changelog/v1.0.8) | December 19, 2026 | Patch Release | This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. |
 | [v1.0.7](/hermes/changelog/v1.0.7) | December 17, 2026 | Patch Release | Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0. |
@@ -98,7 +99,7 @@ When a new release is detected, a changelog page is generated, committed to `Cor
 
 ### What is the latest Hermes Agent version?
 
-v1.1.0, published December 23, 2026. See the release notes for the full changes.
+v1.1.1, published December 24, 2026. See the release notes for the full changes.
 
 ### How often is the Hermes changelog updated?
 
@@ -118,7 +119,7 @@ Run `hermes update` from the terminal, or install fresh with the official instal
       "name": "What is the latest Hermes Agent version?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "v1.1.0, published December 23, 2026. See the release notes for the full changes."
+        "text": "v1.1.1, published December 24, 2026. See the release notes for the full changes."
       }
     },
     {
