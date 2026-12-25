@@ -72,7 +72,7 @@ Every invocation is user-visible and cancellable. This is deterministic orchestr
 - Schema: schema/runbook-v1-schema.json
 - Specification: spec/runbook-v1.md
 - Reference host implementation (Python, against the Messages API): reference/python/runbook_host.py
-- Conformance suite: 24/24 tests passing
+- Conformance suite: 33/33 tests passing
 - Example: examples/executive-snapshot.json
 
 Repository: github.com/CorpusIQ/runbook-spec

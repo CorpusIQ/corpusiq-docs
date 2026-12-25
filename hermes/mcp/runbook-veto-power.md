@@ -44,7 +44,7 @@ runbook.v1 defines exactly this: a versioned manifest resolved from a trusted sk
 
 - Repository: github.com/CorpusIQ/runbook-spec
 - Proposal: github.com/modelcontextprotocol/modelcontextprotocol/issues/3270 (filed August 18, 2026; closed as completed October 31, 2026)
-- Conformance: 24/24 tests passing
+- Conformance: 33/33 tests passing
 
 The debate is real and worth having. The answer that survives contact with an auditor is the one where the model cannot skip the workflow.
 
