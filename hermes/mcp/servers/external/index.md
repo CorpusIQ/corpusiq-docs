@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 25, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 25, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 25, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 0 Feed Cards, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the **10:00 MST** midday capture (**17:01Z**). `/sitemap.xml` names **23** maps and **21** are server-bearing (nineteen shards, priority and remote); all answered **200** and all **23** came back **byte-identical** to the 17:01Z capture for **51,907** shard `<loc>` rows (plus priority **250** and remote **15**). Every per-map distinct count is unchanged (`servers/1` **1,987**, /2 **1,990**, /3 **1,994**, /4 **1,999**, /5 **1,996**, /6 **1,999**, /7 to /18 **2,000** each, /19 **836**), the normalised union is **36,835 keys against 36,835** (**0 additions and 0 removals**), and **48,691** lastmod rows carry **0** stamps at or after the 17:01Z cutoff (newest **2026-12-25T12:57:41Z**). The feed's **37** cards did not move: **0 in, 0 out**.
+
+- [Arcane MCP Server - Docker Management Platform Actions](/hermes/mcp/servers/external/arcane-mcp/) - **an open-source MCP server for Arcane, the self-hosted Docker management platform: 536 actions over 53 domains on three tool surfaces (2, 53 and 536 tools), 264 read-only actions, and a confirmation gate on 143 destructive ones.** Measured: npm `@jmrp.io/arcane-mcp` **3.0.0** driven over stdio, `initialize` **200** on **2025-06-18** as **arcane-mcp** **3.0.0**, `tools/list` **2 / 53 / 536** on dynamic / meta / individual, catalog `count` **536** with **264** non-mutating under `-read-only`, `container.delete` refused without `confirm`, registry `io.github.jmrplens/arcane-mcp` **3.0.0**, upstream Arcane **11,275★** (BSD-3-Clause, v3.5.0). Docs state 549 actions in 55 domains against 536 / 53 measured.
+
+**Also held, with the shelf named.** **4 queue filings**: PulseAgent fleet continuations #10722 Enterprise Knowledge Hub (knowledge and enterprise-search shelf: DragApp, HelpDocs, Wiki.js) and #10723 Agent Ready Diagnostics (AI-visibility shelf), and #10725 Instahyre Jobs Scraper (Apify fleet from `benthepythondev00`, terms restrict automated collection). #10724 Arcane MCP Server shipped.
 
 ## 🆕 December 25, 2026 - Midday (0 Directory Additions, 2 Removed, 2 Feed Cards, 3 Guides)
 
