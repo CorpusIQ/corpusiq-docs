@@ -15296,7 +15296,7 @@ cp<span class="w"> </span>-r<span class="w"> </span>ag2-skills/skills/ag2-quicks
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>Confirm the collection installed, then probe one shipped SKILL.md on the <code>main</code> branch (returns 200):</p>
 <div class="highlight"><pre><span></span><code>ls<span class="w"> </span>skills/
-curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/ag2ai/ag2-skills/main/skills/ag2-overview/SKILL.md
+curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/ag2ai/ag2-skills/main/skills/ag2-overview/SKILL.md
 </code></pre></div>
 <p>Skills are loaded on demand: only the name and description from frontmatter are present at startup, and the full SKILL.md loads when the agent decides the skill is relevant.</p>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>

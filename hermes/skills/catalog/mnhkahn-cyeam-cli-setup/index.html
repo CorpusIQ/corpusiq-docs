@@ -15135,7 +15135,7 @@
 <p>Many skills are thin wrappers over <code>cyeam</code> subcommands, while a few (architect, homework, trello) delegate to hosted cyeam.com services. The CLI also embeds a PostHog analytics token, so every effective command reports usage by default unless disabled.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README installs a pinned release (v1.1.4) with a shell script that downloads the GitHub release archive, verifies its SHA-256 checksum, and installs the <code>cyeam</code> binary to <code>~/.local/bin/cyeam</code>. Add the directory to PATH afterwards:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span><span class="s2">&quot;</span><span class="nv">$HOME</span><span class="s2">/.local/bin:</span><span class="nv">$PATH</span><span class="s2">&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/.local/bin:</span><span class="nv">$PATH</span><span class="s2">"</span>
 </code></pre></div>
 <p>The README carries no <code>npx skills add</code> line, so the skills.sh listing command is:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>mnhkahn/cyeam-cli

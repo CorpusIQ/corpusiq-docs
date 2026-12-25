@@ -15206,9 +15206,9 @@ Cost:          free, no API key, user signs in with their own Google account
 <p>No tool was called on any endpoint, because each requires a Google account consent and the pass does not hold one. Tool counts, names, read/write splits, scopes and the AI visibility behaviour are the vendor's published claims, reproducible only by connecting an account. The OAuth chain, the four endpoints, the 401s and the discovery documents are measured.</p>
 <h2 id="connect-it">Connect it<a class="headerlink" href="#connect-it" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Claude Code / Cursor / Codex, one connector at a time</span>
-npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">&#39;https://saveyourclicks.com/mcp/gads&#39;</span>
-npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">&#39;https://saveyourclicks.com/mcp/ga4&#39;</span>
-npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">&#39;https://saveyourclicks.com/mcp/gsc&#39;</span>
+npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">'https://saveyourclicks.com/mcp/gads'</span>
+npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">'https://saveyourclicks.com/mcp/ga4'</span>
+npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">'https://saveyourclicks.com/mcp/gsc'</span>
 </code></pre></div>
 <p>In Claude or ChatGPT the path is the custom connector form: paste the URL, add it without credentials, then sign in to Google and approve the scope on the consent screen. Pick <code>gsc</code> or <code>gsc-full</code>, not both, unless the write tools are specifically wanted.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>

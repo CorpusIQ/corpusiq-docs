@@ -1558,7 +1558,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v0.10.0</loc>
@@ -1811,6 +1811,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.1.0</loc>
          <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.1.1</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/commander</loc>
@@ -3177,6 +3181,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/annodine-studio-mcp</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/answerloops-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -3719,6 +3727,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/candor-finance-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cantelle-followup-calculators-mcp</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/capforge-mcp</loc>
@@ -6559,6 +6571,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/onepostly-mcp</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/onomark-mcp</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/open5500-mcp</loc>
@@ -9445,6 +9461,10 @@
          <lastmod>2026-12-23</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december24-2026-evening</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december24-2026-midday-supplement</loc>
          <lastmod>2026-12-24</lastmod>
     </url>
@@ -10910,7 +10930,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/backup-and-restore</loc>

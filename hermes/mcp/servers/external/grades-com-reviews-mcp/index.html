@@ -15192,10 +15192,10 @@ Listed via:    chatmcp/mcpso issue #10625 (2026-12-24T18:00:48Z)
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>POST initialize</code> and a keyless <code>POST tools/list</code> each answered <strong>HTTP 401</strong> with the same header and the same renderable JSON-RPC error:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata=&quot;https://mcp.grades.com/.well-known/oauth-protected-resource&quot;
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata="https://mcp.grades.com/.well-known/oauth-protected-resource"
 
-{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:null,&quot;error&quot;:{&quot;code&quot;:-32001,&quot;message&quot;:&quot;Sign in to use this server:
-connect with OAuth (Grades.com sign-in) or send a Grades.com API key as a Bearer token.&quot;}}
+{"jsonrpc":"2.0","id":null,"error":{"code":-32001,"message":"Sign in to use this server:
+connect with OAuth (Grades.com sign-in) or send a Grades.com API key as a Bearer token."}}
 </code></pre></div>
 <p>The <strong>protected-resource document</strong> answered <strong>200</strong> at the bare route and <strong>200</strong> again at the <code>/mcp</code>-suffixed route, 474 bytes each time:</p>
 <ul>
