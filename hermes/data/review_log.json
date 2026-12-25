@@ -29307,5 +29307,155 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-24T11:41:27.133296+00:00"
+  },
+  {
+    "repo": "MeledakCik/CihHermesAgent",
+    "score": 35,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "hermes_mention",
+      "active_month"
+    ],
+    "timestamp": "2026-12-25T11:35:26.293755+00:00"
+  },
+  {
+    "repo": "oldfunk/hermes-termux-toolkit",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297869+00:00"
+  },
+  {
+    "repo": "csl1997/agent-permission-kit",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297882+00:00"
+  },
+  {
+    "repo": "cyberbushi/hermes-memory-",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297885+00:00"
+  },
+  {
+    "repo": "josemao0/hermes-ollama-docker",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297887+00:00"
+  },
+  {
+    "repo": "kitzdev-org/hermes-kanban-board",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297889+00:00"
+  },
+  {
+    "repo": "eternitytx/EternityX",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297891+00:00"
+  },
+  {
+    "repo": "jerry1022/botswitchboard",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297893+00:00"
+  },
+  {
+    "repo": "aiordanescu/hermes-sqs",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297895+00:00"
+  },
+  {
+    "repo": "ethanbnsm/cantelle-plugin",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297896+00:00"
+  },
+  {
+    "repo": "mannystatus/hermes-grrrds",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297898+00:00"
+  },
+  {
+    "repo": "David-Matos-Salvador/universal-context",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297900+00:00"
+  },
+  {
+    "repo": "KellerAI/weekly-bot-upgrade-reviewer",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297902+00:00"
+  },
+  {
+    "repo": "kurenn/agent-galaxy",
+    "score": 43,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297904+00:00"
+  },
+  {
+    "repo": "repomesh/LangBot",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297906+00:00"
+  },
+  {
+    "repo": "Urdemonlord/hermes-rules-kit",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:37:54.297908+00:00"
+  },
+  {
+    "repo": "MeledakCik/CihHermesAgent",
+    "score": 35,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "hermes_mention",
+      "active_month"
+    ],
+    "timestamp": "2026-12-25T11:38:05.824155+00:00"
+  },
+  {
+    "repo": "stitchenvoysack/hrploy",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:40:32.936939+00:00"
+  },
+  {
+    "repo": "AigentxResearch/aigentx-memory",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-25T11:40:32.936952+00:00"
+  },
+  {
+    "repo": "shifteddevlabs/overdrive-lab-agents",
+    "action": "pending_review",
+    "score": 29,
+    "tier": "LOW_PRIORITY",
+    "source": "community_submission",
+    "issue": 976,
+    "timestamp": "2026-12-25T11:42:42.563004+00:00"
   }
 ]
