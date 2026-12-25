@@ -100,6 +100,8 @@ CorpusIQ works with any MCP-compatible AI assistant including ChatGPT, Claude De
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
+<p align="center"><a href="https://mcpservers.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-dark.svg"><img alt="MCPServers" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="154" height="38"></picture></a></p>
+
 ---
 # MCP Direct Connection - Any AI, Any Model
 URL: https://www.corpusiq.io/docs/ai-agent-users
