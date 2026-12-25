@@ -2,7 +2,7 @@
 title: "runbook.v1: Governed Workflow Execution for MCP"
 description: "runbook.v1 makes MCP workflow execution required, versioned and auditable: deterministic at the host, free reasoning between checkpoints."
 tags: [mcp, runbook, governance, workflows, enterprise]
-last_updated: "2026-11-12"
+last_updated: "2026-12-25"
 ---
 
 # runbook.v1: Governed Workflow Execution for MCP
