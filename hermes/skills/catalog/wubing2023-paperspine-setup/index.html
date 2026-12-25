@@ -15142,7 +15142,7 @@ Choose the edition that fits my task and environment.
 Verify the ZIP with SHA-256. After installing, confirm the version and tell me how to invoke the Skill.
 </code></pre></div>
 <p>Then download the ZIP, check it against the SHA-256 checksum list, and run the manager from the extracted folder:</p>
-<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-B<span class="w"> </span>edition_manager.py<span class="w"> </span>install<span class="w"> </span><span class="s2">"&lt;original ZIP path&gt;"</span><span class="w"> </span>--sha256<span class="w"> </span>&lt;SHA256&gt;
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-B<span class="w"> </span>edition_manager.py<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;&lt;original ZIP path&gt;&quot;</span><span class="w"> </span>--sha256<span class="w"> </span>&lt;SHA256&gt;
 </code></pre></div>
 <p>The manager requires Python 3.12+ and supports update checks, upgrades, rollback and uninstall. Three editions are available: the Full Workflow Skill (call <code>$paper-spine</code>), the Skills Pack for stage-level work, and the Windows web workbench plugin.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
@@ -15271,7 +15271,7 @@ Verify the ZIP with SHA-256. After installing, confirm the version and tell me h
 </table>
 <h2 id="verification">Verification<a class="headerlink" href="#verification" title="Anchor link to this section">&para;</a></h2>
 <p>After installing through the edition manager, confirm the version it reports, then probe one shipped SKILL.md on the <code>main</code> branch before reviewing (returns 200):</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}\n"</span><span class="w"> </span>https://raw.githubusercontent.com/wubing2023/paperspine/main/dist/claude/skills/paper-spine/SKILL.md
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}\n&quot;</span><span class="w"> </span>https://raw.githubusercontent.com/wubing2023/paperspine/main/dist/claude/skills/paper-spine/SKILL.md
 </code></pre></div>
 <h2 id="security">Security<a class="headerlink" href="#security" title="Anchor link to this section">&para;</a></h2>
 <p>skills.sh verdicts for sampled skills (verified December 13, 2026) - re-check the security pages on skills.sh before production use:</p>

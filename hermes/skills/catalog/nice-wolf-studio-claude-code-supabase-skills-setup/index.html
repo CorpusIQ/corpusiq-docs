@@ -15139,12 +15139,12 @@
 <span class="nb">cd</span><span class="w"> </span>claude-code-supabase-skills
 </code></pre></div>
 <p>Set your credentials, permanently in <code>~/.zshrc</code> or <code>~/.bashrc</code>:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SUPABASE_URL</span><span class="o">=</span><span class="s2">"https://your-project.supabase.co"</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">SUPABASE_KEY</span><span class="o">=</span><span class="s2">"your-anon-or-service-role-key"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">SUPABASE_URL</span><span class="o">=</span><span class="s2">&quot;https://your-project.supabase.co&quot;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">SUPABASE_KEY</span><span class="o">=</span><span class="s2">&quot;your-anon-or-service-role-key&quot;</span>
 </code></pre></div>
 <p>Then link the skills into the global skills directory:</p>
 <div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.claude/skills
-ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/supabase-database"</span><span class="w"> </span>~/.claude/skills/
+ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/supabase-database&quot;</span><span class="w"> </span>~/.claude/skills/
 </code></pre></div>
 <p>The README carries no <code>npx skills</code> line; the skills.sh listing command is <code>npx skills add nice-wolf-studio/claude-code-supabase-skills</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

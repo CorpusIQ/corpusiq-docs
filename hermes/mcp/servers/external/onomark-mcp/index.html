@@ -15182,7 +15182,7 @@ Listed via:    chatmcp/mcpso issue #10628
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>POST initialize</code> answered <strong>200</strong> on protocol <strong>2025-06-18</strong> as <strong>onomark-mcp</strong> <strong>1.0.0</strong>, <code>title: "ONOMARK - trademark checks and EU validations"</code>. A keyless <code>POST tools/list</code> answered <strong>200</strong> with <strong>6</strong> tools, each with a description naming its credit cost.</p>
 <p>A keyless <code>POST tools/call</code> on <code>validate_iban</code> answered <strong>HTTP 401</strong> with the challenge header a client needs:</p>
-<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata="https://nqnqpbusjrsartwjfznu.supabase.co/functions/v1/onomark-mcp/.well-known/oauth-protected-resource", scope="onomark"
+<div class="highlight"><pre><span></span><code>WWW-Authenticate: Bearer resource_metadata=&quot;https://nqnqpbusjrsartwjfznu.supabase.co/functions/v1/onomark-mcp/.well-known/oauth-protected-resource&quot;, scope=&quot;onomark&quot;
 </code></pre></div>
 <p>with the body <code>{"error":"unauthorized"}</code>. The <strong>protected-resource document</strong> answered <strong>200</strong>:</p>
 <ul>

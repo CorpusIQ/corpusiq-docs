@@ -15139,8 +15139,8 @@
 </code></pre></div>
 <p>The verifiers run through Node.js and <code>npx tsx</code> from the host project root, against the current directory's <code>.agents/notes/</code>. Add the AGENTS.md rules block from the README so the agent writes notes before non-trivial changes, then wire the checks into <code>package.json</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"scripts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"verify-notes"</span><span class="p">:</span><span class="w"> </span><span class="s2">"npx tsx .agents/skills/write-notes-like-deepseek/scripts/verify-agent-note-tree.ts &amp;&amp; npx tsx .agents/skills/write-notes-like-deepseek/scripts/verify-agent-note-format.ts &amp;&amp; npx tsx .agents/skills/write-notes-like-deepseek/scripts/verify-archived-agent-notes.ts"</span>
+<span class="w">  </span><span class="nt">&quot;scripts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;verify-notes&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx tsx .agents/skills/write-notes-like-deepseek/scripts/verify-agent-note-tree.ts &amp;&amp; npx tsx .agents/skills/write-notes-like-deepseek/scripts/verify-agent-note-format.ts &amp;&amp; npx tsx .agents/skills/write-notes-like-deepseek/scripts/verify-archived-agent-notes.ts&quot;</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>

@@ -15138,7 +15138,7 @@
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>learning-commons-org/agent-skills
 </code></pre></div>
 <p>The Knowledge Graph connection is recommended for accurate, standards-aligned output. Create an API key in the Learning Commons Platform, then add the MCP server:</p>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>learning-commons-kg<span class="w"> </span>https://kg.mcp.learningcommons.org/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$LC_API_KEY</span><span class="s2">"</span>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>learning-commons-kg<span class="w"> </span>https://kg.mcp.learningcommons.org/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">&quot;Authorization: Bearer </span><span class="nv">$LC_API_KEY</span><span class="s2">&quot;</span>
 </code></pre></div>
 <p>For Claude Code, run <code>mkdir -p .claude</code> first if the project has no <code>.claude/</code> directory.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

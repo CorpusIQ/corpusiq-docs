@@ -15178,7 +15178,7 @@
 
 <h1 id="thereabouts-mcp">Thereabouts MCP<a class="headerlink" href="#thereabouts-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>A geocoder is usually an API key and a network hop away from the answer. Thereabouts answers the same questions from data you install once: country, subdivision, city, timezone and H3 cell for a coordinate, a town name, a postal code, an airport code, a UN/LOCODE, a phone prefix, an IP address or a vehicle plate, with no key and no network call.</strong> One Rust core serves a Python package, a Node package, a CLI and this MCP server over an open Parquet dataset.</p>
-<div class="highlight"><pre><span></span><code>Server type:   stdio, local (pip install "thereabouts[mcp]")
+<div class="highlight"><pre><span></span><code>Server type:   stdio, local (pip install &quot;thereabouts[mcp]&quot;)
 Auth:          none (no key, no account, no network call)
 Tools:         12 (reverse, h3, geocode, standardize, postal, airport, locode, ip, phone, plate, nearest, describe)
 Data:          8 packs at the 2026.10 release, 2.9 GB on disk (core 2.7 GB)
@@ -15277,15 +15277,15 @@ Category:      Location Data
 <h3 id="does-it-really-make-no-network-calls">Does it really make no network calls?<a class="headerlink" href="#does-it-really-make-no-network-calls" title="Anchor link to this section">&para;</a></h3>
 <p>Measured on this host: <code>strace -f -e trace=network</code> around a <code>reverse</code> call for Paris recorded zero socket or connect syscalls, and the server's own instructions state that no tool installs data or accesses the network. The one network step is the explicit <code>thereabouts data install</code> command.</p>
 <h3 id="how-do-i-install-and-configure-it">How do I install and configure it?<a class="headerlink" href="#how-do-i-install-and-configure-it" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"thereabouts[mcp]"</span>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;thereabouts[mcp]&quot;</span>
 thereabouts<span class="w"> </span>data<span class="w"> </span>install<span class="w"> </span>core<span class="w"> </span>postal<span class="w"> </span>airports<span class="w"> </span>locode<span class="w"> </span>phone<span class="w"> </span>plates<span class="w"> </span>ip<span class="w"> </span>nearest
 thereabouts<span class="w"> </span>mcp
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"thereabouts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thereabouts"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"mcp"</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;thereabouts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;thereabouts&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp&quot;</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>

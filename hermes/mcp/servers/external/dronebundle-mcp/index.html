@@ -15166,7 +15166,7 @@ Category:      Operations
 </code></pre></div>
 <h2 id="the-handshake-measured">The handshake, measured<a class="headerlink" href="#the-handshake-measured" title="Anchor link to this section">&para;</a></h2>
 <p>A keyless <code>initialize</code> at <code>https://api.dronebundle.com/v1/mcp</code> answered <strong>HTTP 401</strong> with the header</p>
-<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata="https://api.dronebundle.com/v1/mcp/.well-known/oauth-protected-resource"
+<div class="highlight"><pre><span></span><code>www-authenticate: Bearer resource_metadata=&quot;https://api.dronebundle.com/v1/mcp/.well-known/oauth-protected-resource&quot;
 </code></pre></div>
 <p>and the body <code>{"error":"unauthorized","error_description":"Authentication required"}</code>. No tool list is public, so the tool count below is the vendor's own filing, not a counted list.</p>
 <h2 id="oauth-discovery-measured">OAuth discovery, measured<a class="headerlink" href="#oauth-discovery-measured" title="Anchor link to this section">&para;</a></h2>
