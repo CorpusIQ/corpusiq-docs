@@ -4,7 +4,7 @@ description: "CorpusIQ connects 40+ business tools (QuickBooks, Shopify, Stripe,
 
 category: "Documentation"
 tags: ["corpusiq docs", "mcp documentation", "business data ai", "chatgpt integration", "claude integration", "ai data access", "mcp platform", "consistent business answers", "ai business intelligence"]
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 canonical: "https://www.corpusiq.io/docs"
 robots: "index,follow"
 ---
@@ -99,3 +99,5 @@ CorpusIQ works with any MCP-compatible AI assistant including ChatGPT, Claude De
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+<p align="center"><a href="https://mcpservers.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-dark.svg"><img alt="MCPServers" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="154" height="38"></picture></a></p>
