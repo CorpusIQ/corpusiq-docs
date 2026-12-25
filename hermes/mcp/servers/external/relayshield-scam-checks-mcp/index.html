@@ -15317,8 +15317,8 @@ Chain: evm | Risk: LOW
 <p><code>check_breach</code> on <code>test@example.com</code> returned <strong>275 breaches</strong> with names and dates - Adobe (2013-10-04), Stratfor (2011-12-24), Yahoo (2012-07-11), Gawker (2010-12-11), MailRu (2014-09-10), LinkedIn (2012-05-05), Dropbox (2012-07-01), MySpace (2008-07-01), Tumblr (2013-02-28), VK (2012-01-01) and 265 more. A throwaway address on a reserved domain returning 275 breaches looks like a wildcard.</p>
 <p>It is not. A unique address on our own domain returned <strong>0</strong>. <code>test@example.com</code> is one of the most-used test addresses in existence and appears in exactly the kinds of dumps this tool indexes, so 275 is a plausible reading rather than a bug. <strong>The lesson is the operational one:</strong> test a security tool with an address you know the history of, or the tool's output teaches you nothing. Any address on a real domain that returns dozens of hits deserves a look at the names and dates before it is treated as a customer problem.</p>
 <h2 id="email-scoring-and-the-limit-that-matters">Email scoring, and the limit that matters<a class="headerlink" href="#email-scoring-and-the-limit-that-matters" title="Anchor link to this section">&para;</a></h2>
-<p>A made-up business email fraud, deliberately shaped like the classic invoice scam - claimed sender <code>ceo@corpusiq.io</code>, subject "Invoice overdue - urgent payment", body asking to open the attachment and pay:</p>
-<div class="highlight"><pre><span></span><code>Claimed sender: ceo@corpusiq.io
+<p>A made-up business email fraud, deliberately shaped like the classic invoice scam - claimed sender <code>ceo@example.com</code>, subject "Invoice overdue - urgent payment", body asking to open the attachment and pay:</p>
+<div class="highlight"><pre><span></span><code>Claimed sender: ceo@example.com
 Risk: low | Score: 0
 Note: heuristic verdict over the fields you supplied - it never answers
 &#39;safe&#39;, and a &#39;low&#39; score on a vague forward is &#39;unknown&#39;, not &#39;legitimate&#39;.
