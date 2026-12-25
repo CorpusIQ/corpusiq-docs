@@ -313,6 +313,18 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/connect-github-to-chatgpt</loc>
+         <lastmod>2026-12-25</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-github-to-claude</loc>
+         <lastmod>2026-12-25</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connect-github-to-perplexity</loc>
+         <lastmod>2026-12-25</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/connect-gmail-to-chatgpt</loc>
          <lastmod>2026-12-24</lastmod>
     </url>
@@ -1199,6 +1211,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/ga4</loc>
          <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/connectors/github</loc>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/connectors/gohighlevel</loc>

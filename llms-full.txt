@@ -12125,6 +12125,437 @@ Direct MCP retrieval does not retain raw customer files or full connector respon
 *Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
 
 ---
+# How to Connect GitHub to ChatGPT with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-github-to-chatgpt
+
+
+# How to Connect GitHub to ChatGPT with CorpusIQ MCP
+
+A GitHub repository keeps the evidence of its own delivery: the milestone and its due date, the issues attached to it, the pull requests, the reviews and the Actions runs. The question behind that evidence - will this milestone ship by its target date, did the code-quality index improve since the last release, which repository is slipping - usually gets answered after someone exports a chart into a slide. **Connecting GitHub to ChatGPT through CorpusIQ MCP** lets the assistant read the repository evidence directly, so the forecast arrives with the milestone, the issue counts and the review receipts behind it instead of a rebuilt estimate.
+
+Direct MCP retrieval is read-only and does not retain raw customer files or full connector response payloads; operational query logs are retained for up to 30 days.
+
+## What Questions Can You Ask?
+
+- "List the repositories I can access on GitHub."
+- "Will milestone 4 in acme/storefront hit its target date?"
+- "What is the p50 and p85 release range for this milestone?"
+- "How did the code-quality index change since the last release?"
+- "What is the review latency for acme/storefront over the last 90 days?"
+- "Show me the release-quality dashboard for this milestone."
+
+## FAQ: Common Questions
+
+<details>
+<summary><strong>What does the connector expose?</strong></summary>
+
+Six read actions: the repositories your GitHub authorization can reach, a delivery assessment of one repository over a date window (milestone hygiene, scope, delivery velocity, reviews and Actions), a deterministic milestone forecast with a p50 and p85 range, target-date hit probability, confidence and the weakest input, a quality trend with the current and prior code-quality index, a single release-quality metric from the defined set (release_forecast_confidence, release_p85_sprints, current_quality_index, review_latency_days, scope_creep_percent), and a native dashboard image rendered from the same validated forecast and quality facts.
+</details>
+
+<details>
+<summary><strong>Is this read-only?</strong></summary>
+
+Yes. The six actions read repository metadata, milestones, issues, pull requests and GitHub Actions runs. Nothing in the connector opens an issue, comments on a pull request, merges code or changes a repository setting.
+</details>
+
+<details>
+<summary><strong>How does the connection authenticate?</strong></summary>
+
+Through GitHub's user authorization flow for a GitHub App: in CorpusIQ, open Dashboard then Connectors, find GitHub, click Connect and approve the permission screen. The connection is tied to the GitHub account you approved.
+</details>
+
+<details>
+<summary><strong>What happens when the evidence is thin?</strong></summary>
+
+Every response carries evidence completeness metadata. When the repository does not carry enough milestone, issue, pull request or workflow history for the window you named, the answer names what is missing and returns no forecast, value or score. A partial window is reported as partial rather than filled with an estimate.
+</details>
+
+<details>
+<summary><strong>What do I need to name in a question?</strong></summary>
+
+The repository as owner and name (for example acme/storefront), the date window you want, and a milestone number for the forecast, metric and dashboard actions. The repository list action returns every repository the connection can see.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Milestones, issues, pull requests and Actions runs are read when you ask, so a release marked today is already part of the window.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational query logs may persist for up to 30 days. See our [security documentation](../security/) for the detail.
+</details>
+
+## How It Works
+
+1. You connect GitHub in CorpusIQ and approve the authorization screen.
+2. You add the CorpusIQ MCP server to ChatGPT. See the [Quick Start guide](quick-start.md).
+3. ChatGPT discovers the GitHub tools and calls them when a question needs repository delivery or quality evidence.
+4. Answers name the repository, the date window and the milestone they used, so a forecast can be checked against GitHub itself.
+
+## Setup Guide
+
+1. **Sign up** at [corpusiq.io](https://www.corpusiq.io). The 30-day trial needs no credit card.
+2. **Connect GitHub.** In the CorpusIQ dashboard, open Connectors, find GitHub, click Connect, and approve the authorization screen.
+3. **Connect ChatGPT.** Add the CorpusIQ MCP server per the [Quick Start guide](quick-start.md).
+4. **Verify.** Ask "list the repositories I can access on GitHub" and compare the list against GitHub.
+5. **Explore.** Then ask the question that used to take a slide: will milestone 4 hit its target date, and what is the p85 range.
+
+## Related Pages
+
+- [Connect GitHub to Claude](connect-github-to-claude.md) - the same repository evidence inside a Claude conversation
+- [Connect GitHub to Perplexity](connect-github-to-perplexity.md) - repository delivery evidence beside Perplexity's public answer
+- [Connect PostHog to ChatGPT](connect-posthog-to-chatgpt.md) - product analytics events, funnels and person records
+- [Connect Monday.com to ChatGPT](connect-monday-com-to-chatgpt.md) - work management boards, groups and items
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+- [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup
+- [Benefits of MCP for Business](benefits-of-mcp-for-business.md) - the operating argument
+
+**Next steps:** [Start a free 30-day trial and connect GitHub](https://www.corpusiq.io/connectors/chatgpt?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-github-to-chatgpt)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+# How to Connect GitHub to Claude with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-github-to-claude
+
+
+# How to Connect GitHub to Claude with CorpusIQ MCP
+
+A repository records its own delivery history: the milestone and its due date, the issues attached to it, the pull requests and their reviews, the Actions runs that passed or failed. The questions about that history - will this milestone hit its target date, how did the code-quality index move since the last release, what is the review latency - get asked in a meeting or a planning call rather than where the data lives. Connecting GitHub to Claude through CorpusIQ MCP puts the repository evidence in the conversation, so the answer arrives with the milestone, the issue counts and the review receipts behind it.
+
+### Why Connect GitHub to Claude?
+
+- **Release forecasting in one question.** A deterministic p50 and p85 range for a milestone, the probability of hitting its target date, the confidence and the weakest input.
+- **Delivery assessment.** Milestone hygiene, scope, delivery velocity, reviews and Actions for one repository over the date window you name.
+- **Quality trend.** The current and prior code-quality index with churn, optional coverage, review latency, defect density and CI flakiness receipts.
+- **Stable metrics.** One release-quality metric with its unit, definition version and evidence: release_forecast_confidence, release_p85_sprints, current_quality_index, review_latency_days or scope_creep_percent.
+- **Dashboard image.** A native release-quality dashboard rendered from the same validated forecast and quality facts.
+- **Read path only.** Claude can read the repository evidence listed here. It never opens an issue, comments on a pull request or changes a setting.
+
+### How It Works
+
+1. **Connect GitHub to CorpusIQ** through its authorization flow.
+2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
+3. **Ask about a repository** as you would ask a colleague who has the milestone open.
+4. **Claude answers** from the retrieved evidence and names the repository, the date window and the milestone it used.
+
+CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Find **GitHub**, click **Connect**, and approve the authorization screen.
+3. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
+
+**In Claude Desktop**
+
+4. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
+5. Add the CorpusIQ entry:
+
+```json
+{
+  "mcpServers": {
+    "corpusiq": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp2.corpusiq.io/mcp"
+      ]
+    }
+  }
+}
+```
+
+6. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
+7. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
+
+If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
+
+### What Claude Can Read
+
+- The repositories the connected GitHub account can reach
+- Milestones, issues and pull requests for a repository over the date window you name
+- GitHub Actions workflow runs for that repository and window
+- Review latency, a code-quality index and its trend, and a milestone release forecast with its evidence completeness
+- One release-quality metric with its unit, definition version and evidence, and a rendered release-quality dashboard image
+
+The connection issues read calls only. Your repositories, milestones, issues, pull requests and workflow runs are not modified.
+
+### Example Claude Questions
+
+**Repositories**
+
+- "List the repositories I can access on GitHub."
+- "Show my most recently updated repository."
+
+**Release forecast**
+
+- "Will milestone 4 in acme/storefront hit its target date? Give me the p50 and p85 range."
+- "What is the confidence on that forecast, and which input is weakest?"
+
+**Delivery and quality**
+
+- "Assess the delivery data for acme/storefront since June 1."
+- "How did the code-quality index change since the last release?"
+- "What is the review latency for acme/storefront over the last 90 days?"
+
+**Metrics and dashboard**
+
+- "What is the release_forecast_confidence for milestone 4?"
+- "Draw the release-quality dashboard for milestone 4."
+
+**Cross-source**
+
+- "Compare the milestone slip against the deals in HubSpot." (requires the HubSpot connector)
+- "Which open issues came from customers we have in Close?" (requires the Close connector)
+
+### Security
+
+- **Read access only.** The connection issues read calls for the repository evidence listed above. Claude cannot open issues, comment on pull requests or change any repository setting.
+- **Credential handled once.** GitHub authorization happens through the consent flow, and the connection is tied to the account you approved.
+- **Revocable at any time.** Disconnect GitHub in CorpusIQ to end the connection.
+- **Account-scoped.** Access follows the GitHub account you authorized.
+- **Scoped direct-MCP retention.** Direct MCP retrieval fetches live. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between GitHub, CorpusIQ, and Claude.
+
+### Comparison: GitHub Screens vs GitHub Through Claude
+
+| Aspect | GitHub screens | CorpusIQ MCP with Claude |
+|---|---|---|
+| Input | Open a milestone, issue or pull request | A question about a repository, a window and a milestone |
+| Output | Charts and lists you then read | An answer with the evidence behind it |
+| Across objects | Switch between tabs | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, the reads documented here only |
+
+The screens show what the repository recorded. Claude answers the question that crosses views.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Claude open issues or change a repository in GitHub?</strong></summary>
+
+No. The connection reads the repository evidence listed above. Opening issues, commenting, merging and changing settings stay in GitHub, done by a person.
+</details>
+
+<details>
+<summary><strong>What does the connector expose?</strong></summary>
+
+Six read actions: the repositories your GitHub authorization can reach, a delivery assessment of one repository over a date window, a deterministic milestone release forecast, a quality trend, a single release-quality metric with its unit and definition version, and a native release-quality dashboard rendered from the same forecast and quality facts.
+</details>
+
+<details>
+<summary><strong>What happens when the evidence is thin?</strong></summary>
+
+Every response carries evidence completeness metadata. When the repository does not carry enough milestone, issue, pull request or workflow history for the window you named, the answer names what is missing and returns no forecast, value or score.
+</details>
+
+<details>
+<summary><strong>What do I need to name in a question?</strong></summary>
+
+The repository as owner and name (for example acme/storefront), the date window you want, and a milestone number for the forecast, metric and dashboard actions. The repository list action returns every repository the connection can see.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Milestones, issues, pull requests and Actions runs are read when you ask, so a release marked today is already part of the window.
+</details>
+
+<details>
+<summary><strong>Where is my data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See our [security documentation](../security/) for the detail.
+</details>
+
+### Related Pages
+
+- [Connect GitHub to ChatGPT](connect-github-to-chatgpt.md) - the same repository evidence asked from a ChatGPT thread
+- [Connect GitHub to Perplexity](connect-github-to-perplexity.md) - repository delivery evidence beside Perplexity's public answer
+- [Connect PostHog to Claude](connect-posthog-to-claude.md) - product analytics events, funnels and person records
+- [Connect HubSpot to Claude](connect-hubspot-to-claude.md) - CRM contacts, deals and companies
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect GitHub](https://www.corpusiq.io/connectors/claude?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-github-to-claude)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect GitHub to Perplexity with CorpusIQ MCP
+URL: https://www.corpusiq.io/docs/connect-github-to-perplexity
+
+
+# How to Connect GitHub to Perplexity with CorpusIQ MCP
+
+Perplexity can tell you how engineering teams usually plan a release. It cannot tell you whether milestone 4 in your own repository will hit its target date, how your code-quality index moved since the last release, or how long reviews are waiting.
+
+Those facts live in GitHub. Connecting GitHub through CorpusIQ MCP puts the two halves in one thread: Perplexity answers from your live repository evidence and names the milestone and window it used.
+
+### Why Connect GitHub to Perplexity?
+
+- **Release forecast against the plan.** "Will milestone 4 in acme/storefront hit its target date? Give me the p50 and p85 range."
+- **Delivery assessment.** "Assess the delivery data for acme/storefront since June 1."
+- **Quality trend.** "How did the code-quality index change since the last release?"
+- **Review latency.** "What is the review latency for acme/storefront over the last 90 days?"
+- **Dashboard image.** "Draw the release-quality dashboard for milestone 4."
+- **Read-only tools.** The retrieval tools documented on this page are read-only, and the connection is established through GitHub's authorization flow.
+
+### How It Works
+
+1. **Connect GitHub in CorpusIQ** through its authorization flow.
+2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
+3. **Perplexity asks** your live repository evidence alongside its public answer.
+4. **The answer names the evidence it used**, so a forecast can be checked against GitHub itself.
+
+Direct MCP retrieval does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+
+### Setup Steps
+
+**In CorpusIQ**
+
+1. Log in and open **Connectors**.
+2. Find **GitHub**, click **Connect**, and approve the authorization screen.
+
+**In Perplexity**
+
+3. Open **Settings** and find the **MCP servers** section.
+4. Add a custom MCP server and paste the endpoint:
+
+```
+https://mcp2.corpusiq.io/mcp
+```
+
+5. Connect and approve the CorpusIQ authorization page once.
+6. Start a new thread and ask about a repository, a date window and a milestone.
+
+### What Perplexity Can Read
+
+- The repositories the connected GitHub account can reach
+- Milestones, issues and pull requests for a repository over the date window you name
+- GitHub Actions workflow runs for that repository and window
+- Review latency, a code-quality index and its trend, and a milestone release forecast with its evidence completeness
+- One release-quality metric with its unit, definition version and evidence, and a rendered release-quality dashboard image
+
+The connection reads. It never opens an issue, comments on a pull request or changes a repository setting.
+
+### Example Perplexity Questions
+
+**Repositories**
+
+- "List the repositories I can access on GitHub."
+- "Show my most recently updated repository."
+
+**Release forecast**
+
+- "Will milestone 4 in acme/storefront hit its target date? Give me the p50 and p85 range."
+- "What is the confidence on that forecast, and which input is weakest?"
+
+**Delivery and quality**
+
+- "Assess the delivery data for acme/storefront since June 1."
+- "How did the code-quality index change since the last release?"
+- "What is the review latency for acme/storefront over the last 90 days?"
+
+**Metrics and dashboard**
+
+- "What is the release_forecast_confidence for milestone 4?"
+- "Draw the release-quality dashboard for milestone 4."
+
+**Cross-source**
+
+- "Compare the milestone slip against the deals in HubSpot." (requires the HubSpot connector)
+- "Which open issues came from customers we have in Close?" (requires the Close connector)
+
+### Security
+
+- **Read access only.** The connection reads the objects listed above. There is no path from Perplexity that opens an issue, comments on a pull request or changes a repository setting.
+- **Credential handled once.** GitHub authorization happens through the consent flow, and the connection is tied to the account you approved.
+- **Revocable at any time.** Disconnect GitHub in CorpusIQ and the connection ends.
+- **Account-scoped.** Access follows the GitHub account you authorized.
+- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text and bounded outcome summaries for up to 30 days.
+- **TLS in transit** between GitHub, CorpusIQ, and Perplexity.
+
+### Comparison: GitHub Screens vs GitHub in Perplexity
+
+| Aspect | GitHub screens | CorpusIQ MCP with Perplexity |
+|---|---|---|
+| Input | Open a milestone, issue or pull request | A question about a repository, a window and a milestone |
+| Output | Charts and lists you then interpret | An answer with the evidence behind it |
+| Across objects | Switch between tabs | Asked in one question |
+| Cross-source | Export to a spreadsheet | Asked across connectors |
+| Write access | Yes, by you | None, the reads documented here only |
+
+The screens show what the repository recorded. Perplexity answers what it means alongside the evidence.
+
+### FAQ: Common Questions
+
+<details>
+<summary><strong>Can Perplexity open issues or change a repository in GitHub?</strong></summary>
+
+No. The connection carries read access and there is no write tool. Repositories, milestones, issues, pull requests and Actions runs are read only.
+</details>
+
+<details>
+<summary><strong>What does the connector expose?</strong></summary>
+
+Six read actions: the repositories your GitHub authorization can reach, a delivery assessment of one repository over a date window, a deterministic milestone release forecast, a quality trend, a single release-quality metric with its unit and definition version, and a native release-quality dashboard rendered from the same forecast and quality facts.
+</details>
+
+<details>
+<summary><strong>What happens when the evidence is thin?</strong></summary>
+
+Every response carries evidence completeness metadata. When the repository does not carry enough milestone, issue, pull request or workflow history for the window you named, the answer names what is missing and returns no forecast, value or score.
+</details>
+
+<details>
+<summary><strong>What do I need to name in a question?</strong></summary>
+
+The repository as owner and name (for example acme/storefront), the date window you want, and a milestone number for the forecast, metric and dashboard actions. The repository list action returns every repository the connection can see.
+</details>
+
+<details>
+<summary><strong>How current is the data?</strong></summary>
+
+Live. Milestones, issues, pull requests and Actions runs are read when you ask, so a release marked today is already part of the window.
+</details>
+
+<details>
+<summary><strong>Where is my GitHub data stored?</strong></summary>
+
+CorpusIQ does not retain raw customer files or full connector response payloads. Retrieval happens on demand. Operational logs may persist for up to 30 days. See the [security documentation](../security/) for detail.
+</details>
+
+### Related Pages
+
+- [Connect GitHub to ChatGPT](connect-github-to-chatgpt.md) - the same repository evidence asked from a ChatGPT thread
+- [Connect GitHub to Claude](connect-github-to-claude.md) - repository evidence inside a Claude conversation
+- [Connect PostHog to Perplexity](connect-posthog-to-perplexity.md) - product analytics events, funnels and person records
+- [Connect HubSpot to Perplexity](connect-hubspot-to-perplexity.md) - CRM contacts, deals and companies
+- [Browse all CorpusIQ connectors](connectors.md) - the full list
+
+---
+
+**Next steps:** [Start a free 30-day trial and connect GitHub](https://www.corpusiq.io/connectors/perplexity?utm_source=docs&utm_medium=referral&utm_campaign=docs-connect-github-to-perplexity)
+
+*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
 # How to Connect Gmail to ChatGPT with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-gmail-to-chatgpt
 
@@ -26929,6 +27360,12 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **Google Sheets** | Read spreadsheet data from Google Sheets by sheet name and range. |
 | **Airtable** | Browse bases, list tables, search records, and retrieve structured data from Airtable databases. |
 
+## Developer Tools
+
+| Connector | Description |
+|-----------|-------------|
+| **[GitHub](connect-github-to-chatgpt.md)** | Repository delivery evidence: repository metadata, milestones, issues, pull requests and Actions runs, plus a deterministic milestone release forecast, code-quality trend and release-quality dashboard, all read-only. |
+
 ## Connecting a New Service
 
 Each connector requests the provider scopes needed for its documented operations. To connect a new service:
@@ -26982,7 +27419,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 [Close](/connectors/close) · [Constant Contact](/connectors/constantcontact)
 [Azure Cosmos DB](/connectors/cosmosdb) · [Dropbox](/connectors/dropbox)
 [eBay](/connectors/ebay) · [Etsy](/connectors/etsy) · [Meta (Facebook, Instagram, Ads)](/connectors/facebook_marketing)
-[GA4](/connectors/ga4) · [GoHighLevel (LeadConnector)](/connectors/gohighlevel)
+[GA4](/connectors/ga4) · [GitHub](/connectors/github) · [GoHighLevel (LeadConnector)](/connectors/gohighlevel)
 [Google Ads](/connectors/google_ads) · [Google Workspace](/connectors/google_workspace)
 [GunBroker](/connectors/gunbroker) · [HubSpot](/connectors/hubspot)
 [IMAP Email](/connectors/imap) · [IndexNow](/connectors/indexnow)
@@ -41673,6 +42110,80 @@ Sessions, users, pageviews, traffic sources and channels, conversion events, eco
 </script>
 
 ---
+---
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# GitHub - Release Quality and Delivery
+URL: https://www.corpusiq.io/docs/connectors/github
+
+# GitHub - Release Quality and Delivery
+
+Connect GitHub to CorpusIQ and ask plain-English questions about repositories, milestone delivery, release forecasts and code-quality trends - inside ChatGPT, Claude or Perplexity.
+
+## What it unlocks
+
+- **Repository inventory** - the repositories your GitHub authorization can reach
+- **Delivery assessment** - milestone hygiene, scope, delivery velocity, reviews and Actions for one repository over a date window
+- **Release forecast** - a deterministic p50 and p85 range for a milestone, target-date hit probability, confidence, weakest input and assumptions
+- **Quality trend** - the current and prior code-quality index with churn, optional coverage, review latency, defect density and CI flakiness receipts
+- **Release-quality metric** - one stable metric with its unit, definition version and evidence: release_forecast_confidence, release_p85_sprints, current_quality_index, review_latency_days or scope_creep_percent
+- **Release-quality dashboard** - a native dashboard image rendered from the same validated forecast and quality facts
+
+## Example prompts
+
+```
+List the repositories I can access on GitHub.
+```
+
+```
+Will milestone 4 in acme/storefront hit its target date? Give me the p50 and p85 range.
+```
+
+```
+Assess the delivery data for acme/storefront since June 1.
+```
+
+```
+How did the code-quality index change since the last release for acme/storefront?
+```
+
+```
+What is the review latency for acme/storefront over the last 90 days?
+```
+
+```
+Draw the release-quality dashboard for milestone 4.
+```
+
+## How to connect
+
+1. Go to **corpusiq.io** → Dashboard → Connectors
+2. Find **GitHub** and click **Connect**
+3. Approve the GitHub authorization screen
+4. You return to CorpusIQ and GitHub appears in your connector list
+
+## What data CorpusIQ can see
+
+| Data | Available |
+|------|-----------|
+| Repository metadata | ✅ |
+| Milestones, issues and pull requests | ✅ |
+| GitHub Actions workflow runs | ✅ |
+| Release-quality metric and dashboard image | ✅ |
+| Code file contents | ❌ |
+| Writes: issues, comments, merges, settings | ❌ |
+
+Every response carries evidence completeness metadata. When a repository does not carry enough milestone, issue, pull request or workflow history for the window you named, the answer names what is missing and returns no forecast, value or score.
+
+## See also
+
+- [Connect GitHub to ChatGPT](../connect-github-to-chatgpt.md) - the ChatGPT setup, the questions worth asking and the read-only model.
+- [Connect GitHub to Claude](../connect-github-to-claude.md) - the Claude Desktop setup and the verified config block.
+- [Connect GitHub to Perplexity](../connect-github-to-perplexity.md) - the Perplexity setup beside its public answer.
+- [Browse all CorpusIQ connectors](/connectors) - the full list.
+
 ---
 
 *This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
