@@ -92,10 +92,10 @@ It is not. A unique address on our own domain returned **0**. `test@example.com`
 
 ## Email scoring, and the limit that matters
 
-A made-up business email fraud, deliberately shaped like the classic invoice scam - claimed sender `ceo@corpusiq.io`, subject "Invoice overdue - urgent payment", body asking to open the attachment and pay:
+A made-up business email fraud, deliberately shaped like the classic invoice scam - claimed sender `ceo@example.com`, subject "Invoice overdue - urgent payment", body asking to open the attachment and pay:
 
 ```
-Claimed sender: ceo@corpusiq.io
+Claimed sender: ceo@example.com
 Risk: low | Score: 0
 Note: heuristic verdict over the fields you supplied - it never answers
 'safe', and a 'low' score on a vague forward is 'unknown', not 'legitimate'.
