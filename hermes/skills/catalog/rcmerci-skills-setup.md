@@ -115,7 +115,7 @@ All 14 indexed listings were sampled, with 29 Pass, 1 Warn and 0 Fail across the
 - [Simplify Code - Skill Setup Guide](/hermes/skills/catalog/simplify-code-setup)
 - [Walden - Spec-Driven Development with Executable Proofs](/hermes/skills/catalog/walden-setup)
 - [Debug Skill - Interactive Debugger for Coding Agents](/hermes/skills/catalog/almogbaku-debug-skill-setup)
-- [GSD Multi Skills - Multi-CLI Workflow Setup](/hermes/skills/catalog/shooootyou-get-shit-done-multi-setup)
+- [GSD Multi Skills - Multi-CLI Workflow Setup](/hermes/skills/catalog/shoootyou-get-shit-done-multi-setup)
 
 [Skills Catalog](/hermes/skills/catalog) | [Skills Marketplace](/hermes/skills/marketplace)
 
