@@ -3281,6 +3281,10 @@
          <lastmod>2026-11-12</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcane-mcp</loc>
+         <lastmod>2026-12-25</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/aries-mcp</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
@@ -9499,6 +9503,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december24-2026-night</loc>
          <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december25-2026-midday-supplement</loc>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december25-2026-midday</loc>
