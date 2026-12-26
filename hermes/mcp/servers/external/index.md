@@ -11,7 +11,15 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 26, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 26, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 26, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 0 Feed Cards, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the **10:00 MST** midday capture (**17:00Z**). `/sitemap.xml` names **23** maps and **21** are server-bearing (nineteen shards, priority and remote); all answered **200** and all **23** came back **byte-identical** to the 17:00Z capture for **52,748** shard `<loc>` rows (plus priority **258** over **34** keys and remote **15**). Every per-map distinct count is unchanged (`servers/1` **1,987**, /2 **1,990**, /3 **1,994**, /4 **1,999**, /5 **1,996**, /6 **1,999**, /7 to /18 **2,000** each, /19 **1,259**), the normalised union is **37,258 keys against 37,258** (**0 additions and 0 removals**), and **49,234** lastmod rows carry **0** stamps at or after the 17:00Z cutoff (newest **2026-12-26T14:57:36Z**). The feed's **37** cards did not move: **0 in, 0 out**.
+
+- [Chroma Audio Suite MCP - VST Plugin Catalog and Chains](/hermes/mcp/servers/external/chroma-audio-suite-mcp/) - **keyless read-only MCP over a 38-plugin audio catalogue: search VST3 and AU effects by keyword, price or free tier, build a mixing chain for a goal, quote singles against a $15 lifetime suite, and read SHA-256 checksums and VST3 validator reports.** Measured: keyless `initialize` **200** on **2025-03-26** as `chroma-audio-cdn-mcp` **2026.12.27**, **8** tools, twelve calls driven; `search_chroma_plugins` `reverb` 3 plugins, `free_only` 5; `recommend_plugin_chain` warm vocal chain 5 plugins; `calculate_bundle_quote` 3 plugins $64.97 singles against $15.00 suite ($49.97 saved); `get_verification_proofs` 69 files and 19 validator results; registry `io.github.haidood/chroma-audio-mcp` **1.1.0**.
+
+**Also held, with the shelf named.** **7 queue filings**: #10784 consc.app (agent social and skills catalogue shelves), #10785 Shamaon (B2B lead-generation shelf; 61 tools keyless), #10786 AgenticOS Specialists (skills catalogue and agent-roles shelf; 401 with a protected-resource document and six scopes), #10787 phone-cli and #10788 blood-phone (one Lusor fleet, device-automation shelf), #10790 doffice (multi-agent task-board and WhatsApp shelf; 401 with a protected-resource document). #10789 Chroma Audio Suite MCP shipped.
 
 ## 🆕 December 26, 2026 - Midday (0 Directory Additions, 1 Removed, 2 Probe Feed Cards, 4 Guides)
 
