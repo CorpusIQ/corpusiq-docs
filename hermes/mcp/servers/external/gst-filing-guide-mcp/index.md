@@ -61,7 +61,7 @@ The site's guides cite official sources: CBIC rate notifications, CGST Rules (fo
 
 ## Why this earns its place
 
-The catalog holds [AI2Fin Tax](/hermes/mcp/servers/external/ai2fin-tax-mcp/), [Acquill Canadian Tax](/hermes/mcp/servers/external/acquill-canadian-tax-mcp/) and [Imperio](/hermes/mcp/servers/external/imperio-mcp/) for other jurisdictions' tax rates, and India data servers such as [MF Gyan](/hermes/mcp/servers/external/mfgyan-mcp/) and AngelOne for market data, but nothing on **India GST procedure**: an HSN and SAC rate finder carrying its notification, the forward due-date calendar, the GSTR-3B screen-by-screen guide with the GSTN manual link, and the arithmetic checks before a filing. An operator selling into India hits HSN classification and GSTR-3B mismatches directly.
+The catalog holds [AI2Fin Tax](/hermes/mcp/servers/external/ai2fin-tax-mcp), [Acquill Canadian Tax](/hermes/mcp/servers/external/acquill-canadian-tax-mcp/) and [Imperio](/hermes/mcp/servers/external/imperio-mcp/) for other jurisdictions' tax rates, and India data servers such as [MF Gyan](/hermes/mcp/servers/external/mfgyan-mcp/) and AngelOne for market data, but nothing on **India GST procedure**: an HSN and SAC rate finder carrying its notification, the forward due-date calendar, the GSTR-3B screen-by-screen guide with the GSTN manual link, and the arithmetic checks before a filing. An operator selling into India hits HSN classification and GSTR-3B mismatches directly.
 
 ## Recorded defects and caveats
 
@@ -92,7 +92,7 @@ CBIC rate notifications: 9/2025-CT(Rate), 10/2025-CT(Rate) and 11/2017-CT(Rate),
 
 ## Related guides
 
-- [AI2Fin Tax MCP - Global Tax Rates for 50+ Countries](/hermes/mcp/servers/external/ai2fin-tax-mcp/)
+- [AI2Fin Tax MCP - Global Tax Rates for 50+ Countries](/hermes/mcp/servers/external/ai2fin-tax-mcp)
 - [Acquill Canadian Tax MCP - CRA Guidance and Dated Rates](/hermes/mcp/servers/external/acquill-canadian-tax-mcp/)
 - [Imperio MCP - Italian Tax & Compliance Tools](/hermes/mcp/servers/external/imperio-mcp/)
 - [After All Taxes MCP - US Take-Home Pay by Jurisdiction](/hermes/mcp/servers/external/afteralltaxes-mcp/)
