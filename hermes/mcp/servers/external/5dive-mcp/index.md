@@ -15,31 +15,44 @@ last_updated: "2026-11-01"
 **MCP server (stdio, local CLI adapter)** - exposes the 5dive agent-fleet CLI as MCP tools: file tasks in the shared queue, inspect and message agents, and read the fleet's daily standup digest, directly from inside a model context. 5dive itself is the CLI plus control plane for running a fleet of autonomous coding agents as a self-governing company.
 
 ```
-Server type: stdio (npx @5dive/mcp)
-Auth: inherited from the local 5dive CLI (no secrets handled by the server)
+Server type: stdio (npx @5dive/mcp) or loopback Streamable HTTP via `5dive-mcp serve`; hosted connector at https://api.5dive.com/mcp for managed 5dive
+Auth: inherited from the local 5dive CLI (no secrets handled by the server); `serve` uses minted bearer tokens
 Endpoint: local - requires the 5dive CLI on PATH
-Tools: 6 (task_create, task_show, task_list, agent_send, agent_list, digest_get)
+Tools: 17 (fleet_status, agents_list, agents_send, agents_read, tasks_list, tasks_get, tasks_create, tasks_assign, tasks_update, projects_list, wiki_search, marketplace_list, agents_hire, gates_list, gates_answer, secrets_request, digest_get); the 0.2 names still work
 Pricing: free package (MIT); 5dive platform per 5dive.ai
 Category: Development
-Built by: 5dive AI (5dive.ai) - npm @5dive/mcp
+Built by: 5dive AI (5dive.ai) - npm @5dive/mcp 0.3.0
 ```
 
 ## Why This Matters for Operators
 
 Running a fleet of coding agents means someone has to run the fleet: queueing work, checking who is alive, reading what got done, and getting messages between agents. That operator role is exactly what this server hands to an MCP client.
 
-**The design is an honest adapter**: every tool shells out to the local `5dive` binary's machine-readable `--json` surface and returns the result, so the server inherits the CLI's auth, permissions, and audit log for free and never handles secrets itself. Arguments are passed as an argv array with no shell, so tool input can never be interpreted as shell syntax. `task_list` filters by status or assignee, `agent_list` shows every agent's type, channels, model, and live state, and `digest_get` returns the fleet standup for the day or the week.
+**The design is an honest adapter**: every tool shells out to the local `5dive` binary's machine-readable `--json` surface and returns the result, so the server inherits the CLI's auth, permissions, and audit log for free and never handles secrets itself. Arguments are passed as an argv array with no shell, so tool input can never be interpreted as shell syntax. `tasks_list` filters by status, assignee or project, `agents_list` shows every agent's type, model, live state and channels, and `digest_get` returns the fleet standup for the day or the week.
 
 ## Tools & Capabilities
 
-| Tool | Wraps | Purpose |
+| Tool | Writes | Purpose |
 |---|---|---|
-| `task_create` | `5dive task add` | File a task in the shared queue (title, body, priority, assignee, parent) |
-| `task_show` | `5dive task show` | Full detail for one task - status, body, result, subtasks, blockers |
-| `task_list` | `5dive task ls` | List tasks, open by default, filterable by status or assignee |
-| `agent_send` | `5dive agent send` | Message another agent on the fleet |
-| `agent_list` | `5dive agent list` | Every agent: type, channels, model, live state |
-| `digest_get` | `5dive digest` | Daily standup digest; `window: "7d"` for the weekly view |
+| `fleet_status` | | One-call overview: agents, open tasks, what is blocked, what waits on you |
+| `agents_list` | | Every agent: type, model, live state, channels |
+| `agents_send` | yes | Message an agent and wake it; returns a `reply_id` |
+| `agents_read` | | That agent's answer to your message, by `reply_id` |
+| `tasks_list` | | Tasks by status, assignee or project; `since` to catch finished work |
+| `tasks_get` | | One task: result, delivery link, review verdict, blockers |
+| `tasks_create` | yes | File a task, with acceptance criteria, a reviewer and a project |
+| `tasks_assign` | yes | Give a task to an agent; returns the undo |
+| `tasks_update` | yes | Add a note, raise to high, add or drop a blocker, or cancel |
+| `projects_list` | | The team's projects |
+| `wiki_search` | | The shared team wiki only, never an agent's private notes |
+| `marketplace_list` | | Agents you can hire |
+| `agents_hire` | yes | Hire one onto the team; never a paid one |
+| `gates_list` | | What the team waits on you for, and which ones the assistant may answer |
+| `gates_answer` | yes | Answer an ordinary decision or approval; money, keys and manual steps are refused |
+| `secrets_request` | yes | A one-time link where you type a key; the assistant never sees it |
+| `digest_get` | | Daily standup digest; `window: "7d"` for the weekly view |
+
+The 0.2 tool names (`task_create`, `task_show`, `task_list`, `agent_send`, `agent_list`) still work for existing setups but are no longer listed.
 
 ## Installation
 
@@ -50,6 +63,8 @@ curl https://install.5dive.ai | sudo bash
 # 2. Run the MCP server
 npx @5dive/mcp
 ```
+
+For a client that cannot spawn a local process (ChatGPT, hosted assistants), `5dive-mcp serve` puts the same tools behind Streamable HTTP on loopback (default `127.0.0.1:8741`, path `/mcp`) for a reverse proxy to publish, using tokens minted with `5dive-mcp token create`. Managed 5dive accounts can instead connect to the hosted connector at `https://api.5dive.com/mcp`.
 
 ## Configuration
 
@@ -65,7 +80,7 @@ npx @5dive/mcp
 }
 ```
 
-`FIVEDIVE_SUDO=1` prefixes calls with sudo for managed boxes that require root; `FIVEDIVE_BIN` overrides the binary path; `FIVEDIVE_TIMEOUT_MS` sets the per-call timeout (default 30s).
+`FIVEDIVE_SUDO=1` prefixes calls with sudo for managed boxes that require root; `FIVEDIVE_BIN` overrides the binary path; `FIVEDIVE_TIMEOUT_MS` sets the per-call timeout (default 30s); `FIVEDIVE_MCP_HOME` moves the `serve` token and audit files (default `~/.config/5dive-mcp`); `FIVEDIVE_MCP_MAX_AGENTS` caps how many agents `agents_hire` may add.
 
 ## Business Relevance
 
@@ -82,8 +97,8 @@ npx @5dive/mcp
 
 - Brand new - no track record yet; listed August 17, 2026
 - Requires the 5dive CLI installed and authenticated on the same box - no remote fleet control
-- Curated slice of the CLI surface (tasks, agents, digest) - full CLI still needed for the rest
-- stdio only - no hosted endpoint; the client launches the process
+- Curated slice of the CLI surface (tasks, agents, projects, wiki, marketplace, gates, digest) - full CLI still needed for the rest
+- stdio by default; `5dive-mcp serve` adds a loopback Streamable HTTP endpoint, and managed 5dive uses the hosted connector at https://api.5dive.com/mcp
 - Fleet value depends entirely on the 5dive platform's own capabilities
 
 ## See Also

@@ -12,14 +12,14 @@ last_updated: "2026-11-01"
 
 # 50heads MCP
 
-**Hosted MCP server (Streamable HTTP, OAuth 2.1) plus a local npx bridge - ask real people** one short question from your agent and get how they split: the winner, the margin and how confident you can be. About ten minutes for 50 answers, from 20p an answer.
+**Hosted MCP server (Streamable HTTP, OAuth 2.1) plus a local npx bridge - ask real people** one short question from your agent and get how they split: the winner, the margin and how confident you can be. About ten minutes for 50 answers, from 20 credits an answer.
 
 ```
 Server type: Hosted (stateless Streamable HTTP) + local stdio bridge
 Auth: OAuth 2.1 (PKCE S256, dynamic client registration) or an fh_live_ API key
 Endpoint: https://mcp.50heads.com/mcp
 Tools: 18 across ask, results, targeting, exports and account reads
-Pricing: Per answer from GBP 0.20; daily spend cap per connection set at consent (5,000 credits default)
+Pricing: Per answer in credits - Tier 1 20 credits, Tier 2 42, Tier 3 80; 2,000 credits cost $26; daily spend cap per connection set at consent (5,000 credits default)
 Registry: com.50heads/mcp (official MCP registry)
 Built by: 50heads
 ```
@@ -106,7 +106,7 @@ About ten minutes for 50 answers is typical; rush mode aims for under an hour, a
 
 ### What does it cost?
 
-From GBP 0.20 per answer depending on audience and tier; `estimate` returns price and time and never spends.
+From 20 credits per Tier 1 answer (42 credits for Tier 2, 80 for Tier 3), with 2,000 credits costing $26; `estimate` returns price and time and never spends.
 
 ### Can I control the spend?
 

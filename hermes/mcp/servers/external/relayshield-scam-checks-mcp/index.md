@@ -7,7 +7,7 @@ added: 2026-11-23
 source: "The mcp.so submission queue entry #7908 filed 2026-11-23T14:54:51Z; a keyless initialize and tools/list on `https://relayshieldadmin-relayshield-free-mcp.hf.space/mcp` that answered 200 with four tools; nine tools/call requests across all four tools; and the registry records for the publisher's three servers, `io.github.nzdsf2-gif/relayshield-free-mcp` 1.30.1, `relayshield-firewall` 0.3.0 and `relayshield-mcp` 0.2.11"
 relevance: "★★★★"
 tags: [fraud, phishing, breach-check, threat-intelligence, due-diligence, keyless, email-security, remote-mcp]
-last_updated: "2026-11-23"
+last_updated: "2026-12-25"
 ---
 
 # RelayShield Scam Checks MCP
