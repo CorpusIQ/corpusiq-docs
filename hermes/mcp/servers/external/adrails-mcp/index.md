@@ -7,7 +7,7 @@ added: 2026-10-22
 source: "mcp.so /feed + chatmcp/mcpso issues (October 22, 2026 evening sweep)"
 relevance: ★★★
 tags: [ads, meta-ads, google-ads, shopify, ecommerce, revenue, attribution, oauth, remote-mcp, approval-control]
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # Adrails MCP
@@ -18,7 +18,7 @@ last_updated: "2026-11-01"
 Server type: Remote (Streamable HTTP at https://adrails.ai/api/mcp)
 Auth: OAuth 2.1 (PKCE, dynamic client registration), six scopes
 Protocol: 2025-11-25 per the vendor server card at /.well-known/mcp/server-card.json
-Tools: 69 published - 49 agent tools plus 20 for accounts, integrations, campaign drafts, automations, Knowledge and job status
+Tools: 100 - 69 agent tools plus 31 for accounts, integrations, uploads, campaign drafts, automations, Knowledge and job status
 Business sources read beside ad spend: Shopify, Stripe, Klaviyo, Triple Whale, PostHog, RevenueCat, Google Drive
 Change control: proposals only, 30% budget cap per change, campaigns created paused, approvals re-read the platform first
 Pricing: Preview free (10 credits, once), Starter $49/mo, Growth $149/mo, Scale $399/mo
@@ -35,7 +35,7 @@ The second half is change control, and it is the reason this entry exists rather
 
 ## Tools & Capabilities
 
-The vendor publishes all 69 tools with inputs, per-operation permission, role requirement and error contract at `adrails.ai/docs/mcp/tools`. `tools/list` returns only the tools the connection's permissions and your role allow, so the surface you see is the surface you can use.
+The vendor publishes all 100 tools with inputs, per-operation permission, role requirement and error contract at `adrails.ai/docs/mcp/tools`: 69 are the tools the Adrails agent uses in the app, and the other 31 cover accounts, integrations, uploads, campaign drafts, automations, Knowledge and job status. `tools/list` returns only the tools the connection's permissions and your role allow, so the surface you see is the surface you can use.
 
 | Area | Representative tools | Access |
 |---|---|---|
@@ -80,7 +80,7 @@ CorpusIQ answers the cross-source question with citations from the connectors yo
 
 ## Limitations
 
-- **No tool call was made in this sweep.** Every tool needs an OAuth connection to an Adrails workspace with at least one connected ad account, and that account is not something this catalog creates. The entry rests on the live 401, the protected-resource metadata, the vendor server card and the published 69-tool reference, and the absent execution is named here rather than implied.
+- **No tool call was made in this sweep.** Every tool needs an OAuth connection to an Adrails workspace with at least one connected ad account, and that account is not something this catalog creates. The entry rests on the live 401, the protected-resource metadata, the vendor server card and the published 100-tool reference, and the absent execution is named here rather than implied.
 - Ad platforms are Meta Ads and Google Ads only; TikTok, LinkedIn and Microsoft are not offered.
 - Meta campaign creation from a draft is narrower than the platform: one website ad set and one image ad per draft, standard Sales, Leads or Traffic objectives, an image already uploaded to the account.
 - The analysis language set is `fr` and `en`.

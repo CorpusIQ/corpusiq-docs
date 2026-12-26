@@ -7,18 +7,19 @@ added: 2026-09-29
 source: "mcp.so server page (accounthub.ai)"
 relevance: ★★★
 tags: [productivity, gmail, google-calendar, google-drive, slack, notion, workspace, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # AccountHub MCP
 
-**One MCP connection for the tools a team already lives in.** AccountHub gives an AI assistant a single endpoint covering Gmail, Google Calendar, Drive, Contacts, Slack workspaces and Notion, so one sign-in replaces six separate integrations.
+**One MCP connection for the tools a team already lives in.** AccountHub gives an AI assistant a single endpoint covering Gmail, Google Calendar, Drive, Contacts, Slack workspaces, Notion and Chatwork, plus shared AI memory between ChatGPT, Claude and Claude Code, so one sign-in replaces the separate integrations.
 
 ```
 Server type: Remote (Streamable HTTP)
 Auth: OAuth per connected account
 Endpoint: https://accounthub.ai/api/mcp
-Tools: email, calendar, drive files, contacts, Slack messaging, Notion pages
+Tools: email, calendar, drive files, contacts, Slack and Chatwork messaging, Notion pages, shared AI memory
+Clients: ChatGPT, Claude, Claude Code, Muse
 Pricing: free
 Category: Productivity
 Built by: AccountHub (accounthub.ai)
@@ -39,8 +40,10 @@ For an operator handing routine work to an agent, that consolidation is the diff
 | Drive and Contacts | Read and organize files and contact records |
 | Slack | Read and post in connected workspaces |
 | Notion | Read and write pages and databases |
+| Chatwork | Read and post across connected Chatwork accounts |
+| Shared AI memory | Save a decision in one assistant and recall it in another (ChatGPT, Claude, Claude Code, Muse) |
 
-Tool names are served from the endpoint; the table reflects the vendor's published capability set.
+Tool names are served from the endpoint; the table reflects the vendor's published capability set. The vendor says Google OAuth verification completed on 26 August 2026.
 
 ## Installation
 
@@ -78,10 +81,10 @@ For support-heavy operations, combine AccountHub mail access with CorpusIQ ticke
 
 ## Limitations
 
-- Brand new listing, no track record yet
+- New listing, no long track record yet
 - No public repository or published tool catalog
 - Tool depth per service is not documented on the listing
-- Free tier limits are not published on the directory listing
+- The vendor's pricing page states only that AccountHub is free and that no paid plan is on sale; the in-app "Try the AI" helper has a daily limit
 - Consolidation means one compromised token reaches several systems, so keep sign-out hygiene tight
 
 ## FAQ
@@ -92,7 +95,7 @@ Gmail, Google Calendar, Google Drive, Contacts, Slack workspaces and Notion, all
 
 ### Is it really free?
 
-The listing advertises the service as free. Long-term pricing is not published, so treat it as a free launch state rather than a guaranteed perpetual price.
+Yes, as published today: the vendor's pricing page says AccountHub is free to use, that there is no paid plan on sale and no price has been announced, and that any change will be announced on that page in advance. The in-app "Try the AI" helper carries a daily limit.
 
 ### How is this different from connecting each tool separately?
 
