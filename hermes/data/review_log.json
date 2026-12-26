@@ -29457,5 +29457,137 @@
     "source": "community_submission",
     "issue": 976,
     "timestamp": "2026-12-25T11:42:42.563004+00:00"
+  },
+  {
+    "repo": "steventammu-ai/hermes-agent-pages",
+    "score": 47,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "timestamp": "2026-12-26T11:35:03.713147+00:00"
+  },
+  {
+    "repo": "planecore/hermes-plugin-conduit-quiet-browser",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666618+00:00"
+  },
+  {
+    "repo": "aiagentstore/ai-agent-hosting-finder",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666629+00:00"
+  },
+  {
+    "repo": "movenstad/hermes-atrium",
+    "score": 37,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666630+00:00"
+  },
+  {
+    "repo": "Muryginds/invariant-check",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666631+00:00"
+  },
+  {
+    "repo": "StxyuP/trimtok",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666633+00:00"
+  },
+  {
+    "repo": "abyssbugg/sourcery-agent-bundle",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666634+00:00"
+  },
+  {
+    "repo": "Maxmystere/arcane-mcp",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666635+00:00"
+  },
+  {
+    "repo": "HendrikReh/skillscanner",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666636+00:00"
+  },
+  {
+    "repo": "amirsalaar/agent-marketplace",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666637+00:00"
+  },
+  {
+    "repo": "KyaniteLabs/tastecheck",
+    "score": 63,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666638+00:00"
+  },
+  {
+    "repo": "fupzlito/forage",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666639+00:00"
+  },
+  {
+    "repo": "lthero-big/botark",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666640+00:00"
+  },
+  {
+    "repo": "happypig406/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666641+00:00"
+  },
+  {
+    "repo": "studioluftbruecke/hermes-forgebruecke",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666642+00:00"
+  },
+  {
+    "repo": "studioluftbruecke/hermes-shaderbruecke",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666643+00:00"
+  },
+  {
+    "repo": "PauloMendonca/hermes-k8s-template",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-26T11:37:30.666644+00:00"
+  },
+  {
+    "repo": "ankurmans/matlack-claude-plugin",
+    "action": "pending_review",
+    "score": 32,
+    "tier": "REVIEW",
+    "source": "community_submission",
+    "issue": 1003,
+    "timestamp": "2026-12-26T11:37:57.206907+00:00"
   }
 ]
