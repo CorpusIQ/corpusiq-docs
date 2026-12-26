@@ -107,8 +107,8 @@
     "description": "AI-powered ad creative generation, competitor research, and publishing to Meta, TikTok, and Pinterest - all from MCP-compatible AI agents",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AdMake AI MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp", "image": "https://www.corpusiq.io/og?title=AdMake%20AI%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AI-powered ad creative generation, competitor research, and publishing to Meta, TikTok, and Pinterest - all from MCP-compatible AI agents", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AdMake AI MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp", "image": "https://www.corpusiq.io/og?title=AdMake%20AI%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AI-powered ad creative generation, competitor research, and publishing to Meta, TikTok, and Pinterest - all from MCP-compatible AI agents", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AdMake AI MCP - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp"}]}</script>
 </head>
   
@@ -15208,9 +15208,10 @@
 <h1 id="admake-ai-mcp">AdMake AI MCP<a class="headerlink" href="#admake-ai-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Remote MCP server (Streamable HTTP, OAuth 2.1) for AdMake AI.</strong> Generate Facebook, Instagram and TikTok ad creatives and UGC-style video ads, research competitor ads from the Meta Ad Library, and publish finished ads to Meta via the Marketing API - all from any MCP client.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
-Auth: OAuth 2.1
+Auth: OAuth 2.1, or an API key in an x-api-key header
 Endpoint: https://admakeai.com/api/mcp
-Pricing: Plans from $39/mo (5 free ads, no card)
+Tools: 60 (40 free, 20 need a paid plan) per the vendor&#39;s MCP page
+Pricing: Plans from $39/mo - Starter $39, Professional $79, Business $139; 30 free credits, no card
 Category: Marketing / Ad Creative
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
@@ -15245,7 +15246,11 @@ Category: Marketing / Ad Creative
 </tr>
 <tr>
 <td><strong>Publishing</strong></td>
-<td>Push approved creatives to Meta Ads Manager via Marketing API</td>
+<td>Upload ads to Meta, create Meta campaign drafts and push a draft to the ad account (paid tools); uploads stay paused until you press Publish in Ads Manager</td>
+</tr>
+<tr>
+<td><strong>Ads Manager analytics</strong></td>
+<td>Ad account overview, campaign structure, performance timelines and per-ad daily analytics (paid tools)</td>
 </tr>
 <tr>
 <td><strong>Batch Operations</strong></td>
@@ -15254,22 +15259,26 @@ Category: Marketing / Ad Creative
 </tbody>
 </table>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
-<p>Add to your MCP client configuration:</p>
+<p>The vendor's MCP page gives the Claude Code one-liner:</p>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>admakeai<span class="w"> </span>https://admakeai.com/api/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">&quot;x-api-key: &lt;YOUR_API_KEY&gt;&quot;</span>
+</code></pre></div>
+<p>Or add it to your MCP client configuration:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;admake-ai&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;streamableHttp&quot;</span><span class="p">,</span>
 <span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://admakeai.com/api/mcp&quot;</span><span class="p">,</span>
 <span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer &lt;YOUR_ADMAKEAI_API_KEY&gt;&quot;</span>
+<span class="w">        </span><span class="nt">&quot;x-api-key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&lt;YOUR_ADMAKEAI_API_KEY&gt;&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
+<p>A request without credentials answers HTTP 401: "Send an API key as x-api-key: <key>, or connect over OAuth and send Authorization: Bearer ...". In Claude and ChatGPT the vendor's connector link handles the OAuth sign-in instead.</p>
 <h2 id="getting-started">Getting Started<a class="headerlink" href="#getting-started" title="Anchor link to this section">&para;</a></h2>
 <ol>
-<li><strong>Sign up</strong> at <a href="https://admakeai.com/register">admakeai.com/register</a> - 5 free ads, no credit card</li>
+<li><strong>Sign up</strong> at <a href="https://admakeai.com/register">admakeai.com/register</a> - 30 free credits, no credit card</li>
 <li><strong>Get API key</strong> from your AdMake AI dashboard</li>
 <li><strong>Add config</strong> to your MCP client (Claude Desktop, Claude Code, Cursor, etc.)</li>
 <li><strong>Start prompting</strong>: "Research what ads Gymshark is running this week, generate 5 UGC-style variations for our product, and push the top 2 to our Meta ad account"</li>
@@ -15283,8 +15292,9 @@ Category: Marketing / Ad Creative
 </ul>
 <h2 id="pricing">Pricing<a class="headerlink" href="#pricing" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>Free</strong>: 5 free ads on signup (no card required)</li>
-<li><strong>Paid plans</strong>: From $39/month</li>
+<li><strong>Free</strong>: 30 free credits on signup (no card required); 40 of the 60 MCP tools are free</li>
+<li><strong>Paid plans</strong>: Starter $39/month (500 ad credits), Professional $79/month (1,500), Business $139/month (4,000); yearly billing saves up to 30%</li>
+<li><strong>Paid-only tools</strong>: the Meta connection, upload, campaign draft and ad analytics tools (20 of the 60) need a paid plan</li>
 </ul>
 <p>Note: Meta ad spend is separate and managed through your Meta Ads account.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
@@ -15302,6 +15312,7 @@ this one can be combined with a company's own business data in a single answer.<
 <li>Brand new server (August 2026) - may have rough edges</li>
 <li>Ad quality depends on prompt quality and product assets</li>
 <li>Meta Ad Library access may have regional limitations</li>
+<li>20 of the 60 tools (Meta connections, uploads, campaign drafts, ad analytics) need a paid plan</li>
 <li>Not open source (commercial product)</li>
 </ul>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>

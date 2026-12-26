@@ -107,8 +107,8 @@
     "description": "Pull the actual ads a competitor runs on Meta, Google and LinkedIn, plus the ads.txt sellers behind a publisher, from one hosted endpoint with an API key.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ad-library-intelligence-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Ad Library Intelligence MCP - Competitor Ads on Demand", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ad-library-intelligence-mcp", "image": "https://www.corpusiq.io/og?title=Ad%20Library%20Intelligence%20MCP%20-%20Competitor%20Ads%20on%20Demand&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ad-library-intelligence-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Pull the actual ads a competitor runs on Meta, Google and LinkedIn, plus the ads.txt sellers behind a publisher, from one hosted endpoint with an API key.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Ad Library Intelligence MCP - Competitor Ads on Demand", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ad-library-intelligence-mcp", "image": "https://www.corpusiq.io/og?title=Ad%20Library%20Intelligence%20MCP%20-%20Competitor%20Ads%20on%20Demand&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ad-library-intelligence-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Pull the actual ads a competitor runs on Meta, Google and LinkedIn, plus the ads.txt sellers behind a publisher, from one hosted endpoint with an API key.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Ad Library Intelligence MCP - Competitor Ads on Demand", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ad-library-intelligence-mcp"}]}</script>
 </head>
   
@@ -15227,16 +15227,17 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP, hosted)
 Endpoint:    https://ad-library-intelligence.mcpize.run/mcp
 Transport:   JSON-RPC over POST
-Auth:        Bearer API key issued by mcpize.com
-Tools:       8, from the vendor&#39;s documented set
-Pricing:     Free 50 calls a month, Pro $9 for 1,000, Business $29 for 5,000
+Auth:        Bearer API key issued by mcpize.com, or keyless x402 payment per call ($0.01 USDC on Base)
+Tools:       8, confirmed by a live keyless tools/list
+Pricing:     Free 100 calls a month, Pro $9 for 1,000, Business $29 for 5,000
 Built by:    benthepythondev, published through mcpize
+Server:      Ad Library Intelligence 2.14.7, protocol 2025-06-18, per keyless initialize
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
 <p>Meta, Google and LinkedIn all publish the ads that run on their networks. Practically nobody reads them, because each library has its own interface and none of them speaks to the others. The result is that competitive creative research is done once a year by an agency, from screenshots.</p>
 <p>A server that returns the ads themselves - text, media, landing page, first and last date shown, and spend or reach where the platform publishes it - turns that into a weekly question: what is this competitor running now, and what changed since last month.</p>
 <h2 id="what-it-actually-does">What It Actually Does<a class="headerlink" href="#what-it-actually-does" title="Anchor link to this section">&para;</a></h2>
-<p><code>initialize</code> without a key returned HTTP 401 <code>{"jsonrpc":"2.0","error":{"code":-32603,"message":"Bearer token required"}}</code> - a JSON-RPC error rather than an HTML wall, which is the right shape for a client to surface.</p>
+<p>A keyless <code>initialize</code> now answers HTTP 200 with serverInfo <code>Ad Library Intelligence</code> 2.14.7, protocol 2025-06-18, and a keyless <code>tools/list</code> returns the 8 tools with each tool's plan cost. A keyless <code>tools/call</code> answers HTTP 402 with an x402 payment challenge (<code>maxAmountRequired</code> 10000 = $0.01 USDC on Base) rather than a bare 401, so an agent can hold an mcpize API key or pay per call in USDC.</p>
 <table>
 <thead>
 <tr>
@@ -15275,9 +15276,9 @@ Built by:    benthepythondev, published through mcpize
 <h2 id="how-it-is-contained">How It Is Contained<a class="headerlink" href="#how-it-is-contained" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Public pages only.</strong> Every tool reads what the platform already publishes; no account on the operator's side, no cookies, no logged-in session.</li>
-<li><strong>Metered, not subscription-trapped.</strong> 50 calls a month free, then a flat monthly plan with an included call count, so the cost of a research routine is predictable before it runs.</li>
+<li><strong>Metered, not subscription-trapped.</strong> 100 calls a month free, then a flat monthly plan with an included call count, so the cost of a research routine is predictable before it runs, and a keyless call can be paid at $0.01 in USDC.</li>
 <li><strong>Named limits in the tool contract.</strong> 50 records per call is a hard ceiling, which stops one question from turning into an accidental crawl.</li>
-<li><strong>Failure is legible.</strong> A missing key returns a JSON-RPC error with a message rather than a generic 401 page.</li>
+<li><strong>Failure is legible.</strong> A keyless call returns the x402 payment challenge with the price per call, and each tool description names its plan cost, so the agent sees why it was stopped.</li>
 </ul>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ is the connector layer that lets AI assistants read the systems a business
@@ -15291,7 +15292,7 @@ this one can be combined with a company's own business data in a single answer.<
 <p><a href="/docs/connectors">See what CorpusIQ connects</a></p>
 <h2 id="limitations-recorded">Limitations Recorded<a class="headerlink" href="#limitations-recorded" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>No tool call was executed: the endpoint requires an mcpize-issued key, so the tool set comes from the vendor listing and the probe confirms only that the surface is live and gated.</li>
+<li>No paid tool call was executed: a keyless call is stopped with the x402 payment challenge, so the tool set comes from the live keyless <code>tools/list</code> and the probe confirms the surface is live, the 8 tools are listed, and a call is metered.</li>
 <li><strong>Not in the official MCP registry.</strong> The listing is on mcpize only, so there is no registry record to check versioning against.</li>
 <li><strong>Spend data is mostly political and EU.</strong> For a typical commercial advertiser in the US, the value is the creative and the dates, not the budget.</li>
 <li><strong>Slow calls.</strong> 2 to 90 seconds per call is long enough that an agent should be told to expect it rather than time out and retry.</li>

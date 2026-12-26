@@ -107,8 +107,8 @@
     "description": "Meta and Google Ads for a Shopify store, read next to Stripe, Klaviyo and PostHog revenue.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/adrails-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Adrails MCP - Ad Spend Reconciled to Real Revenue", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/adrails-mcp", "image": "https://www.corpusiq.io/og?title=Adrails%20MCP%20-%20Ad%20Spend%20Reconciled%20to%20Real%20Revenue&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/adrails-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Meta and Google Ads for a Shopify store, read next to Stripe, Klaviyo and PostHog revenue.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Adrails MCP - Ad Spend Reconciled to Real Revenue", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/adrails-mcp", "image": "https://www.corpusiq.io/og?title=Adrails%20MCP%20-%20Ad%20Spend%20Reconciled%20to%20Real%20Revenue&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/adrails-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Meta and Google Ads for a Shopify store, read next to Stripe, Klaviyo and PostHog revenue.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Adrails MCP - Ad Spend Reconciled to Real Revenue", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/adrails-mcp"}]}</script>
 </head>
   
@@ -15260,7 +15260,7 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP at https://adrails.ai/api/mcp)
 Auth: OAuth 2.1 (PKCE, dynamic client registration), six scopes
 Protocol: 2025-11-25 per the vendor server card at /.well-known/mcp/server-card.json
-Tools: 69 published - 49 agent tools plus 20 for accounts, integrations, campaign drafts, automations, Knowledge and job status
+Tools: 100 - 69 agent tools plus 31 for accounts, integrations, uploads, campaign drafts, automations, Knowledge and job status
 Business sources read beside ad spend: Shopify, Stripe, Klaviyo, Triple Whale, PostHog, RevenueCat, Google Drive
 Change control: proposals only, 30% budget cap per change, campaigns created paused, approvals re-read the platform first
 Pricing: Preview free (10 credits, once), Starter $49/mo, Growth $149/mo, Scale $399/mo
@@ -15271,7 +15271,7 @@ Built by: TBSS Labs, LLC (adrails.ai), not affiliated with Meta Platforms or Goo
 <p>Adrails puts those two ledgers in one workspace and lets the agent read them together. <strong><code>store_revenue</code> returns gross, refunded and net sales kept apart, in each store's own currency, never converted</strong>, and <code>business_review</code> accepts an explanation only when every number quotes its source word for word, from the person's own statement or from a tool result in that connection's history. That is a provenance rule enforced inside the tool, not a disclaimer in documentation.</p>
 <p>The second half is change control, and it is the reason this entry exists rather than being another ads console. Every advertising change is a proposal with an expiry and an approval link. Nothing is applied by the agent.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
-<p>The vendor publishes all 69 tools with inputs, per-operation permission, role requirement and error contract at <code>adrails.ai/docs/mcp/tools</code>. <code>tools/list</code> returns only the tools the connection's permissions and your role allow, so the surface you see is the surface you can use.</p>
+<p>The vendor publishes all 100 tools with inputs, per-operation permission, role requirement and error contract at <code>adrails.ai/docs/mcp/tools</code>: 69 are the tools the Adrails agent uses in the app, and the other 31 cover accounts, integrations, uploads, campaign drafts, automations, Knowledge and job status. <code>tools/list</code> returns only the tools the connection's permissions and your role allow, so the surface you see is the surface you can use.</p>
 <table>
 <thead>
 <tr>
@@ -15340,7 +15340,7 @@ Built by: TBSS Labs, LLC (adrails.ai), not affiliated with Meta Platforms or Goo
 <p>CorpusIQ answers the cross-source question with citations from the connectors you already own - Stripe, Shopify, QuickBooks, Klaviyo, Google Ads - and Adrails is the ad-side workspace that can act on the answer. Use CorpusIQ to establish the number that is true across systems (revenue, refunds, acquisition cost, pacing), then hand the campaign work to Adrails, where the write still needs a person's approval. Two different jobs: one produces a figure you can defend, the other changes spend without letting the model touch the account.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>No tool call was made in this sweep.</strong> Every tool needs an OAuth connection to an Adrails workspace with at least one connected ad account, and that account is not something this catalog creates. The entry rests on the live 401, the protected-resource metadata, the vendor server card and the published 69-tool reference, and the absent execution is named here rather than implied.</li>
+<li><strong>No tool call was made in this sweep.</strong> Every tool needs an OAuth connection to an Adrails workspace with at least one connected ad account, and that account is not something this catalog creates. The entry rests on the live 401, the protected-resource metadata, the vendor server card and the published 100-tool reference, and the absent execution is named here rather than implied.</li>
 <li>Ad platforms are Meta Ads and Google Ads only; TikTok, LinkedIn and Microsoft are not offered.</li>
 <li>Meta campaign creation from a draft is narrower than the platform: one website ad set and one image ad per draft, standard Sales, Leads or Traffic objectives, an image already uploaded to the account.</li>
 <li>The analysis language set is <code>fr</code> and <code>en</code>.</li>

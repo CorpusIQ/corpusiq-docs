@@ -107,8 +107,8 @@
     "description": "MIT MCP server for Aagon ACMP: 118 tools over clients, CVEs, updates, assets and helpdesk.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/acmp-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ACMP MCP - On-Prem IT Management with Approval Gate", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/acmp-mcp", "image": "https://www.corpusiq.io/og?title=ACMP%20MCP%20-%20On-Prem%20IT%20Management%20with%20Approval%20Gate&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/acmp-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "MIT MCP server for Aagon ACMP: 118 tools over clients, CVEs, updates, assets and helpdesk.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ACMP MCP - On-Prem IT Management with Approval Gate", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/acmp-mcp", "image": "https://www.corpusiq.io/og?title=ACMP%20MCP%20-%20On-Prem%20IT%20Management%20with%20Approval%20Gate&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/acmp-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "MIT MCP server for Aagon ACMP: 118 tools over clients, CVEs, updates, assets and helpdesk.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "ACMP MCP - On-Prem IT Management with Approval Gate", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/acmp-mcp"}]}</script>
 </head>
   
@@ -15187,6 +15187,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#what-happened-to-the-four-eyes-approval-gate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happened to the four-eyes approval gate?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#can-every-operator-do-everything" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15256,21 +15267,22 @@
 
 
 <h1 id="acmp-mcp">ACMP MCP<a class="headerlink" href="#acmp-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Self-hosted MCP server for Aagon ACMP, the German client and asset management platform, built around a four-eyes approval gate</strong> - one Windows executable on your own ACMP server that turns the ACMP Public API, the ACMP database and the kiosk into 118 MCP tools, where reads run immediately and anything that writes, executes or deletes freezes as a request until a person approves it in a browser.</p>
+<p><strong>Self-hosted MCP server for Aagon ACMP, the German client and asset management platform</strong> - one Windows executable on your own ACMP server that turns the ACMP Public API, the ACMP database and the kiosk into 181 MCP tools across 12 areas. Reads run immediately; writes, executes and deletes now run immediately too, with <code>dryRun</code> previews, an activity log on every change and an emergency brake on the web surface that blocks them all.</p>
+<p>Version 2 removed the four-eyes approval gate of version 1: the vendor says no approval request was ever rejected on safety grounds and the clicks only slowed work, so writes, executions and deletes apply at once and the controls are the preview, the log and the brake.</p>
 <div class="highlight"><pre><span></span><code>Server type: Self-hosted (Streamable HTTP, JSON-RPC 2.0, protocol 2025-06-18)
 Endpoint: http://&lt;HOST&gt;:8765/ on your own ACMP server (binds 127.0.0.1 by default)
 Auth: One personal API key per operator (Bearer), optionally bound to that person&#39;s own ACMP identity
-Approvals: read = immediate; write = 1 named approver; execute/delete = 2 different approvers
-Tools: 118 across 10 areas, plus acmp_call for all 167 Public API commands
-Requirements: ACMP 6.9 or 6.10 with AESB/SICS and the Public API enabled; Windows Server with .NET Framework 4.8
+Safety: dryRun preview on most write tools, activity log (activity-YYYY-MM.jsonl), emergency brake (notbremse.json) on the web surface
+Tools: 181 across 12 areas, plus acmp_call for all 167 Public API commands and your own read-only DB tools
+Requirements: ACMP 6.9 or 6.10 with AESB/SICS and the Public API enabled; Windows Server with .NET Framework 4.8; DB writers need ACMP 6.10
 License: MIT (github.com/Herzog-GmbH/acmp-mcp). Not an official Aagon product; ACMP and AESB are Aagon trademarks
 Pricing: The server is free; you still need an ACMP licence
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>Everyone else is putting a chatbot in front of a SaaS app. This one puts an agent in front of the machines on your network - and then refuses to let it act alone. IT questions arrive in plain language ("which computers have not checked in for 30 days", "where is 7-Zip installed", "which clients are missing last month's Windows updates") and the answer comes from the same inventory your IT team already maintains. The interesting part is the governance: a write request is not an action. It is a frozen request with the PowerShell shown in clear text, the requester, the target machine and a plain-language explanation, and it runs only after the required number of <em>different</em> people click approve outside the model.</p>
-<p>For operators, that is the difference between "the AI can do things" and "the AI can be pointed at production". It is also the honest answer to the question every business owner asks about agents touching infrastructure: what stops it.</p>
+<p>Everyone else is putting a chatbot in front of a SaaS app. This one puts an agent in front of the machines on your network - and records what it does. IT questions arrive in plain language ("which computers have not checked in for 30 days", "where is 7-Zip installed", "which clients are missing last month's Windows updates") and the answer comes from the same inventory your IT team already maintains.</p>
+<p>The governance story changed with version 2. Writes are no longer frozen requests waiting for one or two named approvers; they take effect at once. What replaced the approval queue: most write tools accept <code>dryRun: true</code> and the server's hints tell the agent to show the preview and wait for the person's OK in the chat (always for PowerShell and deletes), every write, execute and delete action is written to an activity log with operator, target, intent and result, and an emergency brake on the web surface locks all write tools for all operators until a human releases it. Whether that trade is acceptable is a decision for the operator: the security now rests on who receives API keys.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
-<p>118 tools in ten areas. Each tool carries a default approval level, adjustable per tool in <code>/settings</code>.</p>
+<p>181 tools in twelve areas, plus your own read-only DB tools in <code>db-tools.local.json</code>. Each tool reads, writes (takes effect at once, recorded in the log) or executes and deletes; the brake blocks write and execute/delete tools, and <code>/settings</code> shows every tool that changes something.</p>
 <table>
 <thead>
 <tr>
@@ -15282,48 +15294,58 @@ Pricing: The server is free; you still need an ACMP licence
 <tbody>
 <tr>
 <td>System and general</td>
-<td>11</td>
-<td>server version, the operator's own rights (<code>acmp_whoami</code>), list and describe all 167 Public API commands, status of an approval request, plus read-only database discovery of tables and columns</td>
+<td>16</td>
+<td>server info, the operator's own rights (<code>acmp_whoami</code>), ACMP server jobs, mail queue, console users, open items, <code>acmp_call</code> for all 167 Public API commands, <code>acmp_send_report</code>, and read-only database discovery of tables, columns and script rows</td>
 </tr>
 <tr>
 <td>Clients and inventory</td>
-<td>12</td>
-<td>list clients, find one by name or MAC, OS and last logged-on user, CPU/RAM/disks/services/serial, clients offline for X days, agent version spread, drives short on space, a registry value read through a fixed script</td>
+<td>22</td>
+<td>list clients, find one by name or MAC, OS and last logged-on user, CPU/RAM/disks/services/serial, hardware health (battery and TPM), offline clients, agent versions, drives short on space, services fleetwide, shares, Windows features, individual fields, a registry value read, deleting stale clients (max 25, guarded)</td>
 </tr>
 <tr>
 <td>Software and security</td>
-<td>12</td>
-<td>installed software per machine, search ("where is 7-Zip"), outdated software, missing and failed Windows updates, CVEs with score and last scan time, Defender health ("where is real-time protection off"), BitLocker status per drive, licence over- and under-deployment</td>
+<td>22</td>
+<td>installed software per machine and search, outdated software, missing and failed Windows updates, declined updates and update declines, per-client update state, update diagnosis, rollout rings with a test-ring error stop (hold, release), OVAL definitions and CVEs with score and last scan, Defender health, BitLocker status per drive, licence over- and under-deployment</td>
+</tr>
+<tr>
+<td>Managed Software</td>
+<td>7</td>
+<td>subscribed packages with released version, versions per distribution ring and fleet spread, client state, subscribe packages, set a ring (release, test ring, withdraw, hold or resume), create a scheduled job, one-off test install on 1-5 clients</td>
 </tr>
 <tr>
 <td>Jobs and execution</td>
-<td>6</td>
-<td>available client commands, job history and results, script history, starting a client command (1 approver), arbitrary PowerShell as SYSTEM on a client (2 approvers)</td>
+<td>21</td>
+<td>client commands, job history and results, script history, scheduled jobs with conditions and hints, agent planner tasks, scanner status, maintenance windows, step logs and sub-items; enable/disable jobs, set start conditions, create and delete jobs, maintenance windows and templates, start a client command, arbitrary PowerShell as SYSTEM</td>
 </tr>
 <tr>
 <td>Client commands (optional)</td>
-<td>15</td>
-<td>decode a command into plain-text steps, catalog of step types, folder tree, create and update drafts, attach or remove install files with SHA-256, new version of an existing command, release drafts, move and folder management</td>
+<td>20</td>
+<td>decode a command into plain-text steps, step catalog, folder tree, drafts, attach or remove install files with SHA-256, new version, release, parameters, move, folders, template library search and install (ACMP CTL), delete</td>
 </tr>
 <tr>
 <td>Kiosk (optional)</td>
-<td>12</td>
-<td>kiosk tree with visibility filters, existing icons, add or update entries, move and rename, set AD-group/OU/user filters, upload icons, restore from automatic backup</td>
+<td>13</td>
+<td>kiosk tree with visibility filters, existing icons, add or update entries, move and rename, set filters, upload/set/remove icons, folders, restore from automatic backup, delete empty folder</td>
+</tr>
+<tr>
+<td>Unix Scripts (optional)</td>
+<td>6</td>
+<td>Unix Scripts (ACMP 6.10) with folder, interpreter and released version; results per client with full output; create script, new version, set distribution ring, delete script</td>
 </tr>
 <tr>
 <td>Containers</td>
-<td>5</td>
-<td>container membership both ways, create and change, delete (2 approvers)</td>
+<td>9</td>
+<td>membership both ways, create and change, client restriction, dynamic filter with a preview of who joins or leaves, BitLocker or Defender security profile, delete</td>
 </tr>
 <tr>
 <td>Assets and master data</td>
 <td>25</td>
-<td>assets and asset types, create and update, lend and return, contacts, companies, locations, departments, cost centres, contracts and contracts expiring soon, custom fields</td>
+<td>assets and asset types, create and update, lend and return, contacts, companies, locations, departments, cost centres, contracts and contracts expiring soon, custom fields and settings</td>
 </tr>
 <tr>
 <td>Helpdesk</td>
 <td>18</td>
-<td>read tickets including saved queries, ticket history, work time, costs, linked tickets, assignees, templates, categories, resolutions, create and update tickets, close and reopen, add comments</td>
+<td>read tickets including saved queries, history, work time, costs, linked tickets, assignees, templates, categories, resolutions; create and update tickets, close and reopen, add comments</td>
 </tr>
 <tr>
 <td>Remote support</td>
@@ -15332,16 +15354,16 @@ Pricing: The server is free; you still need an ACMP licence
 </tr>
 </tbody>
 </table>
-<p>Every tool accepts <code>format: "json"</code>. New native commands are added declaratively in <code>api-tools.json</code> and new SQL reports in <code>db-tools.json</code> without recompiling.</p>
+<p>Every tool accepts <code>format: "json"</code>. New native commands are added declaratively in <code>api-tools.json</code>, own read-only SQL tools go in <code>db-tools.local.json</code>, and the community template library (<a href="https://herzog-gmbh.github.io/acmp-ctl/">ACMP CTL</a>) installs client-command templates as drafts.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>On the ACMP server, clone the repository and run the PowerShell assistant:</p>
 <div class="highlight"><pre><span></span><code><span class="p">.\</span><span class="n">install</span><span class="p">.</span><span class="n">ps1</span>
 </code></pre></div>
-<p>Nine steps, each explained before it runs: prerequisite check (SICS, port 3950, .NET, free port), the Public API toggle in the ACMP console, install to <code>C:\ProgramData\AcmpMcp</code>, the SICS user, the service and a login test, your admin and approver account, optional ACMP identity binding, optional features, then the LAN binding. <code>.\install.ps1 -CheckOnly</code> verifies without changing anything; <code>.\install.ps1 -NonInteractive</code> runs unattended with the password in <code>$env:ACMP_SICS_PASSWORD</code>.</p>
+<p>Nine steps, each explained before it runs: prerequisite check (SICS, port 3950, .NET, free port), the Public API toggle in the ACMP console, install to <code>C:\ProgramData\AcmpMcp</code>, the SICS user, the service and a login test, your admin API key and web login, optional ACMP identity binding, optional features (ad-hoc PowerShell, DB reports, the DB write tools), then the LAN binding. <code>.\install.ps1 -CheckOnly</code> verifies without changing anything; <code>.\install.ps1 -NonInteractive -SicsUser ... -AdminName ...</code> runs unattended with the password in <code>$env:ACMP_SICS_PASSWORD</code>; running <code>install.ps1</code> again updates in place and keeps config and operators.</p>
 <p>Connect a client:</p>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>acmp<span class="w"> </span>http://&lt;HOST&gt;:8765/<span class="w"> </span>--header<span class="w"> </span><span class="s2">&quot;Authorization: Bearer &lt;personal-api-key&gt;&quot;</span>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>acmp<span class="w"> </span>http://&lt;HOST&gt;:8765/<span class="w"> </span>--header<span class="w"> </span><span class="s2">&quot;Authorization: Bearer &lt;personal-api-key&gt;&quot;</span><span class="w"> </span>--scope<span class="w"> </span>user
 </code></pre></div>
-<p>Claude Desktop has a packaged <code>.mcpb</code> extension (<code>mcpb-v1.0.0</code>, published October 18, 2026). Clients that only speak stdio bridge through <code>mcp-remote</code>. Configurations for Claude Code, Claude Desktop, Codex CLI, VS Code/GitHub Copilot, Cursor and Gemini CLI are in <code>docs/CLIENTS.md</code>.</p>
+<p>Claude Desktop has a packaged <code>.mcpb</code> extension (latest <code>mcpb-v1.4.0</code>, published December 8, 2026; the first release <code>mcpb-v1.0.0</code> was October 18, 2026). Clients that only speak stdio bridge through <code>mcp-remote</code>. Configurations for Claude Code, Claude Desktop, Codex CLI, VS Code/GitHub Copilot, Cursor and Gemini CLI are in <code>docs/CLIENTS.md</code>, and <code>AGENTS.md</code> is the step-by-step runbook for an AI agent on the server.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -15364,50 +15386,62 @@ Pricing: The server is free; you still need an ACMP licence
 <td>default <code>127.0.0.1</code> / <code>8765</code>; LAN exposure through <code>set-network-admin.ps1 -BindAddress &lt;IP&gt;</code></td>
 </tr>
 <tr>
-<td><code>approval.*</code></td>
-<td>approval thresholds, SMTP notification</td>
-</tr>
-<tr>
-<td><code>db.connectionString</code></td>
-<td>optional, read-only; enables the database report tools</td>
+<td><code>web.publicUrl</code> / <code>web.users</code></td>
+<td>address of the web surface and the operators with web access (the version 1 <code>approval</code> section is migrated to <code>web</code>)</td>
 </tr>
 <tr>
 <td><code>runPowershell.clientCommandId</code></td>
 <td>optional; enables <code>acmp_run_powershell</code> and <code>acmp_read_registry</code></td>
 </tr>
 <tr>
-<td><code>ccWriter.*</code> / <code>kioskWriter.*</code></td>
-<td>optional, off by default; write client commands and kiosk entries directly to the ACMP database</td>
+<td><code>runPowershell.protectedClients</code> / <code>protectedClientIds</code></td>
+<td>optional; extra machines where the server starts no jobs (the ACMP/MCP server itself is always included)</td>
+</tr>
+<tr>
+<td><code>db.connectionString</code></td>
+<td>optional, read-only; enables the database report tools</td>
 </tr>
 <tr>
 <td><code>helpdesk.createdStateId</code></td>
 <td>optional; the ticket state new tickets get</td>
 </tr>
+<tr>
+<td><code>ccWriter.*</code> / <code>kioskWriter.*</code> / <code>wumWriter.*</code> / <code>unixWriter.*</code> / <code>cfWriter.*</code> / <code>jobWriter.*</code></td>
+<td>optional, off by default; write client commands, kiosk entries, update decisions, unix scripts, custom fields, jobs, Managed Software, container filters, maintenance windows and security profiles to the ACMP database</td>
+</tr>
+<tr>
+<td><code>wumWatch.*</code> / <code>dashboard.*</code> / <code>reports.allowedMailDomains</code> / <code>ctl.sources</code></td>
+<td>optional: the test-ring error-stop watcher, dashboard thresholds, mail domains allowed for <code>acmp_send_report</code>, template library sources</td>
+</tr>
 </tbody>
 </table>
-<p>Add colleagues with <code>.\add-user.ps1</code> or the <code>/onboarding</code> page. Approval logins use their own token per approver and are independent of the ACMP and MCP keys, so a leaked API key does not confer approval rights.</p>
+<p>Add colleagues with <code>.\add-user.ps1</code> or the <code>/onboarding</code> page. Web logins use their own token per operator and are independent of the ACMP and MCP keys, so a leaked API key does not unlock the web surface (the emergency brake, the activity log, the open-items list).</p>
+<p>The web surface: <code>/dashboard</code> (offline clients, low disk, old scans, failing jobs, open items), <code>/dashboard/rollout</code>, <code>/dashboard/updates</code> (test-ring error stop and decisions), <code>/activity</code> (filter by operator, tool, errors), <code>/settings</code> (brake, web users, all tools that change something), <code>/onboarding</code>, <code>/changelog</code>, <code>/setup</code>.</p>
 <h2 id="business-relevance">Business Relevance<a class="headerlink" href="#business-relevance" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>IT and MSP teams:</strong> answer fleet questions from the chat window instead of the console, and let the agent prepare remediation while a human keeps the decision.</li>
-<li><strong>Regulated and mid-size environments:</strong> the two-person rule for destructive actions is a control you can describe to an auditor, and every request keeps requester, intent and the exact script.</li>
+<li><strong>IT and MSP teams:</strong> answer fleet questions from the chat window instead of the console, and let the agent prepare remediation with a preview and a log line.</li>
+<li><strong>Regulated and mid-size environments:</strong> the activity log records operator, target, intent and result for every change, and the emergency brake is one switch on the web surface.</li>
 <li><strong>Asset and contract work:</strong> lend and return hardware, keep contacts, locations and cost centres current, and surface contracts expiring soon without a spreadsheet.</li>
 <li><strong>Helpdesk:</strong> "open a ticket, printer on the second floor is not printing" becomes a real ACMP ticket with a category, an assignee and a comment trail.</li>
 <li><strong>Licence and update hygiene:</strong> over- and under-deployment per title, missing and failed updates per machine, CVEs with score, BitLocker and Defender state per drive.</li>
 </ul>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
-<p>CorpusIQ reads the business systems - accounting, CRM, analytics - and keeps the numbers consistent across AI clients. ACMP covers the estate those numbers are produced on: ask CorpusIQ what the licence line costs, ask ACMP which machines are actually running the software, in the same conversation. The approval gate is the same idea CorpusIQ applies to answers: the system proposes, and a named human remains accountable for the action.</p>
+<p>CorpusIQ reads the business systems - accounting, CRM, analytics - and keeps the numbers consistent across AI clients. ACMP covers the estate those numbers are produced on: ask CorpusIQ what the licence line costs, ask ACMP which machines are actually running the software, in the same conversation. The activity log and the brake follow the same idea CorpusIQ applies to answers: the system acts, and a named human can stop it.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>You must already run ACMP.</strong> It is an add-on for a licensed, on-premises system, not a hosted service anyone can connect to. ACMP 6.9 or 6.10 with AESB/SICS and the Public API enabled, on Windows Server with .NET Framework 4.8.</li>
-<li><strong>The documentation is in German.</strong> The README, installation guide, usage cheat sheet and client configs are German because the ACMP user base is DACH; issues in English are accepted.</li>
+<li><strong>You must already run ACMP.</strong> It is an add-on for a licensed, on-premises system, not a hosted service anyone can connect to. ACMP 6.9 or 6.10 with AESB/SICS and the Public API enabled, on Windows Server with .NET Framework 4.8; the database write tools need ACMP 6.10.</li>
+<li><strong>The documentation is in German.</strong> The README, installation guide, usage cheat sheet and most client configs are German because the ACMP user base is DACH; issues in English are accepted.</li>
 <li><strong>No TLS is built in.</strong> It binds to localhost by default and refuses LAN mode without an API key, but across network boundaries you need a TLS proxy or VPN in front, plus firewall rules by source subnet.</li>
 <li><strong>Wide blast radius.</strong> The vendor says plainly that the server grants full ACMP access including command execution on every endpoint; treat each API key like an admin password. <code>acmp_run_powershell</code> runs as SYSTEM.</li>
-<li><strong>The optional writers bypass ACMP's own rights check.</strong> Client-command and kiosk writing goes to the database with a dedicated SQL login rather than through the Public API, so ACMP does not verify the operator's ACMP permissions for those tools. They are off by default, restricted to an allowed-requester list, and still require an approver.</li>
-<li><strong>Very new.</strong> Repository created October 11, 2026, one release, one star, no third-party track record. Pin the release, test on a lab ACMP instance, and start with the read-only tools.</li>
+<li><strong>No four-eyes approval any more.</strong> Version 2 applies writes, executions and deletes immediately; the guardrails are <code>dryRun</code> previews, the activity log and the emergency brake, so safety depends on who holds an API key and on a human pulling the brake.</li>
+<li><strong>The optional writers bypass ACMP's own rights check.</strong> Client-command, kiosk, update, unix-script, field and job writing goes to the database with a dedicated SQL login rather than through the Public API, so ACMP does not verify the operator's ACMP permissions for those tools. They are off by default and restricted to an allowed-requester list.</li>
+<li><strong>Very new.</strong> Repository created October 11, 2026, five releases (<code>mcpb-v1.0.0</code> through <code>mcpb-v1.4.0</code>, December 8, 2026), one star, no third-party track record. Pin the release, test on a lab ACMP instance, and start with the read-only tools.</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="does-the-agent-act-on-its-own">Does the agent act on its own?<a class="headerlink" href="#does-the-agent-act-on-its-own" title="Anchor link to this section">&para;</a></h3>
-<p>No for anything that changes state. Reads run immediately. A write becomes a request on the approval page and waits for one approver; execute and delete wait for two different people. The approval happens outside the model, in a browser, with the script shown in full.</p>
+<p>Since version 2, yes: reads run immediately and writes, executions and deletes apply immediately too. The guards are that most write tools accept <code>dryRun: true</code> and the server tells the agent to show the preview and wait for the person's OK in the chat (always for PowerShell and deletes), every action lands in the activity log, and the emergency brake on the web surface blocks all write tools for all operators until a human releases it.</p>
+<h3 id="what-happened-to-the-four-eyes-approval-gate">What happened to the four-eyes approval gate?<a class="headerlink" href="#what-happened-to-the-four-eyes-approval-gate" title="Anchor link to this section">&para;</a></h3>
+<p>It was removed in version 2. The vendor says no approval request was ever rejected on safety grounds in its practice and the approval clicks only slowed work. Updating from version 1 rewrites the config (<code>approval</code> → <code>web</code>, with a backup); old approval tokens become web logins and must be renewed with <code>.\renew-web-tokens.ps1</code>, and open approval requests are no longer executed.</p>
 <h3 id="can-every-operator-do-everything">Can every operator do everything?<a class="headerlink" href="#can-every-operator-do-everything" title="Anchor link to this section">&para;</a></h3>
 <p>No. Each operator has their own API key, and can optionally be bound to their own ACMP identity, in which case ACMP checks that person's real rights. What an operator may <em>request</em> in the optional writer tools is a separate allow-list (<code>ccWriter.allowedRequesters</code>).</p>
 <h3 id="what-happens-after-an-acmp-update">What happens after an ACMP update?<a class="headerlink" href="#what-happens-after-an-acmp-update" title="Anchor link to this section">&para;</a></h3>

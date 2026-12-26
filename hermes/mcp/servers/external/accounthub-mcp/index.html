@@ -107,8 +107,8 @@
     "description": "AccountHub gives an AI assistant one MCP connection to Gmail, Google Calendar, Drive, Contacts, Slack and Notion, free.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accounthub-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AccountHub MCP - Gmail, Calendar, Drive, Slack and Notion", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accounthub-mcp", "image": "https://www.corpusiq.io/og?title=AccountHub%20MCP%20-%20Gmail%2C%20Calendar%2C%20Drive%2C%20Slack%20and%20Notion&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accounthub-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AccountHub gives an AI assistant one MCP connection to Gmail, Google Calendar, Drive, Contacts, Slack and Notion, free.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AccountHub MCP - Gmail, Calendar, Drive, Slack and Notion", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accounthub-mcp", "image": "https://www.corpusiq.io/og?title=AccountHub%20MCP%20-%20Gmail%2C%20Calendar%2C%20Drive%2C%20Slack%20and%20Notion&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accounthub-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AccountHub gives an AI assistant one MCP connection to Gmail, Google Calendar, Drive, Contacts, Slack and Notion, free.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AccountHub MCP - Gmail, Calendar, Drive, Slack and Notion", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accounthub-mcp"}]}</script>
 </head>
   
@@ -15245,11 +15245,12 @@
 
 
 <h1 id="accounthub-mcp">AccountHub MCP<a class="headerlink" href="#accounthub-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>One MCP connection for the tools a team already lives in.</strong> AccountHub gives an AI assistant a single endpoint covering Gmail, Google Calendar, Drive, Contacts, Slack workspaces and Notion, so one sign-in replaces six separate integrations.</p>
+<p><strong>One MCP connection for the tools a team already lives in.</strong> AccountHub gives an AI assistant a single endpoint covering Gmail, Google Calendar, Drive, Contacts, Slack workspaces, Notion and Chatwork, plus shared AI memory between ChatGPT, Claude and Claude Code, so one sign-in replaces the separate integrations.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Auth: OAuth per connected account
 Endpoint: https://accounthub.ai/api/mcp
-Tools: email, calendar, drive files, contacts, Slack messaging, Notion pages
+Tools: email, calendar, drive files, contacts, Slack and Chatwork messaging, Notion pages, shared AI memory
+Clients: ChatGPT, Claude, Claude Code, Muse
 Pricing: free
 Category: Productivity
 Built by: AccountHub (accounthub.ai)
@@ -15286,9 +15287,17 @@ Built by: AccountHub (accounthub.ai)
 <td>Notion</td>
 <td>Read and write pages and databases</td>
 </tr>
+<tr>
+<td>Chatwork</td>
+<td>Read and post across connected Chatwork accounts</td>
+</tr>
+<tr>
+<td>Shared AI memory</td>
+<td>Save a decision in one assistant and recall it in another (ChatGPT, Claude, Claude Code, Muse)</td>
+</tr>
 </tbody>
 </table>
-<p>Tool names are served from the endpoint; the table reflects the vendor's published capability set.</p>
+<p>Tool names are served from the endpoint; the table reflects the vendor's published capability set. The vendor says Google OAuth verification completed on 26 August 2026.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>accounthub<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>https://accounthub.ai/api/mcp
 </code></pre></div>
@@ -15315,17 +15324,17 @@ Built by: AccountHub (accounthub.ai)
 <p>For support-heavy operations, combine AccountHub mail access with CorpusIQ ticket and revenue connectors so the agent can answer from both the conversation and the account history in one session.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Brand new listing, no track record yet</li>
+<li>New listing, no long track record yet</li>
 <li>No public repository or published tool catalog</li>
 <li>Tool depth per service is not documented on the listing</li>
-<li>Free tier limits are not published on the directory listing</li>
+<li>The vendor's pricing page states only that AccountHub is free and that no paid plan is on sale; the in-app "Try the AI" helper has a daily limit</li>
 <li>Consolidation means one compromised token reaches several systems, so keep sign-out hygiene tight</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="what-does-one-connection-actually-cover">What does one connection actually cover?<a class="headerlink" href="#what-does-one-connection-actually-cover" title="Anchor link to this section">&para;</a></h3>
 <p>Gmail, Google Calendar, Google Drive, Contacts, Slack workspaces and Notion, all behind the single endpoint at accounthub.ai/api/mcp.</p>
 <h3 id="is-it-really-free">Is it really free?<a class="headerlink" href="#is-it-really-free" title="Anchor link to this section">&para;</a></h3>
-<p>The listing advertises the service as free. Long-term pricing is not published, so treat it as a free launch state rather than a guaranteed perpetual price.</p>
+<p>Yes, as published today: the vendor's pricing page says AccountHub is free to use, that there is no paid plan on sale and no price has been announced, and that any change will be announced on that page in advance. The in-app "Try the AI" helper carries a daily limit.</p>
 <h3 id="how-is-this-different-from-connecting-each-tool-separately">How is this different from connecting each tool separately?<a class="headerlink" href="#how-is-this-different-from-connecting-each-tool-separately" title="Anchor link to this section">&para;</a></h3>
 <p>One endpoint, one auth flow and one revocation point instead of six connectors, which cuts token management and setup time and keeps the assistant's tool surface smaller.</p>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>
