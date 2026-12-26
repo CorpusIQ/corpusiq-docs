@@ -9,7 +9,7 @@ relevance: ★★★
 tags: [ads, meta, tiktok, pinterest, creative, ugc, marketing, ecommerce]
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/admake-ai-mcp/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # AdMake AI MCP
@@ -18,9 +18,10 @@ last_updated: "2026-11-01"
 
 ```
 Server type: Remote (Streamable HTTP)
-Auth: OAuth 2.1
+Auth: OAuth 2.1, or an API key in an x-api-key header
 Endpoint: https://admakeai.com/api/mcp
-Pricing: Plans from $39/mo (5 free ads, no card)
+Tools: 60 (40 free, 20 need a paid plan) per the vendor's MCP page
+Pricing: Plans from $39/mo - Starter $39, Professional $79, Business $139; 30 free credits, no card
 Category: Marketing / Ad Creative
 ```
 
@@ -43,12 +44,19 @@ The MCP server exposes the AdMake AI platform capabilities:
 | **Ad Generation** | Generate Facebook, Instagram, TikTok ad creatives (images + UGC video) |
 | **Competitor Research** | Search Meta Ad Library for competitor ads by brand, keyword, or category |
 | **Creative Analysis** | Analyze what's working - hook types, formats, angles |
-| **Publishing** | Push approved creatives to Meta Ads Manager via Marketing API |
+| **Publishing** | Upload ads to Meta, create Meta campaign drafts and push a draft to the ad account (paid tools); uploads stay paused until you press Publish in Ads Manager |
+| **Ads Manager analytics** | Ad account overview, campaign structure, performance timelines and per-ad daily analytics (paid tools) |
 | **Batch Operations** | Generate 10 ads per batch, ~30s per ad |
 
 ## Configuration
 
-Add to your MCP client configuration:
+The vendor's MCP page gives the Claude Code one-liner:
+
+```bash
+claude mcp add --transport http admakeai https://admakeai.com/api/mcp --header "x-api-key: <YOUR_API_KEY>"
+```
+
+Or add it to your MCP client configuration:
 
 ```json
 {
@@ -57,16 +65,18 @@ Add to your MCP client configuration:
       "type": "streamableHttp",
       "url": "https://admakeai.com/api/mcp",
       "headers": {
-        "Authorization": "Bearer <YOUR_ADMAKEAI_API_KEY>"
+        "x-api-key": "<YOUR_ADMAKEAI_API_KEY>"
       }
     }
   }
 }
 ```
 
+A request without credentials answers HTTP 401: "Send an API key as x-api-key: <key>, or connect over OAuth and send Authorization: Bearer ...". In Claude and ChatGPT the vendor's connector link handles the OAuth sign-in instead.
+
 ## Getting Started
 
-1. **Sign up** at [admakeai.com/register](https://admakeai.com/register) - 5 free ads, no credit card
+1. **Sign up** at [admakeai.com/register](https://admakeai.com/register) - 30 free credits, no credit card
 2. **Get API key** from your AdMake AI dashboard
 3. **Add config** to your MCP client (Claude Desktop, Claude Code, Cursor, etc.)
 4. **Start prompting**: "Research what ads Gymshark is running this week, generate 5 UGC-style variations for our product, and push the top 2 to our Meta ad account"
@@ -80,8 +90,9 @@ Add to your MCP client configuration:
 
 ## Pricing
 
-- **Free**: 5 free ads on signup (no card required)
-- **Paid plans**: From $39/month
+- **Free**: 30 free credits on signup (no card required); 40 of the 60 MCP tools are free
+- **Paid plans**: Starter $39/month (500 ad credits), Professional $79/month (1,500), Business $139/month (4,000); yearly billing saves up to 30%
+- **Paid-only tools**: the Meta connection, upload, campaign draft and ad analytics tools (20 of the 60) need a paid plan
 
 Note: Meta ad spend is separate and managed through your Meta Ads account.
 
@@ -90,6 +101,7 @@ Note: Meta ad spend is separate and managed through your Meta Ads account.
 - Brand new server (August 2026) - may have rough edges
 - Ad quality depends on prompt quality and product assets
 - Meta Ad Library access may have regional limitations
+- 20 of the 60 tools (Meta connections, uploads, campaign drafts, ad analytics) need a paid plan
 - Not open source (commercial product)
 
 ## See Also
