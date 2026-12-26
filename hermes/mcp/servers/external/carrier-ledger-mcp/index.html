@@ -107,8 +107,8 @@
     "description": "Check US trucking companies and freight brokers against FMCSA public records: authority, insurance, suspension notices and contact-change alerts.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/carrier-ledger-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Carrier Ledger MCP - FMCSA Checks Before Booking", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/carrier-ledger-mcp", "image": "https://www.corpusiq.io/og?title=Carrier%20Ledger%20MCP%20-%20FMCSA%20Checks%20Before%20Booking&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/carrier-ledger-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Check US trucking companies and freight brokers against FMCSA public records: authority, insurance, suspension notices and contact-change alerts.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Carrier Ledger MCP - FMCSA Checks Before Booking", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/carrier-ledger-mcp", "image": "https://www.corpusiq.io/og?title=Carrier%20Ledger%20MCP%20-%20FMCSA%20Checks%20Before%20Booking&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/carrier-ledger-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Check US trucking companies and freight brokers against FMCSA public records: authority, insurance, suspension notices and contact-change alerts.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Carrier Ledger MCP - FMCSA Checks Before Booking", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/carrier-ledger-mcp"}]}</script>
 </head>
   
@@ -15246,7 +15246,7 @@
 
 <h1 id="carrier-ledger-mcp">Carrier Ledger MCP<a class="headerlink" href="#carrier-ledger-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Free read-only MCP server that checks a trucking company or freight broker against FMCSA public records</strong> - before you book or pay them: operating authority, liability insurance and bond on file, suspension or revocation notices, and plain-English red flags, each citing the FMCSA dataset it came from. Three keyless tools cover a single carrier, a whole list, and the day's suspension notices. The logistics find of the October 10 evening sweep, catalogued with the endpoint probed live (initialize returns 200, <code>carrier-ledger</code> v1.1.0).</p>
-<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP at https://carrier-ledger.neoaethel.workers.dev/mcp, keyless)
+<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP at https://carrierledger.steellantern.com/mcp, keyless)
 Auth: None for the MCP tools (read-only; no contact details returned)
 Tools: 3 (lookup_carrier, check_carrier_list, recent_suspension_notices)
 Category: Logistics &amp; Transportation
@@ -15282,7 +15282,7 @@ Built by: Carrier Ledger (official MCP Registry listed; Pro tier adds an API and
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;carrier-ledger&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://carrier-ledger.neoaethel.workers.dev/mcp&quot;</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://carrierledger.steellantern.com/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
