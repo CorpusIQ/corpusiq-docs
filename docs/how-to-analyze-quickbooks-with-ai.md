@@ -28,6 +28,15 @@ QuickBooks holds a wealth of financial intelligence - but accessing that intelli
 
 Whether you're a business owner checking financial health, an accountant preparing client deliverables, or a financial analyst digging into performance drivers, this guide covers the techniques, prompts, and analytical frameworks you need.
 
+## Table of Contents
+
+- [Setting Up AI Analysis for QuickBooks](#setting-up-ai-analysis-for-quickbooks)
+- [Core Analysis Techniques](#core-analysis-techniques)
+- [Advanced Analysis Frameworks](#advanced-analysis-frameworks)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Related guides](#internal-links)
+- [Start Analyzing Your QuickBooks Data](#start-analyzing-your-quickbooks-data)
+
 ## Setting Up AI Analysis for QuickBooks
 
 Before diving into analysis, you need to connect QuickBooks to an AI assistant through CorpusIQ's MCP platform. Here's the setup process:
@@ -199,13 +208,13 @@ CorpusIQ bills based on tool calls. A simple analysis might use 1-3 tool calls; 
 
 ## Internal Links
 
-- [ChatGPT for QuickBooks: AI-Powered Accounting](/connect/quickbooks-with-chatgpt)
-- [Claude for QuickBooks: Deep Financial Analysis](/connect/quickbooks-with-claude)
-- [QuickBooks AI Reporting: Automated Reports](/connect/quickbooks-with-chatgpt)
-- [QuickBooks Natural Language Queries](/connect/quickbooks-with-chatgpt)
-- [QuickBooks Dashboard with ChatGPT](/connect/quickbooks-with-chatgpt)
-- [QuickBooks Business Intelligence Platform](/connect/quickbooks-with-chatgpt)
-- [How to Analyze Shopify Data with AI](/connect/shopify-with-chatgpt)
+- [ChatGPT for QuickBooks: AI-Powered Accounting](chatgpt-for-quickbooks.md)
+- [Claude for QuickBooks: Deep Financial Analysis](claude-for-quickbooks.md)
+- [QuickBooks AI Reporting: Automated Reports](quickbooks-ai-reporting.md)
+- [QuickBooks Natural Language Queries](quickbooks-natural-language-queries.md)
+- [QuickBooks Dashboard with ChatGPT](quickbooks-dashboard-with-chatgpt.md)
+- [QuickBooks Business Intelligence Platform](quickbooks-business-intelligence.md)
+- [How to Analyze Shopify Data with AI](how-to-analyze-shopify-with-ai.md)
 
 ## Start Analyzing Your QuickBooks Data
 

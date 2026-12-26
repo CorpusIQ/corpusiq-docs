@@ -28,6 +28,15 @@ Your HubSpot CRM contains the complete story of your sales organization - every 
 
 This guide walks you through how to use ChatGPT and Claude to perform comprehensive sales analytics on your HubSpot data. From basic pipeline health checks to advanced forecasting, rep performance analysis, and territory optimization - you'll learn the techniques, prompts, and frameworks that turn CRM data into revenue intelligence.
 
+## Table of Contents
+
+- [Setting Up AI Sales Analytics](#setting-up-ai-sales-analytics)
+- [Core Sales Analytics Techniques](#core-sales-analytics-techniques)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Get Started with HubSpot Sales Analytics](#get-started-with-hubspot-sales-analytics)
+- [Related guides](#internal-links)
+- [From CRM Data to Revenue Intelligence](#from-crm-data-to-revenue-intelligence)
+
 ## Setting Up AI Sales Analytics
 
 ### Step 1: Connect HubSpot
@@ -197,12 +206,12 @@ Ready to unlock AI-powered insights from your CRM data?
 
 ## Internal Links
 
-- [ChatGPT for HubSpot: Conversational CRM AI](/connect/hubspot-with-chatgpt)
-- [Claude for HubSpot: Deep CRM Intelligence](/connect/hubspot-with-claude)
-- [HubSpot AI Reporting: Automated Insights](/connect/hubspot-with-chatgpt)
-- [HubSpot Dashboard with ChatGPT](/connect/hubspot-with-chatgpt)
-- [HubSpot Business Intelligence Platform](/connect/hubspot-with-chatgpt)
-- [Shopify Sales Analysis with AI](/connect/shopify-with-chatgpt)
+- [ChatGPT for HubSpot: Conversational CRM AI](chatgpt-for-hubspot.md)
+- [Claude for HubSpot: Deep CRM Intelligence](claude-for-hubspot.md)
+- [HubSpot AI Reporting: Automated Insights](hubspot-ai-reporting.md)
+- [HubSpot Dashboard with ChatGPT](hubspot-dashboard-with-chatgpt.md)
+- [HubSpot Business Intelligence Platform](hubspot-business-intelligence.md)
+- [Shopify Sales Analysis with AI](shopify-sales-analysis-with-ai.md)
 
 ## From CRM Data to Revenue Intelligence
 
