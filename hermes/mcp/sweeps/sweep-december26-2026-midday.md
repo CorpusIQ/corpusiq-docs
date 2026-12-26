@@ -57,24 +57,24 @@ The queue ran **#10760-#10783**, twenty-four filings inside the window, read wit
 
 ### Held, with the shelf named
 
-- #10762 Zoid Software Data Tools - Apify actor shelf.
-- #10763 CBAM Calculator - carbon-border class owned by [CBAM Data](/hermes/mcp/servers/external/cbam-data-mcp/).
-- #10764 Elegant Support - helpdesk shelf.
-- #10765 EasyRegistry - gift-registry shelf beside WedAdvisor, same publisher stack (#10765 and #10766 filed eleven seconds apart).
-- #10767 sports-schedule-mcp - sports-data shelf (Sports DataFeeds).
-- #10768 spain-daily-mcp - regional public-data shelf.
-- #10769 SMS MCP - messaging shelf.
-- #10770 Stepthrough AI tools directory - directory-submission shelf.
-- #10771 Vaultra MCP - agent-memory shelf, saturated.
-- #10773 Cross-Border Legal Playbooks - legal shelf, saturated.
-- #10774 NodusFallDB - gaming reference shelf.
-- #10775 QuantSet - stock market data shelf, saturated.
-- #10776 Logiover Edge APIs - RapidAPI-key aggregator shelf.
-- #10777 Matrix MCP - self-hosted chat shelf.
-- #10778 TxGuard and #10779 SwapRail - Web3 wallet-security and swap shelf (same submitter, one stack).
-- #10780 Business Checkup by Dostal Technology - paid-report commerce funnel.
-- #10781 Transcripts for AI - Apify transcript shelf, saturated.
-- #10783 PricePulse - competitive-pricing shelf ([SaaS Pricing](/hermes/mcp/servers/external/saas-pricing-mcp) class).
+- \#10762 Zoid Software Data Tools - Apify actor shelf.
+- \#10763 CBAM Calculator - carbon-border class owned by [CBAM Data](/hermes/mcp/servers/external/cbam-data-mcp/).
+- \#10764 Elegant Support - helpdesk shelf.
+- \#10765 EasyRegistry - gift-registry shelf beside WedAdvisor, same publisher stack (#10765 and #10766 filed eleven seconds apart).
+- \#10767 sports-schedule-mcp - sports-data shelf (Sports DataFeeds).
+- \#10768 spain-daily-mcp - regional public-data shelf.
+- \#10769 SMS MCP - messaging shelf.
+- \#10770 Stepthrough AI tools directory - directory-submission shelf.
+- \#10771 Vaultra MCP - agent-memory shelf, saturated.
+- \#10773 Cross-Border Legal Playbooks - legal shelf, saturated.
+- \#10774 NodusFallDB - gaming reference shelf.
+- \#10775 QuantSet - stock market data shelf, saturated.
+- \#10776 Logiover Edge APIs - RapidAPI-key aggregator shelf.
+- \#10777 Matrix MCP - self-hosted chat shelf.
+- \#10778 TxGuard and #10779 SwapRail - Web3 wallet-security and swap shelf (same submitter, one stack).
+- \#10780 Business Checkup by Dostal Technology - paid-report commerce funnel.
+- \#10781 Transcripts for AI - Apify transcript shelf, saturated.
+- \#10783 PricePulse - competitive-pricing shelf ([SaaS Pricing](/hermes/mcp/servers/external/saas-pricing-mcp) class).
 
 ## CorpusIQ listing surfaces, re-measured
 
