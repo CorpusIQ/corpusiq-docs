@@ -4,10 +4,10 @@ description: "Check US trucking companies and freight brokers against FMCSA publ
 category: Logistics & Transportation
 stars: n/a (new listing)
 added: 2026-10-10
-source: "mcpservers.org /all (page 1 cohort) + vendor page (carrier-ledger.neoaethel.workers.dev); catalogued at the October 10, 2026 evening sweep"
+source: "mcpservers.org /all (page 1 cohort) + vendor page (carrierledger.steellantern.com); catalogued at the October 10, 2026 evening sweep"
 relevance: ★★★
 tags: [logistics, freight, fmcsa, compliance, risk, fraud-prevention, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # Carrier Ledger MCP
@@ -15,7 +15,7 @@ last_updated: "2026-11-01"
 **Free read-only MCP server that checks a trucking company or freight broker against FMCSA public records** - before you book or pay them: operating authority, liability insurance and bond on file, suspension or revocation notices, and plain-English red flags, each citing the FMCSA dataset it came from. Three keyless tools cover a single carrier, a whole list, and the day's suspension notices. The logistics find of the October 10 evening sweep, catalogued with the endpoint probed live (initialize returns 200, `carrier-ledger` v1.1.0).
 
 ```
-Server type: Remote (Streamable HTTP at https://carrier-ledger.neoaethel.workers.dev/mcp, keyless)
+Server type: Remote (Streamable HTTP at https://carrierledger.steellantern.com/mcp, keyless)
 Auth: None for the MCP tools (read-only; no contact details returned)
 Tools: 3 (lookup_carrier, check_carrier_list, recent_suspension_notices)
 Category: Logistics & Transportation
@@ -42,7 +42,7 @@ Around the MCP surface, the product adds what the records cannot: change history
 {
   "mcpServers": {
     "carrier-ledger": {
-      "url": "https://carrier-ledger.neoaethel.workers.dev/mcp"
+      "url": "https://carrierledger.steellantern.com/mcp"
     }
   }
 }
