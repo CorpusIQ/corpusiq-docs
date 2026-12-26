@@ -18,7 +18,7 @@ last_updated: "2026-11-01"
 Server type: Hosted (Streamable HTTP, JSON-RPC 2.0)
 Endpoint: https://5500mcp.ai/mcp
 Auth: None (public DOL filings; no account, no key)
-Server: 5500mcp v1.0.0
+Server: 5500mcp v1.2.1
 Works with: Claude, ChatGPT, Cursor and any client that accepts a remote MCP server
 Data: U.S. DOL / EBSA Form 5500 and 5500-SF retirement and welfare plan filings
 Publisher: 5500mcp (5500mcp.ai); vintage 2026-09-03, updated daily
@@ -39,7 +39,7 @@ Plan data is already public, but it lives in a form-based government search that
 | `plan_changes` | Field-level filing history for a plan |
 | `cohort_stats` | Percentile distributions and base rates for a defined cohort |
 | `cohort_chart` | Percentile box plot with one plan marked |
-| `list_skills` / `get_skill` | Eight guided workflows: Form 5500 literacy, plan fee benchmark, plan diligence brief, fee transparency report, compliance flag scan, committee review inputs, verify a plan claim, plan prospecting screen |
+| `list_skills` / `get_skill` | Nine skills: two reference (Form 5500 literacy, presentation contract) and seven guided workflows (plan fee benchmark, plan diligence brief, fee transparency report, compliance flag scan, committee review inputs, verify a plan claim, plan prospecting screen) |
 | `server_info` | Server and dataset metadata |
 
 ## Business Relevance
@@ -66,7 +66,7 @@ Plan questions rarely stand alone. CorpusIQ connects the surrounding business sy
 
 ### Do I need an account or an API key?
 
-No. The endpoint is public DOL filing data, and a keyless `initialize` call returns 200 as server `5500mcp` v1.0.0 with all nine tools listed.
+No. The endpoint is public DOL filing data, and a keyless `initialize` call returns 200 as server `5500mcp` v1.2.1 with all nine tools listed.
 
 ### Can it find a specific company's plan?
 
@@ -78,4 +78,4 @@ The server describes itself as updated daily over DOL Form 5500 and 5500-SF fili
 
 ### Where can I get the underlying data?
 
-`list_datasets` exposes the tables behind the tools as CSV and JSON downloads.
+The filings are the public DOL / EBSA Form 5500 and 5500-SF records. The live server lists nine tools and no separate download tool, so the data comes back through `search_plans`, `get_plan`, `plan_changes` and the cohort tools.

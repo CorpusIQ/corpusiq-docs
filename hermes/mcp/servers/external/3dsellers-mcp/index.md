@@ -18,7 +18,7 @@ last_updated: "2026-11-01"
 Server type: Remote (Streamable HTTP) at https://api.3dsellers.com/mcp
 Auth: OAuth 2.1 authorization code with PKCE S256, client_secret_post at the token endpoint, or a bearer token minted on the 3Dsellers API / MCP page
 Live check: POST initialize without a token returned HTTP 401 {"statusCode":401,"error":"Unauthorized","message":"This MCP server requires a bearer token. Discover the authorization server at https://api.3dsellers.com/.well-known/oauth-protected-resource/mcp"}
-Discovery: that advertised path returns 200 with resource https://api.3dsellers.com/mcp, 14 scopes and client_id_metadata_document_supported true; /.well-known/oauth-authorization-server returns authorize and token endpoints, code and refresh grants, S256
+Discovery: that advertised path returns 200 with resource https://api.3dsellers.com/mcp, 28 scopes and client_id_metadata_document_supported true; /.well-known/oauth-authorization-server returns authorize and token endpoints, code and refresh grants, S256
 Tools: 150+ across products and catalog, listings and publishing, inventory, orders, bulk actions, CSV import, export and reports, categories and field mapping, helpdesk and messages, automations, offers, listing designer and selling accounts
 Pricing: MCP included in every 3Dsellers plan including the free trial; data reads free; AI actions sold in advance at $9 for 2,000 a month, $20 for 5,000, $29 for 10,000
 Vendor: 3Dsellers (3dsellers.com), registry entry com.3dsellers/mcp
