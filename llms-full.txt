@@ -29556,6 +29556,15 @@ QuickBooks holds a wealth of financial intelligence - but accessing that intelli
 
 Whether you're a business owner checking financial health, an accountant preparing client deliverables, or a financial analyst digging into performance drivers, this guide covers the techniques, prompts, and analytical frameworks you need.
 
+## Table of Contents
+
+- [Setting Up AI Analysis for QuickBooks](#setting-up-ai-analysis-for-quickbooks)
+- [Core Analysis Techniques](#core-analysis-techniques)
+- [Advanced Analysis Frameworks](#advanced-analysis-frameworks)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Related guides](#internal-links)
+- [Start Analyzing Your QuickBooks Data](#start-analyzing-your-quickbooks-data)
+
 ## Setting Up AI Analysis for QuickBooks
 
 Before diving into analysis, you need to connect QuickBooks to an AI assistant through CorpusIQ's MCP platform. Here's the setup process:
@@ -29727,21 +29736,17 @@ CorpusIQ bills based on tool calls. A simple analysis might use 1-3 tool calls; 
 
 ## Internal Links
 
-- [ChatGPT for QuickBooks: AI-Powered Accounting](/connect/quickbooks-with-chatgpt)
-- [Claude for QuickBooks: Deep Financial Analysis](/connect/quickbooks-with-claude)
-- [QuickBooks AI Reporting: Automated Reports](/connect/quickbooks-with-chatgpt)
-- [QuickBooks Natural Language Queries](/connect/quickbooks-with-chatgpt)
-- [QuickBooks Dashboard with ChatGPT](/connect/quickbooks-with-chatgpt)
-- [QuickBooks Business Intelligence Platform](/connect/quickbooks-with-chatgpt)
-- [How to Analyze Shopify Data with AI](/connect/shopify-with-chatgpt)
+- [ChatGPT for QuickBooks: AI-Powered Accounting](chatgpt-for-quickbooks.md)
+- [Claude for QuickBooks: Deep Financial Analysis](claude-for-quickbooks.md)
+- [QuickBooks AI Reporting: Automated Reports](quickbooks-ai-reporting.md)
+- [QuickBooks Natural Language Queries](quickbooks-natural-language-queries.md)
+- [QuickBooks Dashboard with ChatGPT](quickbooks-dashboard-with-chatgpt.md)
+- [QuickBooks Business Intelligence Platform](quickbooks-business-intelligence.md)
+- [How to Analyze Shopify Data with AI](how-to-analyze-shopify-with-ai.md)
 
 ## Start Analyzing Your QuickBooks Data
 
 AI-powered QuickBooks analysis turns hours of manual spreadsheet work into seconds of conversation. Whether you need a quick cash flow check, a deep margin analysis, or a comprehensive financial review, CorpusIQ's MCP platform connects your AI assistant directly to your live financial data.
-
-**[Connect QuickBooks and start your first analysis](/quickstart) - setup takes under 60 seconds.**
-
-*[CorpusIQ](https://www.corpusiq.io) - AI answers grounded in your business data. 30-day free trial.*
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -31894,6 +31899,15 @@ Your HubSpot CRM contains the complete story of your sales organization - every 
 
 This guide walks you through how to use ChatGPT and Claude to perform comprehensive sales analytics on your HubSpot data. From basic pipeline health checks to advanced forecasting, rep performance analysis, and territory optimization - you'll learn the techniques, prompts, and frameworks that turn CRM data into revenue intelligence.
 
+## Table of Contents
+
+- [Setting Up AI Sales Analytics](#setting-up-ai-sales-analytics)
+- [Core Sales Analytics Techniques](#core-sales-analytics-techniques)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Get Started with HubSpot Sales Analytics](#get-started-with-hubspot-sales-analytics)
+- [Related guides](#internal-links)
+- [From CRM Data to Revenue Intelligence](#from-crm-data-to-revenue-intelligence)
+
 ## Setting Up AI Sales Analytics
 
 ### Step 1: Connect HubSpot
@@ -32058,8 +32072,6 @@ Ready to unlock AI-powered insights from your CRM data?
 2. **Connect your HubSpot CRM** - OAuth 2.0 authentication takes under 60 seconds.
 3. **Start asking sales analytics questions** - use ChatGPT, Claude, or any MCP-compatible AI assistant.
 4. **Use the prompt templates** in this guide to analyze your pipeline, reps, deals, and forecasts instantly.
-
-**[Start your AI-powered sales analytics now →](https://www.corpusiq.io/register?utm_source=docs&utm_medium=referral&utm_campaign=docs-hubspot-sales-analytics-with-ai)**
 
 [Content truncated; see the canonical page for the complete text.]
 
@@ -37649,6 +37661,15 @@ Every Shopify store generates rich sales data - but most of it goes unanalyzed. 
 
 This guide walks you through how to use ChatGPT and Claude to perform comprehensive sales analysis on your Shopify data. From basic revenue tracking to advanced customer segmentation and predictive forecasting, you'll learn the techniques, prompts, and analytical frameworks that turn order data into revenue intelligence.
 
+## Table of Contents
+
+- [Setting Up AI Sales Analysis](#setting-up-ai-sales-analysis)
+- [Core Sales Analysis Techniques](#core-sales-analysis-techniques)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Get Started with Shopify Sales Analysis](#get-started-with-shopify-sales-analysis)
+- [Related guides](#internal-links)
+- [From Data Overload to Revenue Intelligence](#from-data-overload-to-revenue-intelligence)
+
 ## Setting Up AI Sales Analysis
 
 ### Step 1: Connect Shopify to CorpusIQ
@@ -37810,16 +37831,6 @@ Ready to transform your Shopify order data into revenue intelligence?
 4. **Use the prompt templates** in this guide to run your first revenue, product, and customer analyses today.
 
 **[Start your AI-powered sales analysis now →](https://www.corpusiq.io/register?utm_source=docs&utm_medium=referral&utm_campaign=docs-shopify-sales-analysis-with-ai)**
-
-## Internal Links
-
-- [ChatGPT for Shopify: Conversational Ecommerce AI](/connect/shopify-with-chatgpt)
-- [Claude for Shopify: Deep Ecommerce Analysis](/connect/shopify-with-claude)
-- [Shopify AI Analytics: Automated Insights](/connect/shopify-with-chatgpt)
-- [Shopify Dashboard with ChatGPT](/connect/shopify-with-chatgpt)
-- [Shopify Business Intelligence Platform](/connect/shopify-with-chatgpt)
-- [How to Analyze QuickBooks with AI](https://www.corpusiq.io/answers)
-- [HubSpot Sales Analytics with AI](/connect/hubspot-with-chatgpt)
 
 [Content truncated; see the canonical page for the complete text.]
 

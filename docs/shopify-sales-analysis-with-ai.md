@@ -28,6 +28,15 @@ Every Shopify store generates rich sales data - but most of it goes unanalyzed. 
 
 This guide walks you through how to use ChatGPT and Claude to perform comprehensive sales analysis on your Shopify data. From basic revenue tracking to advanced customer segmentation and predictive forecasting, you'll learn the techniques, prompts, and analytical frameworks that turn order data into revenue intelligence.
 
+## Table of Contents
+
+- [Setting Up AI Sales Analysis](#setting-up-ai-sales-analysis)
+- [Core Sales Analysis Techniques](#core-sales-analysis-techniques)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Get Started with Shopify Sales Analysis](#get-started-with-shopify-sales-analysis)
+- [Related guides](#internal-links)
+- [From Data Overload to Revenue Intelligence](#from-data-overload-to-revenue-intelligence)
+
 ## Setting Up AI Sales Analysis
 
 ### Step 1: Connect Shopify to CorpusIQ
@@ -192,13 +201,13 @@ Ready to transform your Shopify order data into revenue intelligence?
 
 ## Internal Links
 
-- [ChatGPT for Shopify: Conversational Ecommerce AI](/connect/shopify-with-chatgpt)
-- [Claude for Shopify: Deep Ecommerce Analysis](/connect/shopify-with-claude)
-- [Shopify AI Analytics: Automated Insights](/connect/shopify-with-chatgpt)
-- [Shopify Dashboard with ChatGPT](/connect/shopify-with-chatgpt)
-- [Shopify Business Intelligence Platform](/connect/shopify-with-chatgpt)
-- [How to Analyze QuickBooks with AI](https://www.corpusiq.io/answers)
-- [HubSpot Sales Analytics with AI](/connect/hubspot-with-chatgpt)
+- [ChatGPT for Shopify: Conversational Ecommerce AI](chatgpt-for-shopify.md)
+- [Claude for Shopify: Deep Ecommerce Analysis](claude-for-shopify.md)
+- [Shopify AI Analytics: Automated Insights](shopify-ai-analytics.md)
+- [Shopify Dashboard with ChatGPT](shopify-dashboard-with-chatgpt.md)
+- [Shopify Business Intelligence Platform](shopify-business-intelligence.md)
+- [How to Analyze QuickBooks with AI](how-to-analyze-quickbooks-with-ai.md)
+- [HubSpot Sales Analytics with AI](hubspot-sales-analytics-with-ai.md)
 
 ## From Data Overload to Revenue Intelligence
 
