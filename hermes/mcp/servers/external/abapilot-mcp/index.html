@@ -107,8 +107,8 @@
     "description": "In-system ABAP MCP server for SAP ECC and on-premise S/4HANA. No BTP, no ADT, no RISE required. Runs directly inside the SAP system, giving AI agents nativ.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-25">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "abapilot - SAP ECC / S4HANA MCP Server", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp", "image": "https://www.corpusiq.io/og?title=abapilot%20-%20SAP%20ECC%20/%20S4HANA%20MCP%20Server&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "In-system ABAP MCP server for SAP ECC and on-premise S/4HANA. No BTP, no ADT, no RISE required. Runs directly inside the SAP system, giving AI agents nativ.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "abapilot - SAP ECC / S4HANA MCP Server", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp", "image": "https://www.corpusiq.io/og?title=abapilot%20-%20SAP%20ECC%20/%20S4HANA%20MCP%20Server&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-25", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "In-system ABAP MCP server for SAP ECC and on-premise S/4HANA. No BTP, no ADT, no RISE required. Runs directly inside the SAP system, giving AI agents nativ.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "abapilot - SAP ECC / S4HANA MCP Server", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp"}]}</script>
 </head>
   
@@ -15184,14 +15184,16 @@
 
 
 <h1 id="abapilot-sap-ecc-s4hana-mcp-server">abapilot - SAP ECC / S4HANA MCP Server<a class="headerlink" href="#abapilot-sap-ecc-s4hana-mcp-server" title="Anchor link to this section">&para;</a></h1>
-<p><strong>In-system ABAP</strong> MCP server for SAP ECC and on-premise S/4HANA. No BTP, no ADT, no RISE required. Runs directly inside the SAP system, giving AI agents native ABAP access to the world's most widely deployed ERP.</p>
+<p><strong>In-system ABAP</strong> MCP server for SAP ECC 6.0, S/4HANA on-premise and S/4HANA Cloud Private Edition (RISE). No BTP, no ADT, no Cloud Connector.</p>
+<p>ABAPilot is two parts: a commercial ABAP backend (ABAP objects in the <code>/ABAPILOT/</code> namespace, imported as a standard transport) and the MIT-licensed MCP connector in this repository, run with <code>npx -y abapilot</code>. Every call runs inside SAP as the named SAP user, under that user's own SAP authorizations, and is written to an audit table in the system. Public Edition is not supported. Vendor: Crimson Consulting SL (Valencia, Spain), an SAP PartnerEdge partner listed on the SAP Store.</p>
 <h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Anchor link to this section">&para;</a></h2>
 <p>SAP ECC runs 70%+ of global enterprise transactions. abapilot puts MCP directly inside SAP:</p>
 <ul>
-<li><strong>In-system execution</strong> - Runs as ABAP code inside SAP, not an external wrapper</li>
-<li><strong>No middleware</strong> - No BTP, no SAP Cloud Connector, no ADT (ABAP Development Tools)</li>
-<li><strong>ECC + S/4HANA</strong> - Works on both legacy ECC and modern S/4HANA</li>
-<li><strong>Native ABAP access</strong> - Full access to SAP function modules, BAPIs, tables</li>
+<li><strong>In-system execution</strong> - the backend runs as ABAP code inside SAP, not an external wrapper</li>
+<li><strong>No middleware</strong> - no BTP, no Integration Suite, no ADT (ABAP Development Tools), no Cloud Connector; one transport import</li>
+<li><strong>ECC + S/4HANA</strong> - ECC 6.0 (SAP_BASIS 700 and up), S/4HANA on-premise and S/4HANA Cloud Private Edition (RISE)</li>
+<li><strong>Native ABAP access</strong> - SAP tables, Data Dictionary metadata, source code, dumps, jobs, change documents and function modules, under the user's own authorizations</li>
+<li><strong>Governed</strong> - standard SAP authorization checks plus a dedicated authorization object (<code>ZABPLT_EP</code>) for capability groups; write endpoints ship switched off and every call, denied ones included, is logged in <code>/ABAPILOT/AUDIT</code></li>
 </ul>
 <h2 id="business-operator-use-cases">Business Operator Use Cases<a class="headerlink" href="#business-operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <table>
@@ -15221,30 +15223,40 @@
 </tbody>
 </table>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<p>Deployed inside SAP as ABAP code:</p>
+<p>Two parts: the commercial ABAP backend is imported into your SAP system as a transport and stays in your own namespace; the MIT-licensed MCP connector runs on the client side with <code>npx -y abapilot</code>.</p>
 <ol>
-<li>Import the ABAP source into your SAP system (transaction SE38/SE80)</li>
-<li>Activate the ABAP objects</li>
-<li>Configure ICF node for HTTP access</li>
-<li>Point your MCP client at the SAP HTTP endpoint</li>
+<li>Import the ABAPilot transport into your SAP system. The objects land in the <code>/ABAPILOT/</code> namespace; no SAP Note, modification or repair key is needed</li>
+<li>Activate the HTTP service (<code>/sap/bc/abapilot</code>) in SICF</li>
+<li>Make sure the connector can reach the SAP HTTPS endpoint. On RISE that means your existing private connection (VNet peering or VPN)</li>
+<li>Assign the delivered template roles, or build roles from the <code>ZABPLT_EP</code> capability groups</li>
 </ol>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;abapilot&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;url&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://sap-your-system:44300/abapilot/mcp&quot;</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;abapilot&quot;</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;ABAPILOT_URL&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://&lt;sap-host&gt;:&lt;port&gt;/sap/bc/abapilot&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;ABAPILOT_USER&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&lt;your-sap-user&gt;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;ABAPILOT_PASSWORD&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&lt;your-sap-password&gt;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;ABAPILOT_CLIENT&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;100&quot;</span>
+<span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
+<p><code>ABAPILOT_TOKEN</code> replaces the user and password for centrally hosted deployments; <code>ABAPILOT_TOOLS</code> hides tools this client does not need; <code>ABAPILOT_TLS_INSECURE=1</code> skips TLS verification on development systems only. A trial is requested from the vendor, installation on a development system takes about two hours, and the price is €800 per SAP system per month plus €5,000 one-time setup, with a free 30-day trial on a development system.</p>
 <h2 id="tools-provided">Tools Provided<a class="headerlink" href="#tools-provided" title="Anchor link to this section">&para;</a></h2>
+<p>The connector publishes 49 tools; which ones work in a given system is decided by the endpoints active in <code>/ABAPILOT/CONFIG</code> and by the user's roles. Grouped by area:</p>
 <ul>
-<li><code>abap_query</code> - Execute ABAP SQL queries with result streaming</li>
-<li><code>call_function</code> - Call any SAP function module (BAPI/RFC)</li>
-<li><code>read_table</code> - Read SAP table contents with filters</li>
-<li><code>execute_report</code> - Run SAP reports (transactions)</li>
-<li><code>get_system_info</code> - SAP system version, patch level, database</li>
+<li><strong>Business data</strong> - <code>sap_read_table_data</code>, <code>sap_read_table_paginated</code>, <code>sap_multi_table_query</code>, <code>sap_count_rows</code>, <code>sap_analyze_query</code>, <code>sap_search_tables</code> and related table readers</li>
+<li><strong>Data Dictionary and metadata</strong> - <code>sap_read_table_structure</code>, <code>sap_read_object_details</code>, <code>sap_read_domain_values</code>, <code>sap_read_foreign_keys</code>, <code>sap_infer_joins</code>, <code>sap_get_field_metadata</code></li>
+<li><strong>ABAP code</strong> - <code>sap_read_code</code>, <code>sap_read_includes</code>, <code>sap_read_where_used</code>, <code>sap_syntax_check</code>, <code>sap_write_code</code>, <code>sap_write_code_safe</code>, <code>sap_patch_code</code></li>
+<li><strong>Operations and troubleshooting</strong> - <code>sap_read_dumps</code>, <code>sap_read_syslog</code>, <code>sap_read_jobs</code>, <code>sap_run_program</code>, <code>sap_run_transaction</code>, <code>sap_lookup_t100</code>, <code>sap_diagnose_message</code></li>
+<li><strong>Audit and compliance</strong> - <code>sap_read_change_docs</code>, <code>sap_scan_security_notes</code>, <code>sap_check_notes_relevancy</code></li>
+<li><strong>Translation and knowledge</strong> - <code>sap_read_translations</code>, <code>sap_translate</code>, <code>sap_search_knowledge</code></li>
 </ul>
+<p>Write tools (<code>sap_write_code</code>, <code>sap_write_code_safe</code>, <code>sap_patch_code</code>, <code>sap_write_translations</code>, <code>sap_save_variant</code>) are delivered switched off and need S_DEVELOP change authorization.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ is the connector layer that lets AI assistants read the systems a business
 already runs on - accounting, payments, CRM, email, files and analytics - and answer
@@ -15257,13 +15269,14 @@ this one can be combined with a company's own business data in a single answer.<
 <p><a href="/docs/connectors">See what CorpusIQ connects</a></p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>0 stars, brand new</strong> - Created July 22, 2026.</li>
-<li><strong>SAP Basis transport required</strong> - Installing ABAP code in SAP requires Basis team coordination. Not self-service.</li>
-<li><strong>Security risk</strong> - MCP agent with ABAP access is a powerful attack surface. Restrict to read-only unless absolutely necessary.</li>
-<li><strong>SAP license implications</strong> - Indirect access licensing may apply. Verify with your SAP account team.</li>
+<li><strong>Commercial backend</strong> - the connector is MIT but the ABAP backend is licensed: €800 per SAP system per month plus €5,000 one-time setup, with a free 30-day trial on a development system. The repository had 8 stars when checked on 2026-12-25; created July 22, 2026.</li>
+<li><strong>SAP Basis transport required</strong> - installing ABAP objects in SAP requires Basis team coordination. Not self-service.</li>
+<li><strong>Not SAP-certified</strong> - the vendor states ABAPilot is not an SAP-certified integration and does not replace SAP security: it works inside it, as customer-namespace ABAP, acting as the named user.</li>
+<li><strong>Write surface is real</strong> - write endpoints ship switched off; code changes need S_DEVELOP change authorization. Run the read-only profile on a development system first.</li>
+<li><strong>S/4HANA Cloud Public Edition is not supported</strong> - its extensibility model does not allow custom ABAP backends of this kind.</li>
 </ul>
 <h2 id="operator-verdict">Operator Verdict<a class="headerlink" href="#operator-verdict" title="Anchor link to this section">&para;</a></h2>
-<p>★★★ <strong>Game-changing if it works.</strong> Most SAP integration requires expensive middleware (SAP PI/PO, BTP). In-system MCP bypasses all of that. The security and licensing concerns are real - treat this as experimental and restrict to dev/QA systems until proven. For SAP operators managing large ECC landscapes, this could eliminate months of integration work.</p>
+<p>★★★ <strong>The most complete in-system SAP route in the catalog.</strong> Most SAP integration requires middleware (SAP PI/PO, BTP); ABAPilot puts the endpoint inside your own SAP system as customer-namespace ABAP, so no middleware or Cloud Connector is needed. The costs are a Basis transport import and a commercial licence (€800 per system per month plus €5,000 setup). The vendor documents reads and syntax checks on four installations (two ECC, two S/4HANA) as of September 2026 and a recorded end-to-end code-change workflow on a sandbox; start with the read-only trial profile on DEV and expand per role.</p>
 
 
 

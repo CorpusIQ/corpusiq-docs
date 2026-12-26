@@ -107,8 +107,8 @@
     "description": "Aayat AI bundles 160 pay-per-use tools behind one MCP endpoint: token safety checks, cited web search, page-to-Markdown, package safety and research.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-25">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Aayat AI MCP - Pay-Per-Use Data and Tools for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp", "image": "https://www.corpusiq.io/og?title=Aayat%20AI%20MCP%20-%20Pay-Per-Use%20Data%20and%20Tools%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Aayat AI bundles 160 pay-per-use tools behind one MCP endpoint: token safety checks, cited web search, page-to-Markdown, package safety and research.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Aayat AI MCP - Pay-Per-Use Data and Tools for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp", "image": "https://www.corpusiq.io/og?title=Aayat%20AI%20MCP%20-%20Pay-Per-Use%20Data%20and%20Tools%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-25", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Aayat AI bundles 160 pay-per-use tools behind one MCP endpoint: token safety checks, cited web search, page-to-Markdown, package safety and research.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Aayat AI MCP - Pay-Per-Use Data and Tools for Agents", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp"}]}</script>
 </head>
   
@@ -15162,21 +15162,25 @@
 
 
 <h1 id="aayat-ai-mcp">Aayat AI MCP<a class="headerlink" href="#aayat-ai-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>One endpoint, 160 payable tools, no account.</strong> Aayat AI runs a remote MCP server whose tools are metered per call instead of sold as a seat: crypto token safety and rug checks, web search with cited answers, page-to-Markdown conversion, up-to-date library docs, package safety checks, company research and UK/EU open data. Twenty calls a day are free, after which you pay per call with USDC over x402 or from prepaid credits. Failed calls are never charged.</p>
+<blockquote>
+<p><strong>Status: closed.</strong> Checked 2026-12-25: a POST <code>initialize</code> to <code>https://aayatai.com/mcp</code> returns HTTP 410 with the body <code>Gone. This service has closed. See https://aayatai.com/</code>. The vendor site now describes Aayat AI as a venture studio whose current project, Namedfirm, is opening soon. The entry is kept as a record; do not connect to it.</p>
+</blockquote>
+<p><strong>One endpoint, 160 payable tools, no account.</strong> Aayat AI ran a remote MCP server whose tools were metered per call instead of sold as a seat: crypto token safety and rug checks, web search with cited answers, page-to-Markdown conversion, up-to-date library docs, package safety checks, company research and UK/EU open data. Twenty calls a day were free, after which you paid per call with USDC over x402 or from prepaid credits. Failed calls were never charged.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Auth: None for the free tier; x402 (USDC) or prepaid credits for paid calls
 Endpoint: https://aayatai.com/mcp
 Tools: 160
 Pricing: 20 free calls/day, then pay per call
+Status: closed - HTTP 410 Gone at the endpoint (checked 2026-12-25)
 Category: Data &amp; Analytics
 Built by: aayatai.com
 </code></pre></div>
 <h2 id="what-it-exposes">What it exposes<a class="headerlink" href="#what-it-exposes" title="Anchor link to this section">&para;</a></h2>
-<p>The live server advertises its tool list on request, including <code>token-safety</code> (honeypot and sell-tax testing, holder concentration, liquidity and locks, mint and freeze powers, proxy contracts) at $0.02 per call. The catalogue is grouped around research and verification work: web search that returns cited answers, a page-to-Markdown fetcher for feeding content into an agent, current library documentation so an assistant does not code against a stale version, package safety checks before an install, company research, and open data from UK and EU sources.</p>
+<p>While it was live, the server advertised its tool list on request, including <code>token-safety</code> (honeypot and sell-tax testing, holder concentration, liquidity and locks, mint and freeze powers, proxy contracts) at $0.02 per call. The catalogue was grouped around research and verification work: web search that returns cited answers, a page-to-Markdown fetcher for feeding content into an agent, current library documentation so an assistant does not code against a stale version, package safety checks before an install, company research, and open data from UK and EU sources.</p>
 <h2 id="connecting">Connecting<a class="headerlink" href="#connecting" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude mcp add aayat-ai --transport http https://aayatai.com/mcp
 </code></pre></div>
-<p>The endpoint needs no key for the free tier, which makes it usable in an assistant without a billing setup. Once the free calls are spent, calls are settled either through x402 (an HTTP 402 payment handshake in USDC on Base) or from a prepaid credit balance.</p>
+<p>The endpoint needed no key for the free tier, which made it usable in an assistant without a billing setup. Once the free calls were spent, calls were settled either through x402 (an HTTP 402 payment handshake in USDC on Base) or from a prepaid credit balance. The endpoint now answers HTTP 410 Gone to every request, so that command no longer connects.</p>
 <h2 id="notes">Notes<a class="headerlink" href="#notes" title="Anchor link to this section">&para;</a></h2>
 <p>The 160-tool count is the catalogue size, not the number the server advertises in a single <code>tools/list</code> response, so clients that enumerate tools per request see a subset. Per-call pricing means an agent loop can spend real money: the free tier of 20 calls per day is the guardrail, and failed calls are not billed.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>

@@ -2842,19 +2842,19 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/3dsellers-mcp</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/5dive-mcp</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/7maps-mcp</loc>
@@ -2874,11 +2874,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/aayat-ai-mcp</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/abapilot-mcp</loc>
-         <lastmod>2026-11-01</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/abyssale-mcp</loc>
@@ -3607,6 +3607,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/bounce-watch-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/boxfor-mcp</loc>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/boxtrack-mcp</loc>
@@ -7306,7 +7310,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/relayshield-scam-checks-mcp</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/releasepad-mcp</loc>
@@ -7903,6 +7907,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/sparklaunch-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/specbridge-industrial-mcp</loc>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/specforge-mcp</loc>
@@ -9519,6 +9527,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december24-2026-night</loc>
          <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december25-2026-evening</loc>
+         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december25-2026-midday-supplement</loc>

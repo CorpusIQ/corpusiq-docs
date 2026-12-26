@@ -107,8 +107,8 @@
     "description": "Ask a short question to 50 phone-verified people and get the split, margin and confidence, from any MCP client with a daily spend cap.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-25">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "50heads MCP - Ask 50 Verified People from Your Agent", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp", "image": "https://www.corpusiq.io/og?title=50heads%20MCP%20-%20Ask%2050%20Verified%20People%20from%20Your%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Ask a short question to 50 phone-verified people and get the split, margin and confidence, from any MCP client with a daily spend cap.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "50heads MCP - Ask 50 Verified People from Your Agent", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp", "image": "https://www.corpusiq.io/og?title=50heads%20MCP%20-%20Ask%2050%20Verified%20People%20from%20Your%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-25", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Ask a short question to 50 phone-verified people and get the split, margin and confidence, from any MCP client with a daily spend cap.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "50heads MCP - Ask 50 Verified People from Your Agent", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/50heads-mcp"}]}</script>
 </head>
   
@@ -15256,12 +15256,12 @@
 
 
 <h1 id="50heads-mcp">50heads MCP<a class="headerlink" href="#50heads-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Hosted MCP server (Streamable HTTP, OAuth 2.1) plus a local npx bridge - ask real people</strong> one short question from your agent and get how they split: the winner, the margin and how confident you can be. About ten minutes for 50 answers, from 20p an answer.</p>
+<p><strong>Hosted MCP server (Streamable HTTP, OAuth 2.1) plus a local npx bridge - ask real people</strong> one short question from your agent and get how they split: the winner, the margin and how confident you can be. About ten minutes for 50 answers, from 20 credits an answer.</p>
 <div class="highlight"><pre><span></span><code>Server type: Hosted (stateless Streamable HTTP) + local stdio bridge
 Auth: OAuth 2.1 (PKCE S256, dynamic client registration) or an fh_live_ API key
 Endpoint: https://mcp.50heads.com/mcp
 Tools: 18 across ask, results, targeting, exports and account reads
-Pricing: Per answer from GBP 0.20; daily spend cap per connection set at consent (5,000 credits default)
+Pricing: Per answer in credits - Tier 1 20 credits, Tier 2 42, Tier 3 80; 2,000 credits cost $26; daily spend cap per connection set at consent (5,000 credits default)
 Registry: com.50heads/mcp (official MCP registry)
 Built by: 50heads
 </code></pre></div>
@@ -15353,7 +15353,7 @@ Built by: 50heads
 <h3 id="how-fast-are-answers">How fast are answers?<a class="headerlink" href="#how-fast-are-answers" title="Anchor link to this section">&para;</a></h3>
 <p>About ten minutes for 50 answers is typical; rush mode aims for under an hour, and <code>wait_for_results</code> can park for up to 600 seconds.</p>
 <h3 id="what-does-it-cost">What does it cost?<a class="headerlink" href="#what-does-it-cost" title="Anchor link to this section">&para;</a></h3>
-<p>From GBP 0.20 per answer depending on audience and tier; <code>estimate</code> returns price and time and never spends.</p>
+<p>From 20 credits per Tier 1 answer (42 credits for Tier 2, 80 for Tier 3), with 2,000 credits costing $26; <code>estimate</code> returns price and time and never spends.</p>
 <h3 id="can-i-control-the-spend">Can I control the spend?<a class="headerlink" href="#can-i-control-the-spend" title="Anchor link to this section">&para;</a></h3>
 <p>Yes. A daily spend cap is set per connection at consent (5,000 credits by default), changeable or revocable in the portal; a revoked connection stops within a second.</p>
 <h3 id="who-are-the-heads">Who are the heads?<a class="headerlink" href="#who-are-the-heads" title="Anchor link to this section">&para;</a></h3>

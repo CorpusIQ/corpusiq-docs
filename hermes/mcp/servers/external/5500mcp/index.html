@@ -107,8 +107,8 @@
     "description": "Free keyless MCP server over the U.S. DOL Form 5500 filings: search plans by sponsor or EIN, benchmark fees and read plan changes.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-25">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Form 5500 MCP - US Retirement Plan Filings in Chat", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp", "image": "https://www.corpusiq.io/og?title=Form%205500%20MCP%20-%20US%20Retirement%20Plan%20Filings%20in%20Chat&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Free keyless MCP server over the U.S. DOL Form 5500 filings: search plans by sponsor or EIN, benchmark fees and read plan changes.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Form 5500 MCP - US Retirement Plan Filings in Chat", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp", "image": "https://www.corpusiq.io/og?title=Form%205500%20MCP%20-%20US%20Retirement%20Plan%20Filings%20in%20Chat&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-25", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Free keyless MCP server over the U.S. DOL Form 5500 filings: search plans by sponsor or EIN, benchmark fees and read plan changes.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Form 5500 MCP - US Retirement Plan Filings in Chat", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/5500mcp"}]}</script>
 </head>
   
@@ -15227,7 +15227,7 @@
 <div class="highlight"><pre><span></span><code>Server type: Hosted (Streamable HTTP, JSON-RPC 2.0)
 Endpoint: https://5500mcp.ai/mcp
 Auth: None (public DOL filings; no account, no key)
-Server: 5500mcp v1.0.0
+Server: 5500mcp v1.2.1
 Works with: Claude, ChatGPT, Cursor and any client that accepts a remote MCP server
 Data: U.S. DOL / EBSA Form 5500 and 5500-SF retirement and welfare plan filings
 Publisher: 5500mcp (5500mcp.ai); vintage 2026-09-03, updated daily
@@ -15270,7 +15270,7 @@ Listing: mcpservers.org /all, October 15, 2026 evening sweep
 </tr>
 <tr>
 <td><code>list_skills</code> / <code>get_skill</code></td>
-<td>Eight guided workflows: Form 5500 literacy, plan fee benchmark, plan diligence brief, fee transparency report, compliance flag scan, committee review inputs, verify a plan claim, plan prospecting screen</td>
+<td>Nine skills: two reference (Form 5500 literacy, presentation contract) and seven guided workflows (plan fee benchmark, plan diligence brief, fee transparency report, compliance flag scan, committee review inputs, verify a plan claim, plan prospecting screen)</td>
 </tr>
 <tr>
 <td><code>server_info</code></td>
@@ -15298,13 +15298,13 @@ Listing: mcpservers.org /all, October 15, 2026 evening sweep
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="do-i-need-an-account-or-an-api-key">Do I need an account or an API key?<a class="headerlink" href="#do-i-need-an-account-or-an-api-key" title="Anchor link to this section">&para;</a></h3>
-<p>No. The endpoint is public DOL filing data, and a keyless <code>initialize</code> call returns 200 as server <code>5500mcp</code> v1.0.0 with all nine tools listed.</p>
+<p>No. The endpoint is public DOL filing data, and a keyless <code>initialize</code> call returns 200 as server <code>5500mcp</code> v1.2.1 with all nine tools listed.</p>
 <h3 id="can-it-find-a-specific-companys-plan">Can it find a specific company's plan?<a class="headerlink" href="#can-it-find-a-specific-companys-plan" title="Anchor link to this section">&para;</a></h3>
 <p>Yes. <code>search_plans</code> accepts a sponsor name, a plan name or an EIN, plus state, plan type, participant band and asset band filters, and returns the most recent filing captured for each matching plan.</p>
 <h3 id="is-the-data-current">Is the data current?<a class="headerlink" href="#is-the-data-current" title="Anchor link to this section">&para;</a></h3>
 <p>The server describes itself as updated daily over DOL Form 5500 and 5500-SF filings, with a 2026-09-03 dataset vintage on the listing.</p>
 <h3 id="where-can-i-get-the-underlying-data">Where can I get the underlying data?<a class="headerlink" href="#where-can-i-get-the-underlying-data" title="Anchor link to this section">&para;</a></h3>
-<p><code>list_datasets</code> exposes the tables behind the tools as CSV and JSON downloads.</p>
+<p>The filings are the public DOL / EBSA Form 5500 and 5500-SF records. The live server lists nine tools and no separate download tool, so the data comes back through <code>search_plans</code>, <code>get_plan</code>, <code>plan_changes</code> and the cohort tools.</p>
 
 
 
