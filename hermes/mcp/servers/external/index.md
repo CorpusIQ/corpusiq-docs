@@ -11,7 +11,14 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 27, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 27, 2026 (midday) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 27, 2026 - Midday (0 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
+
+Fired on the **10:00 MST** tick about seven hours after the **03:00 MST** night capture (**10:02Z**). `/sitemap.xml` names **23** maps and **21** are server-bearing (nineteen shards, priority and remote); all answered **200**, and all **23** files compared **cmp-identical** to the 10:02Z capture. **52,916** raw shard `<loc>` rows (priority **261** over **34** keys, remote **15**) hold the union at **37,754 keys against 37,754** (**0 additions, 0 removals**); **49,664** lastmod rows carry **0** stamps at or after the 10:02Z cutoff. The feed was flat (37 anchors, 30 stamps, **0 in 0 out**) and the queue ran **#10833-#10848** (16 filings, 2 shipped, 14 held with shelves named).
+
+- [GeoMaps MCP - CRM Records on a Map](/hermes/mcp/servers/external/geomaps-mcp/) - **OAuth remote MCP that puts CRM and spreadsheet records on a map: nearby search, drive-time areas, 100-stop routes and territory design; the catalog's first territory-design surface.** Measured: keyless `initialize` **401** with `WWW-Authenticate resource_metadata` (`read write`), protected-resource document **200** at both routes, authorization-server document **200** (PKCE S256, dynamic registration), no server card; vendor MCP page example prompts and **14-day** free trial (Pro $20/mo yearly, Enterprise $79/mo yearly); registry `co.geomaps/geomaps` **1.0.0**.
+- [ShaDB MCP - Japan Company Public-Record Signals](/hermes/mcp/servers/external/shadb-mcp/) - **Japan company lookup over the NTA register, gBizINFO, the Official Gazette and EDINET, with seventeen change signals behind a free API key.** Measured: keyless `initialize` **200** on **2025-06-18** as `shadb` **1.0.0**, **4** read-only tools, keyless `tools/call` **401** (-32001 API key); **17** signals over procurement, subsidy, patent, merger, move and more; Free 30 calls a month, Standard ¥980/mo; registry `com.shadb/shadb-mcp` 0.1.0.
 
 ## 🆕 December 27, 2026 - Night (500 Directory Additions, 4 Removed, 0 Feed Cards, 6 Guides)
 
