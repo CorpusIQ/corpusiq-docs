@@ -1,7 +1,7 @@
 ---
 title: "CorpusIQ in the ChatGPT App Store"
 description: "CorpusIQ is an official public app in the ChatGPT app store."
-last_updated: "2026-11-18"
+last_updated: "2026-12-27"
 ---
 
 # CorpusIQ in the ChatGPT App Store
