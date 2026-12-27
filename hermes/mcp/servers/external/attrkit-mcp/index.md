@@ -1,13 +1,13 @@
 ---
 title: "AttriKit MCP - App Attribution That Returns a Decision"
-description: "Stdio MCP over the AttriKit management API: 39 tools that join ad spend to iOS and Android installs and return a scale, cut or hold call."
+description: "Stdio MCP over the AttriKit management API: 43 tools that join ad spend to iOS and Android installs and return a scale, cut or hold call."
 category: Marketing / Attribution
 stars: n/a (published npm package and MIT repo; no hosted endpoint to probe)
 added: 2026-11-02
-source: "chatmcp/mcpso submission #6592, the published npm package @attrkit/mcp 2.0.1 with its bin and repository metadata, the MIT repository at github.com/KamyarTaher/attrikit-mcp whose README carries the full 39-tool table, the MCP setup page at attrikit.io/en/docs/mcp and the pricing page at attrikit.io/en/pricing"
+source: "chatmcp/mcpso submission #6592, the published npm package @attrkit/mcp 2.5.1 with its bin and repository metadata, the MIT repository at github.com/KamyarTaher/attrikit-mcp whose README carries the full 43-tool table, the MCP setup page at attrikit.io/en/docs/mcp and the pricing page at attrikit.io/en/pricing"
 relevance: ★★★
 tags: [attribution, mobile-apps, ad-spend, ios, android, revenuecat, meta-ads, tiktok-ads, marketing, stdio]
-last_updated: "2026-11-02"
+last_updated: "2026-12-27"
 ---
 
 # AttriKit MCP
@@ -17,9 +17,9 @@ last_updated: "2026-11-02"
 ```
 Server type: Stdio (local process, npx @attrkit/mcp)
 Auth:        AttriKit management key, workspace or app scoped, read only or read write
-Tools:       39 published, across apps, links, spend, decisions, integrations, exports
+Tools:       43 published, across apps, links, spend, decisions, integrations, exports
 Runtime:     Node.js 22 or newer from 2.0.0
-Pricing:     first 10,000 qualified installs free once, no card, then $249 a month
+Pricing:     first 2,000 attributed installs free every month, no card, then $0.015 each, no monthly fee
 Retention:   25 months of attribution records
 ```
 
@@ -27,17 +27,17 @@ Retention:   25 months of attribution records
 
 AttriKit is web-to-app attribution for iOS and Android apps that buy ads. The MCP server is a thin client over the vendor's Management API: it holds no database access, and the tenant scope is resolved from the management key, so one key reaches one workspace or one app.
 
-The 39 tools split by area rather than by screen.
+The 43 tools split by area rather than by screen.
 
 | Area | Tools |
 | --- | --- |
 | Key and usage | `whoami`, `get_usage_cap`, `set_usage_cap` |
-| Apps | `list_apps`, `create_app`, `get_app`, `update_app`, `archive_app` |
-| SDK and management keys | `get_publishable_key`, `rotate_publishable_key`, `list_api_keys`, `create_api_key`, `revoke_api_key` |
+| Apps | `list_apps`, `create_app`, `get_app`, `update_app`, `archive_app`, `get_apple_notifications` |
+| SDK and management keys | `get_publishable_key`, `get_sdk_integration_guide`, `rotate_publishable_key`, `list_api_keys`, `create_api_key`, `revoke_api_key` |
 | Campaign links | `list_links`, `create_campaign_link`, `update_link_status` |
-| Reporting and decisions | `list_campaigns`, `list_ads`, `list_recent_events`, `list_event_deliveries`, `get_campaign_decision`, `record_campaign_decision`, `get_attribution_rollup`, `lookup_customer_attribution` |
+| Reporting and decisions | `list_campaigns`, `list_ads`, `list_recent_events`, `list_event_deliveries`, `get_campaign_decision`, `record_campaign_decision`, `get_attribution_rollup`, `lookup_customer_attribution`, `get_traffic_integrity` |
 | Spend and cost | `get_spend`, `import_spend`, `set_cost_model`, `pull_network_spend` |
-| Ad integrations | `list_integrations`, `create_integration`, `update_integration`, `delete_integration` |
+| Ad integrations | `list_integrations`, `create_integration`, `update_integration`, `delete_integration`, `get_meta_dataset_quality` |
 | RevenueCat | `get_revenuecat`, `configure_revenuecat` |
 | Webhooks and export | `list_webhooks`, `create_webhook`, `delete_webhook`, `export_events`, `send_server_event` |
 
@@ -57,9 +57,10 @@ There is no hosted endpoint to initialize against: the package is stdio only, it
 
 What was verified:
 
-- the package exists at `@attrkit/mcp` **2.0.1**, with bin `attrkit-mcp` and a repository field pointing at `github.com/KamyarTaher/attrikit-mcp`, last modified **2026-11-02T13:24:45Z**
-- the README of that repository is MIT licensed and carries the 39-tool table reproduced above, area by area
-- the MCP setup page publishes the same inventory, the same 39 count, the key resolution order and the client configs for Claude Code, Codex, Cursor and Gemini CLI
+- the package exists at `@attrkit/mcp` **2.5.1**, with bin `attrkit-mcp` and a repository field pointing at `github.com/KamyarTaher/attrikit-mcp`, published **2026-12-23T04:37:32Z**
+- the README of the package is MIT licensed and carries the 43-tool table reproduced above, area by area
+- the MCP setup page publishes the same inventory, the same 43 count, the key resolution order and the client configs for Claude Code, Codex, Cursor and Gemini CLI
+- re-checked on 2026-12-27 against the published `@attrkit/mcp` 2.5.1 package and the pricing page at `attrikit.io/en/pricing`: the pricing model and the 43-tool inventory above replace the 2.0.1 figures published with the November 2 entry
 - the pricing page publishes the free allowance in its own headline
 
 Unverified and recorded as such: no tool was called, so the shape of a decision payload, the confidence field, the evidence labels and the latency of `import_spend` against real data are the vendor's description. Treat the decision output as documented rather than measured until a workspace key is put behind it.
@@ -100,7 +101,7 @@ It does not compute it. `get_campaign_decision` returns the engine's call with i
 
 ### What does it cost?
 
-The first 10,000 qualified installs are free once with no card. After that Starter is **$249** a month including 10,000 qualified installs, then **$0.015** each, which prices 50,000 installs at **$849** and 100,000 at **$1,599**. A monthly usage cap can be set no lower than 10,000; once it is exceeded, additional install charges stop while measurement continues and the monthly plan fee remains.
+The first **2,000** attributed installs each month are free with no card, and there is no monthly fee: above the 2,000 free installs each one is billed at **$0.015**, which prices 50,000 installs a month at **$720** and 100,000 at **$1,470** before tax with no cap set. An optional monthly install cap can be set no lower than 2,000; installs above the cap are never billed while measurement continues.
 
 ### Which clients can run it?
 
