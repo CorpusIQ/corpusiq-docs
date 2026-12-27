@@ -7,7 +7,7 @@ last_updated: "2026-11-18"
 # Hermes Bot Mode (Desktop Plugin)
 
 **Status:** Ships built into the Hermes desktop app and is on by default - no install needed. Announced Aug 16, 2026 by Nous Research.
-**Official docs:** [hermes-agent.nousresearch.com/docs/user-guide/bot-mode](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode)
+**Official docs:** [hermesagent.com/docs/user-guide/bot-mode](https://hermesagent.com/docs/user-guide/bot-mode)
 **Repo:** github.com/NousResearch/Hermes-Bot-Mode (MIT, JavaScript) - the original standalone plugin, now bundled into the app and archived upstream.
 **Type:** Desktop UI over the profile primitive. No core patches, no background daemons, no extra storage.
 
