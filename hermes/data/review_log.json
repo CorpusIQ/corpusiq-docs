@@ -29589,5 +29589,110 @@
     "source": "community_submission",
     "issue": 1003,
     "timestamp": "2026-12-26T11:37:57.206907+00:00"
+  },
+  {
+    "repo": "gavinz0228/modelcfg",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117389+00:00"
+  },
+  {
+    "repo": "theBigGavin/OpenHermesLink",
+    "score": 64,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117401+00:00"
+  },
+  {
+    "repo": "kooookook1/hermes-engine",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117404+00:00"
+  },
+  {
+    "repo": "TuoAdama/my-agents-and-skills",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117407+00:00"
+  },
+  {
+    "repo": "MCPVOT/hermes-zkagent",
+    "score": 32,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117409+00:00"
+  },
+  {
+    "repo": "Amaan31/hermesagent-android",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117411+00:00"
+  },
+  {
+    "repo": "VitaliTrusevich/playhard-code-mode",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117412+00:00"
+  },
+  {
+    "repo": "yumatezu/yumas-llm-plugin-mcp",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117414+00:00"
+  },
+  {
+    "repo": "onlinewebst-ship-it/hermes-plugin-third-party-repo-triage",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117416+00:00"
+  },
+  {
+    "repo": "Antonis01/hermes-tps",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117418+00:00"
+  },
+  {
+    "repo": "tokdio/hermes-plugin",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117419+00:00"
+  },
+  {
+    "repo": "LovelyMiyazonoKaori/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117421+00:00"
+  },
+  {
+    "repo": "studioluftbruecke/hermes-wpbruecke",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117423+00:00"
+  },
+  {
+    "repo": "Telschow/hermes-setup",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117425+00:00"
+  },
+  {
+    "repo": "xJakubi/Athena-X-Hermes",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-27T11:38:38.117426+00:00"
   }
 ]
