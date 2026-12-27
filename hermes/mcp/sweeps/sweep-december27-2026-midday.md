@@ -94,7 +94,7 @@ CorpusIQ's own listing surfaces were re-probed on this pass (2026-12-27 between 
 - glama.ai `/mcp/servers/@CorpusIQ/corpusiq-docs` **200** and `/mcp/connectors/io.corpusiq/multi-source-mcp` **200**.
 - mcp.so `/servers/corpusiq-docs` **200**; the four bare-slug probes (`/server/corpusiq`, `/server/corpusiq-io`, `/server/corpusiq-mcp`, `/server/io.corpusiq`) answered **404**, as before.
 - Smithery: `registry.smithery.ai` still does not resolve (DNS), unchanged from Dec 16 - recorded, not re-attempted.
-- Anthropic connector directory watch: scanned 1,316 pages (3 pages), listed=False, hits=0, exit 0 - unchanged.
+- The Anthropic directory watch script (`anthropic_directory_watch.py`): 1,316 pages scanned over 3 pages, hits=0, exit 0 - unchanged.
 
 ## Verification
 
