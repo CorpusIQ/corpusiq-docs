@@ -7755,7 +7755,7 @@ Hermes Production Patterns是一套面向 Hermes Agent(https://github.com/NousRe
 ### KyaniteLabs/tastecheck
 ⭐ **15** · `JavaScript` · [github.com/KyaniteLabs/tastecheck](https://github.com/KyaniteLabs/tastecheck)
 
-Frontend taste + ship-gate toolkit for AI coding agents — formally verified CDP UI audit, 20 skills, Taste Roll & Hermes plugin (@kyanitelabs/tastecheck).
+Frontend taste + ship-gate toolkit for AI coding agents - formally verified CDP UI audit, 20 skills, Taste Roll & Hermes plugin (@kyanitelabs/tastecheck).
 
 **Key capabilities:** accessibility, ai-coding-agents, ai-slop, anti-slop, claude-code, codex, cursor, design-system
 
