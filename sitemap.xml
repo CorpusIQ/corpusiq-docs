@@ -3410,7 +3410,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/attrkit-mcp</loc>
-         <lastmod>2026-11-02</lastmod>
+         <lastmod>2026-12-27</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/audiogramapi-mcp</loc>
@@ -5107,6 +5107,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/geolint-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/geomaps-mcp</loc>
+         <lastmod>2026-12-27</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/get-ads-mcp</loc>
@@ -7713,6 +7717,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/shadb-mcp</loc>
+         <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/shareglow-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -9643,6 +9651,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december26-2026-night</loc>
          <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december27-2026-midday</loc>
+         <lastmod>2026-12-27</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december27-2026-night</loc>
