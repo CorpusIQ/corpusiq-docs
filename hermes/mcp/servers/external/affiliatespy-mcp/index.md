@@ -7,7 +7,7 @@ added: 2026-09-28
 source: "mcp.so server page (affiliatespy.io)"
 relevance: ★★★
 tags: [affiliate-marketing, influencer-marketing, competitor-research, creator-outreach, sales, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # AffiliateSpy MCP
@@ -19,6 +19,7 @@ Server type: Remote (Streamable HTTP)
 Auth: OAuth 2.1 with dynamic client registration, or Bearer API key from Settings
 Endpoint: https://www.affiliatespy.io/api/mcp
 Tools: 32 named tools across account, creators, market intel, campaigns, inbox and Autopilot
+Rate limit: 60 requests per minute per key
 Pricing: free quick scan and sandbox keys, vendor plans at affiliatespy.io
 Category: Marketing / Affiliate and Creator Outreach
 Built by: Savassi Limited (affiliatespy.io)
@@ -39,9 +40,9 @@ The recruitment half runs from your own Gmail or Outlook, so outreach looks like
 | Market intel | list_websites, list_competitors, list_keywords | See which sites and competitors are being tracked and on what keywords |
 | Campaigns and inbox | list_campaigns, get_campaign, create_campaign_draft, list_inbox_threads, get_thread, list_deals, move_deal_stage | Draft outreach, read replies, track recruitment as a pipeline |
 | Autopilot | get_autopilot | Read Autopilot status and drafted actions |
-| Guarded actions | launch_campaign, pause_campaign, resume_campaign, send_reply, start_scan, set_autopilot, approve_autopilot_action, reject_autopilot_action | Confirm-gated writes that return approval_required until the user says yes |
+| Guarded actions | launch_campaign, pause_campaign, resume_campaign, send_reply, start_scan, set_autopilot, approve_autopilot_action, reject_autopilot_action | Confirm-gated writes: each call first returns approval_required with a summary and an approval token (15-minute expiry, bound to the exact arguments), and the agent calls again once the user says yes; an account can skip approvals with Unrestricted MCP in Settings, API and agents |
 
-All 32 tool names come from the vendor's published tool list; each tool carries readOnlyHint and destructiveHint annotations. Sandbox API keys answer every tool from fixture data so an agent can be built and tested before paying.
+All 32 tool names come from the vendor's published tool list at affiliatespy.io/docs/tools, which names the same 32 this page already listed; its intro line says 25, which does not match its own list. Each tool carries readOnlyHint and destructiveHint annotations. Sandbox API keys answer every tool from fixture data so an agent can be built and tested before paying.
 
 ## Installation
 
@@ -49,7 +50,7 @@ All 32 tool names come from the vendor's published tool list; each tool carries 
 claude mcp add affiliatespy --transport http https://www.affiliatespy.io/api/mcp
 ```
 
-OAuth 2.1 with dynamic client registration means just adding the URL in Claude, ChatGPT, Claude Code, Cursor or Codex is enough. A REST mirror is available at POST https://www.affiliatespy.io/api/v1/tools/{tool} with OpenAPI at affiliatespy.io/openapi.json.
+OAuth 2.1 with dynamic client registration means just adding the URL in Claude, ChatGPT, Claude Code, Cursor or Codex is enough. A REST mirror is available at POST https://www.affiliatespy.io/api/v1/tools/{tool} with OpenAPI at affiliatespy.io/openapi.json; the published spec (version 1.1.0) lists 87 tool operations, wider than the 32 tools the MCP docs name.
 
 ## Configuration
 
