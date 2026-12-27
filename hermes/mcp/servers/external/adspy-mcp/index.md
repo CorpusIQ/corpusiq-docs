@@ -7,7 +7,7 @@ added: 2026-10-26
 source: "live MCP probe on www.adspy.sh/mcp (HTTP 401 invalid_token) + RFC 9728 protected resource and authorization server metadata + vendor pricing page + mcp.so feed card 2026-10-26T09:48Z"
 relevance: ★★★
 tags: [advertising, meta-ads, google-ads, tiktok, creative-research, competitor-analysis, marketing, oauth]
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # Adspy MCP
@@ -19,9 +19,9 @@ Server type: Remote (Streamable HTTP)
 Endpoint:    https://www.adspy.sh/mcp
 Transport:   JSON-RPC 2.0 over HTTP
 Auth:        OAuth 2.1 authorization code with PKCE, plus a client ID metadata document
-Tools:       not readable without a session
+Tools:       49, in eight vendor-published groups: Start 4, Find 5, Read 10, Fetch 2, Social posts 7, Keep 12, Export 4, Deliveries 5
 Built by:    Adspy (adspy.sh)
-Registry:    not listed in the official MCP registry
+Registry:    sh.adspy/adspy (official MCP registry, version 1.0.0, active)
 ```
 
 ## Why This Matters for Operators
@@ -38,25 +38,25 @@ The RFC 9728 protected resource at `/.well-known/oauth-protected-resource` retur
 
 The authorization server metadata returned `issuer: https://www.adspy.sh` with `/oauth/authorize`, `/oauth/token`, `/oauth/revoke` and `/oauth/register` endpoints, `response_types_supported: ["code"]`, authorization code and refresh grants, PKCE `S256`, `token_endpoint_auth_methods_supported: ["none"]`, and `client_id_metadata_document_supported: true` - a modern profile where the client identifies itself by a hosted metadata URL instead of a pre-registered secret.
 
-Per the vendor listing, the library holds over two million creatives from 2,000+ advertisers over Meta (Facebook and Instagram) and Google (including YouTube), with organic TikTok, YouTube and Instagram posts on the paid tiers, and each result returns the hook, angle, format, CTA and a full transcript. Findings can be saved into collections with notes, and an ad can be traced to the same creative later run as an organic post, or the reverse.
+Per the vendor, the library holds 2.2M+ unique creatives across 7.5M+ ads indexed from 2.5K+ brands tracked. Sources are Meta (Facebook and Instagram ads, and Instagram posts), Google (Google and YouTube ads, and YouTube posts), TikTok (ads shown in Europe, the UK, Switzerland, Turkey and Brazil, and TikTok posts) and Pinterest (ads shown in the EU, Norway, Turkey and Brazil; Pinterest posts are not covered). Each result returns the hook, angle, format, CTA and a full transcript. Findings can be saved into collections with notes, and an ad can be traced to the same creative later run as an organic post, or the reverse.
 
 ### What it costs
 
-| Plan | Price | Coverage | Credits |
-|---|---|---|---|
-| Starter | $19/mo, one user | one source: Meta, Google or TikTok | 2,000/mo - about 22 Brand Full Analyses, 33 social reports or 5 new brands |
-| Pro | $39/mo, one user | every source | 6,000/mo - about 66 analyses, 100 reports or 15 new brands |
-| Unlimited | $99/mo, one user | every source | no credit count, fair use on browsing and new collections |
-| Enterprise | contract | every source | adds the REST API |
+| Plan | Price | Sources | Followed brands | New brands a month | Users |
+|---|---|---|---|---|---|
+| Starter | $19/mo | one of Meta, Google, TikTok or Pinterest | 5 | 5 | 1, extra user +$5 |
+| Pro | $39/mo | every source | 15 | 15 | 1, extra user +$15 |
+| Scale | $99/mo | every source | 100 | 50 | 3, extra user +$29 |
+| Enterprise | contract | every source plus the REST API | by contract | by contract | by contract |
 
-Extra users are +$5, +$15 and +$29 a month. The credit conversion is published, which lets an operator price a research habit rather than guess at it.
+There are no credits: a plan is a price, its sources and two numbers, the brands it follows and the new brands it adds a month. A new brand is one Adspy does not hold yet. Every plan starts with a 3-day free trial, card required. Pro and Scale include Studio, the vendor's own workspace, and deliveries of new creatives to Google Drive, Dropbox or OneDrive (Pro weekly, Scale daily).
 
 ## What It Does Not Do
 
 - **No spend and no ROAS.** It reads what brands run and for how long, not what it cost them. Any claim about competitor budget built on this data is invention.
 - It does not connect an ad account, so it cannot read your own campaigns and it is not a replacement for a Google Ads or Meta Ads connector.
-- Every result sits behind a paid plan; there is no free tier on the endpoint.
-- The tool schemas were not read directly because discovery needs a session, so argument names in this guide are not quoted as schema.
+- There is no free tier on the endpoint; the entry point is a 3-day subscription trial, card required.
+- The endpoint still needs a session to read tool schemas, so argument names in this guide are not quoted as schema; since this pass the vendor publishes the 49 tool names on its site, which is where the group counts come from.
 - Library coverage per brand is the vendor's claim and was not sampled from outside an account. The vendor does take requests to add a missing brand.
 
 ## FAQ
@@ -71,7 +71,7 @@ Because a client that only supports static secrets cannot complete the flow, whi
 It is the only performance proxy the public data offers, and the vendor exposes it as duration per ad. Treat it as evidence of what a brand kept, not as a measured result.
 
 ### Does it cover TikTok ads?
-Organic TikTok posts are covered on the paid tiers; the paid sources are Meta and Google. Starter covers exactly one source, so a TikTok-first brand should read the plan table before paying.
+Yes, on any plan whose sources include TikTok: TikTok ads shown in Europe, the UK, Switzerland, Turkey and Brazil, plus TikTok posts. Pinterest is the fourth source (ads in the EU, Norway, Turkey and Brazil; posts not covered). Starter covers exactly one source chosen by the buyer, so a TikTok-first brand can take TikTok alone or pick Pro or Scale for every source.
 
 ## The Operator Test
 

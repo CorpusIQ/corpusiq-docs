@@ -7,7 +7,7 @@ added: 2026-10-28
 source: "live JSON-RPC probes on https://aeoengine.ai/mcp answering initialize as aeo-engine-aeo-report 2.0.0 on protocol 2025-03-26 and tools/list returning run_aeo_report and get_aeo_report_status with their full input schemas, plus the mcp.so feed card filed 2026-10-28 and the vendor page aeoengine.ai"
 relevance: ★★★
 tags: [aeo, geo, ai-visibility, share-of-voice, competitor-analysis, chatgpt, perplexity, keyless, streamable-http]
-last_updated: "2026-11-01"
+last_updated: "2026-12-26"
 ---
 
 # AEO Engine MCP
@@ -19,7 +19,7 @@ Server type: Remote (Streamable HTTP)
 Endpoint:    https://aeoengine.ai/mcp
 Auth:        none, keyless
 Tools:       2 (run_aeo_report, get_aeo_report_status)
-Engines:     ChatGPT, Perplexity, Claude (public profile)
+Engines:     ChatGPT, Perplexity, Gemini, Claude (named in the server's own tool description)
 Input:       domain plus a real work email, MX validated
 Output:      emailed report plus a shareable report URL
 Cost:        free on the public path
@@ -41,9 +41,10 @@ Driven end to end without a key. `initialize` on `https://aeoengine.ai/mcp` retu
 
 - `email` is the user's real work address, MX validated, with disposable domains rejected, because the report is sent there
 - `wait_seconds` waits inline up to about 50 seconds; the run itself can take up to roughly ten minutes, so a client that cannot wait polls
-- `customQuestions` takes 5 to 20 exact questions and preserves their text and order verbatim, which is how the same prompt set gets compared month over month
+- `customQuestions` takes 5 to 20 exact questions and preserves their text and order verbatim, which is how the same prompt set gets compared month over month; omitted, null, blank or an empty list lets the server generate them as before
 - `competitor` pins one domain on the public path, while `competitors` accepts up to five only with an agency key
-- `context` accepts a vertical hint, a city and region, and up to eight focus terms
+- `context` accepts a vertical hint, a city and region, and up to eight focus terms, and a context string is capped at 256 characters
+- `market` is a standalone shortcut for the city and region, the same as `context.location`
 - `report_profile` selects the engine cohort, `public` or `aio`
 - `fresh` forces a new run instead of a cached report
 - `idempotency_key` is 16 to 128 printable characters and is required for a trusted create, so a retried call maps to one job
@@ -83,7 +84,11 @@ No. Both tools answer on a keyless connection. The report is gated by an email a
 
 ### Which engines does it measure?
 
-The public profile covers ChatGPT, Perplexity and Claude. The `report_profile` parameter selects the cohort, and the report breaks results down per engine with provenance.
+The server's tool description for `run_aeo_report` now names ChatGPT, Perplexity, Gemini and Claude coverage, where the previous snapshot named three; the vendor site describes tracking across ChatGPT, Perplexity, Gemini and Google AI Overviews. The `report_profile` parameter selects the cohort, and the report breaks results down per engine with provenance.
+
+### Is the server listed anywhere?
+
+Yes: `ai.aeoengine/best-ai-search-agency-aeo-report` in the official MCP registry, version 2.0.0, pointing at `https://aeoengine.ai/mcp`.
 
 ### How long does a report take?
 
