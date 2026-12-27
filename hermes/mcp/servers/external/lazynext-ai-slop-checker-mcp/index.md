@@ -7,8 +7,10 @@ added: 2026-11-20
 source: "the mcp.so submission queue entry #7687 filed 2026-11-20T05:29:26Z and its mcp.so listing page, a keyless initialize and full tools/list on 2026-11-20, eight driven tools/call requests (list_rules, three scan_text, one scan_html, one rewrite_text, one judge, one empty-input probe) with a repeat call proving determinism, npm registry @lazynext/ai-slop-checker 1.4.4 created 2026-11-19T07:41:35Z, and the vendor page fetched to HTTP 200"
 relevance: ★★★
 tags: [content-quality, ai-detection, copywriting, design-review, linting, deterministic, remote, keyless, no-auth, free-tier]
-last_updated: "2026-11-20"
+last_updated: "2026-12-27"
 ---
+
+> **Retired upstream (2026-12-27):** Lazynext retired this hosted endpoint on 2026-12-27 and withdrew the service. The host no longer resolves, and the `com.lazynext/ai-slop-checker` records in the official MCP Registry are marked `deprecated` with the note "The Lazynext checker has been retired. The hosted service is being withdrawn." The connection steps below are kept as historical. The 2026-11-20 test results stand as dated observations of the surface as it was then.
 
 # Lazynext AI Slop Checker MCP
 
@@ -16,7 +18,7 @@ last_updated: "2026-11-20"
 
 ```text
 Server type:   remote Streamable HTTP, stateless (no Mcp-Session-Id issued)
-Endpoint:      https://slop-checker.lazynext.com/mcp
+Endpoint:      https://slop-checker.lazynext.com/mcp (retired 2026-12-27)
 Server:        lazynext-ai-slop-checker 1.4.4, negotiated protocol 2025-03-26
 Registry:      no record under com.lazynext for this product (see the registry note below)
 Package:       @lazynext/ai-slop-checker 1.4.4 on npm, created 2026-11-19T07:41:35Z
@@ -93,10 +95,12 @@ That is unusually honest for a scoring tool: contrast and alignment cannot be me
 - **An empty document passes.** `scan_text` with `text: ""` returned `score 0`, `verdict clean`. There is no minimum-length guard, so a pre-publish gate wired to this score alone will wave through a blank file. Check length before the score.
 - **No `instructions` block.** The `initialize` response carries the server name and version and nothing else, so the tool descriptions are the whole contract.
 - **Protocol negotiated down to 2025-03-26** while the request offered 2025-06-18. Nothing in this surface needs the newer revision, but a client that assumes output schemas should note that none are published.
-- **Registry note.** A registry search for `lazynext` returns one record, `com.lazynext/accessibility-checker` 1.0.0, a different product from the same publisher. The slop checker is discoverable through the feed, the npm package and its own page, not through a registry record under its own name.
+- **Registry note.** A registry search for `lazynext` returned one record on 2026-11-20, `com.lazynext/accessibility-checker` 1.0.0, a different product from the same publisher. The slop checker was discoverable through the feed, the npm package and its own page, not through a registry record under its own name. As of 2026-12-27 both products carry deprecated registry records (`com.lazynext/ai-slop-checker` 1.4.4 through 1.5.0 and `com.lazynext/accessibility-checker` 1.0.0 and 1.0.1), each marked "The Lazynext checker has been retired. The hosted service is being withdrawn."
 - **The class is not empty, only uncatalogued.** The official registry carries three other slop-score entries (`app.vercel.slopcheck-one/slopcheck`, `com.clawhard/slopscore`, `com.cleanslop/cleanslop`). None of them publishes a rule corpus, which is what makes this one worth a guide rather than a hold.
 
-## Add it to Hermes
+## Add it to Hermes (historical)
+
+The endpoint was retired on 2026-12-27, so the commands below no longer connect. They are kept as the record of how the server was wired while it was live.
 
 ```bash
 hermes mcp add slopcheck --url https://slop-checker.lazynext.com/mcp
