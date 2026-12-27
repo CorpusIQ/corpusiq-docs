@@ -107,8 +107,8 @@
     "description": "AffiliateSpy finds the TikTok, YouTube and Instagram creators and the blogs and roundups already promoting your competitors.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/affiliatespy-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AffiliateSpy MCP - Competitor Creator Discovery for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/affiliatespy-mcp", "image": "https://www.corpusiq.io/og?title=AffiliateSpy%20MCP%20-%20Competitor%20Creator%20Discovery%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/affiliatespy-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AffiliateSpy finds the TikTok, YouTube and Instagram creators and the blogs and roundups already promoting your competitors.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AffiliateSpy MCP - Competitor Creator Discovery for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/affiliatespy-mcp", "image": "https://www.corpusiq.io/og?title=AffiliateSpy%20MCP%20-%20Competitor%20Creator%20Discovery%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/affiliatespy-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AffiliateSpy finds the TikTok, YouTube and Instagram creators and the blogs and roundups already promoting your competitors.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AffiliateSpy MCP - Competitor Creator Discovery for Agents", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/affiliatespy-mcp"}]}</script>
 </head>
   
@@ -15250,6 +15250,7 @@
 Auth: OAuth 2.1 with dynamic client registration, or Bearer API key from Settings
 Endpoint: https://www.affiliatespy.io/api/mcp
 Tools: 32 named tools across account, creators, market intel, campaigns, inbox and Autopilot
+Rate limit: 60 requests per minute per key
 Pricing: free quick scan and sandbox keys, vendor plans at affiliatespy.io
 Category: Marketing / Affiliate and Creator Outreach
 Built by: Savassi Limited (affiliatespy.io)
@@ -15295,15 +15296,15 @@ Built by: Savassi Limited (affiliatespy.io)
 <tr>
 <td>Guarded actions</td>
 <td>launch_campaign, pause_campaign, resume_campaign, send_reply, start_scan, set_autopilot, approve_autopilot_action, reject_autopilot_action</td>
-<td>Confirm-gated writes that return approval_required until the user says yes</td>
+<td>Confirm-gated writes: each call first returns approval_required with a summary and an approval token (15-minute expiry, bound to the exact arguments), and the agent calls again once the user says yes; an account can skip approvals with Unrestricted MCP in Settings, API and agents</td>
 </tr>
 </tbody>
 </table>
-<p>All 32 tool names come from the vendor's published tool list; each tool carries readOnlyHint and destructiveHint annotations. Sandbox API keys answer every tool from fixture data so an agent can be built and tested before paying.</p>
+<p>All 32 tool names come from the vendor's published tool list at affiliatespy.io/docs/tools, which names the same 32 this page already listed; its intro line says 25, which does not match its own list. Each tool carries readOnlyHint and destructiveHint annotations. Sandbox API keys answer every tool from fixture data so an agent can be built and tested before paying.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>affiliatespy<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>https://www.affiliatespy.io/api/mcp
 </code></pre></div>
-<p>OAuth 2.1 with dynamic client registration means just adding the URL in Claude, ChatGPT, Claude Code, Cursor or Codex is enough. A REST mirror is available at POST https://www.affiliatespy.io/api/v1/tools/{tool} with OpenAPI at affiliatespy.io/openapi.json.</p>
+<p>OAuth 2.1 with dynamic client registration means just adding the URL in Claude, ChatGPT, Claude Code, Cursor or Codex is enough. A REST mirror is available at POST https://www.affiliatespy.io/api/v1/tools/{tool} with OpenAPI at affiliatespy.io/openapi.json; the published spec (version 1.1.0) lists 87 tool operations, wider than the 32 tools the MCP docs name.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>

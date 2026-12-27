@@ -107,8 +107,8 @@
     "description": "Official government reference data for 129 countries: tax bands, VAT rates, minimum wages, holidays and FX, each value cited to its source.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/afriref-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Afriref MCP - Tax, VAT and Wage Data for 129 Countries", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/afriref-mcp", "image": "https://www.corpusiq.io/og?title=Afriref%20MCP%20-%20Tax%2C%20VAT%20and%20Wage%20Data%20for%20129%20Countries&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/afriref-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Official government reference data for 129 countries: tax bands, VAT rates, minimum wages, holidays and FX, each value cited to its source.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Afriref MCP - Tax, VAT and Wage Data for 129 Countries", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/afriref-mcp", "image": "https://www.corpusiq.io/og?title=Afriref%20MCP%20-%20Tax%2C%20VAT%20and%20Wage%20Data%20for%20129%20Countries&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/afriref-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Official government reference data for 129 countries: tax bands, VAT rates, minimum wages, holidays and FX, each value cited to its source.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Afriref MCP - Tax, VAT and Wage Data for 129 Countries", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/afriref-mcp"}]}</script>
 </head>
   
@@ -15245,44 +15245,66 @@
 
 
 <h1 id="afriref-mcp">Afriref MCP<a class="headerlink" href="#afriref-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Remote MCP server (Streamable HTTP, no key for reference lookups)</strong> - official tax, VAT, CPI, policy-rate, wage, holiday and FX data for 129 countries across seven regional servers, every value cited to the gazette, revenue notice or central-bank instrument it came from, with effective dates, last-confirmed dates and a stale flag. Computed answers (a VAT breakdown, a payroll check, a settlement date) run on the same cited series and can return a signed Ed25519 answer receipt you can verify offline.</p>
+<p><strong>Remote MCP server (Streamable HTTP, no key for reference lookups)</strong> - official tax, VAT, CPI, policy-rate, wage, holiday and FX data for 34 African countries on afriref.dev, every value cited to the gazette, revenue notice or central-bank instrument it came from, with effective dates, last-confirmed dates and a stale flag. The vendor runs seven regional brands on the same pattern (afriref, latamref, asiaref, euroref, usaref, mearef, ausref), 146 countries between them today. Computed answers (a VAT breakdown, a payroll check, a settlement date) run on the same cited series and can return a signed Ed25519 answer receipt you can verify offline.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
-Auth: no key for reference lookups; paid answer tools settle per call, with optional Ed25519 answer receipts
+Auth: no key for the free reference lookups; paid series and answer tools settle per call, with optional Ed25519 answer receipts
 Endpoint: https://afriref.dev/mcp
-Tools: 16 (series lists and history, holidays, calendar, minimum wage, VAT, working days, settlement dates, income tax, statutory interest, payroll, receipt verification, snapshots, changes, alerts)
-Pricing: free reference lookups; computed answers and certified extracts paid per call
+Tools: 35 (series, history, holidays, calendars and business days, filing deadlines, minimum wage, VAT, working days, settlement dates, income tax, statutory interest, payroll, hire and sale dossiers, invoice checks, domain checks, receipt verification, snapshots, changes, alerts, key balance)
+Pricing: free reference lookups and calendar tools; series reads and computed answers paid per call, $0.002 to $1.00; certified extracts $0.10
 Category: Finance / Reference Data
-Built by: Afriref (afriref.dev, hosted service)
+Built by: Afriref (afriref.dev, one of the vendor&#39;s seven regional brands)
 Website: afriref.dev
+Registry: dev.afriref/reference-data (version 1.0.0, active)
 Listing: chatmcp/mcpso issue #5198 (Oct 12, 2026 evening sweep)
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>Cross-border payroll, VAT filing and contractor payments all fail on the same hidden dependency: the official rate you looked up last quarter is not the rate today, and the source is a notice you cannot read. Afriref turns that lookup into a tool call. Ask what the minimum wage in Kenya is this month, what VAT applies to a software invoice in Spain, whether a payment settles before a holiday weekend in Nigeria, and get the number with the instrument it came from, its effective date and when it was last confirmed.</p>
+<p>Cross-border payroll, VAT filing and contractor payments all fail on the same hidden dependency: the official rate you looked up last quarter is not the rate today, and the source is a notice you cannot read. Afriref turns that lookup into a tool call. Ask what the minimum wage in Kenya is this month, what VAT applies to a software invoice in Ghana, whether a payment settles before a holiday weekend in Nigeria, and get the number with the instrument it came from, its effective date and when it was last confirmed.</p>
 <p>The data is honest about itself. Every series carries a stale flag and a last-confirmed date, so an assistant can say "this value has not been reconfirmed since March" instead of presenting an old number as current. Computed answers can carry an Ed25519 receipt over the cited series, which gives finance teams a verifiable trail for the figures they use.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
+<p>The server lists 35 tools. Free, unmetered tools: <code>list_series</code>, <code>get_public_holidays</code>, <code>is_business_day</code>, <code>add_business_days</code>, <code>business_days_between</code>, <code>get_calendar</code>, <code>get_changes</code>, <code>verify_answer_receipt</code>, <code>get_key_balance</code>, and <code>register_alert</code> (registration is free). The rest quote a price in their own description:</p>
 <table>
 <thead>
 <tr>
 <th>Tool group</th>
+<th>Tools</th>
 <th>Purpose</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Series</td>
-<td>list_series, get_series, get_series_history, get_snapshot, get_changes: browse and read the cited series, including the full change history</td>
+<td>list_series, get_series, get_series_history, get_snapshot, get_country_brief, compare_series, get_changes, register_alert</td>
+<td>Browse and read the cited series, history, a cross-country comparison for one series, the change feed and change alerts</td>
 </tr>
 <tr>
-<td>Calendars</td>
-<td>get_public_holidays, get_calendar, count_working_days: holidays, business days and date arithmetic per country</td>
+<td>Calendars and business days</td>
+<td>get_public_holidays, get_public_holidays_worldwide, get_calendar, is_business_day, add_business_days, business_days_between, count_working_days</td>
+<td>Holidays, business-day arithmetic and working-day counts per country</td>
+</tr>
+<tr>
+<td>Filing deadlines</td>
+<td>get_filing_deadlines, next_filings</td>
+<td>Recurring statutory deadlines and upcoming VAT, PAYE and corporate-tax due dates</td>
 </tr>
 <tr>
 <td>Pay and tax answers</td>
-<td>check_minimum_wage, compute_vat, compute_income_tax, compute_statutory_interest, compute_payroll, settlement_date: computed answers over the cited series</td>
+<td>check_minimum_wage, compute_vat, compute_income_tax, compute_statutory_interest, compute_payroll, settlement_date</td>
+<td>Computed answers over the cited series, from a minimum-wage verdict to a payroll take-home or a settlement date</td>
 </tr>
 <tr>
-<td>Integrity and alerts</td>
-<td>verify_answer_receipt (check an Ed25519 answer receipt), register_alert: follow a series and get told when it changes</td>
+<td>Hire and sale dossiers</td>
+<td>cost_hire, hire_compare, charge_sale, charge_sale_certified, invoice_payable, invoice_check, evidence_pack</td>
+<td>One-call dossiers: cost of a hire, a VAT place-of-supply check, an invoice audit, a country evidence pack</td>
+</tr>
+<tr>
+<td>Integrity and identity</td>
+<td>verify_answer_receipt, validate_tax_id, domain_check, domain_age</td>
+<td>Verify an Ed25519 answer receipt, validate a tax ID offline, grade a domain's mail and DNS posture</td>
+</tr>
+<tr>
+<td>Key</td>
+<td>get_key_balance</td>
+<td>Remaining allowance for an API key</td>
 </tr>
 </tbody>
 </table>
@@ -15310,8 +15332,8 @@ Listing: chatmcp/mcpso issue #5198 (Oct 12, 2026 evening sweep)
 <p>CorpusIQ answers from the business systems around the transaction; Afriref supplies the official rate the transaction must obey. Connect a QuickBooks, Stripe or Shopify source, then ask the assistant to check a cross-border invoice: CorpusIQ reads the actual amounts and currency from the source of record, and Afriref returns the statutory VAT figure, the minimum wage behind a payroll line, or the settlement date for the payment run, each with its citation. The pair turns "are we paying this correctly in that country" into one conversation with both ends of the answer sourced.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Coverage is 129 countries across seven regional servers; the vendor states what is not covered rather than guessing, so some jurisdictions will simply answer "not covered".</li>
-<li>Reference lookups are free, but computed answers and certified extracts are paid per call, settled in USDC; heavy answer usage needs a funded setup.</li>
+<li>Coverage is 34 African countries on afriref.dev today (389 series); the other six regional brands cover Latin America (22), Asia (28), Europe (35), North America (10), the Middle East (9) and Oceania (8), 146 countries in total, and each brand has its own endpoint. The vendor states what is not covered rather than guessing, so some jurisdictions will simply answer "not covered".</li>
+<li>Free and paid are split per tool: reference lookups and the calendar tools are free, while series reads ($0.003) and computed answers ($0.002 to $1.00) are paid per call, as are certified extracts ($0.10, HTTP only, not an MCP tool). Payment is by x402 in USDC on Base, or from a prepaid credit pack bought by card ($10, $25 and $100 at $0.001 per credit). Ghana is the evaluation country and its series are free; answer tools share 3 free calls per IP per day.</li>
 <li>An answer receipt covers the computation over the cited series as of last_confirmed; the vendor states it is not a series certified extract and not legal advice.</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>

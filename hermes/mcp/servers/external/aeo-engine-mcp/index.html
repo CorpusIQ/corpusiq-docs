@@ -107,8 +107,8 @@
     "description": "A keyless AI visibility report per engine with share of voice, competitor evidence, the measured questions and a shareable report URL.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aeo-engine-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-26">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AEO Engine MCP - How AI Engines Describe a Site", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aeo-engine-mcp", "image": "https://www.corpusiq.io/og?title=AEO%20Engine%20MCP%20-%20How%20AI%20Engines%20Describe%20a%20Site&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aeo-engine-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A keyless AI visibility report per engine with share of voice, competitor evidence, the measured questions and a shareable report URL.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AEO Engine MCP - How AI Engines Describe a Site", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aeo-engine-mcp", "image": "https://www.corpusiq.io/og?title=AEO%20Engine%20MCP%20-%20How%20AI%20Engines%20Describe%20a%20Site&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aeo-engine-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-26", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A keyless AI visibility report per engine with share of voice, competitor evidence, the measured questions and a shareable report URL.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AEO Engine MCP - How AI Engines Describe a Site", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aeo-engine-mcp"}]}</script>
 </head>
   
@@ -15165,6 +15165,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#is-the-server-listed-anywhere" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Is the server listed anywhere?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#how-long-does-a-report-take" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15228,7 +15239,7 @@
 Endpoint:    https://aeoengine.ai/mcp
 Auth:        none, keyless
 Tools:       2 (run_aeo_report, get_aeo_report_status)
-Engines:     ChatGPT, Perplexity, Claude (public profile)
+Engines:     ChatGPT, Perplexity, Gemini, Claude (named in the server&#39;s own tool description)
 Input:       domain plus a real work email, MX validated
 Output:      emailed report plus a shareable report URL
 Cost:        free on the public path
@@ -15243,9 +15254,10 @@ Cost:        free on the public path
 <ul>
 <li><code>email</code> is the user's real work address, MX validated, with disposable domains rejected, because the report is sent there</li>
 <li><code>wait_seconds</code> waits inline up to about 50 seconds; the run itself can take up to roughly ten minutes, so a client that cannot wait polls</li>
-<li><code>customQuestions</code> takes 5 to 20 exact questions and preserves their text and order verbatim, which is how the same prompt set gets compared month over month</li>
+<li><code>customQuestions</code> takes 5 to 20 exact questions and preserves their text and order verbatim, which is how the same prompt set gets compared month over month; omitted, null, blank or an empty list lets the server generate them as before</li>
 <li><code>competitor</code> pins one domain on the public path, while <code>competitors</code> accepts up to five only with an agency key</li>
-<li><code>context</code> accepts a vertical hint, a city and region, and up to eight focus terms</li>
+<li><code>context</code> accepts a vertical hint, a city and region, and up to eight focus terms, and a context string is capped at 256 characters</li>
+<li><code>market</code> is a standalone shortcut for the city and region, the same as <code>context.location</code></li>
 <li><code>report_profile</code> selects the engine cohort, <code>public</code> or <code>aio</code></li>
 <li><code>fresh</code> forces a new run instead of a cached report</li>
 <li><code>idempotency_key</code> is 16 to 128 printable characters and is required for a trusted create, so a retried call maps to one job</li>
@@ -15275,7 +15287,9 @@ Cost:        free on the public path
 <h3 id="does-it-need-an-api-key">Does it need an API key?<a class="headerlink" href="#does-it-need-an-api-key" title="Anchor link to this section">&para;</a></h3>
 <p>No. Both tools answer on a keyless connection. The report is gated by an email address rather than a credential.</p>
 <h3 id="which-engines-does-it-measure">Which engines does it measure?<a class="headerlink" href="#which-engines-does-it-measure" title="Anchor link to this section">&para;</a></h3>
-<p>The public profile covers ChatGPT, Perplexity and Claude. The <code>report_profile</code> parameter selects the cohort, and the report breaks results down per engine with provenance.</p>
+<p>The server's tool description for <code>run_aeo_report</code> now names ChatGPT, Perplexity, Gemini and Claude coverage, where the previous snapshot named three; the vendor site describes tracking across ChatGPT, Perplexity, Gemini and Google AI Overviews. The <code>report_profile</code> parameter selects the cohort, and the report breaks results down per engine with provenance.</p>
+<h3 id="is-the-server-listed-anywhere">Is the server listed anywhere?<a class="headerlink" href="#is-the-server-listed-anywhere" title="Anchor link to this section">&para;</a></h3>
+<p>Yes: <code>ai.aeoengine/best-ai-search-agency-aeo-report</code> in the official MCP registry, version 2.0.0, pointing at <code>https://aeoengine.ai/mcp</code>.</p>
 <h3 id="how-long-does-a-report-take">How long does a report take?<a class="headerlink" href="#how-long-does-a-report-take" title="Anchor link to this section">&para;</a></h3>
 <p>Up to about ten minutes. <code>wait_seconds</code> can hold the call inline for about 50 seconds, after which the job id has to be polled with <code>get_aeo_report_status</code>.</p>
 <h3 id="can-i-compare-more-than-one-competitor">Can I compare more than one competitor?<a class="headerlink" href="#can-i-compare-more-than-one-competitor" title="Anchor link to this section">&para;</a></h3>
