@@ -8,8 +8,10 @@ added: 2026-10-31
 source: "The chatmcp/mcpso submission issue #6529 filed on 2026-11-01 at 03:22:32Z; a keyless JSON-RPC initialize, tools/list, list_rules and two scan_url calls against https://checker.lazynext.com/mcp; and the vendor site at https://checker.lazynext.com read for pricing and plan gates"
 relevance: ★★★
 tags: [accessibility, wcag, a11y, section-508, compliance, web-audit, rendered-scan, remote-mcp, streamable-http, free-tier]
-last_updated: "2026-11-19"
+last_updated: "2026-12-27"
 ---
+
+> **Retired upstream (2026-12-27):** Lazynext retired this hosted endpoint on 2026-12-27 and withdrew the service. The host no longer resolves, and the `com.lazynext/accessibility-checker` records in the official MCP Registry are marked `deprecated` with the note "The Lazynext checker has been retired. The hosted service is being withdrawn." The connection details and test results below are kept as historical observations of the surface as it was on 2026-10-31.
 
 # Lazynext Accessibility Checker MCP
 
@@ -17,7 +19,7 @@ last_updated: "2026-11-19"
 
 ```
 Server type: Remote (Streamable HTTP, JSON-RPC)
-Endpoint:    https://checker.lazynext.com/mcp
+Endpoint:    https://checker.lazynext.com/mcp (retired 2026-12-27)
 Auth:        none for the free tier, optional Pro license email for higher limits
 Tools:       4 (scan_url, scan_html, get_report, list_rules)
 Rules:       75 WCAG criteria, each tagged static or rendered
