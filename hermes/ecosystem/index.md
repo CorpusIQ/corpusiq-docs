@@ -1,6 +1,6 @@
 ---
 title: "Hermes Ecosystem - Complete Resource Directory"
-description: "The definitive directory of Hermes Agent resources - 1792+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
+description: "The definitive directory of Hermes Agent resources - 1796+ repos, docs, community tools, SDKs, integrations, benchmarks, and research"
 canonical: "https://www.corpusiq.io/docs/hermes/ecosystem/"
 robots: "index,follow"
 last_updated: "2026-12-28"
@@ -10,9 +10,9 @@ tags: ["hermes ecosystem", "agent ecosystem", "community"]
 
 # Hermes Ecosystem - Complete Resource Directory
 
-The most comprehensive directory of Hermes Agent resources in existence. 1792 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
+The most comprehensive directory of Hermes Agent resources in existence. 1796 repositories, official documentation, community projects, SDKs, integrations, benchmarks, and research - all organized and cross-referenced.
 
-**Last updated:** December 27, 2026 · **Repos indexed:** 1792 · **Categories:** 18
+**Last updated:** December 28, 2026 · **Repos indexed:** 1796 · **Categories:** 18
 >
 > 👉 **[Submit a repo →](https://github.com/CorpusIQ/corpusiq-docs/issues/new?template=submit-repo.yml)** · Missing something? [Open a PR →](https://github.com/CorpusIQ/corpusiq-docs)
 
@@ -25,15 +25,15 @@ The most comprehensive directory of Hermes Agent resources in existence. 1792 re
 | [Core & Official](#core-official) | 19 | [↓](#core-official) |
 | [Documentation & Learning](#documentation-learning) | 14 | [↓](#documentation-learning) |
 | [Community & Awesome Lists](#community-awesome-lists) | 36 | [↓](#community-awesome-lists) |
-| [UI & Dashboards](#ui-dashboards) | 170 | [↓](#ui-dashboards) |
+| [UI & Dashboards](#ui-dashboards) | 171 | [↓](#ui-dashboards) |
 | [Memory & Knowledge](#memory-knowledge) | 146 | [↓](#memory-knowledge) |
 | [MCP & Integrations](#mcp-integrations) | 399 | [↓](#mcp-integrations) |
-| [Skills & Plugins](#skills-plugins) | 371 | [↓](#skills-plugins) |
+| [Skills & Plugins](#skills-plugins) | 373 | [↓](#skills-plugins) |
 | [Tools & Utilities](#tools-utilities) | 257 | [↓](#tools-utilities) |
 | [Detection & Media Forensics](#detection-media-forensics) | 1 | [↓](#detection-media-forensics) |
 | [Orchestration, Multi-Agent & Swarms](#orchestration-multi-agent-swarms) | 112 | [↓](#orchestration-multi-agent-swarms) |
 | [Deployment & Infrastructure](#deployment-infrastructure) | 70 | [↓](#deployment-infrastructure) |
-| [Security & Governance](#security-governance) | 46 | [↓](#security-governance) |
+| [Security & Governance](#security-governance) | 47 | [↓](#security-governance) |
 | [Research & Benchmarks](#research-benchmarks) | 17 | [↓](#research-benchmarks) |
 | [Content & Media](#content-media) | 19 | [↓](#content-media) |
 | [Platform-Specific](#platform-specific) | 51 | [↓](#platform-specific) |
@@ -616,7 +616,7 @@ GitHub's official community-contributed instructions, agents, skills, and config
 ### CorpusIQ/corpusiq-docs/hermes ← YOU ARE HERE
 ⭐ **[Star this repo →](https://github.com/CorpusIQ/corpusiq-docs)**
 
-The most comprehensive Hermes production resource: 1,700+ pages, 1792+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
+The most comprehensive Hermes production resource: 1,700+ pages, 1796+ repos indexed, 1,137+ skills cataloged, 40+ MCP connectors, production-cron reference architecture, memory stack deep-dives, deployment patterns. Everything the official docs don't cover.
 
 **Related:** [Architecture →](/hermes/architecture) · [Knowledge →](/hermes/knowledge) · [Crons →](/hermes/governance/scheduling) · [MCP →](/hermes/mcp)
 
@@ -2299,6 +2299,15 @@ Consommation: a token-usage and KPI tab for the Hermes Agent dashboard and deskt
 Talaria Focus: a Hermes Agent plugin that brings your agents' questions into the chat where you ordered the work, and writes your answer back
 
 **Key capabilities:** Talaria Focus: a Hermes Agent plugin that brings your agents' questions into the chat where you ordered the work, and wr
+
+---
+
+### theBigGavin/OpenHermesLink
+⭐ **0** · `Python` · [github.com/theBigGavin/OpenHermesLink](https://github.com/theBigGavin/OpenHermesLink)
+
+Open-source, self-hosted multi-client chat + gateway for Hermes Agent nodes (Android Compose / macOS SwiftUI / Python gateway). Channel-first: nodes dial OUT, zero inbound ports.
+
+**Key capabilities:** ai-agent, aiohttp, android, chat, compose, hermes-agent, macos, postgres
 
 ---
 
@@ -11094,6 +11103,24 @@ Make GLSL shaders with your Hermes agent, see them render, tune them by hand, an
 
 ---
 
+### Telschow/hermes-setup
+⭐ **0** · `JavaScript` · [github.com/Telschow/hermes-setup](https://github.com/Telschow/hermes-setup)
+
+Reproducible, sanitized snapshot of a personal Hermes Agent (NousResearch/hermes-agent) setup: allowlist-driven config sync, custom skills & cron scripts, launchd/systemd services, install/backup/restore tooling, and a pre-commit secret-scanning gate. Upstream pinned at v1.0.8 (MIT); no secrets, no personal data.
+
+**Key capabilities:** agent-config, dotfiles, hermes-agent, launchd, reproducible-setup, secret-scanning, systemd
+
+---
+
+### studioluftbruecke/hermes-wpbruecke
+⭐ **0** · `Python` · [github.com/studioluftbruecke/hermes-wpbruecke](https://github.com/studioluftbruecke/hermes-wpbruecke)
+
+Run one WordPress site or many from Hermes: ask for a post or a page change, look at it before it goes live, and decide with a WordPress role what Hermes may do.
+
+**Key capabilities:** content-management, generateblocks, generatepress, hermes-agent, hermes-agent-plugin, hermes-plugin, hermes-plugins, nous-research
+
+---
+
 
 ## 🛠 Tools & Utilities
 
@@ -15757,6 +15784,15 @@ Cross-tool AI guardrails for Hermes Agent, OpenClaw, Codex, Claude Code, and VSC
 
 ---
 
+### tokdio/hermes-plugin
+⭐ **0** · `Python` · [github.com/tokdio/hermes-plugin](https://github.com/tokdio/hermes-plugin)
+
+Is the app you built with AI safe to ship? One audit on your own computer: leaked keys, packages with known holes, unsafe settings.
+
+**Key capabilities:** ai-code, audit, hermes-agent, secrets-detection, security, vulnerability-scanner
+
+---
+
 
 ## 🔍 Detection & Media Forensics
 
@@ -17220,7 +17256,7 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 
 | Metric | Value |
 |--------|-------|
-| Total repos indexed | 1792 |
+| Total repos indexed | 1796 |
 | Categories | 18 |
 | Official Nous Research repos | 11 |
 | Community awesome lists | 36 |
@@ -17297,7 +17333,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 1792 repos · 18 categories · 1M+ community stars · 371 skill collections · 399 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 1796 repos · 18 categories · 1M+ community stars · 371 skill collections · 399 MCP integrations · 35 domain applications
 
 ---
 
@@ -17305,7 +17341,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 
 ### What is the Hermes Ecosystem Directory?
 
-The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **1792 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
+The **Hermes Ecosystem Directory** is the most comprehensive collection of Hermes Agent resources in existence - **1796 repositories** organized across 18 categories including core tools, UIs, memory systems, MCP integrations, skills, deployment, research, and domain applications. It's the definitive map of the Hermes universe.
 
 ### How do I find tools and resources for Hermes Agent?
 

@@ -29694,5 +29694,145 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-27T11:38:38.117426+00:00"
+  },
+  {
+    "repo": "serpbit/hermes-plugin-serpbit",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032121+00:00"
+  },
+  {
+    "repo": "sanarena/hermes-agent-screen-client",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032133+00:00"
+  },
+  {
+    "repo": "filipkillander/mono-flow",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032135+00:00"
+  },
+  {
+    "repo": "jprichter/slack-agent-bridge",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032136+00:00"
+  },
+  {
+    "repo": "mkolen-boop/mac-visible-input",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032137+00:00"
+  },
+  {
+    "repo": "lgc2333/hermes-plugin-qq-adapter-patch",
+    "score": 41,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032138+00:00"
+  },
+  {
+    "repo": "Lucifer0000007/GoodBrain",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032140+00:00"
+  },
+  {
+    "repo": "thegeorgekats/lemongraph-plugin",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032141+00:00"
+  },
+  {
+    "repo": "DonMikone/hermes-rust",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032142+00:00"
+  },
+  {
+    "repo": "rickdevma100/concierge-mcp-services",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032142+00:00"
+  },
+  {
+    "repo": "soulsteads/soulsteads-agent-harness",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032144+00:00"
+  },
+  {
+    "repo": "DateRailCalendar/daterail-hermes-plugin",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032145+00:00"
+  },
+  {
+    "repo": "biondogs/kanban-oikos",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032146+00:00"
+  },
+  {
+    "repo": "leapmux/leapmux",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032147+00:00"
+  },
+  {
+    "repo": "KoOmaro/oh-my-hermes",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032148+00:00"
+  },
+  {
+    "repo": "OtterMind/duolo",
+    "score": 64,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032148+00:00"
+  },
+  {
+    "repo": "ttc-alwyn/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032149+00:00"
+  },
+  {
+    "repo": "superaligned-to/superaligned",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032151+00:00"
+  },
+  {
+    "repo": "Thornton-Works/spectrae-integrations",
+    "score": 64,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032152+00:00"
+  },
+  {
+    "repo": "Replikate-Labs/commonquant-plugins",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-28T11:35:50.032153+00:00"
   }
 ]
