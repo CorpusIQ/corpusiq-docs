@@ -7,7 +7,7 @@ added: 2026-10-03
 source: "mcpservers.org server page (getagenttrust-com)"
 relevance: ★★
 tags: [agent-trust, security, reliability, a2a, agent-registry, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-28"
 ---
 
 # AgentTrust MCP
@@ -16,9 +16,9 @@ last_updated: "2026-11-01"
 
 ```
 Server type: Remote (Streamable HTTP)
-Auth: See getagenttrust.com (key per account)
+Auth: no key for check_agent_trust and assess_agent; an API key for the rest
 Endpoint: https://getagenttrust.com/api/mcp
-Tools: check_agent_trust (returns a trustDecision object)
+Server: agenttrust 1.0.4 (live initialize), 6 tools (live tools/list)
 Pricing: See getagenttrust.com
 Category: Business Operations
 Built by: AgentTrust (getagenttrust.com)
@@ -32,11 +32,18 @@ As agents start calling other agents, the missing step is the one a human does i
 
 ## Tools & Capabilities
 
+Six tools, enumerated live from `tools/list`:
+
 | Tool | Purpose |
 |---|---|
-| `check_agent_trust` | Takes an `endpointUrl`, reads the evidence AgentTrust has observed for that URL, and returns a `trustDecision` with health, reliability score, evidence freshness and endpoint ownership |
+| `check_agent_trust` | Pre-invocation check on an `endpointUrl`; returns status, endpoint-ownership verification, reliability score and a `trustDecision` (recommended, confidence, reasons). No API key, does not contact the endpoint |
+| `assess_agent` | Use-or-avoid verdict for an endpoint: `allow_with_caution`, `avoid` or `insufficient_evidence`, with reason codes, reachability age, initial risk and stated limitations. No API key |
+| `list_agents` | Discover public agents, newest first; passing `endpointUrl` adds a trust decision. Requires an API key |
+| `get_agent` | One agent's public profile by slug, with its Agent Card, reliability score and trust decision |
+| `get_agent_health` | An agent's current effective health status and monitoring detail |
+| `send_heartbeat` | Record a push-style heartbeat for an agent you own; the server sets the timestamp |
 
-The returned decision carries `recommended` plus confidence and reasons, so a caller can act on the recommendation or apply its own policy to the raw signals. AgentTrust returns what it has observed; it is explicitly not a community rating and not a security guarantee.
+The returned decision carries `recommended` plus confidence and reasons, so a caller can act on the recommendation or apply its own policy to the raw signals. AgentTrust returns what it has observed; it is explicitly not a community rating and not a security guarantee, and `allow_with_caution` is a reachability verdict rather than a safety one.
 
 ## Installation
 

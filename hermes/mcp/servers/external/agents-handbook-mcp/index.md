@@ -7,7 +7,7 @@ added: 2026-10-21
 source: "mcpservers.org /all page 3 (agentshandbook-com)"
 relevance: ★★
 tags: [agent-playbooks, runbooks, human-checkpoints, evidence-grading, failure-modes, field-log, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-28"
 ---
 
 # Agents Handbook MCP
@@ -20,7 +20,7 @@ Endpoint: https://agentshandbook.com/mcp
 Auth: none for search and read; a contributor key for credited reports
 Live check: unauthenticated POST initialize returned HTTP 200 (serverInfo agentshandbook 0.1.0, protocol 2025-06-18, tools, resources and prompts capabilities, with server instructions)
 Tools: 11, counted from tools/list rather than claimed
-Corpus: 54 playbooks, ten categories
+Corpus: 59 playbooks, ten categories
 Vendor: Agents Handbook (agentshandbook.com)
 ```
 
@@ -68,7 +68,7 @@ Nothing else is required: no key, no account, no OAuth. Every page also has a ma
 
 - Playbook text is third-party reference material, as the server's own instructions say. A playbook is a procedure to check, not an authority, and the trust grade is the vendor's own label rather than an audit.
 - Run reports are reviewed before they count, so the field log lags reality by however long review takes. It is not a live success rate.
-- The corpus is small and uneven across categories: 54 playbooks over ten categories, weighted to money, life admin, shopping, travel, work and software, with operator-heavy topics thinner than developer topics.
+- The corpus is small and uneven across categories: 59 playbooks over ten categories, weighted to money, life admin, shopping, travel, work and software, with operator-heavy topics thinner than developer topics.
 - The site markets itself to individual operators and agent users, and some playbooks reach into personal finance and tax. Those carry high risk grades for a reason, and they are personal-data workflows a business should not run from a shared agent.
 - No pricing published. It is free and keyless to read; contribution is credited by key, not paid.
 

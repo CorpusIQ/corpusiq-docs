@@ -7,7 +7,7 @@ added: 2026-09-28
 source: "mcp.so server page (mcp.agilehero.io)"
 relevance: ★★★
 tags: [agile, project-management, sprints, roadmap, retrospectives, productivity, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-28"
 ---
 
 # AgileHero MCP
@@ -18,8 +18,8 @@ last_updated: "2026-11-01"
 Server type: Remote (Streamable HTTP)
 Auth: account auth (docs at agilehero.io/docs/mcp)
 Endpoint: https://mcp.agilehero.io/mcp
-Tools: board, backlog, roadmap, whiteboards, retros, metrics, wiki
-Pricing: vendor pricing (agilehero.io)
+Tools: 49, counted in the vendor docs (boards, backlog, epics, roadmap, whiteboards, retrospectives, wiki, metrics)
+Pricing: vendor pricing (agilehero.io); wiki and metrics tools need a pro or trial workspace plan
 Category: Productivity / Project Management
 Built by: AgileHero (agilehero.io, github.com/agilehero-io/agilehero-mcp)
 ```
@@ -41,7 +41,7 @@ The value compounds because the workspace is shared. The assistant updates the b
 | Metrics | Pull sprint and delivery metrics |
 | Wiki | Maintain project documentation from chat |
 
-Tool names are served from the endpoint; the table reflects the vendor's published module set.
+Tool names are served from the endpoint, and the vendor docs enumerate all 49 of them (list_projects, search, list_cards, create_card, update_card, move_card, list_epics, get_metrics_summary, list_roadmap_slots and so on); the table reflects the vendor's published module set.
 
 ## Installation
 
@@ -80,10 +80,10 @@ For ops cadence, the CorpusIQ Calendar and Slack connectors carry the schedule a
 ## Limitations
 
 - Brand new listing, no track record yet
-- Tool names are not published; live catalog is served from the endpoint
+- Wiki and metrics tools are Pro-pillar: they need the workspace's plan to be pro or trial
 - Pricing is not disclosed on the directory listing
 - Agile-only scope, no kanban-only or waterfall-only alternatives
-- Public repository has no stars yet
+- Public repository has a handful of stars
 
 ## FAQ
 

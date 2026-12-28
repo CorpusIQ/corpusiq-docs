@@ -1,7 +1,7 @@
 ---
 title: Ahrefs MCP Server ★★★ Official
 description: "Setup and usage guide for Ahrefs MCP Server ★★★ Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evenin."
-last_updated: 2026-11-01
+last_updated: "2026-12-28"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp/"
 robots: "index,follow"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
@@ -10,10 +10,10 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 # Ahrefs MCP Server ★★★ Official
 
-**Source:** mcpservers.org · **Last updated:** July 26, 2026 (evening sweep)  
+**Source:** mcpservers.org · **Re-verified:** December 28, 2026 against docs.ahrefs.com  
 **Website:** [ahrefs.com](https://ahrefs.com)  
-**Endpoint:** Hosted MCP (Ahrefs-managed, URL provided after connection)  
-**Auth:** Ahrefs account (Lite plan or higher required)  
+**Endpoint:** `https://api.ahrefs.com/mcp/mcp` (Streamable HTTP)  
+**Auth:** Ahrefs account on Lite or higher, OAuth consent on connect  
 **Category:** SEO / Marketing Analytics
 
 ---
@@ -26,21 +26,31 @@ This is the first major SEO platform to ship an official MCP server, bringing AI
 
 ## Key Capabilities
 
-- **Backlink Analysis** - Get referring domains, backlinks, anchor details for any domain (`get_backlinks`)
-- **Domain Rating & SEO Metrics** - Retrieve Domain Rating (DR), traffic estimates, and keyword counts (`get_domain_metrics`)
-- **Top Pages by Traffic** - Identify highest-traffic pages on a site and the keywords driving visits (`get_top_pages`)
-- **Competitor Keywords** - Find which organic keywords a competing domain ranks for and their positions (`get_competitor_keywords`)
-- **Site Health Issues** - Pull a list of SEO issues detected on a site to prioritize fixes (`list_issues`)
-- **Keyword Research** - Search for keyword ideas with volume, difficulty, and CPC data
+The server advertises tools grouped by Ahrefs product area. A `tools` query parameter limits which groups are offered, which helps clients that cap how many tools a server may list - separate several with commas, e.g. `https://api.ahrefs.com/mcp/mcp?tools=site-explorer-overview,brand-radar-entities`. Omit it and all tools are advertised. Documented groups:
+
+- **`site-explorer-overview`** - Domain Rating, backlink and outlink stats, organic and paid overview, metrics history
+- **`site-explorer-reports`** - backlinks, referring domains, anchors, organic keywords and competitors, top pages, linked domains
+- **`competitive-analysis`** - keyword gaps, and which domains and pages link to a target and its competitors
+- **`keywords-explorer`** - keyword research: overview, volume by country and history, matching and related terms, search suggestions
+- **`serp-overview`** - SERP overview for a keyword
+- **`rank-tracker`** - Rank Tracker overview and competitor reports
+- **`site-audit`** - projects, issues, page explorer, page content
+- **`brand-radar-entities`** - Brand Radar reports at entity level
+- **`web-analytics-*`** - overview, traffic sources, geography, user agents, top pages
+- **`bot-analytics`** - crawlers, crawler categories, crawled pages and status codes
+- **`gsc`** - Google Search Console keywords, pages, positions, performance history
+- **`social-media`** - channels, posts, authors and their metrics
+- **`content-helper`** - the core topics pages ranking for a keyword cover
+- **`batch-analysis`**, **`management`**, **`public`** - batch targets, account management, free endpoints
 
 ## Integration
 
 ### 1. Ahrefs MCP Connection Flow
 
-1. Log in to your Ahrefs account (Lite plan or higher)
-2. Navigate to **Account Settings → MCP Connections**
-3. Click **Connect AI Tool** - Ahrefs provides a unique MCP server URL
-4. Add that URL to your MCP client configuration
+1. Use an Ahrefs account on the Lite plan or higher
+2. Point your MCP client at `https://api.ahrefs.com/mcp/mcp`
+3. Approve the authorization consent screen; the connection then appears in your account with a dedicated API key tagged with MCP scope
+4. Setup guides exist for Claude (web, desktop, mobile, Claude Code), ChatGPT, Copilot Studio, Gemini Enterprise, Codex, n8n, Manus and other clients at docs.ahrefs.com/mcp/docs/introduction
 
 ### 2. Claude Desktop
 
@@ -49,9 +59,7 @@ This is the first major SEO platform to ship an official MCP server, bringing AI
   "mcpServers": {
     "ahrefs": {
       "type": "http",
-      "url": "https://mcp.ahrefs.com/YOUR_UNIQUE_ENDPOINT",
-      "auth": "bearer",
-      "token": "YOUR_AHREFS_MCP_TOKEN"
+      "url": "https://api.ahrefs.com/mcp/mcp"
     }
   }
 }
@@ -60,18 +68,15 @@ This is the first major SEO platform to ship an official MCP server, bringing AI
 ### 3. Hermes Agent (config.yaml)
 
 ```yaml
-mcp:
-  servers:
-    ahrefs:
-      type: http
-      url: https://mcp.ahrefs.com/${AHREFS_MCP_ENDPOINT}
-      headers:
-        authorization: Bearer ${AHREFS_MCP_TOKEN}
+mcp_servers:
+  ahrefs:
+    type: http
+    url: https://api.ahrefs.com/mcp/mcp
 ```
 
 ### 4. Cursor / VS Code
 
-Add the Ahrefs-provided MCP URL and token to your MCP configuration. Once connected, your setup syncs across all devices linked to your Ahrefs account.
+Add the same URL to your MCP configuration and approve the OAuth consent screen. Once connected, your setup syncs across all devices linked to your Ahrefs account.
 
 ## Business Operator Use Cases
 
@@ -83,15 +88,18 @@ Add the Ahrefs-provided MCP URL and token to your MCP configuration. Once connec
 
 ## Pricing
 
-- **Ahrefs MCP server:** Free (included with Ahrefs subscription)
-- **Ahrefs plans:** Lite from $129/month, Standard $249/month, Advanced $449/month
+- **Ahrefs MCP server:** included on all paid Ahrefs plans (Lite, Standard, Advanced, Enterprise)
+- **Ahrefs plans:** Lite $129/month, Standard $249/month, Advanced $449/month
+- **Rows per request:** Lite 100, Standard 250, Advanced 500, Enterprise unlimited
+- **API units per month:** Lite 200,000, Standard 800,000, Advanced 2M, Enterprise 4M
+- **New OAuth keys for MCP default to 200,000 API units per key per month**; workspace admins can change that in the API keys report
 - **MCP access requires Lite or higher**
 
 ## Security Considerations
 
-- Ahrefs-hosted MCP endpoint - no self-hosting required
-- Token-based auth scoped to your Ahrefs account
-- All API calls respect your Ahrefs plan limits (rows per report, reports per month)
+- Ahrefs-hosted MCP endpoint at api.ahrefs.com - no self-hosting required
+- OAuth consent, then a dedicated API key tagged with MCP scope; Enterprise customers may also connect with their own API keys
+- Calls consume your monthly API units the same way direct API usage does; usage is tracked at Account settings → Limits and usage
 - ⚠️ Agent can consume your API quota - set expectations for query frequency
 
 ## Verdict

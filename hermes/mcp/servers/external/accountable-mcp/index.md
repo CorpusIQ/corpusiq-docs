@@ -7,7 +7,7 @@ added: 2026-10-05
 source: "mcpservers.org /all (shadowwalker2014/accountable-plugin, resolved listing)"
 relevance: ★★★
 tags: [finance, accounting, bookkeeping, startups, oauth, guardrails, multi-company, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-28"
 ---
 
 # Accountable MCP
@@ -16,11 +16,11 @@ last_updated: "2026-11-01"
 
 ```
 Server type: Remote (Streamable HTTP)
-Auth: OAuth (account sign-in; scopes books:read, books:write, offline_access)
+Auth: OAuth (account sign-in; scopes books:read, books:write, offline_access) or a scoped access token
 Endpoint: https://accountable.im/mcp
 Clients: Claude and ChatGPT plugins, Cursor, any MCP client
 Guardrails: role-based writes, owner approval for $5,000+ entries and closed-month reopen, full audit log with undo
-Pricing: Free for one company (read-only), $149/mo for two companies, $49 for each extra
+Pricing: Free for one company (read-only); Pro $149/mo for two companies, $49 for each extra; Holding $399/mo for ten companies, $29 for each extra
 Built by: accountable.im
 ```
 
@@ -46,7 +46,7 @@ Exact tool identifiers are discoverable at connect time; capabilities come from 
 
 ## Authentication and Guardrails
 
-OAuth only: in Accountable, Settings, "AI and agents" shows the server URL and the connection steps. The client signs the user in, the user picks the companies and what the app may do, and approves. The endpoint answers unauthenticated requests with a 401 and the published scopes `books:read books:write offline_access`.
+OAuth is the default path, and a scoped access token (read-only, or read and write, for the companies you pick) also works from any MCP client. In Accountable, Settings, "AI and agents" shows the server URL and the connection steps. The client signs the user in, the user picks the companies and what the app may do, and approves. The endpoint answers unauthenticated requests with a 401 and the published scopes `books:read books:write offline_access`.
 
 Guardrails that always apply:
 
