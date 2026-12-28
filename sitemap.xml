@@ -4269,6 +4269,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/d1standings-mcp</loc>
+         <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/dados-b3-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -6413,6 +6417,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/morvs-mcp</loc>
+         <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/moxie-docs-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -7947,6 +7955,14 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/soundgtm-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/soupup-food-mcp</loc>
+         <lastmod>2026-12-27</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/soupup-kyb-mcp</loc>
+         <lastmod>2026-12-27</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/sourcemedium-mcp</loc>
@@ -9651,6 +9667,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december26-2026-night</loc>
          <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december27-2026-evening</loc>
+         <lastmod>2026-12-27</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december27-2026-midday</loc>
