@@ -3,7 +3,7 @@ title: "Connectors - CorpusIQ Docs"
 description: "Complete directory of 40+ CorpusIQ connectors: QuickBooks, Shopify, Stripe, HubSpot, GA4, Google Ads, Meta Ads, Salesforce, Slack, Gmail, Notion, and more"
 category: "Documentation"
 tags: ["corpusiq connectors", "business tools ai", "chatgpt business data", "oauth connectors", "crm integration", "accounting integration", "analytics connectors", "connect business data to chatgpt", "mcp connectors"]
-last_updated: "2026-12-25"
+last_updated: "2026-12-28"
 canonical: "https://www.corpusiq.io/docs/connectors"
 robots: "index,follow"
 ---
@@ -69,6 +69,7 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **ActiveCampaign** | Contacts, campaigns, automations, deals, lists, and tags from ActiveCampaign email marketing and CRM. |
 | **Monday.com** | Workspaces, boards, groups, columns, items, and column values from Monday.com project and work management. |
 | **[Podium](connect-podium-to-chatgpt.md)** | Reviews and ratings, customer feedback, messaging conversations, and contacts across Podium locations. |
+| **[Salesforce](connect-salesforce-to-chatgpt.md)** | Opportunities, leads, contacts, account 360s, tasks and pipeline questions from your Salesforce org. Read-only. |
 
 ## Ecommerce
 
@@ -190,7 +191,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 [PostgreSQL](/connectors/postgres) · [PostHog](/connectors/posthog)
 [Postscript](/connectors/postscript) · [QuickBooks](/connectors/quickbooks)
 [Google Search Console](/connectors/search-console) · [Semrush](/connectors/semrush)
-[Bing Webmaster Tools](/connect-bing-webmaster-tools-to-chatgpt) · [CallRail](/connect-callrail-to-chatgpt) · [Podium](/connect-podium-to-chatgpt)
+[Bing Webmaster Tools](/connect-bing-webmaster-tools-to-chatgpt) · [CallRail](/connect-callrail-to-chatgpt) · [Podium](/connect-podium-to-chatgpt) · [Salesforce](/connect-salesforce-to-chatgpt)
 [Shopify](/connectors/shopify) · [SHOPLINE](/connectors/shopline) · [Slack](/connectors/slack)
 [Stripe](/connectors/stripe) · [TikTok](/connectors/tiktok)
 [YouTube](/connectors/youtube)
