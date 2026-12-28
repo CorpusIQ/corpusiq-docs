@@ -107,8 +107,8 @@
     "description": "AI bookkeeping for startups over MCP. Read and update the books from Claude or ChatGPT.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accountable-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-28">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Accountable MCP - AI Bookkeeping for Startups", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accountable-mcp", "image": "https://www.corpusiq.io/og?title=Accountable%20MCP%20-%20AI%20Bookkeeping%20for%20Startups&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accountable-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AI bookkeeping for startups over MCP. Read and update the books from Claude or ChatGPT.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Accountable MCP - AI Bookkeeping for Startups", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accountable-mcp", "image": "https://www.corpusiq.io/og?title=Accountable%20MCP%20-%20AI%20Bookkeeping%20for%20Startups&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accountable-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AI bookkeeping for startups over MCP. Read and update the books from Claude or ChatGPT.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Accountable MCP - AI Bookkeeping for Startups", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/accountable-mcp"}]}</script>
 </head>
   
@@ -15247,11 +15247,11 @@
 <h1 id="accountable-mcp">Accountable MCP<a class="headerlink" href="#accountable-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>A startup's books behind one MCP endpoint.</strong> Accountable is AI bookkeeping for startups: it categorises every transaction and checks every account against the bank on its own, with cash and accrual side by side. Through its MCP server, Claude, ChatGPT or Cursor can read those books and, on paid plans, change them within limits the owner sets. One connection reaches several companies, and it never moves money.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
-Auth: OAuth (account sign-in; scopes books:read, books:write, offline_access)
+Auth: OAuth (account sign-in; scopes books:read, books:write, offline_access) or a scoped access token
 Endpoint: https://accountable.im/mcp
 Clients: Claude and ChatGPT plugins, Cursor, any MCP client
 Guardrails: role-based writes, owner approval for $5,000+ entries and closed-month reopen, full audit log with undo
-Pricing: Free for one company (read-only), $149/mo for two companies, $49 for each extra
+Pricing: Free for one company (read-only); Pro $149/mo for two companies, $49 for each extra; Holding $399/mo for ten companies, $29 for each extra
 Built by: accountable.im
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
@@ -15297,7 +15297,7 @@ Built by: accountable.im
 </table>
 <p>Exact tool identifiers are discoverable at connect time; capabilities come from the vendor's published plugin and help documentation.</p>
 <h2 id="authentication-and-guardrails">Authentication and Guardrails<a class="headerlink" href="#authentication-and-guardrails" title="Anchor link to this section">&para;</a></h2>
-<p>OAuth only: in Accountable, Settings, "AI and agents" shows the server URL and the connection steps. The client signs the user in, the user picks the companies and what the app may do, and approves. The endpoint answers unauthenticated requests with a 401 and the published scopes <code>books:read books:write offline_access</code>.</p>
+<p>OAuth is the default path, and a scoped access token (read-only, or read and write, for the companies you pick) also works from any MCP client. In Accountable, Settings, "AI and agents" shows the server URL and the connection steps. The client signs the user in, the user picks the companies and what the app may do, and approves. The endpoint answers unauthenticated requests with a 401 and the published scopes <code>books:read books:write offline_access</code>.</p>
 <p>Guardrails that always apply:</p>
 <ul>
 <li>On Free, agents can read but never change anything; writes need Pro or Holding.</li>

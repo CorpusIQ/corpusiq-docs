@@ -107,8 +107,8 @@
     "description": "Setup and usage guide for Ahrefs MCP Server \u2605\u2605\u2605 Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evenin.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-28">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Ahrefs MCP Server ★★★ Official", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp", "image": "https://www.corpusiq.io/og?title=Ahrefs%20MCP%20Server%20%E2%98%85%E2%98%85%E2%98%85%20Official&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Ahrefs MCP Server ★★★ Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evenin.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Ahrefs MCP Server ★★★ Official", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp", "image": "https://www.corpusiq.io/og?title=Ahrefs%20MCP%20Server%20%E2%98%85%E2%98%85%E2%98%85%20Official&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Ahrefs MCP Server ★★★ Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evenin.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Ahrefs MCP Server ★★★ Official", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ahrefs-mcp"}]}</script>
 </head>
   
@@ -15245,55 +15245,59 @@
 
 
 <h1 id="ahrefs-mcp-server-official">Ahrefs MCP Server ★★★ Official<a class="headerlink" href="#ahrefs-mcp-server-official" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Source:</strong> mcpservers.org · <strong>Last updated:</strong> July 26, 2026 (evening sweep)<br />
+<p><strong>Source:</strong> mcpservers.org · <strong>Re-verified:</strong> December 28, 2026 against docs.ahrefs.com<br />
 <strong>Website:</strong> <a href="https://ahrefs.com">ahrefs.com</a><br />
-<strong>Endpoint:</strong> Hosted MCP (Ahrefs-managed, URL provided after connection)<br />
-<strong>Auth:</strong> Ahrefs account (Lite plan or higher required)<br />
+<strong>Endpoint:</strong> <code>https://api.ahrefs.com/mcp/mcp</code> (Streamable HTTP)<br />
+<strong>Auth:</strong> Ahrefs account on Lite or higher, OAuth consent on connect<br />
 <strong>Category:</strong> SEO / Marketing Analytics</p>
 <hr />
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Anchor link to this section">&para;</a></h2>
 <p>The <strong>official Ahrefs MCP server</strong> connects AI agents to Ahrefs' industry-leading SEO data - backlinks, domain ratings, keyword research, competitor analysis, and site health. Agents can enrich their responses with real Ahrefs data, pulling from Ahrefs' web-scale index of backlinks, keywords, and traffic estimates.</p>
 <p>This is the first major SEO platform to ship an official MCP server, bringing AI-assisted SEO workflows to operators who use Ahrefs for growth and competitive intelligence.</p>
 <h2 id="key-capabilities">Key Capabilities<a class="headerlink" href="#key-capabilities" title="Anchor link to this section">&para;</a></h2>
+<p>The server advertises tools grouped by Ahrefs product area. A <code>tools</code> query parameter limits which groups are offered, which helps clients that cap how many tools a server may list - separate several with commas, e.g. <code>https://api.ahrefs.com/mcp/mcp?tools=site-explorer-overview,brand-radar-entities</code>. Omit it and all tools are advertised. Documented groups:</p>
 <ul>
-<li><strong>Backlink Analysis</strong> - Get referring domains, backlinks, anchor details for any domain (<code>get_backlinks</code>)</li>
-<li><strong>Domain Rating &amp; SEO Metrics</strong> - Retrieve Domain Rating (DR), traffic estimates, and keyword counts (<code>get_domain_metrics</code>)</li>
-<li><strong>Top Pages by Traffic</strong> - Identify highest-traffic pages on a site and the keywords driving visits (<code>get_top_pages</code>)</li>
-<li><strong>Competitor Keywords</strong> - Find which organic keywords a competing domain ranks for and their positions (<code>get_competitor_keywords</code>)</li>
-<li><strong>Site Health Issues</strong> - Pull a list of SEO issues detected on a site to prioritize fixes (<code>list_issues</code>)</li>
-<li><strong>Keyword Research</strong> - Search for keyword ideas with volume, difficulty, and CPC data</li>
+<li><strong><code>site-explorer-overview</code></strong> - Domain Rating, backlink and outlink stats, organic and paid overview, metrics history</li>
+<li><strong><code>site-explorer-reports</code></strong> - backlinks, referring domains, anchors, organic keywords and competitors, top pages, linked domains</li>
+<li><strong><code>competitive-analysis</code></strong> - keyword gaps, and which domains and pages link to a target and its competitors</li>
+<li><strong><code>keywords-explorer</code></strong> - keyword research: overview, volume by country and history, matching and related terms, search suggestions</li>
+<li><strong><code>serp-overview</code></strong> - SERP overview for a keyword</li>
+<li><strong><code>rank-tracker</code></strong> - Rank Tracker overview and competitor reports</li>
+<li><strong><code>site-audit</code></strong> - projects, issues, page explorer, page content</li>
+<li><strong><code>brand-radar-entities</code></strong> - Brand Radar reports at entity level</li>
+<li><strong><code>web-analytics-*</code></strong> - overview, traffic sources, geography, user agents, top pages</li>
+<li><strong><code>bot-analytics</code></strong> - crawlers, crawler categories, crawled pages and status codes</li>
+<li><strong><code>gsc</code></strong> - Google Search Console keywords, pages, positions, performance history</li>
+<li><strong><code>social-media</code></strong> - channels, posts, authors and their metrics</li>
+<li><strong><code>content-helper</code></strong> - the core topics pages ranking for a keyword cover</li>
+<li><strong><code>batch-analysis</code></strong>, <strong><code>management</code></strong>, <strong><code>public</code></strong> - batch targets, account management, free endpoints</li>
 </ul>
 <h2 id="integration">Integration<a class="headerlink" href="#integration" title="Anchor link to this section">&para;</a></h2>
 <h3 id="1-ahrefs-mcp-connection-flow">1. Ahrefs MCP Connection Flow<a class="headerlink" href="#1-ahrefs-mcp-connection-flow" title="Anchor link to this section">&para;</a></h3>
 <ol>
-<li>Log in to your Ahrefs account (Lite plan or higher)</li>
-<li>Navigate to <strong>Account Settings → MCP Connections</strong></li>
-<li>Click <strong>Connect AI Tool</strong> - Ahrefs provides a unique MCP server URL</li>
-<li>Add that URL to your MCP client configuration</li>
+<li>Use an Ahrefs account on the Lite plan or higher</li>
+<li>Point your MCP client at <code>https://api.ahrefs.com/mcp/mcp</code></li>
+<li>Approve the authorization consent screen; the connection then appears in your account with a dedicated API key tagged with MCP scope</li>
+<li>Setup guides exist for Claude (web, desktop, mobile, Claude Code), ChatGPT, Copilot Studio, Gemini Enterprise, Codex, n8n, Manus and other clients at docs.ahrefs.com/mcp/docs/introduction</li>
 </ol>
 <h3 id="2-claude-desktop">2. Claude Desktop<a class="headerlink" href="#2-claude-desktop" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;ahrefs&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.ahrefs.com/YOUR_UNIQUE_ENDPOINT&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;auth&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;bearer&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;token&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;YOUR_AHREFS_MCP_TOKEN&quot;</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.ahrefs.com/mcp/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
 <h3 id="3-hermes-agent-configyaml">3. Hermes Agent (config.yaml)<a class="headerlink" href="#3-hermes-agent-configyaml" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="nt">mcp</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">servers</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">ahrefs</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http</span>
-<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://mcp.ahrefs.com/${AHREFS_MCP_ENDPOINT}</span>
-<span class="w">      </span><span class="nt">headers</span><span class="p">:</span>
-<span class="w">        </span><span class="nt">authorization</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Bearer ${AHREFS_MCP_TOKEN}</span>
+<div class="highlight"><pre><span></span><code><span class="nt">mcp_servers</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">ahrefs</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http</span>
+<span class="w">    </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://api.ahrefs.com/mcp/mcp</span>
 </code></pre></div>
 <h3 id="4-cursor-vs-code">4. Cursor / VS Code<a class="headerlink" href="#4-cursor-vs-code" title="Anchor link to this section">&para;</a></h3>
-<p>Add the Ahrefs-provided MCP URL and token to your MCP configuration. Once connected, your setup syncs across all devices linked to your Ahrefs account.</p>
+<p>Add the same URL to your MCP configuration and approve the OAuth consent screen. Once connected, your setup syncs across all devices linked to your Ahrefs account.</p>
 <h2 id="business-operator-use-cases">Business Operator Use Cases<a class="headerlink" href="#business-operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <ol>
 <li><strong>Competitive Content Gap Analysis</strong> - "What keywords does competitor X rank for that we don't?" - agent finds the gaps and suggests content opportunities</li>
@@ -15304,15 +15308,18 @@
 </ol>
 <h2 id="pricing">Pricing<a class="headerlink" href="#pricing" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>Ahrefs MCP server:</strong> Free (included with Ahrefs subscription)</li>
-<li><strong>Ahrefs plans:</strong> Lite from $129/month, Standard $249/month, Advanced $449/month</li>
+<li><strong>Ahrefs MCP server:</strong> included on all paid Ahrefs plans (Lite, Standard, Advanced, Enterprise)</li>
+<li><strong>Ahrefs plans:</strong> Lite $129/month, Standard $249/month, Advanced $449/month</li>
+<li><strong>Rows per request:</strong> Lite 100, Standard 250, Advanced 500, Enterprise unlimited</li>
+<li><strong>API units per month:</strong> Lite 200,000, Standard 800,000, Advanced 2M, Enterprise 4M</li>
+<li><strong>New OAuth keys for MCP default to 200,000 API units per key per month</strong>; workspace admins can change that in the API keys report</li>
 <li><strong>MCP access requires Lite or higher</strong></li>
 </ul>
 <h2 id="security-considerations">Security Considerations<a class="headerlink" href="#security-considerations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Ahrefs-hosted MCP endpoint - no self-hosting required</li>
-<li>Token-based auth scoped to your Ahrefs account</li>
-<li>All API calls respect your Ahrefs plan limits (rows per report, reports per month)</li>
+<li>Ahrefs-hosted MCP endpoint at api.ahrefs.com - no self-hosting required</li>
+<li>OAuth consent, then a dedicated API key tagged with MCP scope; Enterprise customers may also connect with their own API keys</li>
+<li>Calls consume your monthly API units the same way direct API usage does; usage is tracked at Account settings → Limits and usage</li>
 <li>⚠️ Agent can consume your API quota - set expectations for query frequency</li>
 </ul>
 <h2 id="verdict">Verdict<a class="headerlink" href="#verdict" title="Anchor link to this section">&para;</a></h2>

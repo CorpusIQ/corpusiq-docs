@@ -107,8 +107,8 @@
     "description": "Setup and usage guide for AI Consensus Connector. Part of the Hermes resource directory. URL: https://mcpservers.org/servers/thestevenjohnstone/ai-consensu.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-consensus-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-28">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AI Consensus Connector - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-consensus-mcp", "image": "https://www.corpusiq.io/og?title=AI%20Consensus%20Connector%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-consensus-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for AI Consensus Connector. Part of the Hermes resource directory. URL: https://mcpservers.org/servers/thestevenjohnstone/ai-consensu.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AI Consensus Connector - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-consensus-mcp", "image": "https://www.corpusiq.io/og?title=AI%20Consensus%20Connector%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-consensus-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for AI Consensus Connector. Part of the Hermes resource directory. URL: https://mcpservers.org/servers/thestevenjohnstone/ai-consensu.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AI Consensus Connector - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-consensus-mcp"}]}</script>
 </head>
   
@@ -15109,6 +15109,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#operator-use-cases" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15163,10 +15174,12 @@
 
 <h1 id="ai-consensus-connector">AI Consensus Connector<a class="headerlink" href="#ai-consensus-connector" title="Anchor link to this section">&para;</a></h1>
 <p><strong>URL:</strong> https://mcpservers.org/servers/thestevenjohnstone/ai-consensus-connector
+<strong>Repository:</strong> https://github.com/TheStevenJohnstone/ai-consensus-connector (MIT, open-source client)
+<strong>Hosted service:</strong> https://ai-consensus.ai
 <strong>Category:</strong> AI / Aggregator
 <strong>Priority:</strong> MEDIUM</p>
 <h2 id="what-it-does-for-operators">What It Does for Operators<a class="headerlink" href="#what-it-does-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>Connector for aggregating responses across multiple AI models. Query several AI providers simultaneously and get consensus or comparative results. Useful for decision validation, fact-checking, and reducing single-model bias.</p>
+<p>Connector for aggregating responses across multiple AI models. AI Consensus runs a prompt through Claude, GPT and Gemini, which answer independently and then critique each other, returning one consolidated recommendation plus the strongest dissent. Useful for decision validation, fact-checking, and reducing single-model bias.</p>
 <h2 id="key-tools">Key Tools<a class="headerlink" href="#key-tools" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -15177,19 +15190,33 @@
 </thead>
 <tbody>
 <tr>
-<td><code>query_consensus</code></td>
-<td>Query multiple AI models for consensus</td>
+<td><code>consult_ai_consensus</code></td>
+<td>Route a decision or task through the panel and wait for the result (a few minutes)</td>
 </tr>
 <tr>
-<td><code>compare_responses</code></td>
-<td>Side-by-side response comparison</td>
+<td><code>start_ai_consensus</code></td>
+<td>Fire-and-forget start of a run</td>
 </tr>
 <tr>
-<td><code>vote_result</code></td>
-<td>Aggregated voting across models</td>
+<td><code>get_ai_consensus_result</code></td>
+<td>Collect the result of a run started earlier</td>
+</tr>
+<tr>
+<td><code>check_ai_consensus_connection</code></td>
+<td>Zero-cost setup check: reachability, key accepted, provider keys present</td>
+</tr>
+<tr>
+<td><code>cancel_ai_consensus_run</code></td>
+<td>Stop a run</td>
 </tr>
 </tbody>
 </table>
+<h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>ai-consensus<span class="w"> </span>--scope<span class="w"> </span>user<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--env<span class="w"> </span><span class="nv">AI_CONSENSUS_API_KEY</span><span class="o">=</span>aic_live_your_key_here<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--<span class="w"> </span>npx<span class="w"> </span>-y<span class="w"> </span>ai-consensus-connector
+</code></pre></div>
+<p>The connector is a stdio server; an API key is created at ai-consensus.ai under Developer API. Cursor and other clients use the same <code>npx -y ai-consensus-connector</code> command with <code>AI_CONSENSUS_API_KEY</code> in the env block.</p>
 <h2 id="operator-use-cases">Operator Use Cases<a class="headerlink" href="#operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <ol>
 <li><strong>Decision validation</strong> - verify AI-generated recommendations across models</li>
@@ -15201,13 +15228,15 @@
 <p>For operators who use AI for critical business decisions, consensus-based validation reduces risk. Complements CorpusIQ's multi-model routing capabilities.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Requires API keys for multiple AI providers</li>
-<li>Cost scales with number of models queried</li>
-<li>New project (July 2026)</li>
+<li>Requires an AI Consensus API key (paid hosted service); the MIT license covers the connector code only</li>
+<li>A run takes a few minutes, and on the bring-your-own-keys plan the vendor estimates roughly $0.40 to $1 of your own provider tokens</li>
+<li>The deliberation engine runs on the vendor's servers and is not part of the repository</li>
+<li>New project (July 2026), no stars on the repository</li>
+<li>The free tier is 2 text-only runs, expiring after 14 days</li>
 </ul>
 <hr />
 <p><strong>Discovered:</strong> July 24, 2026 via mcpservers.org /all page
-<strong>Status:</strong> JSON-LD extraction only - GitHub repo not identified</p>
+<strong>Status:</strong> GitHub repository identified (TheStevenJohnstone/ai-consensus-connector, MIT); tools and setup verified against the repo README on 2026-12-28</p>
 
 
 

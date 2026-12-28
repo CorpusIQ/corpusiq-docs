@@ -107,8 +107,8 @@
     "description": "AgileHero runs the whole agile motion as shared MCP tools: board, backlog, roadmap, whiteboards, retros, metrics and wiki.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agilehero-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-28">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgileHero MCP - Agile Project Management for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agilehero-mcp", "image": "https://www.corpusiq.io/og?title=AgileHero%20MCP%20-%20Agile%20Project%20Management%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agilehero-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AgileHero runs the whole agile motion as shared MCP tools: board, backlog, roadmap, whiteboards, retros, metrics and wiki.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgileHero MCP - Agile Project Management for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agilehero-mcp", "image": "https://www.corpusiq.io/og?title=AgileHero%20MCP%20-%20Agile%20Project%20Management%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agilehero-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AgileHero runs the whole agile motion as shared MCP tools: board, backlog, roadmap, whiteboards, retros, metrics and wiki.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AgileHero MCP - Agile Project Management for Agents", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agilehero-mcp"}]}</script>
 </head>
   
@@ -15249,8 +15249,8 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Auth: account auth (docs at agilehero.io/docs/mcp)
 Endpoint: https://mcp.agilehero.io/mcp
-Tools: board, backlog, roadmap, whiteboards, retros, metrics, wiki
-Pricing: vendor pricing (agilehero.io)
+Tools: 49, counted in the vendor docs (boards, backlog, epics, roadmap, whiteboards, retrospectives, wiki, metrics)
+Pricing: vendor pricing (agilehero.io); wiki and metrics tools need a pro or trial workspace plan
 Category: Productivity / Project Management
 Built by: AgileHero (agilehero.io, github.com/agilehero-io/agilehero-mcp)
 </code></pre></div>
@@ -15292,7 +15292,7 @@ Built by: AgileHero (agilehero.io, github.com/agilehero-io/agilehero-mcp)
 </tr>
 </tbody>
 </table>
-<p>Tool names are served from the endpoint; the table reflects the vendor's published module set.</p>
+<p>Tool names are served from the endpoint, and the vendor docs enumerate all 49 of them (list_projects, search, list_cards, create_card, update_card, move_card, list_epics, get_metrics_summary, list_roadmap_slots and so on); the table reflects the vendor's published module set.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>agilehero<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>https://mcp.agilehero.io/mcp
 </code></pre></div>
@@ -15320,10 +15320,10 @@ Built by: AgileHero (agilehero.io, github.com/agilehero-io/agilehero-mcp)
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Brand new listing, no track record yet</li>
-<li>Tool names are not published; live catalog is served from the endpoint</li>
+<li>Wiki and metrics tools are Pro-pillar: they need the workspace's plan to be pro or trial</li>
 <li>Pricing is not disclosed on the directory listing</li>
 <li>Agile-only scope, no kanban-only or waterfall-only alternatives</li>
-<li>Public repository has no stars yet</li>
+<li>Public repository has a handful of stars</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="does-this-replace-jira-or-linear">Does this replace Jira or Linear?<a class="headerlink" href="#does-this-replace-jira-or-linear" title="Anchor link to this section">&para;</a></h3>

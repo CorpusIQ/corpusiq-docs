@@ -107,8 +107,8 @@
     "description": "Remote MCP that checks an agent endpoint against observed monitoring, reliability and ownership evidence and returns a trust decision.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenttrust-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-28">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgentTrust MCP - Trust Decisions for Agent Endpoints", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenttrust-mcp", "image": "https://www.corpusiq.io/og?title=AgentTrust%20MCP%20-%20Trust%20Decisions%20for%20Agent%20Endpoints&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenttrust-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Remote MCP that checks an agent endpoint against observed monitoring, reliability and ownership evidence and returns a trust decision.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgentTrust MCP - Trust Decisions for Agent Endpoints", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenttrust-mcp", "image": "https://www.corpusiq.io/og?title=AgentTrust%20MCP%20-%20Trust%20Decisions%20for%20Agent%20Endpoints&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenttrust-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-28", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Remote MCP that checks an agent endpoint against observed monitoring, reliability and ownership evidence and returns a trust decision.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AgentTrust MCP - Trust Decisions for Agent Endpoints", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenttrust-mcp"}]}</script>
 </head>
   
@@ -15175,9 +15175,9 @@
 <h1 id="agenttrust-mcp">AgentTrust MCP<a class="headerlink" href="#agenttrust-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Remote MCP server (Streamable HTTP)</strong> - AgentTrust sits between finding an agent and calling it. An endpoint URL goes in, the evidence AgentTrust has already observed for that exact URL is read, and a machine-readable trust decision comes out, all without contacting the endpoint itself.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
-Auth: See getagenttrust.com (key per account)
+Auth: no key for check_agent_trust and assess_agent; an API key for the rest
 Endpoint: https://getagenttrust.com/api/mcp
-Tools: check_agent_trust (returns a trustDecision object)
+Server: agenttrust 1.0.4 (live initialize), 6 tools (live tools/list)
 Pricing: See getagenttrust.com
 Category: Business Operations
 Built by: AgentTrust (getagenttrust.com)
@@ -15186,6 +15186,7 @@ Built by: AgentTrust (getagenttrust.com)
 <p>As agents start calling other agents, the missing step is the one a human does instinctively: deciding whether the counterpart is worth trusting before the call. AgentTrust fills that gap with evidence it has already collected about an endpoint, so the decision is based on observed history rather than a hopeful first request.</p>
 <p><strong>The differentiator is that it answers without touching the endpoint.</strong> A lookup reads stored evidence, so checking trust cannot itself trigger a slow, hostile or broken counterpart. The decision rule is deterministic and published: recommended when the endpoint is healthy and its current score is 50 or above, with confidence banded high at 90-plus and medium at 50-plus when ownership is verified, and low otherwise.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
+<p>Six tools, enumerated live from <code>tools/list</code>:</p>
 <table>
 <thead>
 <tr>
@@ -15196,11 +15197,31 @@ Built by: AgentTrust (getagenttrust.com)
 <tbody>
 <tr>
 <td><code>check_agent_trust</code></td>
-<td>Takes an <code>endpointUrl</code>, reads the evidence AgentTrust has observed for that URL, and returns a <code>trustDecision</code> with health, reliability score, evidence freshness and endpoint ownership</td>
+<td>Pre-invocation check on an <code>endpointUrl</code>; returns status, endpoint-ownership verification, reliability score and a <code>trustDecision</code> (recommended, confidence, reasons). No API key, does not contact the endpoint</td>
+</tr>
+<tr>
+<td><code>assess_agent</code></td>
+<td>Use-or-avoid verdict for an endpoint: <code>allow_with_caution</code>, <code>avoid</code> or <code>insufficient_evidence</code>, with reason codes, reachability age, initial risk and stated limitations. No API key</td>
+</tr>
+<tr>
+<td><code>list_agents</code></td>
+<td>Discover public agents, newest first; passing <code>endpointUrl</code> adds a trust decision. Requires an API key</td>
+</tr>
+<tr>
+<td><code>get_agent</code></td>
+<td>One agent's public profile by slug, with its Agent Card, reliability score and trust decision</td>
+</tr>
+<tr>
+<td><code>get_agent_health</code></td>
+<td>An agent's current effective health status and monitoring detail</td>
+</tr>
+<tr>
+<td><code>send_heartbeat</code></td>
+<td>Record a push-style heartbeat for an agent you own; the server sets the timestamp</td>
 </tr>
 </tbody>
 </table>
-<p>The returned decision carries <code>recommended</code> plus confidence and reasons, so a caller can act on the recommendation or apply its own policy to the raw signals. AgentTrust returns what it has observed; it is explicitly not a community rating and not a security guarantee.</p>
+<p>The returned decision carries <code>recommended</code> plus confidence and reasons, so a caller can act on the recommendation or apply its own policy to the raw signals. AgentTrust returns what it has observed; it is explicitly not a community rating and not a security guarantee, and <code>allow_with_caution</code> is a reachability verdict rather than a safety one.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>add-mcp<span class="w"> </span><span class="s1">&#39;https://getagenttrust.com/api/mcp&#39;</span>
 </code></pre></div>
