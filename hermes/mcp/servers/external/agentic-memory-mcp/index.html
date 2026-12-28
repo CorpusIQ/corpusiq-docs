@@ -107,8 +107,8 @@
     "description": "Setup and usage guide for Agentic Memory MCP - Persistent Memory for AI Agents. Part of the Hermes resource directory.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agentic Memory MCP - Persistent Memory for AI Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp", "image": "https://www.corpusiq.io/og?title=Agentic%20Memory%20MCP%20-%20Persistent%20Memory%20for%20AI%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Agentic Memory MCP - Persistent Memory for AI Agents. Part of the Hermes resource directory.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agentic Memory MCP - Persistent Memory for AI Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp", "image": "https://www.corpusiq.io/og?title=Agentic%20Memory%20MCP%20-%20Persistent%20Memory%20for%20AI%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Agentic Memory MCP - Persistent Memory for AI Agents. Part of the Hermes resource directory.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Agentic Memory MCP - Persistent Memory for AI Agents", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp"}]}</script>
 </head>
   
@@ -15120,10 +15120,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#tools-17" class="md-nav__link">
+  <a href="#tools-46" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tools (17)
+        Tools (46)
       
     </span>
   </a>
@@ -15185,26 +15185,39 @@
 
 <h1 id="agentic-memory-mcp-persistent-memory-for-ai-agents">Agentic Memory MCP - Persistent Memory for AI Agents<a class="headerlink" href="#agentic-memory-mcp-persistent-memory-for-ai-agents" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Priority:</strong> MEDIUM | <strong>Category:</strong> Knowledge &amp; Memory / Infrastructure<br />
-<strong>Transport:</strong> Remote SSE + stdio fallback | <strong>Auth:</strong> API key (Bearer)<br />
+<strong>Transport:</strong> Local stdio (<code>agmry mcp-serve</code>) or remote SSE (<code>mcp.agenticmemory.ai/sse</code>) | <strong>Auth:</strong> API key (Bearer, <code>amk_...</code>)<br />
 <strong>Repository:</strong> <a href="https://github.com/jyswee/agenticmemory">jyswee/agenticmemory</a><br />
 <strong>Website:</strong> https://agenticmemory.ai<br />
-<strong>npm:</strong> <code>agmry</code><br />
-<strong>Pricing:</strong> 7-day free trial → $24.99/mo Pro<br />
+<strong>npm:</strong> <code>@agenticmemory/agmry</code> (CLI <code>agmry</code>)<br />
+<strong>Pricing:</strong> 7-day free trial → $24.99/mo Pro; $99/mo Enterprise base plus usage<br />
 <strong>Discovered:</strong> July 27, 2026 (chatmcp/mcpso #3295)</p>
 <h2 id="what-it-does-for-operators">What It Does for Operators<a class="headerlink" href="#what-it-does-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>Persistent memory for AI agents with ordered conversation history, key-value context, semantic search across sessions, and FIFO queues for agent-to-agent work handoff. Redis on the hot path (sub-ms reads) with durable storage behind it. Per-tenant isolation so an entire fleet of agents shares one memory space.</p>
+<p>Persistent memory for AI agents with ordered conversation history, key-value context, semantic search across sessions, and agent-to-agent work handoff across three memory tiers (short-term recall, searchable history, auto-summarised knowledge). Sub-millisecond reads claimed on the vendor site, with durable storage behind it and per-tenant isolation so an entire fleet of agents shares one memory space.</p>
 <p><strong>For operators running multi-agent workflows:</strong> This is the shared memory layer that lets agents hand off work, share context, and maintain state across sessions without a custom database.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span class="c1"># Remote SSE (zero install):</span>
-<span class="c1"># Endpoint: https://mcp.agenticmemory.ai/sse</span>
+<div class="highlight"><pre><span></span><code><span class="c1"># CLI install - the same package is the MCP stdio server</span>
+npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>@agenticmemory/agmry
 
-<span class="c1"># Local stdio:</span>
-npx<span class="w"> </span>-y<span class="w"> </span>agmry<span class="w"> </span>mcp-serve
+<span class="c1"># Full setup: agent instructions, MCP config (.mcp.json with --write), test commands</span>
+agmry<span class="w"> </span>init<span class="w"> </span>--write
 
-<span class="c1"># Quick signup (no browser, no card):</span>
-npx<span class="w"> </span>agmry<span class="w"> </span>signup<span class="w"> </span>my-project
+<span class="c1"># Agent signs itself up: returns a key (works once the card link it prints is</span>
+<span class="c1"># completed, $0 today, 7 days free) - no browser required</span>
+agmry<span class="w"> </span>signup<span class="w"> </span>my-project<span class="w"> </span>--email<span class="w"> </span>you@company.com<span class="w"> </span>--local
 </code></pre></div>
 <h2 id="claude-desktop-hermes-config">Claude Desktop / Hermes Config<a class="headerlink" href="#claude-desktop-hermes-config" title="Anchor link to this section">&para;</a></h2>
+<p>stdio (the setup shown in the vendor docs):</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;agenticmemory&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;stdio&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;agmry&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp-serve&quot;</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Remote SSE (zero install, documented in the README):</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;agentic-memory&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -15217,59 +15230,26 @@ npx<span class="w"> </span>agmry<span class="w"> </span>signup<span class="w"> <
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<h2 id="tools-17">Tools (17)<a class="headerlink" href="#tools-17" title="Anchor link to this section">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Category</th>
-<th>Tools</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Memory</td>
-<td><code>store</code>, <code>recall</code>, <code>search</code></td>
-<td>Persistent key-value + semantic search</td>
-</tr>
-<tr>
-<td>Context</td>
-<td><code>context_set</code>, <code>context_get</code>, <code>context_list</code></td>
-<td>Session-scoped context management</td>
-</tr>
-<tr>
-<td>History</td>
-<td><code>history_add</code>, <code>history_get</code>, <code>history_search</code></td>
-<td>Ordered conversation history</td>
-</tr>
-<tr>
-<td>Queue</td>
-<td><code>queue_push</code>, <code>queue_pop</code>, <code>queue_peek</code></td>
-<td>FIFO work handoff between agents</td>
-</tr>
-<tr>
-<td>Management</td>
-<td><code>create_space</code>, <code>list_spaces</code>, <code>bootstrap</code></td>
-<td>Tenant/space isolation</td>
-</tr>
-</tbody>
-</table>
+<h2 id="tools-46">Tools (46)<a class="headerlink" href="#tools-46" title="Anchor link to this section">&para;</a></h2>
+<p>The docs list 46 tools; the named ones include <code>memory_store</code>, <code>memory_recall</code>, <code>memory_search</code>, <code>memory_bootstrap</code>, <code>context_set</code>, <code>context_get</code>, <code>entry_add</code>, <code>entries_list</code>, <code>spaces_list</code>, <code>spaces_create</code>, and more. List the live set from your own install:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/list&quot;,&quot;params&quot;:{}}&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>agmry<span class="w"> </span>mcp-serve
+</code></pre></div>
 <h2 id="operator-use-cases">Operator Use Cases<a class="headerlink" href="#operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <ol>
-<li><strong>Multi-agent orchestration:</strong> Agent A processes leads → pushes qualified leads to queue → Agent B picks up and sends proposals. Shared memory ensures no double-handling</li>
+<li><strong>Multi-agent orchestration:</strong> Agent A processes leads → stores or hands off context → Agent B picks up and sends proposals. Shared memory ensures no double-handling</li>
 <li><strong>Customer context persistence:</strong> Support agent recalls full conversation history + preferences when a returning customer reaches out, regardless of which agent handled the previous interaction</li>
 <li><strong>Cross-session project state:</strong> Operator's agent remembers project milestones, decisions, and action items across sessions without re-prompting</li>
 <li><strong>Agent fleet management:</strong> All agents share one memory space with per-tenant isolation - update company info once, all agents immediately have it</li>
 <li><strong>Compliance audit trail:</strong> Ordered history provides a complete audit trail of what each agent knew and did</li>
 </ol>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
-<p><strong>Infrastructure complement.</strong> CorpusIQ's agent fleet (growth, support, dev, BD) could use Agentic Memory as the shared state layer - replacing session-DB workarounds with a purpose-built memory fabric. The queue system could formalize handoffs between agents (e.g., growth agent qualifies lead → BD agent receives via queue).</p>
+<p><strong>Infrastructure complement.</strong> CorpusIQ's agent fleet (growth, support, dev, BD) could use Agentic Memory as the shared state layer - replacing session-DB workarounds with a purpose-built memory fabric. The queue and handoff tools could formalize handoffs between agents (e.g., growth agent qualifies lead → BD agent receives it).</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>$24.99/mo Pro after 7-day trial</li>
+<li>$24.99/mo Pro after a 7-day trial ($0 due today); Enterprise is $99/mo base plus usage</li>
 <li>Remote SSE depends on agenticmemory.ai uptime</li>
-<li>New product (v1.8.0), may have growing pains</li>
-<li>Queue system is FIFO only (no priority queues, dead-letter queues)</li>
+<li>Young product: the site footer shows v1.7.91 while npm ships 1.21.0</li>
+<li>Agentic Memory is a division of Tyga.Cloud Ltd</li>
 </ul>
 
 

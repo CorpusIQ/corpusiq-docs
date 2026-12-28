@@ -107,8 +107,8 @@
     "description": "Setup and usage guide for Agent Browser MCP Server. Part of the Hermes resource directory. URL: https://github.com/codeChap/mcp-server-agent-browser.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-browser-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Browser MCP Server - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-browser-mcp", "image": "https://www.corpusiq.io/og?title=Agent%20Browser%20MCP%20Server%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-browser-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Agent Browser MCP Server. Part of the Hermes resource directory. URL: https://github.com/codeChap/mcp-server-agent-browser.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Browser MCP Server - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-browser-mcp", "image": "https://www.corpusiq.io/og?title=Agent%20Browser%20MCP%20Server%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-browser-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Agent Browser MCP Server. Part of the Hermes resource directory. URL: https://github.com/codeChap/mcp-server-agent-browser.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Agent Browser MCP Server - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-browser-mcp"}]}</script>
 </head>
   
@@ -15178,13 +15178,28 @@
 <strong>Category:</strong> Browser Automation
 <strong>Priority:</strong> LOW</p>
 <h2 id="what-it-does-for-operators">What It Does for Operators<a class="headerlink" href="#what-it-does-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>MCP server wrapping Vercel's agent-browser CLI. Provides browser automation tools for AI agents - navigate pages, click elements, extract content, take screenshots. Useful for web scraping and automation tasks that require JavaScript rendering.</p>
+<p>MCP server wrapping Vercel's agent-browser CLI. It gives any MCP client a real Chromium browser - navigate pages, click elements by selector or <code>@ref</code> from a snapshot, fill forms, read the accessibility tree, take screenshots - for web scraping and automation that requires JavaScript rendering.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span class="c1"># Requires agent-browser CLI first</span>
-npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>@vercel/agent-browser
-npx<span class="w"> </span>mcp-server-agent-browser
+<p>Rust stdio server. Requires the agent-browser CLI first:</p>
+<div class="highlight"><pre><span></span><code>cargo<span class="w"> </span>install<span class="w"> </span>agent-browser
+agent-browser<span class="w"> </span>install
+
+<span class="c1"># Build the server</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--release
+<span class="c1"># Binary: target/release/mcp-server-agent-browser</span>
 </code></pre></div>
+<p>The CLI also installs from npm (<code>npm install -g agent-browser</code>, then <code>agent-browser install</code>) or Homebrew (<code>brew install agent-browser</code>). Point the MCP client at the binary:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;agent-browser&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;/path/to/mcp-server-agent-browser&quot;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Optional config at <code>~/.config/mcp-server-agent-browser/config.toml</code> (headed, persist, namespace, command_timeout_secs, idle_timeout, download_dir, allowed_domains, agent-browser path).</p>
 <h2 id="key-tools">Key Tools<a class="headerlink" href="#key-tools" title="Anchor link to this section">&para;</a></h2>
+<p>44 <code>browser_*</code> tools. The typical loop:</p>
 <table>
 <thead>
 <tr>
@@ -15194,27 +15209,40 @@ npx<span class="w"> </span>mcp-server-agent-browser
 </thead>
 <tbody>
 <tr>
-<td><code>navigate</code></td>
-<td>Navigate to URL</td>
+<td><code>browser_navigate</code></td>
+<td>Navigate to a URL (plus <code>browser_go_back</code>, <code>browser_go_forward</code>, <code>browser_reload</code>)</td>
 </tr>
 <tr>
-<td><code>click</code></td>
-<td>Click page elements</td>
+<td><code>browser_snapshot</code></td>
+<td>Accessibility-tree snapshot with <code>@refs</code> (<code>-i</code> for interactive only)</td>
 </tr>
 <tr>
-<td><code>extract</code></td>
-<td>Extract page content</td>
+<td><code>browser_click</code> / <code>browser_fill</code></td>
+<td>Click elements and fill text inputs by selector or <code>@ref</code></td>
 </tr>
 <tr>
-<td><code>screenshot</code></td>
-<td>Capture page screenshots</td>
+<td><code>browser_get_text</code></td>
+<td>Element or page text, with an optional regex pattern and context lines</td>
 </tr>
 <tr>
-<td><code>execute_js</code></td>
-<td>Execute JavaScript on page</td>
+<td><code>browser_screenshot</code> / <code>browser_pdf</code></td>
+<td>Capture page screenshots and PDFs</td>
+</tr>
+<tr>
+<td><code>browser_evaluate</code></td>
+<td>Execute JavaScript in the page</td>
+</tr>
+<tr>
+<td><code>browser_wait</code></td>
+<td>Wait for load, URL, text or a selector</td>
+</tr>
+<tr>
+<td><code>browser_doctor</code></td>
+<td>Check the CLI, config, display and daemon state without launching Chrome</td>
 </tr>
 </tbody>
 </table>
+<p>The remaining tools cover typing and key presses, hover, scroll, select and check, upload and download, cookies and sessions, console/network reads, and <code>browser_close</code>.</p>
 <h2 id="operator-use-cases">Operator Use Cases<a class="headerlink" href="#operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <ol>
 <li><strong>Web scraping</strong> - extract data from JavaScript-heavy sites</li>
@@ -15226,13 +15254,14 @@ npx<span class="w"> </span>mcp-server-agent-browser
 <p>Overlaps with Playwright-based browser automation. The Vercel agent-browser is lighter weight and cloud-native. For operators already in the Vercel ecosystem, this is a natural fit.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Requires agent-browser CLI dependency</li>
-<li>Beta quality (July 2026)</li>
-<li>Limited vs. full Playwright/Browserless</li>
+<li>Requires the agent-browser CLI (Chromium via Playwright); no web search inside the wrapper</li>
+<li>Beta status per the project README</li>
+<li>Headed mode is ignored while a headless daemon is already running; run <code>browser_close</code> first</li>
+<li>Writes (screenshot, PDF, download) must target a relative path, <code>/tmp</code>, or the configured download directory</li>
 </ul>
 <hr />
 <p><strong>Discovered:</strong> July 24, 2026 via mcpservers.org /all page
-<strong>Repo:</strong> codechap/mcp-server-agent-browser (wraps vercel-labs/agent-browser)</p>
+<strong>Repo:</strong> codeChap/mcp-server-agent-browser (wraps vercel-labs/agent-browser)</p>
 
 
 

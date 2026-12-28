@@ -107,8 +107,8 @@
     "description": "Deterministic step-order enforcement for AI agents - ALLOW or DENY before every step, with Ed25519-signed, hash-chained compliance receipts",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenticrail-gate-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgenticRail Gate MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenticrail-gate-mcp", "image": "https://www.corpusiq.io/og?title=AgenticRail%20Gate%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenticrail-gate-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Deterministic step-order enforcement for AI agents - ALLOW or DENY before every step, with Ed25519-signed, hash-chained compliance receipts", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgenticRail Gate MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenticrail-gate-mcp", "image": "https://www.corpusiq.io/og?title=AgenticRail%20Gate%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenticrail-gate-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Deterministic step-order enforcement for AI agents - ALLOW or DENY before every step, with Ed25519-signed, hash-chained compliance receipts", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AgenticRail Gate MCP - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agenticrail-gate-mcp"}]}</script>
 </head>
   
@@ -15195,18 +15195,19 @@
 
 
 <h1 id="agenticrail-gate-mcp">AgenticRail Gate MCP<a class="headerlink" href="#agenticrail-gate-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Remote MCP server (Streamable HTTP, no auth on the public demo key) from AgenticRail - deterministic step-order enforcement for AI agents.</strong> Call <code>evaluate_step</code> before each step runs and the gate returns ALLOW or DENY; call <code>verify_receipt</code> after and it proves the Ed25519-signed, hash-chained receipt chain is intact. The same gate answers the engineering question (did the right steps run in the right order) and the compliance question (can we prove it later).</p>
-<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
+<p><strong>Remote MCP server (Streamable HTTP) from AgenticRail - deterministic step-order enforcement for AI agents.</strong> Call <code>evaluate_step</code> before each step runs and the gate returns ALLOW or DENY; call <code>verify_receipt</code> after and it proves the Ed25519-signed, hash-chained receipt chain is intact. The same gate answers the engineering question (did the right steps run in the right order) and the compliance question (can we prove it later).</p>
+<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP), protocol 2025-11-25
 Auth: Bearer header - public demo key works without signup (rate-limited)
 Endpoint: https://mcp.agenticrail.nz
 Tools: 2 (evaluate_step, verify_receipt)
-Pricing: Demo key free; production keys via agenticrail.nz
+Pricing: Demo key free; self-serve developer US$39/mo; small business US$299/mo; deployments from NZ$10,000
 Category: Compliance / Agent Governance
 Built by: AgenticRail (agenticrail.nz)
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>When an agent is allowed to move money, publish, or edit records, "trust me" is not an audit trail. AgenticRail inserts a gate between the agent and every consequential step: the agent POSTs its current step, a nonce, and a timestamp before acting, and only proceeds on ALLOW. Every ALLOW writes a cryptographic receipt - signed, chained, timestamped, and stored in R2 as a tamper-evident record - before the action executes.</p>
-<p><strong>The receipt chain is the compliance artifact.</strong> If a regulator, auditor, or customer later asks "what exactly did the agent do, in what order, and can you prove it," the operator has structural proof rather than a chat log. The published enforcement spec is versioned and frozen, and AgenticRail ships sector briefs for NZ health and NZ education showing how the receipts map to provable-safeguard requirements.</p>
+<p>When an agent is allowed to move money, publish, or edit records, "trust me" is not an audit trail. AgenticRail inserts a gate between the agent and every consequential step: the agent POSTs its current step, a nonce, and a timestamp before acting, and only proceeds on ALLOW. Every decision - ALLOW or DENY - is signed into a numbered receipt before the gate answers, and stored in Cloudflare R2 as a tamper-evident record.</p>
+<p><strong>The receipt chain is the compliance artifact.</strong> If a regulator, auditor, or customer later asks "what exactly did the agent do, in what order, and can you prove it," the operator has structural proof rather than a chat log. Receipts are verifiable offline against a public key the vendor publishes - no callback to AgenticRail. The published enforcement spec is versioned and frozen, and AgenticRail ships sector briefs for NZ health and NZ education showing how the receipts map to provable-safeguard requirements.</p>
+<p>For a caller that reads only the HTTP status, <code>?deny_status=409</code> on <code>POST /v1/evaluate</code> returns HTTP 409 on every refusal instead of 200, so a workflow engine stops at the refused step.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -15222,7 +15223,7 @@ Built by: AgenticRail (agenticrail.nz)
 </tr>
 <tr>
 <td><code>verify_receipt</code></td>
-<td>Prove a stored sequence's receipt chain is intact - Ed25519 signatures and hash chaining verified end to end.</td>
+<td>Prove a stored sequence's receipt chain is intact - call after a sequence seals and after any DENY - Ed25519 signatures and hash chaining verified end to end.</td>
 </tr>
 </tbody>
 </table>
@@ -15253,10 +15254,10 @@ Built by: AgenticRail (agenticrail.nz)
 <p>For teams building agent workflows on top of CorpusIQ data - collections runs, month-end close, marketing attribution recaps - the gate turns "the agent did it" into "here is the signed, chained record of what it did."</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Brand new - no public repo, no track record yet (listed Aug 2026)</li>
+<li>Brand new - no public repo, no track record in this catalog yet (listed Aug 2026)</li>
 <li>Two tools only - a gate, not a full policy engine; step policies must be defined on the AgenticRail side</li>
-<li>Demo key is public and rate-limited; production use requires a key and signup</li>
-<li>Receipts stored in the vendor's R2 - you are trusting their storage for the audit record</li>
+<li>Evaluation is free on the account-free demo key; production keys start at US$39/month (developer) and US$299/month (small business)</li>
+<li>Receipts stored in the vendor's Cloudflare R2 (outside New Zealand) - you are trusting their storage for the audit record</li>
 <li>New Zealand-centric sector briefs today; other jurisdictions are generic</li>
 </ul>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>

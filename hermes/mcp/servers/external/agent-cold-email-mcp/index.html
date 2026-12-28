@@ -107,8 +107,8 @@
     "description": "Agent-native cold email infrastructure with 28 MCP tools - buy domains, provision mailboxes, run warmup, launch campaigns and monitor deliverability",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-cold-email-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Coldrig MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-cold-email-mcp", "image": "https://www.corpusiq.io/og?title=Coldrig%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-cold-email-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Agent-native cold email infrastructure with 28 MCP tools - buy domains, provision mailboxes, run warmup, launch campaigns and monitor deliverability", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Coldrig MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-cold-email-mcp", "image": "https://www.corpusiq.io/og?title=Coldrig%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-cold-email-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Agent-native cold email infrastructure with 28 MCP tools - buy domains, provision mailboxes, run warmup, launch campaigns and monitor deliverability", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Coldrig MCP - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-cold-email-mcp"}]}</script>
 </head>
   
@@ -15183,20 +15183,21 @@
   
 
 
-<h1 id="coldrig-mcp-agent-cold-email">Coldrig MCP (agent-cold-email)<a class="headerlink" href="#coldrig-mcp-agent-cold-email" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Agent-native cold-email infrastructure exposed as 28 MCP tools - an AI agent operates the entire stack end to end: buy domains, provision mailboxes, run warmup, launch sequences and campaigns, handle replies, and monitor deliverability.</strong> Built by the platform vendor as the official implementation. Remote streamable HTTP with Bearer auth plus a local stdio path via npm. Sandbox mode is free; live sending is $99/month.</p>
-<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP) + local stdio
-Auth: Bearer token via POST /signup (free, no card) for remote; npx for stdio
-Endpoint: https://agent-cold-email-api.yaakovscher.workers.dev/mcp
-Tools: 28
-Pricing: Sandbox free; live sending $99/month
+<h1 id="coldrig-mcp-agent-cold-email">ColdRig MCP (agent-cold-email)<a class="headerlink" href="#coldrig-mcp-agent-cold-email" title="Anchor link to this section">&para;</a></h1>
+<p><strong>Agent-native cold-email infrastructure exposed as 37 MCP tools - an AI agent operates the whole stack end to end: buy domains, provision mailboxes, run warmup, launch sequences and campaigns, handle replies, and monitor deliverability.</strong> Built by EpiphanyMade; the hosted endpoint is Streamable HTTP with OAuth sign-in or one bearer API key, and a CLI bridges stdio clients to the same endpoint. Test mode is free; live sending is $49/month for 3 mailboxes, $6/month each after.</p>
+<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP) + CLI stdio bridge
+Auth: Sign in with ColdRig (OAuth) or one API key as Bearer
+Endpoint: https://api.coldrig.dev/mcp
+Tools: 37
+Pricing: Test mode free, no card; $49/month for 3 mailboxes, $6/month per extra mailbox
 Category: Marketing / Sales Operations
-Built by: Coldrig (npm: agent-cold-email, repo: YS-projectcalc/agent-cold-email)
+Built by: EpiphanyMade (coldrig.dev); npm: agent-cold-email, repo: YS-projectcalc/agent-cold-email (MIT)
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>Outbound email normally requires three roles - domain provisioning, deliverability engineering, and sequence management - before the first reply arrives. Coldrig collapses them into tool calls an agent can run, so a single agent owns the funnel from "no sending infrastructure" to "campaign live with monitored deliverability" without a sales-ops hire.</p>
-<p><strong>The isolation model is the point.</strong> Provisioned domains and mailboxes keep sending reputation separated from the main business domain; warmup runs before volume; and deliverability monitoring is a first-class tool rather than an afterthought. The $99/month live tier buys the infrastructure that would otherwise cost a sales-ops contractor more in the first week.</p>
+<p>Outbound email normally requires three roles - domain provisioning, deliverability engineering, and sequence management - before the first reply arrives. ColdRig collapses them into tool calls an agent can run, so a single agent owns the funnel from "no sending infrastructure" to "campaign live with monitored deliverability" without a sales-ops hire.</p>
+<p><strong>The isolation model is the point.</strong> Provisioned domains and mailboxes keep sending reputation separated from the main business domain; warmup runs before volume; and deliverability monitoring is a first-class tool rather than an afterthought. Pricing is per mailbox, not per send: $49 a month covers the first 3 mailboxes, $6 a month each extra one, with no send quota.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
+<p>37 tools across the lifecycle:</p>
 <table>
 <thead>
 <tr>
@@ -15206,51 +15207,56 @@ Built by: Coldrig (npm: agent-cold-email, repo: YS-projectcalc/agent-cold-email)
 </thead>
 <tbody>
 <tr>
-<td>Domain purchasing</td>
-<td>Buy isolated branded sending domains</td>
+<td>Setup</td>
+<td><code>setup_infrastructure</code> buys branded lookalike domains, creates mailboxes and starts warmup; <code>infrastructure_status</code> reports setup and warmup progress and per-mailbox send readiness</td>
 </tr>
 <tr>
-<td>Mailbox provisioning</td>
-<td>Create mailboxes per domain</td>
+<td>Campaigns</td>
+<td><code>plan_campaign</code>, <code>launch_campaign</code>, <code>campaign_results</code>, <code>list_campaigns</code>, <code>pause</code>, <code>pause_all</code>, <code>resume</code>, <code>experiment</code></td>
 </tr>
 <tr>
-<td>Warmup</td>
-<td>Run automated warmup before sending volume</td>
+<td>Replies and inbox</td>
+<td><code>inbox</code>, <code>thread</code>, <code>reply</code>, <code>mark</code>, <code>label_thread</code>, <code>list_messages</code>, <code>ack_message</code></td>
 </tr>
 <tr>
-<td>Sequences / campaigns</td>
-<td>Define and launch multi-step sequences</td>
+<td>Leads</td>
+<td><code>add_leads</code>, <code>list_leads</code>, <code>update_lead</code>, <code>suppress_lead</code></td>
 </tr>
 <tr>
-<td>Replies</td>
-<td>Handle inbound replies from the agent</td>
+<td>Metrics</td>
+<td><code>metrics</code> (account-wide totals), <code>activity</code></td>
 </tr>
 <tr>
-<td>Deliverability</td>
-<td>Monitor placement, spam signals, and reputation</td>
+<td>Webhooks</td>
+<td><code>get_webhooks</code>, <code>configure_webhook</code></td>
+</tr>
+<tr>
+<td>Account and surfaces</td>
+<td><code>account</code>, <code>create_checkout_link</code>, <code>cancel_subscription</code>, <code>get_connected_apps</code>, <code>disconnect_app</code>, <code>get_dashboard</code>, <code>configure_dashboard</code>, <code>get_byo_domains</code>, <code>configure_byo_domain</code>, <code>contact_operator</code>, <code>submit_feedback</code></td>
 </tr>
 </tbody>
 </table>
-<p>28 tools total across the lifecycle. Sandbox mode exercises the full surface without spending on live sending.</p>
+<p>Test mode exercises the full surface without spending on live sending.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span class="c1"># stdio via npm (sandbox or live with token)</span>
-npx<span class="w"> </span>agent-cold-email
+<p>Hosted remote MCP (recommended, no build):</p>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>coldrig<span class="w"> </span>https://api.coldrig.dev/mcp<span class="w"> </span>--scope<span class="w"> </span>user
 </code></pre></div>
+<p>Then run <code>/mcp</code> inside Claude Code and choose Authenticate. Codex: <code>codex mcp add coldrig --url https://api.coldrig.dev/mcp &amp;&amp; codex mcp login coldrig</code>. Any other MCP client: point it at the URL with no header and approve the sign-in.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;coldrig&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://agent-cold-email-api.yaakovscher.workers.dev/mcp&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer YOUR_TOKEN&quot;</span>
-<span class="w">      </span><span class="p">}</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.coldrig.dev/mcp&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>Remote tokens are issued by <code>POST /signup</code> (free, no card). Live sending requires the $99/month plan.</p>
+<p>API key instead of sign-in: create an account with <code>POST https://api.coldrig.dev/signup</code> and send the token as <code>Authorization: Bearer YOUR_TOKEN</code>.</p>
+<p>CLI, MCP over stdio (bridges to the same hosted endpoint):</p>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>agent-cold-email<span class="w"> </span>mcp
+</code></pre></div>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
-<p>Sandbox mode is the default entry point and is free. Moving to live sending attaches a billing plan and unlocks the provisioning and warmup tools against real domains. Standard cold-email discipline still applies: warmup before volume, low daily send counts per mailbox, and reply handling to protect deliverability - the tools enforce the workflow, but the operator sets the cadence.</p>
+<p>A new account starts in test mode: campaigns launch as a simulation and nothing reaches a real inbox. Going live is self-serve - <code>create_checkout_link</code> (or <code>POST /checkout</code>) returns a Stripe payment link and <code>setup_infrastructure</code> starts the real mailbox setup. Cold-email discipline still applies: warmup before volume, low daily send counts per mailbox, and reply handling to protect deliverability - the tools enforce the workflow, but the operator sets the cadence.</p>
 <h2 id="business-relevance">Business Relevance<a class="headerlink" href="#business-relevance" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Founders without sales ops</strong> get a complete outbound stack operated by the agent they already run</li>
@@ -15259,15 +15265,14 @@ npx<span class="w"> </span>agent-cold-email
 <li><strong>Deliverability-conscious senders</strong> get monitoring and warmup as built-in tools, not bolt-ons</li>
 </ul>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
-<p>CorpusIQ's email connectors (Gmail via media@ and info@) are the inbound intelligence layer - lead identification, response tracking, and triage. Coldrig is the outbound execution layer - domains, warmup, sequences, sending.</p>
-<p>The composed workflow: CorpusIQ mines and qualifies targets from inbound and market signals; Coldrig's agent runs the outbound sequence on isolated infrastructure; replies land back in the monitored inbox where CorpusIQ's triage picks them up. The two surfaces never share a domain, so outreach reputation stays separate from business-critical inbox reputation.</p>
+<p>CorpusIQ's email connectors (Gmail via media@ and info@) are the inbound intelligence layer - lead identification, response tracking, and triage. ColdRig is the outbound execution layer - domains, warmup, sequences, sending.</p>
+<p>The composed workflow: CorpusIQ mines and qualifies targets from inbound and market signals; ColdRig's agent runs the outbound sequence on isolated infrastructure; replies land back in the monitored inbox where CorpusIQ's triage picks them up. The two surfaces never share a domain, so outreach reputation stays separate from business-critical inbox reputation.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Live sending is $99/month - sandbox only on free tier</li>
-<li>Brand new listing (submitted Aug 17, 2026); package at v0.2.1</li>
-<li>Remote endpoint runs on a Cloudflare Workers URL (vendor-managed)</li>
+<li>Test mode is free; live sending is $49/month for 3 mailboxes, $6/month for each additional mailbox</li>
+<li>Package at v0.2.2 on npm; the hosted server reports v0.3.0</li>
 <li>Cold email compliance (CAN-SPAM, GDPR) remains the operator's responsibility</li>
-<li>No published track record of deliverability outcomes yet</li>
+<li>No inbox-placement or deliverability guarantees</li>
 </ul>
 
 

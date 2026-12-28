@@ -107,8 +107,8 @@
     "description": "A deterministic scanner that scores AI-slop writing and design tells from 0 to 100, names all 279 rules and returns a fix per match. Keyless.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/lazynext-ai-slop-checker-mcp",
     
-    "datePublished": "2026-11-20",
-    "dateModified": "2026-11-20",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-20">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Lazynext AI Slop Checker MCP - 279 Rules, Score 0-100", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/lazynext-ai-slop-checker-mcp", "image": "https://www.corpusiq.io/og?title=Lazynext%20AI%20Slop%20Checker%20MCP%20-%20279%20Rules%2C%20Score%200-100&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/lazynext-ai-slop-checker-mcp"}, "datePublished": "2026-11-20", "dateModified": "2026-11-20", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A deterministic scanner that scores AI-slop writing and design tells from 0 to 100, names all 279 rules and returns a fix per match. Keyless.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Lazynext AI Slop Checker MCP - 279 Rules, Score 0-100", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/lazynext-ai-slop-checker-mcp", "image": "https://www.corpusiq.io/og?title=Lazynext%20AI%20Slop%20Checker%20MCP%20-%20279%20Rules%2C%20Score%200-100&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/lazynext-ai-slop-checker-mcp"}, "datePublished": "2026-11-20", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A deterministic scanner that scores AI-slop writing and design tells from 0 to 100, names all 279 rules and returns a fix per match. Keyless.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Lazynext AI Slop Checker MCP - 279 Rules, Score 0-100", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/lazynext-ai-slop-checker-mcp"}]}</script>
 </head>
   
@@ -15131,10 +15131,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#add-it-to-hermes" class="md-nav__link">
+  <a href="#add-it-to-hermes-historical" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Add it to Hermes
+        Add it to Hermes (historical)
       
     </span>
   </a>
@@ -15183,10 +15183,13 @@
   
 
 
+<blockquote>
+<p><strong>Retired upstream (2026-12-27):</strong> Lazynext retired this hosted endpoint on 2026-12-27 and withdrew the service. The host no longer resolves, and the <code>com.lazynext/ai-slop-checker</code> records in the official MCP Registry are marked <code>deprecated</code> with the note "The Lazynext checker has been retired. The hosted service is being withdrawn." The connection steps below are kept as historical. The 2026-11-20 test results stand as dated observations of the surface as it was then.</p>
+</blockquote>
 <h1 id="lazynext-ai-slop-checker-mcp">Lazynext AI Slop Checker MCP<a class="headerlink" href="#lazynext-ai-slop-checker-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Everyone now ships copy that was written by a model, and most of it reads the same. This server turns that complaint into a number with a rule id and a fix against every hit, and it answers without a key.</strong></p>
 <div class="highlight"><pre><span></span><code>Server type:   remote Streamable HTTP, stateless (no Mcp-Session-Id issued)
-Endpoint:      https://slop-checker.lazynext.com/mcp
+Endpoint:      https://slop-checker.lazynext.com/mcp (retired 2026-12-27)
 Server:        lazynext-ai-slop-checker 1.4.4, negotiated protocol 2025-03-26
 Registry:      no record under com.lazynext for this product (see the registry note below)
 Package:       @lazynext/ai-slop-checker 1.4.4 on npm, created 2026-11-19T07:41:35Z
@@ -15279,10 +15282,11 @@ humanStepsRequired       true
 <li><strong>An empty document passes.</strong> <code>scan_text</code> with <code>text: ""</code> returned <code>score 0</code>, <code>verdict clean</code>. There is no minimum-length guard, so a pre-publish gate wired to this score alone will wave through a blank file. Check length before the score.</li>
 <li><strong>No <code>instructions</code> block.</strong> The <code>initialize</code> response carries the server name and version and nothing else, so the tool descriptions are the whole contract.</li>
 <li><strong>Protocol negotiated down to 2025-03-26</strong> while the request offered 2025-06-18. Nothing in this surface needs the newer revision, but a client that assumes output schemas should note that none are published.</li>
-<li><strong>Registry note.</strong> A registry search for <code>lazynext</code> returns one record, <code>com.lazynext/accessibility-checker</code> 1.0.0, a different product from the same publisher. The slop checker is discoverable through the feed, the npm package and its own page, not through a registry record under its own name.</li>
+<li><strong>Registry note.</strong> A registry search for <code>lazynext</code> returned one record on 2026-11-20, <code>com.lazynext/accessibility-checker</code> 1.0.0, a different product from the same publisher. The slop checker was discoverable through the feed, the npm package and its own page, not through a registry record under its own name. As of 2026-12-27 both products carry deprecated registry records (<code>com.lazynext/ai-slop-checker</code> 1.4.4 through 1.5.0 and <code>com.lazynext/accessibility-checker</code> 1.0.0 and 1.0.1), each marked "The Lazynext checker has been retired. The hosted service is being withdrawn."</li>
 <li><strong>The class is not empty, only uncatalogued.</strong> The official registry carries three other slop-score entries (<code>app.vercel.slopcheck-one/slopcheck</code>, <code>com.clawhard/slopscore</code>, <code>com.cleanslop/cleanslop</code>). None of them publishes a rule corpus, which is what makes this one worth a guide rather than a hold.</li>
 </ul>
-<h2 id="add-it-to-hermes">Add it to Hermes<a class="headerlink" href="#add-it-to-hermes" title="Anchor link to this section">&para;</a></h2>
+<h2 id="add-it-to-hermes-historical">Add it to Hermes (historical)<a class="headerlink" href="#add-it-to-hermes-historical" title="Anchor link to this section">&para;</a></h2>
+<p>The endpoint was retired on 2026-12-27, so the commands below no longer connect. They are kept as the record of how the server was wired while it was live.</p>
 <div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>slopcheck<span class="w"> </span>--url<span class="w"> </span>https://slop-checker.lazynext.com/mcp
 hermes<span class="w"> </span>mcp<span class="w"> </span><span class="nb">test</span><span class="w"> </span>slopcheck
 </code></pre></div>

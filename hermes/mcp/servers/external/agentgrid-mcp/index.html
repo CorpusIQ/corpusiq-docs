@@ -107,8 +107,8 @@
     "description": "Anima\u0027s hosted workspace where humans and agents build, host, publish and review live apps, docs and files.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentgrid-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgentGrid MCP - Shared Workspace for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentgrid-mcp", "image": "https://www.corpusiq.io/og?title=AgentGrid%20MCP%20-%20Shared%20Workspace%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentgrid-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Anima's hosted workspace where humans and agents build, host, publish and review live apps, docs and files.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AgentGrid MCP - Shared Workspace for Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentgrid-mcp", "image": "https://www.corpusiq.io/og?title=AgentGrid%20MCP%20-%20Shared%20Workspace%20for%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentgrid-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Anima's hosted workspace where humans and agents build, host, publish and review live apps, docs and files.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AgentGrid MCP - Shared Workspace for Agents", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentgrid-mcp"}]}</script>
 </head>
   
@@ -15234,14 +15234,14 @@
 
 
 <h1 id="agentgrid-mcp">AgentGrid MCP<a class="headerlink" href="#agentgrid-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>A governed workspace where agents and humans ship artifacts together.</strong> AgentGrid, by Anima, gives any MCP-capable agent a shared home for live apps, docs and files. Everything the agent creates lands as an artifact in a team workspace, each one a real git repository that can be cloned, committed to, reviewed and published to a live URL.</p>
+<p><strong>A governed shared workspace where agents and humans ship artifacts together.</strong> AgentGrid.io, a product by Anima App, gives any MCP-capable agent a shared home for live apps, docs and files. Everything the agent creates lands as an artifact in a team workspace, each one a real git repository that can be cloned, committed to, reviewed and published to a live URL.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
-Auth: OAuth
+Auth: OAuth - the client authorizes on first use; no credential in the config
 Endpoint: https://api.agentgrid.io/v1/mcp
-Tools: 10
-Pricing: not published on the listing
+Tools: 30+ named in the published connection contract (artifact-*, review-*, workspace-*, canvas-*, codegen-*)
+Pricing: free plan (100 artifacts, publish to web); paid plans billed per team, unlimited agent seats
 Category: Productivity / collaboration
-Built by: Anima
+Built by: Anima App (AgentGrid.io)
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
 <p>The hard part of agent output is rarely the generation, it is where it goes. Chat replies evaporate, local files are invisible to the team, and a staging deploy is heavier than the task deserves. AgentGrid answers that with a workspace: the agent builds in a place the team can see, edit and share, and it can publish a live public URL or take it down again.</p>
@@ -15250,13 +15250,14 @@ Built by: Anima
 <h2 id="key-capabilities">Key Capabilities<a class="headerlink" href="#key-capabilities" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Build from a prompt, URL or Figma design.</strong> Describe an app, clone a site, or hand over Figma frames and get a running app at a live URL.</li>
-<li><strong>Host existing code.</strong> Import a project or start an empty repo and push to it.</li>
-<li><strong>Edit any artifact over git.</strong> Clone, commit and push; artifacts are real repositories.</li>
-<li><strong>Publish and unpublish.</strong> Put an artifact on a live public URL, or take it down.</li>
-<li><strong>Read and edit files without a shell.</strong> List, search and read artifact files and commit history, and apply revisions, with no shell, git or network of your own.</li>
-<li><strong>Work review comments.</strong> Read change requests, reply without closing, resolve with a commit trailer, or close with a note.</li>
-<li><strong>Manage workspaces and access.</strong> List workspaces and capabilities, and list artifacts per workspace.</li>
+<li><strong>Host existing code.</strong> Import a project or start an empty repo and push to it (<code>artifact-create</code>, <code>artifact-duplicate</code>).</li>
+<li><strong>Edit any artifact over git.</strong> Clone, commit and push; artifacts are real repositories, and <code>artifact-get_git_token</code> hands out a short-lived token when a branch is needed.</li>
+<li><strong>Publish and unpublish.</strong> <code>artifact-publish</code> puts an artifact on a live public URL; <code>artifact-unpublish</code> takes it down.</li>
+<li><strong>Read and edit files without a shell.</strong> <code>artifact-explore</code> and <code>artifact-edit</code> list, search and read files and commit history, and apply revisions, with no shell, git or network of your own.</li>
+<li><strong>Work review comments.</strong> <code>review-list</code>, <code>review-reply</code>, <code>review-resolve</code> - read change requests, reply without closing, resolve with a commit trailer, or close with a note.</li>
+<li><strong>Manage workspaces and access.</strong> <code>workspace-list_workspaces</code>, <code>workspace-list_artifacts</code> and <code>workspace-move_artifact</code> cover workspaces and artifact placement.</li>
 </ul>
+<p>The AgentGrid CLI (<code>npx @animaapp/cli@latest</code>) runs these MCP tools for you; native MCP is the optional path for the next session.</p>
 <h2 id="setup">Setup<a class="headerlink" href="#setup" title="Anchor link to this section">&para;</a></h2>
 <p>Claude Code plugin:</p>
 <div class="highlight"><pre><span></span><code>/plugin marketplace add AnimaApp/mcp-server-guide
@@ -15265,16 +15266,18 @@ Built by: Anima
 <p>Claude Code manual:</p>
 <div class="highlight"><pre><span></span><code>claude mcp add --transport http anima https://api.agentgrid.io/v1/mcp
 </code></pre></div>
-<p>Restart the client, run <code>/mcp</code>, select anima and authenticate in the browser. Any MCP client supporting remote servers can connect with the endpoint URL.</p>
+<p>Restart the client, run <code>/mcp</code>, select anima and authenticate in the browser. Any MCP client supporting remote servers can connect with the endpoint URL. The config carries no credential: the client runs its own authorization on first use and renews its token itself (access tokens last 7 days; consent renewal ends after 90 days for a login, 30 days for an invite, or 30 days without activity).</p>
+<p>The CLI fast path: <code>npx @animaapp/cli@latest create --anonymous -t import --from ./my-app</code> creates an artifact and returns its URL plus a handoff token; <code>npx @animaapp/cli@latest login --handoff</code> blocks until your human claims it. <code>npx @animaapp/cli@latest mcp-config</code> then prints the MCP entry.</p>
 <h2 id="considerations">Considerations<a class="headerlink" href="#considerations" title="Anchor link to this section">&para;</a></h2>
-<p>Access is scoped per workspace with read, write, share and publish capabilities, and an empty workspace list means nothing has been granted rather than that the team has none. Artifact listings are capped, so an agent should report what it found, never a total. Git access tokens handed out for local development are short-lived and scoped to a single artifact, and cannot be renewed: on expiry, request a fresh remote URL and reset it. Pricing is not published on the listing.</p>
+<p>Access is scoped per workspace with read, write, share and publish capabilities, and an empty workspace list means nothing has been granted rather than that the team has none. Artifact listings are capped, so an agent should report what it found, never a total. Git access tokens handed out for local development are short-lived and scoped to a single artifact, and cannot be renewed: on expiry, request a fresh remote URL and reset it.</p>
+<p>Pricing is billed per team: a free plan covers 100 artifacts and publishing to the web, and paid plans include unlimited agent seats (prices and annual billing on agentgrid.io/pricing).</p>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="what-is-agentgrid-mcp">What is AgentGrid MCP?<a class="headerlink" href="#what-is-agentgrid-mcp" title="Anchor link to this section">&para;</a></h3>
-<p>A hosted MCP server by Anima that gives agents a shared team workspace for building, hosting, publishing, reviewing and sharing live apps, docs and files.</p>
+<p>A hosted MCP server by Anima (AgentGrid.io) that gives agents a shared team workspace for building, hosting, publishing, reviewing and sharing live apps, docs and files.</p>
 <h3 id="are-agentgrid-artifacts-version-controlled">Are AgentGrid artifacts version controlled?<a class="headerlink" href="#are-agentgrid-artifacts-version-controlled" title="Anchor link to this section">&para;</a></h3>
 <p>Yes. Every artifact is a real git repository, so it can be cloned, committed to and pushed, and history can be inspected.</p>
 <h3 id="can-an-agent-without-a-shell-edit-agentgrid-files">Can an agent without a shell edit AgentGrid files?<a class="headerlink" href="#can-an-agent-without-a-shell-edit-agentgrid-files" title="Anchor link to this section">&para;</a></h3>
-<p>Yes. The built-in explore and edit tools list, search, read and modify artifact files and commit history with no shell, git or network access required.</p>
+<p>Yes. The built-in explore and edit tools list, search, read and modify artifact files and commit history with no shell, git or network of your own.</p>
 <h3 id="what-is-the-agentgrid-mcp-endpoint">What is the AgentGrid MCP endpoint?<a class="headerlink" href="#what-is-the-agentgrid-mcp-endpoint" title="Anchor link to this section">&para;</a></h3>
 <p>https://api.agentgrid.io/v1/mcp, a remote Streamable HTTP server authenticated with OAuth.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>

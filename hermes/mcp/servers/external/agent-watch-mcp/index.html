@@ -107,8 +107,8 @@
     "description": "Continuous liveness, latency, schema-drift and price-integrity monitoring for MCP endpoints.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-watch-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-27">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Watch MCP - Endpoint Monitoring for the Agent Economy", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-watch-mcp", "image": "https://www.corpusiq.io/og?title=Agent%20Watch%20MCP%20-%20Endpoint%20Monitoring%20for%20the%20Agent%20Economy&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-watch-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Continuous liveness, latency, schema-drift and price-integrity monitoring for MCP endpoints.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Agent Watch MCP - Endpoint Monitoring for the Agent Economy", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-watch-mcp", "image": "https://www.corpusiq.io/og?title=Agent%20Watch%20MCP%20-%20Endpoint%20Monitoring%20for%20the%20Agent%20Economy&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-watch-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-27", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Continuous liveness, latency, schema-drift and price-integrity monitoring for MCP endpoints.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Agent Watch MCP - Endpoint Monitoring for the Agent Economy", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agent-watch-mcp"}]}</script>
 </head>
   
@@ -15195,78 +15195,86 @@
 
 
 <h1 id="agent-watch-mcp">Agent Watch MCP<a class="headerlink" href="#agent-watch-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Remote MCP server (Streamable HTTP)</strong> - continuous monitoring for the endpoints your agents depend on: liveness, latency, schema drift, auth posture and price integrity for MCP and paid agent services. Free tier covers 5 endpoints, and a free probe API checks any endpoint before you pay.</p>
-<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
-Auth: watchlist tied to checkout email; probe is open
-Endpoint: https://agent-watch-api-production.up.railway.app/mcp/
-Tools: watchlist and probe operations for MCP endpoint health
-Pricing: Free 5 endpoints; Builder $19/mo (50); Team $99/mo (500 + API + alerts); Data API metered
+<p><strong>Remote MCP server (Streamable HTTP) - continuous monitoring for the endpoints your agents depend on: liveness, latency, schema drift, auth posture and price integrity for MCP and paid agent services.</strong> Free tier covers 5 endpoints, and the probe tool checks any endpoint before you pay.</p>
+<div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP), protocol 2025-11-25
+Auth: probe and census are open; the watchlist is tied to the checkout email plus a watch token from the onboarding email
+Endpoint: https://aiagentscity.com/mcp/agent-watch/
+Tools: 8 - aw_health, aw_check_endpoint, aw_census, aw_list_monitored, aw_alerts, aw_watch, skills_list_tool, read_skill
+Pricing: Free 5 endpoints; Builder $19/mo (50); Team $99/mo (500)
 Category: DevOps
-Built by: entradox (sibling of Perimeter Watch and AgentLedger)
+Built by: AI Agent City (aiagentscity.com), the AgentLedger and Perimeter Watch product family
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>Every production agent now leans on third-party MCP endpoints, and those endpoints fail silently: the vendor's own census found roughly two-thirds of registry-declared MCP endpoints do not answer, and an arXiv census found 47.9% of advertised x402 paid hosts dead. <strong>Agent Watch is the monitoring layer that directory listings never had</strong> - when an endpoint your agents pay for goes dark, drifts its schema, or starts charging differently than advertised, you get an alert instead of a failed workflow.</p>
-<p>For buyers of agent services, the free probe is the due-diligence step before committing: POST any endpoint URL and get a liveness answer in seconds.</p>
+<p>Every production agent now leans on third-party MCP endpoints, and those endpoints fail silently: the vendor's own census of the official MCP registry finds 7,454 endpoints probed and 65.6% dead. <strong>Agent Watch is the monitoring layer that directory listings never had</strong> - when an endpoint your agents pay for goes dark, drifts its schema, or starts charging differently than advertised, you get an alert instead of a failed workflow.</p>
+<p>For buyers of agent services, the free <code>aw_check_endpoint</code> probe is the due-diligence step before committing: hand it any endpoint URL and get a liveness verdict in seconds.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Capability</th>
+<th>Tool</th>
 <th>What it checks</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Liveness</td>
-<td>MCP handshake + tool list</td>
+<td><code>aw_health</code></td>
+<td>API liveness and server version</td>
 </tr>
 <tr>
-<td>Latency</td>
-<td>p50/p95 response time</td>
+<td><code>aw_check_endpoint</code></td>
+<td>Real MCP initialize handshake: alive flag, tool count, p50/p95 latency, tool-schema hash, RFC 9728 auth metadata</td>
 </tr>
 <tr>
-<td>Schema drift</td>
-<td>Tool-list hash changes between probes</td>
+<td><code>aw_census</code></td>
+<td>Census of the official MCP registry: alive / dead / unknown counts and percentages</td>
 </tr>
 <tr>
-<td>Auth posture</td>
-<td>RFC 9728 metadata presence</td>
+<td><code>aw_list_monitored</code></td>
+<td>Every endpoint in the census with its registry name</td>
 </tr>
 <tr>
-<td>Price integrity</td>
-<td>402 challenge vs advertised price (Phase 1)</td>
+<td><code>aw_alerts</code></td>
+<td>Dead endpoints across the monitored registry (up to 500)</td>
+</tr>
+<tr>
+<td><code>aw_watch</code></td>
+<td>Add endpoints to a personal watchlist - probed immediately, then every 6h; alerts on alive to dead transitions and tool-schema drift</td>
+</tr>
+<tr>
+<td><code>skills_list_tool</code>, <code>read_skill</code></td>
+<td>List and read the product's agent skill files</td>
 </tr>
 </tbody>
 </table>
-<p>REST equivalents are documented: POST /v1/probe for free checks and POST /v1/watch to add endpoints.</p>
+<p>Census states: alive = MCP initialize succeeded; dead = no answer; unknown = answered but auth-gated (401/403/402) or redirecting.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>agent-watch<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>https://agent-watch-api-production.up.railway.app/mcp/
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>agent-watch<span class="w"> </span>https://aiagentscity.com/mcp/agent-watch/
 </code></pre></div>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;agent-watch&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://agent-watch-api-production.up.railway.app/mcp/&quot;</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://aiagentscity.com/mcp/agent-watch/&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>Watchlist endpoints are tied to the email from checkout; the probe endpoint works without auth.</p>
+<p>The endpoint answers without credentials for the probe, census and alert tools. <code>aw_watch</code> writes a watchlist tied to the email your subscription is under and requires the watch token issued at registration, delivered in the onboarding email.</p>
 <h2 id="business-relevance">Business Relevance<a class="headerlink" href="#business-relevance" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Operators running agent fleets</strong> get one dashboard for every MCP endpoint in the stack instead of discovering failures from users.</li>
 <li><strong>Teams buying paid agent services</strong> verify liveness and price integrity before signing up, and keep verifying after.</li>
-<li><strong>Platform builders</strong> get the metered Data API to fold endpoint health into their own routers and marketplaces.</li>
+<li><strong>Platform builders</strong> get the census and probe data to fold endpoint health into their own routers and marketplaces.</li>
 <li><strong>Security leads</strong> see schema drift - an unexpected tool-list change is an early signal of a compromised or silently-updated endpoint.</li>
 </ul>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>Agent Watch monitors the plumbing CorpusIQ runs on: as CorpusIQ's connector ecosystem grows, operators can watchlist the MCP endpoints behind critical automations and surface alerts next to CorpusIQ's own health dashboards. A composed workflow: CorpusIQ flags a connector error mid-workflow, Agent Watch confirms whether the underlying endpoint was alive at that moment - separating vendor outages from configuration bugs in one look.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Brand new - no track record yet; early-stage pricing and endpoint on a railway.app host.</li>
+<li>No track record in this catalog yet; the endpoint runs on the vendor's own host.</li>
 <li>Free tier caps at 5 endpoints; real fleets need Builder or Team.</li>
-<li>Price-integrity monitoring is labeled Phase 1 - expect coverage gaps.</li>
+<li>The published tool list is add-only for the watchlist - no unwatch or remove tool.</li>
 <li>No published self-host option; monitoring data lives on the vendor's endpoint.</li>
 </ul>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>
