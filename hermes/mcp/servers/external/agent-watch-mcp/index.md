@@ -7,45 +7,47 @@ added: 2026-09-09
 source: mcpservers.org
 relevance: ★★
 tags: [mcp-monitoring, uptime, latency-tracking, schema-drift, endpoint-health, observability, ai-operations, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-27"
 ---
 
 # Agent Watch MCP
 
-**Remote MCP server (Streamable HTTP)** - continuous monitoring for the endpoints your agents depend on: liveness, latency, schema drift, auth posture and price integrity for MCP and paid agent services. Free tier covers 5 endpoints, and a free probe API checks any endpoint before you pay.
+**Remote MCP server (Streamable HTTP) - continuous monitoring for the endpoints your agents depend on: liveness, latency, schema drift, auth posture and price integrity for MCP and paid agent services.** Free tier covers 5 endpoints, and the probe tool checks any endpoint before you pay.
 
 ```
-Server type: Remote (Streamable HTTP)
-Auth: watchlist tied to checkout email; probe is open
-Endpoint: https://agent-watch-api-production.up.railway.app/mcp/
-Tools: watchlist and probe operations for MCP endpoint health
-Pricing: Free 5 endpoints; Builder $19/mo (50); Team $99/mo (500 + API + alerts); Data API metered
+Server type: Remote (Streamable HTTP), protocol 2025-11-25
+Auth: probe and census are open; the watchlist is tied to the checkout email plus a watch token from the onboarding email
+Endpoint: https://aiagentscity.com/mcp/agent-watch/
+Tools: 8 - aw_health, aw_check_endpoint, aw_census, aw_list_monitored, aw_alerts, aw_watch, skills_list_tool, read_skill
+Pricing: Free 5 endpoints; Builder $19/mo (50); Team $99/mo (500)
 Category: DevOps
-Built by: entradox (sibling of Perimeter Watch and AgentLedger)
+Built by: AI Agent City (aiagentscity.com), the AgentLedger and Perimeter Watch product family
 ```
 
 ## Why This Matters for Operators
 
-Every production agent now leans on third-party MCP endpoints, and those endpoints fail silently: the vendor's own census found roughly two-thirds of registry-declared MCP endpoints do not answer, and an arXiv census found 47.9% of advertised x402 paid hosts dead. **Agent Watch is the monitoring layer that directory listings never had** - when an endpoint your agents pay for goes dark, drifts its schema, or starts charging differently than advertised, you get an alert instead of a failed workflow.
+Every production agent now leans on third-party MCP endpoints, and those endpoints fail silently: the vendor's own census of the official MCP registry finds 7,454 endpoints probed and 65.6% dead. **Agent Watch is the monitoring layer that directory listings never had** - when an endpoint your agents pay for goes dark, drifts its schema, or starts charging differently than advertised, you get an alert instead of a failed workflow.
 
-For buyers of agent services, the free probe is the due-diligence step before committing: POST any endpoint URL and get a liveness answer in seconds.
+For buyers of agent services, the free `aw_check_endpoint` probe is the due-diligence step before committing: hand it any endpoint URL and get a liveness verdict in seconds.
 
 ## Tools & Capabilities
 
-| Capability | What it checks |
+| Tool | What it checks |
 |---|---|
-| Liveness | MCP handshake + tool list |
-| Latency | p50/p95 response time |
-| Schema drift | Tool-list hash changes between probes |
-| Auth posture | RFC 9728 metadata presence |
-| Price integrity | 402 challenge vs advertised price (Phase 1) |
+| `aw_health` | API liveness and server version |
+| `aw_check_endpoint` | Real MCP initialize handshake: alive flag, tool count, p50/p95 latency, tool-schema hash, RFC 9728 auth metadata |
+| `aw_census` | Census of the official MCP registry: alive / dead / unknown counts and percentages |
+| `aw_list_monitored` | Every endpoint in the census with its registry name |
+| `aw_alerts` | Dead endpoints across the monitored registry (up to 500) |
+| `aw_watch` | Add endpoints to a personal watchlist - probed immediately, then every 6h; alerts on alive to dead transitions and tool-schema drift |
+| `skills_list_tool`, `read_skill` | List and read the product's agent skill files |
 
-REST equivalents are documented: POST /v1/probe for free checks and POST /v1/watch to add endpoints.
+Census states: alive = MCP initialize succeeded; dead = no answer; unknown = answered but auth-gated (401/403/402) or redirecting.
 
 ## Installation
 
 ```bash
-claude mcp add agent-watch --transport http https://agent-watch-api-production.up.railway.app/mcp/
+claude mcp add --transport http agent-watch https://aiagentscity.com/mcp/agent-watch/
 ```
 
 ## Configuration
@@ -55,19 +57,19 @@ claude mcp add agent-watch --transport http https://agent-watch-api-production.u
   "mcpServers": {
     "agent-watch": {
       "type": "http",
-      "url": "https://agent-watch-api-production.up.railway.app/mcp/"
+      "url": "https://aiagentscity.com/mcp/agent-watch/"
     }
   }
 }
 ```
 
-Watchlist endpoints are tied to the email from checkout; the probe endpoint works without auth.
+The endpoint answers without credentials for the probe, census and alert tools. `aw_watch` writes a watchlist tied to the email your subscription is under and requires the watch token issued at registration, delivered in the onboarding email.
 
 ## Business Relevance
 
 - **Operators running agent fleets** get one dashboard for every MCP endpoint in the stack instead of discovering failures from users.
 - **Teams buying paid agent services** verify liveness and price integrity before signing up, and keep verifying after.
-- **Platform builders** get the metered Data API to fold endpoint health into their own routers and marketplaces.
+- **Platform builders** get the census and probe data to fold endpoint health into their own routers and marketplaces.
 - **Security leads** see schema drift - an unexpected tool-list change is an early signal of a compromised or silently-updated endpoint.
 
 ## Integration with CorpusIQ
@@ -76,9 +78,9 @@ Agent Watch monitors the plumbing CorpusIQ runs on: as CorpusIQ's connector ecos
 
 ## Limitations
 
-- Brand new - no track record yet; early-stage pricing and endpoint on a railway.app host.
+- No track record in this catalog yet; the endpoint runs on the vendor's own host.
 - Free tier caps at 5 endpoints; real fleets need Builder or Team.
-- Price-integrity monitoring is labeled Phase 1 - expect coverage gaps.
+- The published tool list is add-only for the watchlist - no unwatch or remove tool.
 - No published self-host option; monitoring data lives on the vendor's endpoint.
 
 ## See Also

@@ -7,55 +7,91 @@ added: 2026-10-06
 source: "chatmcp/mcpso issue #4807 (Oct 6, 2026 midday sweep)"
 relevance: ★★★
 tags: [agency, project-management, crm, invoicing, cash-flow, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-27"
 ---
 
 # Agency Handy MCP
 
-**Remote MCP server (Streamable HTTP, workspace API key) or local stdio** - AgencyHandy is an agency management workspace, and its MCP connection lets an assistant brief you, assign work, investigate cash and delivery risk, and fill custom fields in plain language. Both connection paths - a local `npx agencyhandy-mcp@1` package or the hosted server at `mcp.agencyhandy.com` - use the same workspace API key and expose the same tools.
+**Hosted remote MCP server (Streamable HTTP) - AgencyHandy is an agency management workspace, and its MCP connection lets an assistant brief you, assign work, investigate cash and delivery risk, and fill custom fields in plain language.** Sign in with Agency Handy over OAuth 2.1, or send a workspace API key; the server is hosted by Agency Handy, so there is nothing to install.
 
 ```
-Server type: Remote (Streamable HTTP) or local (stdio)
-Auth: Workspace API key (Bearer; from Workspace Config -> API Key)
-Endpoint: https://mcp.agencyhandy.com/ (hosted) or npx -y agencyhandy-mcp@1 (local)
-Tools: Briefs, assignments, cash and delivery risk, custom fields, CRM actions
-Pricing: Included with AgencyHandy workspace
+Server type: Remote (Streamable HTTP), hosted by Agency Handy
+Auth: Sign in with Agency Handy (OAuth 2.1, PKCE) or workspace API key as Bearer
+Endpoint: https://mcp.agencyhandy.com/
+Tools: about 100, all prefixed ah_
+Pricing: part of the Agency Handy workspace; no separate MCP price published
 Built by: AgencyHandy (agencyhandy.com)
 Registry: com.agencyhandy/mcp
 ```
 
 ## Why This Matters for Operators
 
-Agencies run on the same four questions every morning: what is on fire, what is about to be paid, what is slipping, and who should fix it. AgencyHandy's MCP surface is built specifically for those - Monday pulses across cash overdue, stale proposals and slipping work; smart assignment that reads team capacity instead of picking the busiest person; churn watchlists that combine overdue invoices and quiet orders into a short, scored list.
+Agencies run on the same four questions every morning: what is on fire, what is about to be paid, what is slipping, and who should fix it. AgencyHandy's MCP surface is built specifically for those - a dashboard digest, cash risk on overdue and at-risk invoices, and a client churn-risk list that flags the accounts going quiet.
 
-The design stays honest about authority: the agent acts only with the workspace API key you generate, and it asks you to confirm when a name matches more than one person. Read-style investigation and write-style actions run through the same tools, so the operator can start read-only and grant actions as comfort grows.
+The design stays honest about authority: a connection runs with the permissions of the person who signed in, inside the one workspace they chose, and each connection can be removed from Agency Handy at any time. The Claude Code plugin asks for confirmation before tools that email clients or delete data.
 
 ## Tools & Capabilities
 
+About 100 tools, all prefixed `ah_`:
+
 | Area | What the agent can do |
 |---|---|
-| Cash and risk | Top clients by open AR with 30/60/90-day aging, churn-risk watchlists, next-best invoice to chase |
-| Proposals | Find stale or expiring proposals, summarize comments, say whether you or the client is blocking |
-| Delivery | Order health across tasks, tickets and files; find what is blocking delivery vs billing |
-| Assignment | Recommend owners by capacity and assign tickets and tasks, by name or skill |
-| CRM | Create leads and clients, set custom fields such as industry and estimated budget |
-| Records | Explain an invoice end-to-end, with amounts, aging, linked order and related invoices |
+| Read | Clients, leads, client companies, projects and their tasks, tickets, comments, time entries, invoices, proposals, orders, subscriptions, services, forms, custom fields, webhooks, chat |
+| Owner insights | `ah_dashboard_digest`, `ah_cash_risk` (overdue and at-risk invoices), `ah_client_churn_risk` |
+| Write | Create and update leads, clients, tasks, tickets, comments, invoices, proposals, orders and services; assign work and change status |
+| Send | `ah_invoice_send`, `ah_proposal_send` and `ah_client_invite` email your clients |
+
+Start a session with `ah_health` and read the `ah://full-context` resource for the data model.
 
 ## Installation
 
-Hosted (cloud agents - nothing to install):
+Hosted (any MCP client - nothing to install):
+
+```bash
+claude mcp add --transport http agencyhandy https://mcp.agencyhandy.com/
+```
+
+Then run `/mcp` in Claude Code and choose Authenticate. With an API key instead:
 
 ```bash
 claude mcp add --transport http agencyhandy https://mcp.agencyhandy.com/ --header "Authorization: Bearer YOUR_WORKSPACE_API_KEY"
 ```
 
-Local (Claude Desktop or Cursor, Node.js 20+):
+Claude (claude.ai and Desktop): Settings -> Connectors -> Add custom connector, URL `https://mcp.agencyhandy.com/`, then Connect and sign in. ChatGPT, in developer mode: Settings -> Apps & Connectors -> Create, URL as above, authentication OAuth.
 
-```bash
-npx -y agencyhandy-mcp@1
+Claude Code plugin (adds a usage skill and asks for confirmation before anything is sent to a client or deleted):
+
+```
+/plugin marketplace add AgencyHandy/claude-plugins
+/plugin install agencyhandy@agencyhandy
+```
+
+stdio-only clients (Cline and others) bridge to the same hosted endpoint with `mcp-remote`:
+
+```json
+{
+  "mcpServers": {
+    "agencyhandy": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.agencyhandy.com/"]
+    }
+  }
+}
 ```
 
 ## Configuration
+
+```json
+{
+  "mcpServers": {
+    "agencyhandy": {
+      "url": "https://mcp.agencyhandy.com/"
+    }
+  }
+}
+```
+
+The client opens the Agency Handy sign-in when it connects. Clients that cannot do OAuth send a workspace API key (Settings -> Workspace Config -> API Key) instead:
 
 ```json
 {
@@ -83,20 +119,20 @@ CorpusIQ reads the operator's business systems read-only - accounting, payments,
 
 ## Limitations
 
-- Requires an AgencyHandy workspace; the API key is scoped to one workspace.
-- Cloud path is read from the key - each user connects with their own key.
-- Confirm prompts are a feature, not a bug; write actions ask when a name is ambiguous.
+- Requires an AgencyHandy workspace; the connection is scoped to the one workspace you choose.
+- Hosted only - there is no local server to run; stdio-only clients connect through the `mcp-remote` bridge.
+- Tools that email clients or delete data change real customer data; the Claude Code plugin asks before those actions.
 - New listing: no track record in this catalog yet.
 
 ## FAQ
 
 ### Which connection should I use?
 
-Local (`npx agencyhandy-mcp@1`) when Claude Desktop or Cursor runs on your computer; hosted (`mcp.agencyhandy.com`) when the agent runs in the cloud, such as Cloudflare Workers, Vercel or n8n. Both expose the same tools and use the same workspace key.
+Add the hosted endpoint `https://mcp.agencyhandy.com/` to any MCP client and sign in with Agency Handy (OAuth 2.1). Clients that cannot do OAuth use a workspace API key as a Bearer header; stdio-only clients bridge to the endpoint with `mcp-remote`.
 
 ### What can it write?
 
-Leads, clients, custom fields and assignments - through the same API key your workspace issues, with confirmation when a person match is ambiguous.
+Leads, clients, tasks, tickets, comments, invoices, proposals, orders and services, plus assignments and status changes - under the connecting person's role permissions in that workspace.
 
 ### Does it see my invoices?
 

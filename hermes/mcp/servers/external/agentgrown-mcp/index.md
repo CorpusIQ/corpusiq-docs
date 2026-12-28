@@ -7,19 +7,19 @@ added: 2026-09-29
 source: "mcp.so server page (agentgrown.com)"
 relevance: ★★★
 tags: [seo, google-search-console, ga4, analytics, marketing, coding-agents, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-27"
 ---
 
 # AgentGrown MCP
 
-**Your site's own search and analytics data, in the agent that writes the code.** AgentGrown connects a site's Google Search Console and GA4 accounts to a coding agent over MCP, syncs both sources daily, and lets the agent query clicks, impressions, CTR, position, sessions and conversions by query and landing page.
+**Your site's own search and analytics data, in the agent that writes the code.** AgentGrown connects a site's Google Search Console and GA4 accounts to a coding agent over MCP, syncs both sources daily, and lets the agent query clicks, impressions, CTR, position, sessions and conversions - plus keyword demand, AI visibility and Domain Rating - by query and landing page.
 
 ```
 Server type: Remote (Streamable HTTP)
-Auth: Google sign-in
+Auth: Google sign-in; API key as bearer token for CI (agentgrown.com/keys)
 Endpoint: https://agentgrown.com/mcp
-Tools: Search Console queries, GA4 sessions and conversions, by query and landing page
-Pricing: pay as you go, $10 free credit to start, failed calls free
+Tools: 14 - seo_checkin, gsc_query, ga4_query, gsc_live, ga4_live, keyword_ideas, keyword_volume, keywords_for_site, ai_visibility, ai_visibility_prompts, ai_visibility_check, domain_rating, site_notes, list_sites
+Pricing: Launch $49/mo, Scale $149/mo, Agency $399/mo - each with a 7-day free trial
 Category: Analytics & BI
 Built by: AgentGrown (agentgrown.com)
 ```
@@ -32,22 +32,25 @@ For operators running content programs, that means the agent can see which pages
 
 ## Tools & Capabilities
 
-| Tool area | Purpose |
+| Tool | Purpose |
 |---|---|
-| Search Console reads | Clicks, impressions, CTR and position by query and landing page |
-| GA4 reads | Sessions and conversions for the same pages and queries |
-| Daily sync | Both sources refreshed every day for the agent's next session |
-| Site scoping | Each agent session is scoped to the sites you connected |
+| `seo_checkin` | First call of a session: 28-day property totals vs the prior 28 days, top queries and pages with deltas, biggest movers, GA4 organic sessions |
+| `gsc_query` / `ga4_query` | Flexible aggregates over stored rows (date, week, month, query, page; filters; period comparison) |
+| `gsc_live` / `ga4_live` | Passthrough to the Search Console API and GA4 runReport for dimensions not stored (country, device, search appearance, regex filters) |
+| `keyword_ideas` / `keyword_volume` / `keywords_for_site` | Keyword demand: search volume, CPC and competition for up to 20 seed topics, up to 1,000 exact keywords, or the keywords Google Ads associates with a domain |
+| `ai_visibility`, `ai_visibility_prompts`, `ai_visibility_check` | AI visibility report: how often ChatGPT, Perplexity, Gemini and Claude mention the brand, where it ranks, whether the site is cited; tracked prompts monthly, or asked now |
+| `domain_rating` | The site's Domain Rating (Ahrefs) and its weekly history |
+| `site_notes` / `list_sites` | Durable site facts returned in every check-in; sites on the account with data-through dates |
 
-Tool names are served from the endpoint; the table reflects the vendor's published capability set.
+MCP prompts also ship as workflows: `autopilot` (a scheduled run that picks the biggest opportunity, opens a pull request and records it), `checkin` and `striking-distance`, each also served as plain text at agentgrown.com/workflows/<name>.md.
 
 ## Installation
 
 ```bash
-claude mcp add agentgrown --transport http https://agentgrown.com/mcp
+claude mcp add --transport http agentgrown https://agentgrown.com/mcp
 ```
 
-Sign in with Google at agentgrown.com, connect your sites, and the daily sync starts. Setup docs live at agentgrown.com/docs.
+Sign in with Google at agentgrown.com, pick your sites, and the daily sync starts. Docs live at agentgrown.com/docs. For CI, create an API key at agentgrown.com/keys and send it as a bearer token.
 
 ## Configuration
 
@@ -77,17 +80,16 @@ For paid and organic comparison, combine AgentGrown organic data with the ad pla
 
 ## Limitations
 
-- Brand new listing, no track record yet
-- No public repository or published tool catalog
-- Google-only sources today, no Bing or alternative search data on the listing
+- Monthly plans only (Launch $49, Scale $149, Agency $399), each with a 7-day free trial
+- Search and analytics data is Google-only: Search Console and GA4, no Bing or other search engines
 - Data reads only; the agent cannot push changes back through GSC or GA4
-- Pay-as-you-go pricing means heavy query workloads accrue cost
+- AI visibility is tracked monthly, US/English
 
 ## FAQ
 
 ### What data does the agent actually get?
 
-Daily-synced Google Search Console clicks, impressions, CTR and position plus GA4 sessions and conversions, queryable by query and landing page.
+Daily-synced Google Search Console clicks, impressions, CTR and position plus GA4 organic sessions and engagement, keyword volume/CPC/competition, an AI visibility report and Ahrefs Domain Rating - queryable by query and landing page.
 
 ### Does it work with any coding agent?
 
@@ -95,7 +97,7 @@ The listing targets coding agents generally; any MCP client that can reach agent
 
 ### What does it cost?
 
-Pay as you go with no subscription. Every account starts with $10 of free credit with no card required, and failed calls are free.
+Launch $49, Scale $149 or Agency $399 a month, each with a 7-day free trial.
 
 ## See Also
 

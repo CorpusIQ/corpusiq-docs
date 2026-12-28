@@ -1,7 +1,7 @@
 ---
 title: Agentic Memory MCP - Persistent Memory for AI Agents
 description: "Setup and usage guide for Agentic Memory MCP - Persistent Memory for AI Agents. Part of the Hermes resource directory."
-last_updated: 2026-11-01
+last_updated: 2026-12-27
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/agentic-memory-mcp/"
 robots: "index,follow"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
@@ -11,33 +11,50 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 # Agentic Memory MCP - Persistent Memory for AI Agents
 
 **Priority:** MEDIUM | **Category:** Knowledge & Memory / Infrastructure  
-**Transport:** Remote SSE + stdio fallback | **Auth:** API key (Bearer)  
+**Transport:** Local stdio (`agmry mcp-serve`) or remote SSE (`mcp.agenticmemory.ai/sse`) | **Auth:** API key (Bearer, `amk_...`)  
 **Repository:** [jyswee/agenticmemory](https://github.com/jyswee/agenticmemory)  
 **Website:** https://agenticmemory.ai  
-**npm:** `agmry`  
-**Pricing:** 7-day free trial → $24.99/mo Pro  
+**npm:** `@agenticmemory/agmry` (CLI `agmry`)  
+**Pricing:** 7-day free trial → $24.99/mo Pro; $99/mo Enterprise base plus usage  
 **Discovered:** July 27, 2026 (chatmcp/mcpso #3295)
 
 ## What It Does for Operators
 
-Persistent memory for AI agents with ordered conversation history, key-value context, semantic search across sessions, and FIFO queues for agent-to-agent work handoff. Redis on the hot path (sub-ms reads) with durable storage behind it. Per-tenant isolation so an entire fleet of agents shares one memory space.
+Persistent memory for AI agents with ordered conversation history, key-value context, semantic search across sessions, and agent-to-agent work handoff across three memory tiers (short-term recall, searchable history, auto-summarised knowledge). Sub-millisecond reads claimed on the vendor site, with durable storage behind it and per-tenant isolation so an entire fleet of agents shares one memory space.
 
 **For operators running multi-agent workflows:** This is the shared memory layer that lets agents hand off work, share context, and maintain state across sessions without a custom database.
 
 ## Installation
 
 ```bash
-# Remote SSE (zero install):
-# Endpoint: https://mcp.agenticmemory.ai/sse
+# CLI install - the same package is the MCP stdio server
+npm install -g @agenticmemory/agmry
 
-# Local stdio:
-npx -y agmry mcp-serve
+# Full setup: agent instructions, MCP config (.mcp.json with --write), test commands
+agmry init --write
 
-# Quick signup (no browser, no card):
-npx agmry signup my-project
+# Agent signs itself up: returns a key (works once the card link it prints is
+# completed, $0 today, 7 days free) - no browser required
+agmry signup my-project --email you@company.com --local
 ```
 
 ## Claude Desktop / Hermes Config
+
+stdio (the setup shown in the vendor docs):
+
+```json
+{
+  "mcpServers": {
+    "agenticmemory": {
+      "type": "stdio",
+      "command": "agmry",
+      "args": ["mcp-serve"]
+    }
+  }
+}
+```
+
+Remote SSE (zero install, documented in the README):
 
 ```json
 {
@@ -53,19 +70,17 @@ npx agmry signup my-project
 }
 ```
 
-## Tools (17)
+## Tools (46)
 
-| Category | Tools | Description |
-|----------|-------|-------------|
-| Memory | `store`, `recall`, `search` | Persistent key-value + semantic search |
-| Context | `context_set`, `context_get`, `context_list` | Session-scoped context management |
-| History | `history_add`, `history_get`, `history_search` | Ordered conversation history |
-| Queue | `queue_push`, `queue_pop`, `queue_peek` | FIFO work handoff between agents |
-| Management | `create_space`, `list_spaces`, `bootstrap` | Tenant/space isolation |
+The docs list 46 tools; the named ones include `memory_store`, `memory_recall`, `memory_search`, `memory_bootstrap`, `context_set`, `context_get`, `entry_add`, `entries_list`, `spaces_list`, `spaces_create`, and more. List the live set from your own install:
+
+```bash
+echo '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | agmry mcp-serve
+```
 
 ## Operator Use Cases
 
-1. **Multi-agent orchestration:** Agent A processes leads → pushes qualified leads to queue → Agent B picks up and sends proposals. Shared memory ensures no double-handling
+1. **Multi-agent orchestration:** Agent A processes leads → stores or hands off context → Agent B picks up and sends proposals. Shared memory ensures no double-handling
 2. **Customer context persistence:** Support agent recalls full conversation history + preferences when a returning customer reaches out, regardless of which agent handled the previous interaction
 3. **Cross-session project state:** Operator's agent remembers project milestones, decisions, and action items across sessions without re-prompting
 4. **Agent fleet management:** All agents share one memory space with per-tenant isolation - update company info once, all agents immediately have it
@@ -73,11 +88,11 @@ npx agmry signup my-project
 
 ## CorpusIQ Angle
 
-**Infrastructure complement.** CorpusIQ's agent fleet (growth, support, dev, BD) could use Agentic Memory as the shared state layer - replacing session-DB workarounds with a purpose-built memory fabric. The queue system could formalize handoffs between agents (e.g., growth agent qualifies lead → BD agent receives via queue).
+**Infrastructure complement.** CorpusIQ's agent fleet (growth, support, dev, BD) could use Agentic Memory as the shared state layer - replacing session-DB workarounds with a purpose-built memory fabric. The queue and handoff tools could formalize handoffs between agents (e.g., growth agent qualifies lead → BD agent receives it).
 
 ## Limitations
 
-- $24.99/mo Pro after 7-day trial
+- $24.99/mo Pro after a 7-day trial ($0 due today); Enterprise is $99/mo base plus usage
 - Remote SSE depends on agenticmemory.ai uptime
-- New product (v1.8.0), may have growing pains
-- Queue system is FIFO only (no priority queues, dead-letter queues)
+- Young product: the site footer shows v1.7.91 while npm ships 1.21.0
+- Agentic Memory is a division of Tyga.Cloud Ltd
