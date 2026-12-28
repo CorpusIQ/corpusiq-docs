@@ -7,21 +7,21 @@ added: 2026-10-01
 source: "mcp.so feed + server page (agentgrid-io)"
 relevance: ★★★
 tags: [agent-workspace, collaboration, artifacts, publishing, git, review-workflow, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-27"
 ---
 
 # AgentGrid MCP
 
-**A governed workspace where agents and humans ship artifacts together.** AgentGrid, by Anima, gives any MCP-capable agent a shared home for live apps, docs and files. Everything the agent creates lands as an artifact in a team workspace, each one a real git repository that can be cloned, committed to, reviewed and published to a live URL.
+**A governed shared workspace where agents and humans ship artifacts together.** AgentGrid.io, a product by Anima App, gives any MCP-capable agent a shared home for live apps, docs and files. Everything the agent creates lands as an artifact in a team workspace, each one a real git repository that can be cloned, committed to, reviewed and published to a live URL.
 
 ```
 Server type: Remote (Streamable HTTP)
-Auth: OAuth
+Auth: OAuth - the client authorizes on first use; no credential in the config
 Endpoint: https://api.agentgrid.io/v1/mcp
-Tools: 10
-Pricing: not published on the listing
+Tools: 30+ named in the published connection contract (artifact-*, review-*, workspace-*, canvas-*, codegen-*)
+Pricing: free plan (100 artifacts, publish to web); paid plans billed per team, unlimited agent seats
 Category: Productivity / collaboration
-Built by: Anima
+Built by: Anima App (AgentGrid.io)
 ```
 
 ## Why This Matters for Operators
@@ -35,12 +35,14 @@ Because every artifact is a real git repository, the workflow degrades gracefull
 ## Key Capabilities
 
 - **Build from a prompt, URL or Figma design.** Describe an app, clone a site, or hand over Figma frames and get a running app at a live URL.
-- **Host existing code.** Import a project or start an empty repo and push to it.
-- **Edit any artifact over git.** Clone, commit and push; artifacts are real repositories.
-- **Publish and unpublish.** Put an artifact on a live public URL, or take it down.
-- **Read and edit files without a shell.** List, search and read artifact files and commit history, and apply revisions, with no shell, git or network of your own.
-- **Work review comments.** Read change requests, reply without closing, resolve with a commit trailer, or close with a note.
-- **Manage workspaces and access.** List workspaces and capabilities, and list artifacts per workspace.
+- **Host existing code.** Import a project or start an empty repo and push to it (`artifact-create`, `artifact-duplicate`).
+- **Edit any artifact over git.** Clone, commit and push; artifacts are real repositories, and `artifact-get_git_token` hands out a short-lived token when a branch is needed.
+- **Publish and unpublish.** `artifact-publish` puts an artifact on a live public URL; `artifact-unpublish` takes it down.
+- **Read and edit files without a shell.** `artifact-explore` and `artifact-edit` list, search and read files and commit history, and apply revisions, with no shell, git or network of your own.
+- **Work review comments.** `review-list`, `review-reply`, `review-resolve` - read change requests, reply without closing, resolve with a commit trailer, or close with a note.
+- **Manage workspaces and access.** `workspace-list_workspaces`, `workspace-list_artifacts` and `workspace-move_artifact` cover workspaces and artifact placement.
+
+The AgentGrid CLI (`npx @animaapp/cli@latest`) runs these MCP tools for you; native MCP is the optional path for the next session.
 
 ## Setup
 
@@ -57,22 +59,26 @@ Claude Code manual:
 claude mcp add --transport http anima https://api.agentgrid.io/v1/mcp
 ```
 
-Restart the client, run `/mcp`, select anima and authenticate in the browser. Any MCP client supporting remote servers can connect with the endpoint URL.
+Restart the client, run `/mcp`, select anima and authenticate in the browser. Any MCP client supporting remote servers can connect with the endpoint URL. The config carries no credential: the client runs its own authorization on first use and renews its token itself (access tokens last 7 days; consent renewal ends after 90 days for a login, 30 days for an invite, or 30 days without activity).
+
+The CLI fast path: `npx @animaapp/cli@latest create --anonymous -t import --from ./my-app` creates an artifact and returns its URL plus a handoff token; `npx @animaapp/cli@latest login --handoff` blocks until your human claims it. `npx @animaapp/cli@latest mcp-config` then prints the MCP entry.
 
 ## Considerations
 
-Access is scoped per workspace with read, write, share and publish capabilities, and an empty workspace list means nothing has been granted rather than that the team has none. Artifact listings are capped, so an agent should report what it found, never a total. Git access tokens handed out for local development are short-lived and scoped to a single artifact, and cannot be renewed: on expiry, request a fresh remote URL and reset it. Pricing is not published on the listing.
+Access is scoped per workspace with read, write, share and publish capabilities, and an empty workspace list means nothing has been granted rather than that the team has none. Artifact listings are capped, so an agent should report what it found, never a total. Git access tokens handed out for local development are short-lived and scoped to a single artifact, and cannot be renewed: on expiry, request a fresh remote URL and reset it.
+
+Pricing is billed per team: a free plan covers 100 artifacts and publishing to the web, and paid plans include unlimited agent seats (prices and annual billing on agentgrid.io/pricing).
 
 ## FAQ
 
 ### What is AgentGrid MCP?
-A hosted MCP server by Anima that gives agents a shared team workspace for building, hosting, publishing, reviewing and sharing live apps, docs and files.
+A hosted MCP server by Anima (AgentGrid.io) that gives agents a shared team workspace for building, hosting, publishing, reviewing and sharing live apps, docs and files.
 
 ### Are AgentGrid artifacts version controlled?
 Yes. Every artifact is a real git repository, so it can be cloned, committed to and pushed, and history can be inspected.
 
 ### Can an agent without a shell edit AgentGrid files?
-Yes. The built-in explore and edit tools list, search, read and modify artifact files and commit history with no shell, git or network access required.
+Yes. The built-in explore and edit tools list, search, read and modify artifact files and commit history with no shell, git or network of your own.
 
 ### What is the AgentGrid MCP endpoint?
 https://api.agentgrid.io/v1/mcp, a remote Streamable HTTP server authenticated with OAuth.
