@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-27"
+last_updated: "2026-12-28"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 27, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 28, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 28, 2026 - Night (146 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the **21:00 MST** evening capture (**04:01Z**). `/sitemap.xml` names **24** maps and **22** are server-bearing (twenty shards, priority and remote), all answered **200**. `servers/20` filled from **151** to **297** for **146 additions and 0 removals** (union **38,296** against **38,150**), **137** of them stamped in the same **00:36:30Z** to **00:43:00Z** band the evening pass recorded; raw shard rows **53,503** against 53,354. **0** feed cards in or out; **18** queue filings **#10898-#10915**.
+
+- [Neuramance Verify MCP - US Federal Compliance Receipts](/hermes/mcp/servers/external/neuramance-verify-mcp/) - **five read-only US federal verification tools over OFAC and BIS lists, HHS OIG LEIE and NPI, SEC XBRL, FDA and the Federal Register, each with a SHA-256 receipt.** Measured: keyless `initialize` **200** on **2024-11-05** as `neuramance-verify` **1.0.0**, **5** tools; sanctions EXACT_MATCH 1.0 on GAZPROMBANK JOINT STOCK COMPANY and PUBLIC JOINT STOCK COMPANY SEVERSTAL but CLEAR 0.0 on the short names; OIG LEIE **84,316** exclusions matching the downloaded file; AAPL FY2026 10-K **VERIFIED_BALANCED** (assets 404,548,000,000.00); FDA tool paid per call; registry `com.neuramance.verify/compliance` 1.0.1.
+- [GulfTender Radar MCP - UAE and GCC Tender Go/No-Go](/hermes/mcp/servers/external/gulftender-radar-mcp/) - **MIT local stdio server: an RTA notice parses to AED 2,400,000 with a 72,000 bond, USD 1,770,000 converts to 6,500,325 AED, and a go/no-go verdict returns against bid-bond facility and ICV status.** Measured: cloned and driven over stdio with node 22 and `--experimental-strip-types`, `initialize` **200** as `wolfpack-gulftender-radar-mcp` **1.0.0**, **3** tools; verdicts STRONG_GO 88, CONDITIONAL_GO 78, NO_GO_BID_BOND_LIMIT 25, NO_GO_ICV_MISSING 35; `list_live_mena_procurement_notices` returned `items: []` (World Bank WDS filter returns total 0); countdown anchored to a hard-coded 2026-12-28T12:00+04:00.
+
+**Also held, with the shelf named.** **146 additions, all in `servers/20`**: the tail of the same 00-hour wave - 117 single-segment and 29 owner/repo, 137 stamped 00:36:30Z to 00:43:00Z - fleet lines for the pen-160-workers-dev ten (EU compliance shelf), the sparrowplugins five (filing-deadline shelf), the thirteen French Amazon-affiliate comparison sites (affiliate-comparison shelf), the bowmark-ai-sites five, the apify-com four, alpenglow-ai-products two, cyanbaol two and rbreen983 two; twelve traced to a prior disposition; four fresh reads (3dbuilds-org 3D generator, dialfar 401, fama-plugin SEO shelf, liongpu/rook browser shelf). **18 queue filings, 16 held**: Laenuraha (consumer-lending shelf), OpenZebra (construction and CAD shelf), Agent Web Toolkit (web-reader shelf), EveryNurseJob (jobs shelf, NursingJobs.Now), Apitory Skill Finder (skills directory shelf), CISA KEV Catalog scraper (Apify actor shelf), Outfia twice (media-generation shelf, 401 with OAuth metadata), Align (developer-tooling shelf), Claufari (browser-automation shelf), OpenBuild Website Templates (website-template shelf), LAMBDAR Studio (media-generation shelf, 401 WWW-Authenticate), Bonnie Codes (developer-tooling shelf, 401), Rodinia (all-in-one aggregator shelf, 401), AGNTBUY Japan (cost-comparison shelf), Listlis (productivity and notes shelf, 401 with OAuth metadata).
 
 ## 🆕 December 27, 2026 - Evening (398 Directory Additions, 2 Removed, 14 Feed Cards, 4 Guides)
 
