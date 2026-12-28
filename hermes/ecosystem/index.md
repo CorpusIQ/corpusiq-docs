@@ -17260,10 +17260,10 @@ Community wiki with deployment patterns and configuration recipes. Crowd-sourced
 | Categories | 18 |
 | Official Nous Research repos | 11 |
 | Community awesome lists | 36 |
-| UI/Dashboard projects | 170 |
+| UI/Dashboard projects | 171 |
 | Memory systems | 146 |
 | MCP integrations | 399 |
-| Skill collections & plugins | 371 |
+| Skill collections & plugins | 373 |
 | Tools & utilities | 257 |
 | Research/benchmark projects | 17 |
 | Deployment & infra projects | 70 |
@@ -17333,7 +17333,7 @@ This directory is maintained by [CorpusIQ](https://corpusiq.io). New resources a
 - Skills and plugins
 - Language-specific resources
 
-> **📊 Ecosystem Stats:** 1796 repos · 18 categories · 1M+ community stars · 371 skill collections · 399 MCP integrations · 35 domain applications
+> **📊 Ecosystem Stats:** 1796 repos · 18 categories · 1M+ community stars · 373 skill collections · 399 MCP integrations · 35 domain applications
 
 ---
 
