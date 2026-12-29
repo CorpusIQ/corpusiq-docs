@@ -15227,7 +15227,7 @@
 <p>Pick one install method, then authenticate:</p>
 <div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>MeltFlexDevs/skills
 gh<span class="w"> </span>skill<span class="w"> </span>install<span class="w"> </span>MeltFlexDevs/skills
-<span class="nb">export</span><span class="w"> </span><span class="nv">MELTFLEX_API_KEY</span><span class="o">=</span><span class="s2">"mf_sk_xxxxxxxxxxxx"</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">MELTFLEX_API_KEY</span><span class="o">=</span><span class="s2">&quot;mf_sk_xxxxxxxxxxxx&quot;</span>
 </code></pre></div>
 <p>Inside Claude Code, use <code>/plugin marketplace add MeltFlexDevs/skills</code> then <code>/plugin install meltflex@meltflex</code>. The universal fallback is a setup script: <code>git clone --depth 1 https://github.com/MeltFlexDevs/skills.git</code>, then <code>cd skills</code> and run <code>./setup</code>. Agents that prefer tool calls can run the meltflex-mcp server (npm, stdio) with command <code>npx</code> and args <code>-y meltflex-mcp</code>; for Claude Code, the README's mcp add command is <code>claude mcp add meltflex</code> pointing at <code>npx -y meltflex-mcp</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
