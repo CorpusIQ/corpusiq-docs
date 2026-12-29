@@ -3,7 +3,7 @@ title: "AI Localization Agent MCP - Integration Guide"
 description: "Connect AI agents to l10n.dev's localization platform. Stop wasting AI tokens on translation workflows."
 category: mcp
 tags: [mcp-server, localization, translation, i18n, l10n-dev]
-last_updated: 2026-11-01
+last_updated: 2026-12-29
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-localization-agent/"
 robots: "index,follow"
 
@@ -12,7 +12,7 @@ robots: "index,follow"
 # AI Localization Agent MCP - Integration Guide
 
 **Provider:** l10n.dev
-**GitHub:** 3 stars
+**GitHub:** 4 stars
 **Category:** AI & Agents - Localization
 **Listing:** mcp.so (July 13, 2026)
 
@@ -29,17 +29,20 @@ The AI Localization Agent MCP server connects AI agents to l10n.dev's localizati
 ## Installation
 
 ```bash
-npx -y @l10n-dev/mcp-server
+npx -y ai-l10n-mcp
 ```
+
+Requires an API key from l10n.dev/ws/keys (new accounts get a 3-day trial with 10,000 characters), passed as `L10N_API_KEY` or stored once with the `l10n_set_api_key` tool.
 
 Or add to your MCP client configuration:
 
 ```json
 {
   "mcpServers": {
-    "ai-localization-agent": {
+    "l10n": {
       "command": "npx",
-      "args": ["-y", "@l10n-dev/mcp-server"]
+      "args": ["-y", "ai-l10n-mcp"],
+      "env": { "L10N_API_KEY": "your-api-key-here" }
     }
   }
 }
@@ -47,10 +50,13 @@ Or add to your MCP client configuration:
 
 ## Available Tools
 
-*Details to be confirmed from the l10n.dev documentation. The mcp.so listing indicates:*
-- Localization task submission
-- Translation retrieval
-- Language pair management
+The server ships 16 tools, all prefixed `l10n_`, in three groups:
+
+- **Translation:** `l10n_translate_file` (format-safe translation to one or more languages, incremental mode, optional glossary generation) and `l10n_detect_project_structure`
+- **Linguistic instructions:** `l10n_list_instructions`, `l10n_create_instruction`, `l10n_update_instruction`, `l10n_delete_instruction`
+- **Glossary and account:** `l10n_list_glossaries`, `l10n_get_glossary`, `l10n_create_glossary`, `l10n_update_glossary`, `l10n_delete_glossary`, `l10n_add_glossary_entry`, `l10n_delete_glossary_entry`, `l10n_get_balance`, `l10n_set_api_key`, `l10n_get_api_key_status`
+
+It also ships two prompts, `l10n_project_setup` and `l10n_setup_automation`, and covers 165 languages with JSON, JSONC, Flutter ARB, YAML, PO and XLIFF formats validated server-side.
 
 ## Use Cases
 
@@ -64,4 +70,4 @@ CorpusIQ provides business data connectors (QuickBooks, Shopify, Stripe, etc.). 
 
 ## Status
 
-⚠️ **New listing (July 13, 2026)** - early-stage MCP server. Monitor GitHub for activity and documentation updates before production deployment.
+⚠️ **New listing (July 13, 2026)** - the npm package is at v1.3.0 and the upstream repo was active through December 2026. Needs a paid l10n.dev plan after the 3-day trial.

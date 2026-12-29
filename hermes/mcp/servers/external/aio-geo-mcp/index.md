@@ -7,18 +7,18 @@ added: 2026-08-15
 source: mcpservers.org
 relevance: ★★★
 tags: [geo, aeo, ai-search, ai-visibility, seo-audit, llms-txt, agent-skills, self-hosted]
-last_updated: "2026-11-01"
+last_updated: "2026-12-29"
 ---
 
 # AIO.GEO MCP
 
-**MCP server (stdio, self-hosted via npx)** - AIO.GEO is a structural AI Search Readiness platform: it audits what AI engines can see of your site, dry-runs fixes, rescores, and doctors the gaps. The positioning is explicitly anti-vanity-metrics - "we do not sell LLM rankings; nobody can measure them honestly. We sell what can be measured: structure, accessibility, and receipts to prove it."
+**MCP server (stdio via npx, or hosted over Streamable HTTP)** - AIO.GEO is a structural AI Search Readiness platform: it audits what AI engines can see of your site, dry-runs fixes, rescores, and reports the gaps. The positioning is explicitly anti-vanity-metrics - "we do not sell LLM rankings; nobody can measure them honestly. We sell what can be measured: structure, accessibility, and receipts to prove it."
 
 ```
-Server type: Self-hosted (stdio via npx)
-Auth: None published for the MCP server
-Endpoint: npx -y @aio-geo/mcp-server (local)
-Tools: audit, dry-run fixes, rescore, doctor
+Server type: Self-hosted (stdio via npx) or hosted (Streamable HTTP)
+Auth: None for the public audit surface
+Endpoint: npx -y @aio-geo/mcp-server (local) or https://www.aiogeoprotocol.com/mcp
+Tools: 6 - audit_url, list_fixes, apply_fix, rescore_url, check_health, get_brief
 Pricing: Free CLI + MCP; hosted API at aiogeoprotocol.com
 Category: SEO / GEO (Generative Engine Optimization)
 Built by: AIO.GEO (aiogeoprotocol.com)
@@ -34,16 +34,20 @@ AI answer engines decide what to cite from machine-readable structure - llms.txt
 
 | Tool | Purpose |
 |---|---|
-| `audit` | Structural audit of what AI engines can see - run via MCP, CLI (`npx @aio-geo/cli@0.3.4 audit example.com`), or the public API |
-| `dry-run fixes` | Simulate remediation before applying it to the live site |
-| `rescore` | Re-measure after fixes, with a machine-readable record of the delta |
-| `doctor` | Diagnose specific blockers (accessibility, schema, llms.txt coverage) |
+| `audit_url` | Structural audit of what AI engines can see - run via MCP, CLI (`npx @aio-geo/cli@0.3.4 audit example.com`), or the public API |
+| `list_fixes` | Dry-run structural fix pack (robots, schema, anchors) for a domain; no files are written |
+| `apply_fix` | Generate a fix pack; public calls stay dry-run unless run with `dryRun: false` on a keyed plan |
+| `rescore_url` | Re-measure after fixes with the same engine as `audit_url` |
+| `check_health` | Environment and API health - never returns secrets |
+| `get_brief` | Executive structural brief: score, top gaps and a shareable brief path |
 
 ## Installation
 
 ```bash
-# MCP server
-npx -y @aio-geo/mcp-server
+# MCP server (stdio)
+npx -y @aio-geo/mcp-server@0.3.7
+# or connect the hosted streamable-http endpoint
+claude mcp add --transport http aio-geo https://www.aiogeoprotocol.com/mcp
 # CLI audit
 npx @aio-geo/cli@0.3.4 audit example.com
 ```
@@ -79,7 +83,7 @@ AIO.GEO is the natural companion to CorpusIQ's own SEO/AEO/GEO stack. The Corpus
 ## Limitations
 
 - Brand new listing - no long track record yet
-- stdio/local server - the hosted API is the commercial product, and it is separate from the MCP surface
+- Hosted endpoint is streamable-http (`https://www.aiogeoprotocol.com/mcp`); stdio via npx remains for local use
 - Scope is structural AI readiness - it will not tell you why humans convert
 - No LLM rankings by design - if your team needs ranking numbers, pair with Semrush or Ahrefs connectors
 - Fixes are dry-run by default; applying them to production is still your pipeline's job

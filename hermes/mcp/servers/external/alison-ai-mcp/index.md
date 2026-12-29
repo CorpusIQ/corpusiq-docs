@@ -7,19 +7,19 @@ added: 2026-08-13
 source: mcpservers.org
 relevance: ★★★
 tags: [ad-analytics, creative-intelligence, marketing, competitive-intelligence, kpi, oauth, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-29"
 ---
 
 # Alison AI MCP
 
-**Remote MCP server (Streamable HTTP, OAuth 2.1) for Alison AI's Evo - creative intelligence from your ad accounts inside any MCP client.** Point Claude Code, Claude, Cursor, or Codex at Evo and it reads the creative-performance warehouse directly: spend and KPIs, creative tags, competitor intelligence sourced from SensorTower and Pathmatics, and creative previews. The surface is the same analytics engine Evo's own analyst agent runs on. Read-only by design - 14 tools, no write path, no SQL to author.
+**Remote MCP server (Streamable HTTP, OAuth 2.1) for Alison AI's Evo - creative intelligence from your ad accounts inside any MCP client.** Point Claude Code, Claude, Cursor, or Codex at Evo and it reads the creative-performance warehouse directly: spend and KPIs, creative tags, competitor intelligence sourced from SensorTower and Pathmatics, creative previews, and pre-launch Preflight scores. The surface is the same analytics engine Evo's own analyst agent runs on. Read-only apart from `run_preflight`, which starts a Preflight scoring run - 17 tools, no SQL to author.
 
 ```
 Server type: Remote (Streamable HTTP)
 Auth: OAuth 2.1 PKCE + RFC 7591 dynamic client registration (one browser sign-in)
 Endpoint: https://evo.alison.ai/mcp
-Tools: 14 (13 analytics + creative previews)
-Pricing: Included with Evo product access (alison.ai)
+Tools: 17 (13 analytics + creative previews + 3 Preflight)
+Pricing: Works with an existing Alison.ai account (book a demo if not a client)
 Category: Marketing Analytics
 Built by: Alison AI (alison.ai)
 ```
@@ -46,8 +46,11 @@ The creative-performance question - "which creative is actually driving the spen
 | `run_recipe` | Run a pre-composed analysis from the recipe catalog in one call (tag pairs, KPI trend, top performers, annotation coverage, banded uplift) |
 | `list_competition_metrics` | SensorTower / Pathmatics measures and dimensions |
 | `discover_competition_filters` | Distinct competition values: country, OS, ad type, competitor name |
-| `run_competition_report` | Query competitor creatives and share of voice |
+| `run_competition_report` | Query competitor creatives and presence |
 | `get_creative` | Public thumbnail / preview URLs for creative ids you already hold (batch up to 25 per call) |
+| `list_preflight_runs` | Your completed Preflight runs (creatives scored before launch), newest first, paged |
+| `get_preflight_run` | One run per creative x network: scores, detected features and tags, suggested edits |
+| `run_preflight` | Score up to 5 new creatives from public links, or through an upload page it returns |
 
 Report rows carry creative ids, not images - pass the ids from `run_report`, `run_recipe`, or `run_competition_report` into one batched `get_creative` call to see the creatives.
 
@@ -57,7 +60,7 @@ Report rows carry creative ids, not images - pass the ids from `run_report`, `ru
 claude mcp add --transport http evo https://evo.alison.ai/mcp
 ```
 
-Then run `/mcp`, pick `evo`, and authenticate - the browser opens on the Evo sign-in page, you choose a product and approve, and the client keeps the token it is handed. Pre-approving every tool is safe: all 14 are read-only and none spends model budget.
+Then run `/mcp`, pick `evo`, and authenticate - the browser opens on the Evo sign-in page, you choose a product and approve, and the client keeps the token it is handed. Pre-approving the 16 read tools is safe and none spends model budget; keep `run_preflight` on a per-call prompt because it starts a scoring run.
 
 ## Configuration
 
@@ -91,7 +94,7 @@ The composed workflow: CorpusIQ resolves "what did we spend and what did it retu
 ## Limitations
 
 - Brand new listing - no track record yet (Aug 13, 2026)
-- Requires an Evo (alison.ai) product account; the MCP is not a standalone subscription
+- Requires an Alison.ai account (existing login works; non-clients book a demo); the MCP is not a standalone subscription
 - Read-only: no campaign edits, no budget changes through this surface
 - Commercial platform - no self-host option
 - Browser OAuth flow per client; multiple clients mean multiple approvals to manage

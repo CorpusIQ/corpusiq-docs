@@ -3,7 +3,7 @@ title: "akta.pro MCP - Integration Guide"
 description: "Private company intelligence MCP - company search, structured profiles, news monitoring, and alternative signals (headcount, traffic, reviews) for AI agents."
 category: mcp
 tags: [mcp-server, company-intelligence, market-research, business-intelligence, due-diligence, hermes-agent]
-last_updated: 2026-11-01
+last_updated: 2026-12-29
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp/"
 robots: "index,follow"
 
@@ -62,15 +62,19 @@ claude mcp add --transport http akta-pro https://mcp.akta.pro/mcp \
 
 ## Key Tools
 
-| Category | Capability | Description |
-|----------|-----------|-------------|
-| **Company Search** | Natural language and structured search | Find companies by name, industry, location, size, funding stage |
-| **Company Profiles** | Structured data retrieval | Company overview, founding date, HQ, employee count, funding history, business model |
-| **News Monitoring** | Real-time and historical news | Recent developments, press mentions, product launches, leadership changes |
-| **Alternative Signals** | Headcount trends | Employee growth/decline trends (LinkedIn-derived) |
-| | Web traffic estimates | Monthly visits, traffic sources, engagement metrics |
-| | Review data | Aggregate review scores and sentiment from Glassdoor, G2, Trustpilot |
-| **Competitive Landscape** | Industry positioning | Competitive set, market category, differentiation signals |
+Seventeen synchronous tools, all read-only data lookups billed in credits:
+
+| Category | Tool | Description |
+|----------|------|-------------|
+| **Resolve first (free)** | `company_search`, `industry_search` | Resolve a name, website or topic to Akta identifiers and industry codes |
+| **Account** | `account_status` | Your plan tier and remaining credit balance |
+| **Filters** | `list_filters`, `get_filter_values` | Valid filter fields and allowed values for list generation |
+| **Company Profiles** | `company_data`, `company_data_concise` | Structured profile as Markdown (sections billed individually) or a condensed JSON overview |
+| **News Monitoring** | `news_signals`, `news_detail`, `news_types` | News with sentiment and AI summaries, full article bodies, and the 77-code news taxonomy |
+| **List Generation** | `generate_company_list` | Targeted company lists from structured filters or a natural language query |
+| **Alternative Signals** | `headcount_trends`, `website_traffic`, `employee_reviews`, `product_reviews`, `job_posts`, `social_posts` | Headcount, traffic, review sentiment, open roles and social posts |
+
+Funding detail and M&A sections need a Starter, Build, Growth or Enterprise plan; they are left out of the response on pay-as-you-go.
 
 ## Example Usage
 
@@ -94,7 +98,7 @@ The agent evaluates headcount trends (growing? shrinking?), recent news sentimen
 
 ## Pricing
 
-akta.pro requires a subscription. Check [akta.pro](https://akta.pro) for current plans. Published by Wokelo AI - the platform also offers AI-powered due diligence reports.
+Usage-based credits, from free: Pay as you go is free forever with 50 credits a month at $0.06 per credit, Starter is $49 a month for 1,000 credits, Build $249 for 5,000, Growth $799 for 20,000, and Enterprise from $2,000 a month. Call `account_status` to check your tier and remaining balance. Check [akta.pro/pricing](https://akta.pro/pricing) for current plans. Published by Wokelo AI - the platform also offers AI-powered due diligence reports.
 
 ## Repository & Resources
 
@@ -102,7 +106,7 @@ akta.pro requires a subscription. Check [akta.pro](https://akta.pro) for current
 |----------|-----|
 | **GitHub** | [github.com/akta-pro/akta.pro-mcp](https://github.com/akta-pro/akta.pro-mcp) |
 | **Website** | [akta.pro](https://akta.pro) |
-| **Docs** | [docs.akta.pro](https://docs.akta.pro/) |
+| **Docs** | [docs.akta.pro](https://docs.akta.pro/) (MCP setup: docs.akta.pro/docs/developer-tools/mcp/setup) |
 | **Publisher** | [wokelo.ai](https://wokelo.ai) |
 | **MCP Endpoint** | `https://mcp.akta.pro/mcp` |
 
@@ -112,6 +116,6 @@ akta.pro consolidates company research that normally requires 5+ separate tools 
 
 **Strengths:** Consolidates multiple company intelligence sources, alternative signals (headcount, traffic, reviews) beyond basic firmographics, OAuth + API key auth, backed by Wokelo AI (established due diligence platform), remote HTTP (no install).
 
-**Limitations:** Requires paid subscription, data freshness depends on provider refresh cycles, alternative signals are estimates (not primary source data), GitHub repo is a listing only (server runs remotely).
+**Limitations:** Usage-based credits with a free 50-credit monthly tier (paid plans from $49), data freshness depends on provider refresh cycles, alternative signals are estimates (not primary source data), GitHub repo is a listing only (server runs remotely).
 
 **Best for:** Operators conducting vendor due diligence, partnership evaluation, competitive landscape analysis, or investment research who want company intelligence integrated into their AI agent workflows.
