@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 28, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 29, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 29, 2026 - Night (0 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the **21:00 MST** evening capture (**04:01Z**). `/sitemap.xml` names **24** maps and **22** are server-bearing (twenty shards, priority and remote), all answered **200**, and all **24** files came back **cmp-identical** to the 04:01Z capture: the twenty shards hold **54,062** raw `<loc>` rows (plus priority **266** over **34** keys and remote **15** over **15** keys), every per-shard distinct count held (servers/20 **859**), and the union reads **38,873** keys against **38,873** = **0 additions, 0 removals**. **50,837** `lastmod` rows over **36,501** distinct stamps, **0** rows at or after the 04:01Z cutoff, newest 2026-12-29T03:24:21.000Z. The feed is flat card-for-card (37 anchors over 37 distinct slugs, 30 stamps, 0 in, 0 out). The queue ran **#10949-#10969**, 21 filings.
+
+- [PubBias MCP - Unpublished Clinical Trial Denominator Audit](/hermes/mcp/servers/external/pubbias-mcp/) - **keyless audit of unpublished NIH trial denominators over 36 benchmark interventions: the registered-to-disclosed funnel, a bias-adjusted survival score, and DOI and PMID reverse checks.** Measured: keyless `initialize` **200** as `pubbias-clinical-denominator-mcp` **1.2.0** on **2025-06-18**, **6** tools; creatine score **74.45/100** with **204** registered trials, **138** auditable, **72** disclosed, **38** overdue and **1,467** ghost participants (16.41%); NCT04664361 tier CONFIRMED_GHOST; PMID 36482258 resolved one VERIFIED_PRIMARY_RESULT and one THIRD_PARTY_REJECTED_MENTION; registry `com.pubbias/mcp` **1.2.0**, snapshot 2026-12-25.
+- [DocketGrade MCP - FDA Warning Letters and Supplement Claims](/hermes/mcp/servers/external/docketgrade-mcp/) - **keyless FDA warning-letter claim matching, Title 21 CFR text and NIH PMC clinical evidence, each quote behind a SHA-256 anchor; $0 sandbox of 3 ingredients and 3 facilities.** Measured: keyless `initialize` **200** as `docketgrade-mcp` **0.2.0** on **2025-06-18**, **7** tools; **83** matching warning-letter quotes on a cure claim (Orphic Nutrition MARCS-CMS 612470), 21 CFR 101.93 text up to date as of 2026-12-10, berberine **13** studies, Nutra Valley LLC alias Muscle Feast with MARCS-CMS 627030; registry `com.docketgrade/mcp` **0.2.0**.
+
+**Also held, with the shelf named.** **19 queue filings** (#10949-#10969): agentest (agent-evaluation shelf), Octobooks (accounting and bookkeeping shelf), CiteCheck (AI-visibility shelf, saturated), JEV Router (model-routing shelf), Primetra (directory-analytics shelf), Kim Doosi Agent Commerce (agent-commerce shelf), Yila Academic (academic-literature shelf), turbo-mac-use (computer-use shelf), Mirror Copilot for Android (Android and adb shelf), Acquill Australian Tax and New Zealand Tax (Acquill fleet, catalogued with the Canadian guide), VALUERIVER x402 (x402 shelf), Wandesk Cloud Desktop (office-suite shelf), ChatAPI WeChat (messaging shelf), 96Claw (x402 and API-aggregator shelf), AI-SEO llms.txt Auditor (GEO-audit and Apify actor shelves), YouTube Outlier Finder (ShortsMonkey owns the YouTube outlier shelf), Pozoo Sourcing (sourcing shelf), PageFacet (page-reader shelf).
 
 ## 🆕 December 28, 2026 - Evening (563 Directory Additions, 1 Removed, 0 Feed Cards, 5 Guides)
 
