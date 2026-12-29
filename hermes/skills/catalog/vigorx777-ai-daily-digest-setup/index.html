@@ -15225,8 +15225,8 @@
 <p>The whole tool is a single zero-dependency TypeScript file that runs on Bun, so it needs no npm install. A five-step pipeline (RSS fetch, time filter, AI scoring and classification, AI summary and translation, trend summary) produces a digest with top reads, a category breakdown and macro trend notes.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README carries no <code>npx skills add</code> line; <code>npx skills add vigorx777/ai-daily-digest</code> is the skills.sh listing command. As an OpenCode skill, run <code>/digest</code> in the agent for an interactive guided flow, or run the script directly:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">GEMINI_API_KEY</span><span class="o">=</span><span class="s2">"your-key"</span>
-<span class="nb">export</span><span class="w"> </span><span class="nv">OPENAI_API_KEY</span><span class="o">=</span><span class="s2">"your-openai-compatible-key"</span><span class="w">  </span><span class="c1"># optional fallback</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">GEMINI_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-key&quot;</span>
+<span class="nb">export</span><span class="w"> </span><span class="nv">OPENAI_API_KEY</span><span class="o">=</span><span class="s2">&quot;your-openai-compatible-key&quot;</span><span class="w">  </span><span class="c1"># optional fallback</span>
 npx<span class="w"> </span>-y<span class="w"> </span>bun<span class="w"> </span>scripts/digest.ts<span class="w"> </span>--hours<span class="w"> </span><span class="m">48</span><span class="w"> </span>--top-n<span class="w"> </span><span class="m">15</span><span class="w"> </span>--lang<span class="w"> </span>zh<span class="w"> </span>--output<span class="w"> </span>./digest.md
 </code></pre></div>
 <p>Configuration is saved to <code>~/.hn-daily-digest/config.json</code> after the first run.</p>
