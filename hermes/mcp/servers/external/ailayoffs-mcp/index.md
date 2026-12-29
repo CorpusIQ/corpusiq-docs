@@ -7,19 +7,19 @@ added: 2026-09-28
 source: "mcpservers.org server page (ailayoffs.org)"
 relevance: ★★
 tags: [job-market, layoffs, labor-data, datasets, research, data-analytics, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-29"
 ---
 
 # AI Layoffs MCP
 
-**An open, source-cited register of AI-attributed layoffs an agent can query.** The AI Layoffs Index publishes a live 0-100 AI job-loss index, its component signals and a register of 111 source-cited layoff events as open data. The MCP server exposes the whole dataset to AI assistants, no account, no API key, CORS-enabled.
+**An open, source-cited register of AI-attributed layoffs an agent can query.** The AI Layoffs Index publishes a live 0-100 AI job-loss index, its component signals and a register of 465 source-cited layoff events as open data. The MCP server exposes the whole dataset to AI assistants, no account, no API key, CORS-enabled.
 
 ```
 Server type: Remote (Streamable HTTP)
 Auth: none, open data
-Endpoint: https://ailayoffs.org/mcp
-Tools: index and components, event register, signals, history
-Pricing: free, open data
+Endpoint: https://ailayoffs.org/mcp (also https://ailayoffs.org/api/mcp)
+Tools: 17 - index, event register, WARN notices, severance tools, feeds
+Pricing: free, open data (paid CSV and API Data Pass from $99/mo)
 Category: Data & Analytics / Labor Market
 Built by: AI Layoffs (ailayoffs.org, built on Founden.ai)
 ```
@@ -28,17 +28,17 @@ Built by: AI Layoffs (ailayoffs.org, built on Founden.ai)
 
 Labor-market pressure is a leading indicator for every business decision operators face: hiring cost, pricing power, buyer budgets, category demand. The AI Layoffs Index turns that into a queryable number set with methodology you can inspect, and because every event is source-cited, the agent can pull the underlying evidence instead of asserting a headline.
 
-For operators the honest framing matters: this is a neutral observatory built only on free and open data, methodology v1.28, not a vendor selling a narrative.
+For operators the honest framing matters: this is a neutral observatory built only on free and open data, methodology v1.36, not a vendor selling a narrative.
 
 ## Tools & Capabilities
 
 | Tool area | Purpose |
 |---|---|
-| Live index | The 0-100 AI job-loss index and its band |
-| Components | The three component signals with their inputs |
-| Event register | 111 source-cited AI-attributed layoff events |
-| History | Reconstructed index history for trend work |
-| Raw data | JSON index endpoint plus CSV register download |
+| Live index | `get_ai_layoffs_index` - the 0-100 AI job-loss index, its band and components |
+| Event register | `search_ai_layoff_events`, `get_company_ai_layoffs`, `count_ai_job_losses` over 465 source-cited events |
+| US WARN notices | `search_warn_notices`, `get_upcoming_layoffs`, `plan_layoff_notice` |
+| Severance and recovery | `calculate_severance_runway`, `get_layoff_recovery_guide`, `get_2027_workforce_impact` |
+| Feeds and lists | `query_earnings_watch`, `query_recruiting_feed`, `query_revops_feed`, `explore_layoff_sectors`, `match_hiring_map`, `search_layoffs_by_job_title`, `check_company_list` |
 
 The REST endpoints are published at ailayoffs.org/api/index and /api/register.csv; the MCP tools expose the same data to assistants.
 

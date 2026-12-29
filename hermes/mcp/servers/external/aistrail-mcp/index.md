@@ -7,7 +7,7 @@ added: 2026-10-21
 source: "mcpservers.org /all page 1 (card aistrail-com-docs-mcp)"
 relevance: ★★★
 tags: [maritime, ais, vessel-tracking, port-calls, sanctions-screening, supply-chain, trade-compliance, remote-mcp]
-last_updated: "2026-11-01"
+last_updated: "2026-12-29"
 ---
 
 # AIS Trail MCP
@@ -17,8 +17,8 @@ last_updated: "2026-11-01"
 ```
 Server type: Remote (Streamable HTTP, stateless, one JSON response per POST)
 Endpoint: https://api.aistrail.com/mcp
-Auth: none for 6 live tools; an API key (Authorization: Bearer) for the 5 archive tools
-Live check: unauthenticated POST initialize returned HTTP 200 (serverInfo aistrail-ais 1.5.1) and tools/list returned 11 tools
+Auth: none for 6 live tools; an API key (Authorization: Bearer) for the 6 archive tools
+Live check: unauthenticated POST initialize returned HTTP 200 (serverInfo aistrail-ais 1.7.0) and tools/list returned 12 tools
 Protocol versions accepted: 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26
 Vendor: AIS Trail (aistrail.com)
 ```
@@ -31,11 +31,13 @@ AIS Trail serves the same data through the assistant, with the licence and sourc
 
 ## What It Actually Does
 
-Eleven read-only tools, split by authentication rather than by topic.
+Twelve read-only tools, split by authentication rather than by topic.
 
 Keyless, from the same live picture as the free public map: `search_vessels` finds ships by name, MMSI or IMO and returns live ships first with ships out of range carrying their last known position for up to seven days; `get_vessel` returns identity, flag, estimated deadweight and size class, last position, speed, course, heading, navigational status, destination and ETA; `vessels_in_area` lists ships heard in the last hour inside a box of up to 5 degrees per side, largest first, with an optional ship type; `vessels_near` does a radius search up to 50 nautical miles around a point or another ship; `find_port` resolves a port from the World Port Index and UN/LOCODE with the `port_id` the archive tools need; `data_status` reports how many ships are live, how far back each source's archive reaches, and whether the service is degraded.
 
-Keyed, from the archive: `vessel_track` returns where a ship has been between two times, at raw resolution up to 24 hours, one minute up to 7 days and one hour up to 366 days, capped at 200 points per call; `vessel_port_calls` lists a ship's port calls with arrival, departure, draught, cargo estimate and a `sanctions` field; `port_calls` lists the ships that called at one port over up to 366 days; `vessel_events` returns computed events including stops, identity changes, gaps and encounters over up to 31 days; `lookup_vessels` returns archive records for up to 20 ships at once with the sanctions lists that name each IMO number, with programmes and dates.
+Keyed, from the archive: `vessel_track` returns where a ship has been between two times, at raw resolution up to 24 hours, one minute up to 7 days and one hour up to 366 days, capped at 200 points per call; `vessel_port_calls` lists a ship's port calls with arrival, departure, draught, cargo estimate and a `sanctions` field; `port_calls` lists the ships that called at one port over up to 366 days; `expected_arrivals` lists ships not yet arrived at a Finnish port from the port's own records (estimated arrival and departure, berth; Pro and Business plans); `vessel_events` returns computed events including stops, identity changes, gaps and encounters over up to 31 days; `lookup_vessels` returns archive records for up to 20 ships at once with the sanctions lists that name each IMO number, with programmes and dates.
+
+History depth follows the plan: up to 12 months on paid plans and up to 24 months on Business where a source's archive reaches back that far.
 
 Sanctions screening is the field that changes the use case. Port call and event rows carry the codes of the lists that name the ship's IMO, so an agent can flag a counterparty's vessel rather than describing it.
 
@@ -54,7 +56,7 @@ Create a key at app.aistrail.com/signup. The vendor recommends a separate key pe
 
 ## Limits Worth Knowing
 
-Tool calls are limited to 10 per second per IP without a key and 20 per second per account with one. Bodies over 64 KB are rejected with 413, requests carrying an `Origin` header get 403, and JSON-RPC batches are not supported. Track requests cost 1 credit per vessel day. Private vessels, meaning pleasure craft, sailing vessels and Class B transponders without a valid IMO, are never listed individually on any plan; area and nearby results only count them.
+Tool calls are limited to 10 per second per IP without a key and 20 per second per account with one. Bodies over 64 KB are rejected with 413, requests carrying an `Origin` header get 403, and JSON-RPC batches are accepted only from 2025-03-26 clients (at most 20 messages each). Track requests cost 1 credit per vessel day. Private vessels, meaning pleasure craft, sailing vessels and Class B transponders without a valid IMO, are never listed individually on any plan; area and nearby results only count them.
 
 ## Pricing
 
