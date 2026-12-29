@@ -107,8 +107,8 @@
     "description": "AIS Trail answers ship questions from broadcast AIS data: live positions, port calls, tracks and sanctions flags by IMO, keyless for the live tools.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aistrail-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AIS Trail MCP - Live Vessel Positions and Port Calls", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aistrail-mcp", "image": "https://www.corpusiq.io/og?title=AIS%20Trail%20MCP%20-%20Live%20Vessel%20Positions%20and%20Port%20Calls&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aistrail-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AIS Trail answers ship questions from broadcast AIS data: live positions, port calls, tracks and sanctions flags by IMO, keyless for the live tools.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AIS Trail MCP - Live Vessel Positions and Port Calls", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aistrail-mcp", "image": "https://www.corpusiq.io/og?title=AIS%20Trail%20MCP%20-%20Live%20Vessel%20Positions%20and%20Port%20Calls&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aistrail-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "AIS Trail answers ship questions from broadcast AIS data: live positions, port calls, tracks and sanctions flags by IMO, keyless for the live tools.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AIS Trail MCP - Live Vessel Positions and Port Calls", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aistrail-mcp"}]}</script>
 </head>
   
@@ -15237,8 +15237,8 @@
 <p><strong>Shipping questions usually need a maritime data subscription to answer. AIS Trail answers them from what vessels actually broadcast, and the live tools answer without a key.</strong></p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP, stateless, one JSON response per POST)
 Endpoint: https://api.aistrail.com/mcp
-Auth: none for 6 live tools; an API key (Authorization: Bearer) for the 5 archive tools
-Live check: unauthenticated POST initialize returned HTTP 200 (serverInfo aistrail-ais 1.5.1) and tools/list returned 11 tools
+Auth: none for 6 live tools; an API key (Authorization: Bearer) for the 6 archive tools
+Live check: unauthenticated POST initialize returned HTTP 200 (serverInfo aistrail-ais 1.7.0) and tools/list returned 12 tools
 Protocol versions accepted: 2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26
 Vendor: AIS Trail (aistrail.com)
 </code></pre></div>
@@ -15246,9 +15246,10 @@ Vendor: AIS Trail (aistrail.com)
 <p>Any business that buys, sells, insures or finances physical goods eventually asks a question about a specific ship: where it is, whether it called at a sanctioned port, whether the arrival date in the spreadsheet is still true. Answering it from public sources means reading a live map and retyping what you see, and answering it properly means a per-seat maritime data subscription that costs more than the question.</p>
 <p>AIS Trail serves the same data through the assistant, with the licence and source attribution attached to each answer. Positions are never interpolated and suspicious jumps are flagged rather than smoothed, which matters when the record may end up in a compliance file or an insurance claim.</p>
 <h2 id="what-it-actually-does">What It Actually Does<a class="headerlink" href="#what-it-actually-does" title="Anchor link to this section">&para;</a></h2>
-<p>Eleven read-only tools, split by authentication rather than by topic.</p>
+<p>Twelve read-only tools, split by authentication rather than by topic.</p>
 <p>Keyless, from the same live picture as the free public map: <code>search_vessels</code> finds ships by name, MMSI or IMO and returns live ships first with ships out of range carrying their last known position for up to seven days; <code>get_vessel</code> returns identity, flag, estimated deadweight and size class, last position, speed, course, heading, navigational status, destination and ETA; <code>vessels_in_area</code> lists ships heard in the last hour inside a box of up to 5 degrees per side, largest first, with an optional ship type; <code>vessels_near</code> does a radius search up to 50 nautical miles around a point or another ship; <code>find_port</code> resolves a port from the World Port Index and UN/LOCODE with the <code>port_id</code> the archive tools need; <code>data_status</code> reports how many ships are live, how far back each source's archive reaches, and whether the service is degraded.</p>
-<p>Keyed, from the archive: <code>vessel_track</code> returns where a ship has been between two times, at raw resolution up to 24 hours, one minute up to 7 days and one hour up to 366 days, capped at 200 points per call; <code>vessel_port_calls</code> lists a ship's port calls with arrival, departure, draught, cargo estimate and a <code>sanctions</code> field; <code>port_calls</code> lists the ships that called at one port over up to 366 days; <code>vessel_events</code> returns computed events including stops, identity changes, gaps and encounters over up to 31 days; <code>lookup_vessels</code> returns archive records for up to 20 ships at once with the sanctions lists that name each IMO number, with programmes and dates.</p>
+<p>Keyed, from the archive: <code>vessel_track</code> returns where a ship has been between two times, at raw resolution up to 24 hours, one minute up to 7 days and one hour up to 366 days, capped at 200 points per call; <code>vessel_port_calls</code> lists a ship's port calls with arrival, departure, draught, cargo estimate and a <code>sanctions</code> field; <code>port_calls</code> lists the ships that called at one port over up to 366 days; <code>expected_arrivals</code> lists ships not yet arrived at a Finnish port from the port's own records (estimated arrival and departure, berth; Pro and Business plans); <code>vessel_events</code> returns computed events including stops, identity changes, gaps and encounters over up to 31 days; <code>lookup_vessels</code> returns archive records for up to 20 ships at once with the sanctions lists that name each IMO number, with programmes and dates.</p>
+<p>History depth follows the plan: up to 12 months on paid plans and up to 24 months on Business where a source's archive reaches back that far.</p>
 <p>Sanctions screening is the field that changes the use case. Port call and event rows carry the codes of the lists that name the ship's IMO, so an agent can flag a counterparty's vessel rather than describing it.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># keyless live tools only</span>
@@ -15260,7 +15261,7 @@ claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>Create a key at app.aistrail.com/signup. The vendor recommends a separate key per client because hosted gateways such as Smithery pass the key through.</p>
 <h2 id="limits-worth-knowing">Limits Worth Knowing<a class="headerlink" href="#limits-worth-knowing" title="Anchor link to this section">&para;</a></h2>
-<p>Tool calls are limited to 10 per second per IP without a key and 20 per second per account with one. Bodies over 64 KB are rejected with 413, requests carrying an <code>Origin</code> header get 403, and JSON-RPC batches are not supported. Track requests cost 1 credit per vessel day. Private vessels, meaning pleasure craft, sailing vessels and Class B transponders without a valid IMO, are never listed individually on any plan; area and nearby results only count them.</p>
+<p>Tool calls are limited to 10 per second per IP without a key and 20 per second per account with one. Bodies over 64 KB are rejected with 413, requests carrying an <code>Origin</code> header get 403, and JSON-RPC batches are accepted only from 2025-03-26 clients (at most 20 messages each). Track requests cost 1 credit per vessel day. Private vessels, meaning pleasure craft, sailing vessels and Class B transponders without a valid IMO, are never listed individually on any plan; area and nearby results only count them.</p>
 <h2 id="pricing">Pricing<a class="headerlink" href="#pricing" title="Anchor link to this section">&para;</a></h2>
 <p>Free at $0 with 500 credits a month and no card. Starter $29 a month or $290 a year for 15,000 credits, 12 months of history and boxes up to 2 degrees, with no live data and a 24 hour delay. Pro $129 a month or $1,290 a year for 60,000 credits, live positions and a WebSocket stream. Business $249 a month with live data, boxes up to 10 degrees and the highest credit allowance.</p>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>

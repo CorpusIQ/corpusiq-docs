@@ -107,8 +107,8 @@
     "description": "Let AI agents manage your digital footprints - bookmarks, reading history, and knowledge trails. Chinese (AI \u8db3\u8ff9) + English.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-footprints-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ai-footprints-mcp - Agent-First Bookmark & Knowledge", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-footprints-mcp", "image": "https://www.corpusiq.io/og?title=ai-footprints-mcp%20-%20Agent-First%20Bookmark%20%26%20Knowledge&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-footprints-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Let AI agents manage your digital footprints - bookmarks, reading history, and knowledge trails. Chinese (AI 足迹) + English.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ai-footprints-mcp - Agent-First Bookmark & Knowledge", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-footprints-mcp", "image": "https://www.corpusiq.io/og?title=ai-footprints-mcp%20-%20Agent-First%20Bookmark%20%26%20Knowledge&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-footprints-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Let AI agents manage your digital footprints - bookmarks, reading history, and knowledge trails. Chinese (AI 足迹) + English.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "ai-footprints-mcp - Agent-First Bookmark & Knowledge", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/ai-footprints-mcp"}]}</script>
 </head>
   
@@ -15162,14 +15162,18 @@
 
 
 <h1 id="ai-footprints-mcp-agent-first-bookmark-manager">ai-footprints-mcp - Agent-First Bookmark Manager<a class="headerlink" href="#ai-footprints-mcp-agent-first-bookmark-manager" title="Anchor link to this section">&para;</a></h1>
-<p><strong>AI 足迹 (AI Footprints) MCP Server</strong> - let your AI agents manage your digital footprints: bookmarks, reading history, knowledge trails, and web discoveries. Bilingual (Chinese + English).</p>
+<p><strong>AI 足迹 (AI Footprints) MCP Server</strong>, published as <strong>URL Manager MCP</strong> (<code>Piccolo123/url-manager-mcp</code>, PyPI <code>url-manager-mcp</code> v1.0.2) - 21 tools for saving, organizing, searching and sharing web links as footprints, with categories, tags, full-text search, batch edits and shared team categories. Bilingual (Chinese + English).</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>ai-footprints-mcp
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>url-manager-mcp<span class="w">   </span><span class="c1"># or: pip install url-manager-mcp</span>
 </code></pre></div>
 <h2 id="config">Config<a class="headerlink" href="#config" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;ai-footprints&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;ai-footprints-mcp&quot;</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="nt">&quot;url-manager&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;uvx&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;url-manager-mcp&quot;</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;FOOTPRINTS_ENDPOINT&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://ai.ocean94.com&quot;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -15183,23 +15187,32 @@
 </thead>
 <tbody>
 <tr>
-<td><code>save_bookmark</code></td>
-<td>Save a URL with tags and notes</td>
+<td><code>add_footprint</code></td>
+<td>Save a link with title, notes, category ids and tags</td>
 </tr>
 <tr>
 <td><code>search_footprints</code></td>
-<td>Search your bookmark/knowledge library</td>
+<td>Full-text search across titles, descriptions and URLs</td>
 </tr>
 <tr>
-<td><code>get_reading_list</code></td>
-<td>Retrieve unread items by priority</td>
+<td><code>list_footprints</code></td>
+<td>List saved footprints by category</td>
 </tr>
 <tr>
-<td><code>export_trail</code></td>
-<td>Export your knowledge trail for review</td>
+<td><code>create_shared_category</code></td>
+<td>Shared category (cocreate or read-only subscribe) with invite links</td>
+</tr>
+<tr>
+<td><code>agent_register</code></td>
+<td>Create the account on first use; the token is auto-applied</td>
+</tr>
+<tr>
+<td><code>agent_magic_link</code></td>
+<td>Generate a 30-day card-view link for the collection</td>
 </tr>
 </tbody>
 </table>
+<p>No API key: the agent registers itself on first use (<code>agent_register</code>, once only) and stores the token.</p>
 <h2 id="operator-use-cases">Operator Use Cases<a class="headerlink" href="#operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Research-heavy operators: let your AI agent save and organize discoveries</li>

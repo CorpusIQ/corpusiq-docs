@@ -107,8 +107,8 @@
     "description": "Private company intelligence MCP - company search, structured profiles, news monitoring, and alternative signals (headcount, traffic, reviews) for AI agents.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "akta.pro MCP - Integration Guide", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp", "image": "https://www.corpusiq.io/og?title=akta.pro%20MCP%20-%20Integration%20Guide&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Private company intelligence MCP - company search, structured profiles, news monitoring, and alternative signals (headcount, traffic, reviews) for AI agents.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "akta.pro MCP - Integration Guide", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp", "image": "https://www.corpusiq.io/og?title=akta.pro%20MCP%20-%20Integration%20Guide&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Private company intelligence MCP - company search, structured profiles, news monitoring, and alternative signals (headcount, traffic, reviews) for AI agents.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "akta.pro MCP - Integration Guide", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/akta-pro-mcp"}]}</script>
 </head>
   
@@ -15341,52 +15341,54 @@
 <span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;x-api-key: your_api_key_here&quot;</span>
 </code></pre></div>
 <h2 id="key-tools">Key Tools<a class="headerlink" href="#key-tools" title="Anchor link to this section">&para;</a></h2>
+<p>Seventeen synchronous tools, all read-only data lookups billed in credits:</p>
 <table>
 <thead>
 <tr>
 <th>Category</th>
-<th>Capability</th>
+<th>Tool</th>
 <th>Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Company Search</strong></td>
-<td>Natural language and structured search</td>
-<td>Find companies by name, industry, location, size, funding stage</td>
+<td><strong>Resolve first (free)</strong></td>
+<td><code>company_search</code>, <code>industry_search</code></td>
+<td>Resolve a name, website or topic to Akta identifiers and industry codes</td>
+</tr>
+<tr>
+<td><strong>Account</strong></td>
+<td><code>account_status</code></td>
+<td>Your plan tier and remaining credit balance</td>
+</tr>
+<tr>
+<td><strong>Filters</strong></td>
+<td><code>list_filters</code>, <code>get_filter_values</code></td>
+<td>Valid filter fields and allowed values for list generation</td>
 </tr>
 <tr>
 <td><strong>Company Profiles</strong></td>
-<td>Structured data retrieval</td>
-<td>Company overview, founding date, HQ, employee count, funding history, business model</td>
+<td><code>company_data</code>, <code>company_data_concise</code></td>
+<td>Structured profile as Markdown (sections billed individually) or a condensed JSON overview</td>
 </tr>
 <tr>
 <td><strong>News Monitoring</strong></td>
-<td>Real-time and historical news</td>
-<td>Recent developments, press mentions, product launches, leadership changes</td>
+<td><code>news_signals</code>, <code>news_detail</code>, <code>news_types</code></td>
+<td>News with sentiment and AI summaries, full article bodies, and the 77-code news taxonomy</td>
+</tr>
+<tr>
+<td><strong>List Generation</strong></td>
+<td><code>generate_company_list</code></td>
+<td>Targeted company lists from structured filters or a natural language query</td>
 </tr>
 <tr>
 <td><strong>Alternative Signals</strong></td>
-<td>Headcount trends</td>
-<td>Employee growth/decline trends (LinkedIn-derived)</td>
-</tr>
-<tr>
-<td></td>
-<td>Web traffic estimates</td>
-<td>Monthly visits, traffic sources, engagement metrics</td>
-</tr>
-<tr>
-<td></td>
-<td>Review data</td>
-<td>Aggregate review scores and sentiment from Glassdoor, G2, Trustpilot</td>
-</tr>
-<tr>
-<td><strong>Competitive Landscape</strong></td>
-<td>Industry positioning</td>
-<td>Competitive set, market category, differentiation signals</td>
+<td><code>headcount_trends</code>, <code>website_traffic</code>, <code>employee_reviews</code>, <code>product_reviews</code>, <code>job_posts</code>, <code>social_posts</code></td>
+<td>Headcount, traffic, review sentiment, open roles and social posts</td>
 </tr>
 </tbody>
 </table>
+<p>Funding detail and M&amp;A sections need a Starter, Build, Growth or Enterprise plan; they are left out of the response on pay-as-you-go.</p>
 <h2 id="example-usage">Example Usage<a class="headerlink" href="#example-usage" title="Anchor link to this section">&para;</a></h2>
 <h3 id="due-diligence-on-a-vendor">Due Diligence on a Vendor<a class="headerlink" href="#due-diligence-on-a-vendor" title="Anchor link to this section">&para;</a></h3>
 <p>Ask your agent: <em>"Give me a full profile on VendorX - headcount, funding, recent news, and any red flags."</em></p>
@@ -15398,7 +15400,7 @@
 <p>Ask your agent: <em>"Is PartnerCo stable enough for an enterprise integration partnership? Check their size, growth signals, and recent news."</em></p>
 <p>The agent evaluates headcount trends (growing? shrinking?), recent news sentiment, and funding recency to assess stability.</p>
 <h2 id="pricing">Pricing<a class="headerlink" href="#pricing" title="Anchor link to this section">&para;</a></h2>
-<p>akta.pro requires a subscription. Check <a href="https://akta.pro">akta.pro</a> for current plans. Published by Wokelo AI - the platform also offers AI-powered due diligence reports.</p>
+<p>Usage-based credits, from free: Pay as you go is free forever with 50 credits a month at $0.06 per credit, Starter is $49 a month for 1,000 credits, Build $249 for 5,000, Growth $799 for 20,000, and Enterprise from $2,000 a month. Call <code>account_status</code> to check your tier and remaining balance. Check <a href="https://akta.pro/pricing">akta.pro/pricing</a> for current plans. Published by Wokelo AI - the platform also offers AI-powered due diligence reports.</p>
 <h2 id="repository-resources">Repository &amp; Resources<a class="headerlink" href="#repository-resources" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -15418,7 +15420,7 @@
 </tr>
 <tr>
 <td><strong>Docs</strong></td>
-<td><a href="https://docs.akta.pro/">docs.akta.pro</a></td>
+<td><a href="https://docs.akta.pro/">docs.akta.pro</a> (MCP setup: docs.akta.pro/docs/developer-tools/mcp/setup)</td>
 </tr>
 <tr>
 <td><strong>Publisher</strong></td>
@@ -15433,7 +15435,7 @@
 <h2 id="verdict-strong-for-due-diligence-market-research">Verdict: ★★ - Strong for Due Diligence &amp; Market Research<a class="headerlink" href="#verdict-strong-for-due-diligence-market-research" title="Anchor link to this section">&para;</a></h2>
 <p>akta.pro consolidates company research that normally requires 5+ separate tools into a single MCP connection. The alternative signals (headcount trends, traffic, reviews) provide a more complete picture than traditional company databases that only show firmographic data. Published by Wokelo AI, a company with existing due diligence expertise, which adds credibility.</p>
 <p><strong>Strengths:</strong> Consolidates multiple company intelligence sources, alternative signals (headcount, traffic, reviews) beyond basic firmographics, OAuth + API key auth, backed by Wokelo AI (established due diligence platform), remote HTTP (no install).</p>
-<p><strong>Limitations:</strong> Requires paid subscription, data freshness depends on provider refresh cycles, alternative signals are estimates (not primary source data), GitHub repo is a listing only (server runs remotely).</p>
+<p><strong>Limitations:</strong> Usage-based credits with a free 50-credit monthly tier (paid plans from $49), data freshness depends on provider refresh cycles, alternative signals are estimates (not primary source data), GitHub repo is a listing only (server runs remotely).</p>
 <p><strong>Best for:</strong> Operators conducting vendor due diligence, partnership evaluation, competitive landscape analysis, or investment research who want company intelligence integrated into their AI agent workflows.</p>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ is the connector layer that lets AI assistants read the systems a business

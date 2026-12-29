@@ -107,8 +107,8 @@
     "description": "Read creative-performance analytics from your ad accounts - spend, KPIs, creative tags, and competitor intelligence - inside any MCP client",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/alison-ai-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Alison AI MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/alison-ai-mcp", "image": "https://www.corpusiq.io/og?title=Alison%20AI%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/alison-ai-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Read creative-performance analytics from your ad accounts - spend, KPIs, creative tags, and competitor intelligence - inside any MCP client", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Alison AI MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/alison-ai-mcp", "image": "https://www.corpusiq.io/og?title=Alison%20AI%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/alison-ai-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Read creative-performance analytics from your ad accounts - spend, KPIs, creative tags, and competitor intelligence - inside any MCP client", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Alison AI MCP - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/alison-ai-mcp"}]}</script>
 </head>
   
@@ -15195,12 +15195,12 @@
 
 
 <h1 id="alison-ai-mcp">Alison AI MCP<a class="headerlink" href="#alison-ai-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>Remote MCP server (Streamable HTTP, OAuth 2.1) for Alison AI's Evo - creative intelligence from your ad accounts inside any MCP client.</strong> Point Claude Code, Claude, Cursor, or Codex at Evo and it reads the creative-performance warehouse directly: spend and KPIs, creative tags, competitor intelligence sourced from SensorTower and Pathmatics, and creative previews. The surface is the same analytics engine Evo's own analyst agent runs on. Read-only by design - 14 tools, no write path, no SQL to author.</p>
+<p><strong>Remote MCP server (Streamable HTTP, OAuth 2.1) for Alison AI's Evo - creative intelligence from your ad accounts inside any MCP client.</strong> Point Claude Code, Claude, Cursor, or Codex at Evo and it reads the creative-performance warehouse directly: spend and KPIs, creative tags, competitor intelligence sourced from SensorTower and Pathmatics, creative previews, and pre-launch Preflight scores. The surface is the same analytics engine Evo's own analyst agent runs on. Read-only apart from <code>run_preflight</code>, which starts a Preflight scoring run - 17 tools, no SQL to author.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Auth: OAuth 2.1 PKCE + RFC 7591 dynamic client registration (one browser sign-in)
 Endpoint: https://evo.alison.ai/mcp
-Tools: 14 (13 analytics + creative previews)
-Pricing: Included with Evo product access (alison.ai)
+Tools: 17 (13 analytics + creative previews + 3 Preflight)
+Pricing: Works with an existing Alison.ai account (book a demo if not a client)
 Category: Marketing Analytics
 Built by: Alison AI (alison.ai)
 </code></pre></div>
@@ -15266,11 +15266,23 @@ Built by: Alison AI (alison.ai)
 </tr>
 <tr>
 <td><code>run_competition_report</code></td>
-<td>Query competitor creatives and share of voice</td>
+<td>Query competitor creatives and presence</td>
 </tr>
 <tr>
 <td><code>get_creative</code></td>
 <td>Public thumbnail / preview URLs for creative ids you already hold (batch up to 25 per call)</td>
+</tr>
+<tr>
+<td><code>list_preflight_runs</code></td>
+<td>Your completed Preflight runs (creatives scored before launch), newest first, paged</td>
+</tr>
+<tr>
+<td><code>get_preflight_run</code></td>
+<td>One run per creative x network: scores, detected features and tags, suggested edits</td>
+</tr>
+<tr>
+<td><code>run_preflight</code></td>
+<td>Score up to 5 new creatives from public links, or through an upload page it returns</td>
 </tr>
 </tbody>
 </table>
@@ -15278,7 +15290,7 @@ Built by: Alison AI (alison.ai)
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>evo<span class="w"> </span>https://evo.alison.ai/mcp
 </code></pre></div>
-<p>Then run <code>/mcp</code>, pick <code>evo</code>, and authenticate - the browser opens on the Evo sign-in page, you choose a product and approve, and the client keeps the token it is handed. Pre-approving every tool is safe: all 14 are read-only and none spends model budget.</p>
+<p>Then run <code>/mcp</code>, pick <code>evo</code>, and authenticate - the browser opens on the Evo sign-in page, you choose a product and approve, and the client keeps the token it is handed. Pre-approving the 16 read tools is safe and none spends model budget; keep <code>run_preflight</code> on a per-call prompt because it starts a scoring run.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -15304,7 +15316,7 @@ Built by: Alison AI (alison.ai)
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Brand new listing - no track record yet (Aug 13, 2026)</li>
-<li>Requires an Evo (alison.ai) product account; the MCP is not a standalone subscription</li>
+<li>Requires an Alison.ai account (existing login works; non-clients book a demo); the MCP is not a standalone subscription</li>
 <li>Read-only: no campaign edits, no budget changes through this surface</li>
 <li>Commercial platform - no self-host option</li>
 <li>Browser OAuth flow per client; multiple clients mean multiple approvals to manage</li>

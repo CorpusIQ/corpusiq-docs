@@ -107,8 +107,8 @@
     "description": "Structural AI search readiness over MCP - audit how AI engines see your site, dry-run fixes, rescore, and doctor.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aio-geo-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AIO.GEO MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aio-geo-mcp", "image": "https://www.corpusiq.io/og?title=AIO.GEO%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aio-geo-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Structural AI search readiness over MCP - audit how AI engines see your site, dry-run fixes, rescore, and doctor.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AIO.GEO MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aio-geo-mcp", "image": "https://www.corpusiq.io/og?title=AIO.GEO%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aio-geo-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Structural AI search readiness over MCP - audit how AI engines see your site, dry-run fixes, rescore, and doctor.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AIO.GEO MCP - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aio-geo-mcp"}]}</script>
 </head>
   
@@ -15195,11 +15195,11 @@
 
 
 <h1 id="aiogeo-mcp">AIO.GEO MCP<a class="headerlink" href="#aiogeo-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>MCP server (stdio, self-hosted via npx)</strong> - AIO.GEO is a structural AI Search Readiness platform: it audits what AI engines can see of your site, dry-runs fixes, rescores, and doctors the gaps. The positioning is explicitly anti-vanity-metrics - "we do not sell LLM rankings; nobody can measure them honestly. We sell what can be measured: structure, accessibility, and receipts to prove it."</p>
-<div class="highlight"><pre><span></span><code>Server type: Self-hosted (stdio via npx)
-Auth: None published for the MCP server
-Endpoint: npx -y @aio-geo/mcp-server (local)
-Tools: audit, dry-run fixes, rescore, doctor
+<p><strong>MCP server (stdio via npx, or hosted over Streamable HTTP)</strong> - AIO.GEO is a structural AI Search Readiness platform: it audits what AI engines can see of your site, dry-runs fixes, rescores, and reports the gaps. The positioning is explicitly anti-vanity-metrics - "we do not sell LLM rankings; nobody can measure them honestly. We sell what can be measured: structure, accessibility, and receipts to prove it."</p>
+<div class="highlight"><pre><span></span><code>Server type: Self-hosted (stdio via npx) or hosted (Streamable HTTP)
+Auth: None for the public audit surface
+Endpoint: npx -y @aio-geo/mcp-server (local) or https://www.aiogeoprotocol.com/mcp
+Tools: 6 - audit_url, list_fixes, apply_fix, rescore_url, check_health, get_brief
 Pricing: Free CLI + MCP; hosted API at aiogeoprotocol.com
 Category: SEO / GEO (Generative Engine Optimization)
 Built by: AIO.GEO (aiogeoprotocol.com)
@@ -15217,26 +15217,36 @@ Built by: AIO.GEO (aiogeoprotocol.com)
 </thead>
 <tbody>
 <tr>
-<td><code>audit</code></td>
+<td><code>audit_url</code></td>
 <td>Structural audit of what AI engines can see - run via MCP, CLI (<code>npx @aio-geo/cli@0.3.4 audit example.com</code>), or the public API</td>
 </tr>
 <tr>
-<td><code>dry-run fixes</code></td>
-<td>Simulate remediation before applying it to the live site</td>
+<td><code>list_fixes</code></td>
+<td>Dry-run structural fix pack (robots, schema, anchors) for a domain; no files are written</td>
 </tr>
 <tr>
-<td><code>rescore</code></td>
-<td>Re-measure after fixes, with a machine-readable record of the delta</td>
+<td><code>apply_fix</code></td>
+<td>Generate a fix pack; public calls stay dry-run unless run with <code>dryRun: false</code> on a keyed plan</td>
 </tr>
 <tr>
-<td><code>doctor</code></td>
-<td>Diagnose specific blockers (accessibility, schema, llms.txt coverage)</td>
+<td><code>rescore_url</code></td>
+<td>Re-measure after fixes with the same engine as <code>audit_url</code></td>
+</tr>
+<tr>
+<td><code>check_health</code></td>
+<td>Environment and API health - never returns secrets</td>
+</tr>
+<tr>
+<td><code>get_brief</code></td>
+<td>Executive structural brief: score, top gaps and a shareable brief path</td>
 </tr>
 </tbody>
 </table>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span class="c1"># MCP server</span>
-npx<span class="w"> </span>-y<span class="w"> </span>@aio-geo/mcp-server
+<div class="highlight"><pre><span></span><code><span class="c1"># MCP server (stdio)</span>
+npx<span class="w"> </span>-y<span class="w"> </span>@aio-geo/mcp-server@0.3.7
+<span class="c1"># or connect the hosted streamable-http endpoint</span>
+claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>aio-geo<span class="w"> </span>https://www.aiogeoprotocol.com/mcp
 <span class="c1"># CLI audit</span>
 npx<span class="w"> </span>@aio-geo/cli@0.3.4<span class="w"> </span>audit<span class="w"> </span>example.com
 </code></pre></div>
@@ -15264,7 +15274,7 @@ npx<span class="w"> </span>@aio-geo/cli@0.3.4<span class="w"> </span>audit<span 
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Brand new listing - no long track record yet</li>
-<li>stdio/local server - the hosted API is the commercial product, and it is separate from the MCP surface</li>
+<li>Hosted endpoint is streamable-http (<code>https://www.aiogeoprotocol.com/mcp</code>); stdio via npx remains for local use</li>
 <li>Scope is structural AI readiness - it will not tell you why humans convert</li>
 <li>No LLM rankings by design - if your team needs ranking numbers, pair with Semrush or Ahrefs connectors</li>
 <li>Fixes are dry-run by default; applying them to production is still your pipeline's job</li>

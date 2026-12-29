@@ -107,8 +107,8 @@
     "description": "Free read-only MCP server on what AI training data sells for: market rates, published prices, buyers, licensing deals, cases and software terms.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aidata-broker-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-29">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AIData.Broker MCP - AI Training Data Prices and Deals", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aidata-broker-mcp", "image": "https://www.corpusiq.io/og?title=AIData.Broker%20MCP%20-%20AI%20Training%20Data%20Prices%20and%20Deals&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aidata-broker-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Free read-only MCP server on what AI training data sells for: market rates, published prices, buyers, licensing deals, cases and software terms.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AIData.Broker MCP - AI Training Data Prices and Deals", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aidata-broker-mcp", "image": "https://www.corpusiq.io/og?title=AIData.Broker%20MCP%20-%20AI%20Training%20Data%20Prices%20and%20Deals&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aidata-broker-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-29", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Free read-only MCP server on what AI training data sells for: market rates, published prices, buyers, licensing deals, cases and software terms.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AIData.Broker MCP - AI Training Data Prices and Deals", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/aidata-broker-mcp"}]}</script>
 </head>
   
@@ -15223,13 +15223,13 @@
 
 
 <h1 id="aidatabroker-mcp">AIData.Broker MCP<a class="headerlink" href="#aidatabroker-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>A cited price book for the AI data market. Nine read-only tools answer what a kind of training data actually sells for, who is buying, which licences were disclosed, what the courts have said, and what a business system's own terms allow. Every figure carries the publication that stated it, and every answer names the source and the page to cite. Free, read-only, no account.</strong></p>
-<div class="highlight"><pre><span></span><code>Server type: Hosted (Streamable HTTP, JSON-RPC 2.0)
+<p><strong>A cited price book for the AI data market. Nineteen read-only tools answer what a kind of training data actually sells for, who is buying, which licences were disclosed, what the courts have said, what a licence permits, and what a business system's own terms allow. Every figure carries the publication that stated it, and every answer names the source and the page to cite. Free to connect, read-only; without a key it shows a selection of each table, and a Market Data Licence key opens every row.</strong></p>
+<div class="highlight"><pre><span></span><code>Server type: Hosted (Streamable HTTP, JSON-RPC 2.0; speaks MCP 2025-11-25 and older, not 2026-07-28)
 Endpoint: https://aidata.broker/mcp
-Auth: None (no account, no key; all tools flagged read-only)
-Server: AIData.Broker v2026.10.14
+Auth: None for the keyless surface (selection of each table); Market Data Licence key for every row
+Server: AIData.Broker v2026.12.29 (registry broker.aidata/market)
 Works with: Claude, ChatGPT, Cursor, VS Code and any client that accepts a remote MCP server
-Data: 912 published prices, 52 market rates, 36 buyers and their terms, 95 licensing deals, 68 lawsuits and rulings, terms of 18 business systems
+Data: 785 licensable datasets, 94 market rates from 1,879 published prices, 52 buyers and their terms, 147 licensing deals, 203 lawsuits and rulings, terms of 18 business systems
 Publisher: AIData.Broker (aidata.broker); open datasets under CC BY 4.0
 Listing: mcpservers.org /all, October 15, 2026 evening sweep
 </code></pre></div>
@@ -15257,16 +15257,52 @@ Listing: mcpservers.org /all, October 15, 2026 evening sweep
 <td>What published prices imply for a specific holding, as a low-to-high range in US dollars with the arithmetic shown</td>
 </tr>
 <tr>
+<td><code>estimate_dataset_value</code></td>
+<td>Aggregate valuation range plus published median and quartile benchmarks for a dataset kind</td>
+</tr>
+<tr>
 <td><code>find_buyers</code></td>
 <td>Organisations with a public way to sell them data, plus their own published terms</td>
+</tr>
+<tr>
+<td><code>match_ai_data_buyers</code></td>
+<td>Buyers matched by modality, geography or keyword using each buyer's own published terms</td>
+</tr>
+<tr>
+<td><code>get_buyer_list_coverage</code></td>
+<td>Live counts of open buyers by modality, with how many publish a figure</td>
 </tr>
 <tr>
 <td><code>find_vendors</code></td>
 <td>Companies selling training data, RL environments, evaluations, expert work and annotation to AI developers</td>
 </tr>
 <tr>
+<td><code>rank_companies</code> / <code>compare_companies</code></td>
+<td>Sellers ranked by twelve-month signal, or one company's profile from the vendor register</td>
+</tr>
+<tr>
+<td><code>search_licensable_datasets</code></td>
+<td>Benchmark and training datasets to evaluate or train a model</td>
+</tr>
+<tr>
+<td><code>check_dataset_licence</code></td>
+<td>Check any public Hugging Face dataset by name or URL: licence and model-output terms</td>
+</tr>
+<tr>
+<td><code>check_training_datasets</code></td>
+<td>For the datasets a model was trained on, what California AB 2013 disclosure requires</td>
+</tr>
+<tr>
+<td><code>find_lots</code></td>
+<td>Every lot publicly on offer in the catalogues the lot index reads daily</td>
+</tr>
+<tr>
+<td><code>browse_pipeline_supply</code></td>
+<td>Anonymised counts of companies that asked for buyer introductions, by modality</td>
+</tr>
+<tr>
 <td><code>search_deals</code></td>
-<td>Data licences disclosed to AI companies since July 2023: licensor, licensee, content and use</td>
+<td>Data licences disclosed to AI companies since 2021: licensor, licensee, content and use</td>
 </tr>
 <tr>
 <td><code>search_cases</code></td>
@@ -15298,13 +15334,14 @@ Listing: mcpservers.org /all, October 15, 2026 evening sweep
 <li><strong>Read-only:</strong> no account, no writes, no deal flow - it informs a decision rather than executing one</li>
 <li><strong>Coverage:</strong> medians exist only where enough published observations exist, so some kinds of data return no rate</li>
 <li><strong>Not a valuation:</strong> the ranges are what comparable published prices imply, not an appraisal or a legal opinion</li>
-<li><strong>Market scope:</strong> deals are those disclosed since July 2023 and cases are those captured in the dataset</li>
+<li><strong>Market scope:</strong> deals are those disclosed since 2021 and cases are those captured in the dataset</li>
+<li><strong>Keyed rows:</strong> without a Market Data Licence key (listed at $490 a month or $4,900 a year) each table returns a selection rather than every row</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="do-i-need-an-account-or-an-api-key">Do I need an account or an API key?<a class="headerlink" href="#do-i-need-an-account-or-an-api-key" title="Anchor link to this section">&para;</a></h3>
-<p>No. A keyless <code>initialize</code> call to <code>https://aidata.broker/mcp</code> returns 200 as <code>AIData.Broker</code> v2026.10.14, and all nine tools are flagged read-only.</p>
+<p>No to connect. A keyless <code>initialize</code> call to <code>https://aidata.broker/mcp</code> returns 200 as <code>AIData.Broker</code> v2026.12.29 with 19 read-only tools. A key is needed to see every row; without one each table shows a selection.</p>
 <h3 id="what-does-it-cost">What does it cost?<a class="headerlink" href="#what-does-it-cost" title="Anchor link to this section">&para;</a></h3>
-<p>Nothing to query. The published endpoints, tools and open datasets are free and carry no authentication.</p>
+<p>Nothing to query the keyless surface. The published endpoints, tools and open datasets are free and carry no authentication; the Market Data Licence key that unlocks every row is $490 a month or $4,900 a year.</p>
 <h3 id="can-it-tell-me-what-my-own-data-is-worth">Can it tell me what my own data is worth?<a class="headerlink" href="#can-it-tell-me-what-my-own-data-is-worth" title="Anchor link to this section">&para;</a></h3>
 <p><code>value_data</code> returns a low-to-high range in US dollars implied by published prices for a comparable holding, with the arithmetic behind it shown so the assumption is visible.</p>
 <h3 id="is-the-underlying-data-reusable">Is the underlying data reusable?<a class="headerlink" href="#is-the-underlying-data-reusable" title="Anchor link to this section">&para;</a></h3>
