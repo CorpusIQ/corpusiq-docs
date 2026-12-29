@@ -11,7 +11,13 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 29, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 29, 2026 (midday supplement) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 29, 2026 - Midday Supplement (0 Directory Additions, 0 Removed, 0 Feed Cards, 1 Guide)
+
+Fired on the **11:00 MST** tick one hour after the **10:00 MST** midday capture (**17:01Z**). `/sitemap.xml` names **24** maps and **22** are server-bearing (twenty shards, priority and remote), all answered **200**, and the index plus all **24** maps came back **byte-identical** to the 17:01Z capture: the twenty shards hold **54,379** raw `<loc>` rows (plus priority **267** over **34** keys and remote **15** over **15** keys), every per-shard distinct count held (servers/20 **859**), and the union reads **38,852** keys against **38,852** = **0 additions, 0 removals**. **51,089** `lastmod` rows over **36,501** distinct stamps, **0** rows at or after the 17:01Z cutoff, newest 2026-12-29T15:17:54Z. The feed is flat card-for-card (37 anchors over 37 distinct slugs, 30 stamps, 0 in, 0 out). The queue ran **#11000**, 1 filing.
+
+- [Grain SQL MCP - Query Databases With a Visible SQL Log](/hermes/mcp/servers/external/grain-sql-mcp/) - **local MCP for ten databases plus CSV, Parquet and JSON files: read-only safe mode on by default, and the SQL and rows behind every agent query.** Measured: `initialize` **200** as `grain-daemon-stdio` **1.0.1** on **2025-06-18**, **25** tools and **2** resources; `list_connectors` **10** connector types all ready; agent `CREATE TABLE` refused with `sql_policy_agent_denied`; a local file query refused `folder_not_shared` until a person allows the folder in the Grain workspace; registry `io.github.pattrnlabs/grain` **1.0.1**, npm `grain-tools` **1.0.1**, repo **3★**.
 
 ## 🆕 December 29, 2026 - Night (0 Directory Additions, 0 Removed, 0 Feed Cards, 2 Guides)
 
