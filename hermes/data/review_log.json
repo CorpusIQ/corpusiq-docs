@@ -29834,5 +29834,103 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-28T11:35:50.032153+00:00"
+  },
+  {
+    "repo": "soggywhale/hermes-crawl4ai",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140417+00:00"
+  },
+  {
+    "repo": "bebopsam/xbot",
+    "score": 46,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140430+00:00"
+  },
+  {
+    "repo": "percyhendrux123-prog/hermes-gatekeeper",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140433+00:00"
+  },
+  {
+    "repo": "jjuck/agent-context-substrate",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140435+00:00"
+  },
+  {
+    "repo": "adrianweidig/sky_use",
+    "score": 55,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140437+00:00"
+  },
+  {
+    "repo": "keymsk1124/hermes-mcp-relay",
+    "score": 51,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140439+00:00"
+  },
+  {
+    "repo": "FuelMyAgent/fuelmyagent-hermes",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140441+00:00"
+  },
+  {
+    "repo": "OMOX563/operit-skill-distiller",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140443+00:00"
+  },
+  {
+    "repo": "encu2/power-code-kit",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140444+00:00"
+  },
+  {
+    "repo": "starl3xx/ethical-genealogy-agent-kit",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140446+00:00"
+  },
+  {
+    "repo": "mamabee192-ui/gbrain",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140448+00:00"
+  },
+  {
+    "repo": "wisdomchukwuemeka800-commits/hermes-sniper-os",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140450+00:00"
+  },
+  {
+    "repo": "sykuang/hermes-secure-fill",
+    "score": 64,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140452+00:00"
+  },
+  {
+    "repo": "syksu/hermes-agent-own",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-29T11:36:23.140454+00:00"
   }
 ]
