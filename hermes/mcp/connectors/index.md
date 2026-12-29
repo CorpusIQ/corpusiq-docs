@@ -3,7 +3,7 @@ title: "CorpusIQ MCP Connectors - CorpusIQ Docs"
 description: Complete catalog of all available CorpusIQ MCP connectors for Hermes agents. Updated as connectors are added.
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/connectors/"
 robots: "index,follow"
-last_updated: "2026-12-01"
+last_updated: "2026-12-29"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 ---
@@ -116,7 +116,7 @@ To connect a new source, run `get_connector_status` to check availability, then 
 | **PostgreSQL** | Direct SQL queries, table listing, schema inspection | Active |
 | **Microsoft SQL Server** | Direct SQL queries, table listing, schema inspection | Active |
 | **Azure Cosmos DB** | SQL queries, container listing, partition-aware queries | Active |
-| **MongoDB** | Document queries, collection listing | Active |
+| **MongoDB** | Document queries, collection listing | Request-only |
 | **ODBC** | Any ODBC data source: DSN or connection string, table and column metadata, bounded read-only SQL SELECT | Active |
 
 ## Platform Management

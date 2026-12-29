@@ -653,7 +653,7 @@ A: No - it amplifies them. AI handles routine queries, freeing analysts to focus
 A: CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
 
 **Q: What if my data sources don't have APIs?**
-A: CorpusIQ supports 40+ pre-built connectors. If a source isn't available, database connectors (PostgreSQL, MSSQL) and file storage connectors (Google Drive, OneDrive, SharePoint) provide alternative access paths.
+A: CorpusIQ supports 40+ pre-built connectors. If a source isn't available, database connectors (PostgreSQL, MSSQL) and file storage connectors (Google Drive, OneDrive) provide alternative access paths.
 
 **Q: Can I define custom metrics that span multiple sources?**
 A: Yes. CorpusIQ's metric specs let you define canonical calculations (MRR, CAC, etc.) that pull from multiple data sources with a single query.
@@ -5806,7 +5806,7 @@ All 40+ CorpusIQ connectors are available through the ChatGPT integration. See t
 - [Connect Semrush to ChatGPT](connect-semrush-to-chatgpt.md) - competitor keywords, backlinks and demand sizing inside a ChatGPT thread.
 - [Connect Odoo to ChatGPT](connect-odoo-to-chatgpt.md) - quotations, invoices, stock and pipeline across ERP modules in one ChatGPT thread.
 - [Connect OneDrive to ChatGPT](connect-onedrive-to-chatgpt.md) - contracts, decks and spreadsheets read from your Microsoft file store inside a ChatGPT thread.
-- [Connect Etsy to ChatGPT](connect-etsy-to-chatgpt.md) - listing performance, order trends and review themes inside a ChatGPT thread.
+- [Connect Etsy to ChatGPT](connect-etsy-to-chatgpt.md) - Etsy is a planned connector, not live yet; demand sets the priority.
 - [Connect eBay to ChatGPT](connect-ebay-to-chatgpt.md) - GMV, fees, seller standards and funds on hold inside a ChatGPT thread.
 
 ## ChatGPT vs AI Agent Direct Connection
@@ -11369,7 +11369,7 @@ Direct MCP retrieval does not retain raw customer files or full connector respon
 - [eBay connector reference](connectors/ebay.md) - what the connection can see, the seller scopes and the traffic lag
 - [Connect eBay to Perplexity](connect-ebay-to-perplexity.md) - the same GMV and fee questions, asked from Perplexity
 - [Connect eBay to Claude](connect-ebay-to-claude.md) - the same questions in Claude Desktop, with the device-login setup
-- [Connect Etsy to ChatGPT](connect-etsy-to-chatgpt.md) - the handmade marketplace beside the general one
+- [Connect Etsy to ChatGPT](connect-etsy-to-chatgpt.md) - Etsy is a planned connector, not live yet.
 - [Connect Amazon Seller to ChatGPT](connect-amazon-seller-to-chatgpt.md) - the third channel in the same answer
 - [Connect Shopify to ChatGPT](connect-shopify-to-chatgpt.md) - the store you run on your own domain
 - [Connect QuickBooks to ChatGPT](connect-quickbooks-to-chatgpt.md) - put marketplace revenue into the books view
@@ -11712,101 +11712,36 @@ URL: https://www.corpusiq.io/docs/connect-etsy-to-chatgpt
 
 # How to Connect Etsy to ChatGPT with CorpusIQ MCP
 
-An Etsy shop produces a lot of signal. Views, visits, orders, revenue, reviews. The shop dashboard shows each one on its own screen, for its own period, and forgets it as soon as you close the tab.
+**Status: planned. Not available today.**
 
-Connecting Etsy through CorpusIQ MCP lets you ask across those numbers in plain English inside ChatGPT, read-only, and get an answer that names the listings behind it.
+Etsy is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Etsy tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-## What Questions Can You Ask?
+The date is unconfirmed and will be driven by customer demand. If Etsy is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which shop questions matter. That demand is what moves it up the list.
 
-**Sales and revenue**
+## What it will do when available
 
-- "Which Etsy listings sold best in the last 30 days?"
-- "How did Etsy revenue trend month over month this year?"
-- "What was my average order value last quarter?"
+- Read-only questions across the listings, orders and reviews of the shop you authorize, asked in plain English.
+- Answers that name the listing behind each number.
+- Questions that combine Etsy with the connectors you already have, so a channel question can sit beside revenue or time data.
 
-**Listings**
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-- "Which listings get views but no orders?"
-- "Show me listings that have not sold in 60 days."
-- "What is the price range across my active listings?"
+## Live connectors for these questions today
 
-**Customers and reviews**
+- [eBay](/connectors/ebay) - orders, transactions, seller standards and traffic reports
+- [Amazon Seller Central](/connectors/amazon_seller) - orders, inventory and sales metrics
+- [Shopify](/connectors/shopify) - orders, products and store analytics
 
-- "What do my recent reviews complain about most?"
-- "How has review volume changed over the last six months?"
+See the full list on [Connectors](/connectors).
 
-**Cross-source**
+---
 
-- "Compare Etsy orders with Shopify orders for the same period." (requires the Shopify connector)
-- "Which Etsy fees landed in Stripe this month?" (requires the Stripe connector)
-
-## FAQ: Common Questions
-
-<details>
-<summary><strong>Can ChatGPT change prices, edit listings or refund an order?</strong></summary>
-
-No. The connection carries read access and the connector exposes retrieval tools only. It does not edit listings, change prices, refund orders or message buyers.
-</details>
-
-<details>
-<summary><strong>It says no shop was found.</strong></summary>
-
-The Etsy account you authorized does not own a shop. Sign in with the shop owner account and reconnect.
-</details>
-
-<details>
-<summary><strong>My most recent orders are missing.</strong></summary>
-
-Recent orders can take a few hours to appear. If a full day passes with no new orders, disconnect and reconnect the connector.
-</details>
-
-<details>
-<summary><strong>I run more than one shop. How does that work?</strong></summary>
-
-Connect each shop separately, so every answer stays scoped to the store you asked about rather than blending two shops together.
-</details>
-
-<details>
-<summary><strong>Does it read buyer names and addresses?</strong></summary>
-
-Order retrieval returns receipt-level detail for orders placed in the shop, including what Etsy exposes on the receipt. Ask only for the fields you need, and keep buyer personal data out of the question when totals are enough.
-</details>
-
-<details>
-<summary><strong>What is retained after a query?</strong></summary>
-
-Direct MCP retrieval does not retain raw customer files or full connector response payloads. Operational query logs keep query text and bounded outcome summaries for up to 30 days.
-</details>
-
-## How It Works
-
-1. You connect Etsy in the CorpusIQ dashboard and approve the read permissions on Etsy's consent screen.
-2. CorpusIQ exposes shop performance, listings, receipts and review trends as MCP tools.
-3. You add the CorpusIQ MCP server to ChatGPT. See the [Quick Start guide](quick-start.md).
-4. ChatGPT retrieves the figures and answers from them.
-5. The answer names the listings or periods it used, so the number can be checked against the shop dashboard.
-
-## Setup Guide
-
-1. **Sign up** at [corpusiq.io](https://www.corpusiq.io). The 30-day trial needs no credit card.
-2. **Connect Etsy.** Dashboard, then Connectors, then Etsy, then sign in with the shop owner account and approve read access.
-3. **Connect ChatGPT.** Add the CorpusIQ MCP server per the [Quick Start guide](quick-start.md).
-4. **Verify.** Ask "which Etsy listings sold best in the last 30 days". Real listing names mean the connection is live.
-5. **Explore.** Then ask which listings get views and no orders, which is the question the shop dashboard never answers directly.
-
-## Related Pages
-
-- [Etsy connector reference](connectors/etsy.md) - what the connection can see and the shop-scoping rules
-- [Connect eBay to ChatGPT](connect-ebay-to-chatgpt.md) - the marketplace numbers beside the handmade ones
-- [Connect Etsy to Claude](connect-etsy-to-claude.md) - the same listing and review questions in Claude Desktop
-- [Connect Etsy to Perplexity](connect-etsy-to-perplexity.md) - shop numbers beside what the handmade market does
-- [Connect Amazon Seller to ChatGPT](connect-amazon-seller-to-chatgpt.md) - the third channel in the same answer
-- [Connect Shopify to ChatGPT](connect-shopify-to-chatgpt.md) - the store you run on your own domain
-- [Connect Stripe to ChatGPT](connect-stripe-to-chatgpt.md) - payouts and fees against the order totals
-- [Browse all CorpusIQ connectors](connectors.md) - the full list
-- [How to Connect Business Data to ChatGPT](how-to-connect-business-data-to-chatgpt.md) - the general setup
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Etsy to Claude with CorpusIQ MCP
@@ -11815,150 +11750,32 @@ URL: https://www.corpusiq.io/docs/connect-etsy-to-claude
 
 # How to Connect Etsy to Claude with CorpusIQ MCP
 
-An Etsy shop produces more signal than the dashboard can hold together. Views, visits, orders, revenue and reviews each sit on their own screen, for their own period, and the comparison between them is left to you.
+**Status: planned. Not available today.**
 
-Connecting Etsy to Claude through CorpusIQ MCP turns that into a question. You ask in plain language, Claude reads your live shop data, and the answer names the listings behind it. Read-only, with nothing exported out of Etsy first.
+Etsy is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Etsy tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-### Why Connect Etsy to Claude?
+The date is unconfirmed and will be driven by customer demand. If Etsy is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which shop questions matter. That demand is what moves it up the list.
 
-Etsy is a handmade shop, so the signal that matters is which listings earn attention and which of those turn it into orders. That comparison is exactly what a per-screen dashboard does not give you.
+## What it will do when available
 
-- **What sold, and what should have.** "Which Etsy listings sold best in the last 30 days?" and "which listings get views but no orders?" are the same question from two directions.
-- **Trend instead of a total.** "How did Etsy revenue trend month over month this year?" Claude reads the order data and returns the series as text you can act on.
-- **Stale inventory.** "Show me listings that have not sold in 60 days." Useful before a shop refresh, not after.
-- **Pricing spread.** "What is the price range across my active listings?" One answer instead of opening each listing.
-- **Review themes.** "What do my recent reviews complain about most?" Ratings and review volume come back as a theme, not a star average.
-- **Cross-source context.** Put Etsy beside Shopify, Stripe or QuickBooks in the same conversation, so every channel and the books agree.
+- Read-only questions across the listings, orders and reviews of the shop you authorize, asked in plain English.
+- Answers that name the listing behind each number.
+- Questions that combine Etsy with the connectors you already have, so a channel question can sit beside revenue or time data.
 
-### How It Works
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-1. **Connect Etsy to CorpusIQ.** Authorize read-only access to the shop you want read, using the shop owner account or an account with access to the shop's data.
-2. **Connect CorpusIQ to Claude** as an MCP server, using the config block from your CorpusIQ account settings.
-3. **CorpusIQ translates** your question into Etsy calls, handles pagination and field mapping, and retrieves the matching shop performance, listings, orders and review data.
-4. **Claude answers** from that retrieved content, with the listings it used attached to the answer.
+## Live connectors for these questions today
 
-CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
+- [eBay](/connectors/ebay) - orders, transactions, seller standards and traffic reports
+- [Amazon Seller Central](/connectors/amazon_seller) - orders, inventory and sales metrics
+- [Shopify](/connectors/shopify) - orders, products and store analytics
 
-### Setup Steps
-
-**In CorpusIQ**
-
-1. Log in and open **Connectors**.
-2. Select **Etsy**.
-3. Click Connect, sign in to Etsy if you are not already signed in, and approve the read-only permissions on the consent screen.
-4. Copy the MCP config block shown under **Settings, Integrations, Claude Desktop**.
-
-**In Claude Desktop**
-
-5. Open **Settings, Developer, Edit Config**. This opens `claude_desktop_config.json`.
-6. Add the CorpusIQ entry:
-
-```json
-{
-  "mcpServers": {
-    "corpusiq": {
-      "command": "npx",
-      "args": [
-        "-y", "mcp-remote",
-        "https://mcp2.corpusiq.io/mcp"
-      ]
-    }
-  }
-}
-```
-
-7. Save the file and fully quit Claude Desktop. Not just the window: quit the application.
-8. Reopen Claude, complete the device login when prompted, and the tools indicator appears next to the message box.
-
-If you run more than one shop, connect each shop separately so the answers stay scoped to the right store. If the tools indicator does not appear, work through [Claude can't see CorpusIQ](troubleshooting/claude-cant-see-corpusiq.md) before changing anything else.
-
-### Example Claude Questions
-
-**Sales and revenue**
-
-- "Which Etsy listings sold best in the last 30 days?"
-- "How did Etsy revenue trend month over month this year?"
-- "What was my average order value last quarter?"
-
-**Listings**
-
-- "Which listings get views but no orders?"
-- "Show me listings that have not sold in 60 days."
-- "What is the price range across my active listings?"
-
-**Customers and reviews**
-
-- "What do my recent reviews complain about most?"
-- "How has review volume changed over the last six months?"
-
-**Cross-source**
-
-- "Compare Etsy orders with Shopify orders for the same period." (requires the Shopify connector)
-- "Which Etsy fees landed in Stripe this month?" (requires the Stripe connector)
-
-### Security
-
-- **Read-only by permission.** The connection requests read access to shop performance, listings, orders and review data. There is no path for Claude to edit a listing, change a price, refund an order or message a buyer.
-- **Enforced in two places.** The Etsy consent scopes and the MCP tool set both refuse writes, so a write attempt fails rather than silently succeeding.
-- **Revocable at any time.** Disconnecting Etsy in the CorpusIQ dashboard, or revoking the app in Etsy, ends the connection immediately.
-- **Scoped direct-MCP retention.** Direct MCP retrieval is read-only. Raw customer files and full connector payloads are not retained. Operational logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Etsy, CorpusIQ, and Claude.
-
-### Comparison: Etsy Dashboard vs Etsy Through Claude
-
-| Aspect | Etsy shop dashboard | CorpusIQ MCP with Claude |
-|---|---|---|
-| Input | A screen per metric, a period per screen | A question in plain language |
-| Views vs orders | Two screens, compared by hand | Both in one answer |
-| Reviews | Star average and a list | Themes across the reviews |
-| Mixing sources | Export and reconcile elsewhere | Etsy plus Shopify, Stripe or QuickBooks in one answer |
-| Write access | Yes, by you | None, read-only |
-
-Use the dashboard when you want to look at one listing. Use Claude when the question spans listings, periods or channels.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>It says no shop was found.</strong></summary>
-
-The Etsy account you authorized does not own a shop. Sign in with the shop owner account and reconnect.
-</details>
-
-<details>
-<summary><strong>My most recent orders are missing.</strong></summary>
-
-Recent orders can take a few hours to appear. If a full day passes with no new orders, disconnect and reconnect the connector.
-</details>
-
-<details>
-<summary><strong>The wrong shop is connected.</strong></summary>
-
-Disconnect Etsy in the dashboard, switch accounts on etsy.com, then reconnect so the connection points at the store you meant to read.
-</details>
-
-<details>
-<summary><strong>Can Claude edit a listing, change a price or refund an order?</strong></summary>
-
-No. The connection carries read access and the connector exposes retrieval tools only. It does not edit listings, change prices, refund orders or message buyers.
-</details>
-
-<details>
-<summary><strong>Which shops can Claude see?</strong></summary>
-
-Only the shop the authorizing account owns or can access. Connect each shop separately when you run more than one, so each answer stays scoped to the store you asked about.
-</details>
-
-<details>
-<summary><strong>What is retained after a query?</strong></summary>
-
-Direct MCP retrieval does not retain raw customer files or full connector response payloads. Operational query logs keep query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-</details>
-
----
-
-**Next steps:** [Connect Etsy to Claude now](https://www.corpusiq.io/connectors)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+See the full list on [Connectors](/connectors).
 
 ---
 
@@ -11971,160 +11788,36 @@ URL: https://www.corpusiq.io/docs/connect-etsy-to-perplexity
 
 # How to Connect Etsy to Perplexity with CorpusIQ MCP
 
-Perplexity knows the market: typical conversion for a handmade category, what shipping expectations buyers bring, which listing photo conventions sell, what a good review profile looks like.
+**Status: planned. Not available today.**
 
-What it does not know is your shop. Views, visits, orders, revenue, listings and reviews sit in the Etsy dashboard, one screen per metric, and they disappear when the tab closes.
+Etsy is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no Etsy tool on the CorpusIQ MCP server, so this
+page no longer walks you through a setup that does not exist.
 
-Connecting Etsy through CorpusIQ MCP puts your own numbers in the same thread as the market view, read-only, with the listings named in the answer.
+The date is unconfirmed and will be driven by customer demand. If Etsy is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which shop questions matter. That demand is what moves it up the list.
 
-### Why Connect Etsy to Perplexity?
+## What it will do when available
 
-- **Conversion against the category.** "20,000 views and 300 orders last quarter. Is that normal for handmade jewellery, and what would move it?"
-- **Listing diagnostics.** "These five listings get views and no orders. What usually causes that, and what would you change first?"
-- **Price positioning.** "My prices run from $18 to $140. Where does that sit for this niche, and which band should I add?"
-- **Review themes.** "Reviews keep mentioning sizing. Is that common in this category, and how do sellers usually fix it?"
-- **Channel comparison.** "Etsy orders are down against Shopify for the same period. What is happening in the marketplace?" (requires the Shopify connector)
-- **Read-only by scope.** The retrieval tools documented on this page are read-only, and the consent screen asks for read access only.
+- Read-only questions across the listings, orders and reviews of the shop you authorize, asked in plain English.
+- Answers that name the listing behind each number.
+- Questions that combine Etsy with the connectors you already have, so a channel question can sit beside revenue or time data.
 
-### How It Works
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-1. **Connect Etsy to CorpusIQ** from the dashboard and approve the read permissions on Etsy's consent screen.
-2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
-3. **Perplexity asks** your shop performance, listings, orders and review trends alongside its public answer.
-4. **The answer names the listings or periods it used**, so the figure can be checked against the shop dashboard.
+## Live connectors for these questions today
 
-Direct MCP retrieval does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+- [eBay](/connectors/ebay) - orders, transactions, seller standards and traffic reports
+- [Amazon Seller Central](/connectors/amazon_seller) - orders, inventory and sales metrics
+- [Shopify](/connectors/shopify) - orders, products and store analytics
 
-### Setup Steps
-
-**In CorpusIQ**
-
-1. Log in and open **Connectors**.
-2. Select **Etsy**.
-3. Sign in with the shop owner account and approve the read permissions.
-
-**In Perplexity**
-
-4. Open **Settings** and find the **MCP servers** section.
-5. Add a custom MCP server and paste the endpoint:
-
-```
-https://mcp2.corpusiq.io/mcp
-```
-
-6. Connect and approve the CorpusIQ authorization page once.
-7. Start a new thread and ask about a listing, a period or a category.
-
-### What Perplexity Can Read
-
-- Shop performance: visits, views, orders and revenue summaries
-- Listings: title, state, price and per-listing performance
-- Orders: receipt-level detail for orders placed in the shop
-- Review trends: ratings and review volume over time
-
-The connection issues read calls only. CorpusIQ does not edit listings, change prices, refund orders or message buyers.
-
-### Example Perplexity Questions
-
-**Conversion**
-
-- "Which Etsy listings sold best in the last 30 days, and how does that conversion compare with the handmade category?"
-- "These listings get views but no orders. What are the usual reasons, and what should I test first?"
-
-**Trends**
-
-- "How did Etsy revenue trend month over month this year, and what does the marketplace look like over the same period?"
-- "What was my average order value last quarter, and where does that sit for this price band?"
-
-**Reviews**
-
-- "What do my recent reviews complain about most, and how do other sellers in this niche handle it?"
-- "How has review volume changed over six months, and is that normal seasonality?"
-
-**Cross-source**
-
-- "Compare Etsy orders with Shopify orders for the same period, and explain the gap." (requires the Shopify connector)
-- "Which Etsy fees landed in Stripe this month, and what does fee structure usually look like at this volume?" (requires the Stripe connector)
-
-### Security
-
-- **Read-only retrieval tools.** The tools documented on this page are read-only, and the consent screen grants read access to shop data.
-- **Shop-scoped.** Each shop is authorized on its own. If you run more than one shop, connect each separately so answers stay scoped to the right store.
-- **Revocable at any time.** Disconnect in CorpusIQ, or revoke the grant from your Etsy account settings. Either ends the connection.
-- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text, tool-call metadata and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Etsy, CorpusIQ and Perplexity.
-
-### Comparison: Etsy Shop Manager vs Etsy in Perplexity
-
-| Aspect | Etsy shop dashboard | CorpusIQ MCP with Perplexity |
-|---|---|---|
-| Input | One metric at a time, one period at a time | A question across listings, orders and reviews |
-| Output | Charts and counts | An answer with the listings behind it, plus the market view |
-| Benchmarks | Not available | Asked in the same thread |
-| Review themes | Read the reviews yourself | Summarised, and compared with the category |
-| Cross-channel | Export and compare by hand | Asked across connectors |
-| Write access | Yes, by you | None through the retrieval tools |
-
-The dashboard shows last month. Perplexity tells you whether last month was good.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Can Perplexity change a price, edit a listing or refund an order?</strong></summary>
-
-No. The connection carries read access and the connector exposes retrieval tools only. It does not edit listings, change prices, refund orders or message buyers.
-</details>
-
-<details>
-<summary><strong>It says no shop was found.</strong></summary>
-
-The Etsy account you authorized does not own a shop. Sign in with the shop owner account and reconnect.
-</details>
-
-<details>
-<summary><strong>My most recent orders are missing.</strong></summary>
-
-Recent orders can take a few hours to appear. If a full day passes with no new orders, disconnect and reconnect the connector.
-</details>
-
-<details>
-<summary><strong>I run more than one shop. How does that work?</strong></summary>
-
-Connect each shop separately, so every answer stays scoped to the store you asked about rather than blending two shops together.
-</details>
-
-<details>
-<summary><strong>Does it read buyer names and addresses?</strong></summary>
-
-Order retrieval returns receipt-level detail for orders placed in the shop, including what Etsy exposes on the receipt. Ask only for the fields you need, and keep buyer personal data out of the question when totals are enough.
-</details>
-
-<details>
-<summary><strong>Does this work only in Perplexity?</strong></summary>
-
-No. Etsy is exposed to ChatGPT, Claude and Perplexity through the same endpoint on the same subscription.
-</details>
-
-<details>
-<summary><strong>What is retained after a query?</strong></summary>
-
-Direct MCP retrieval does not retain raw customer files or full connector response payloads. Operational logs keep query text and bounded outcome summaries for up to 30 days.
-</details>
-
-### Related Pages
-
-- [Etsy connector reference](connectors/etsy.md) - what the connection can see and the shop-scoping rules
-- [Connect Etsy to Claude](connect-etsy-to-claude.md) - the same listing and review questions in Claude Desktop
-- [Connect Etsy to ChatGPT](connect-etsy-to-chatgpt.md) - listing and order questions inside a ChatGPT thread
-- [Connect Shopify to Perplexity](connect-shopify-to-perplexity.md) - the store you run on your own domain
-- [Connect eBay to ChatGPT](connect-ebay-to-chatgpt.md) - the marketplace numbers beside the handmade ones
-- [Browse all CorpusIQ connectors](connectors.md) - the full list
+See the full list on [Connectors](/connectors).
 
 ---
 
-**Next steps:** [Connect Etsy to Perplexity now](https://www.corpusiq.io/connectors/perplexity)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect GitHub to ChatGPT with CorpusIQ MCP
@@ -24284,272 +23977,70 @@ URL: https://www.corpusiq.io/docs/connect-sharepoint-to-chatgpt
 
 # How to Connect SharePoint to ChatGPT with CorpusIQ MCP
 
-Your **SharePoint** account holds critical business data - but accessing insights usually means logging in, navigating dashboards, and running manual reports. **Connecting SharePoint to ChatGPT through CorpusIQ MCP** eliminates all that friction. Once connected via a secure OAuth flow, ChatGPT can query your live SharePoint data directly - you ask questions in plain English, and get cited answers drawn from your actual account, not outdated exports or screenshots.
+**Status: planned. Not available today.**
 
-Once connected, ChatGPT can query your live SharePoint Online environment - sites, document libraries, lists, files, and content. You ask questions in plain English and get cited answers from your SharePoint content in real time. Your enterprise intranet becomes a conversational knowledge platform.
+SharePoint is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no SharePoint tool on the CorpusIQ MCP server, so
+this page no longer walks you through a setup that does not exist.
 
-This page covers the connection architecture, what you can ask, enterprise knowledge management use cases, security, and how MCP compares to SharePoint's native search and Microsoft Graph API.
+The date is unconfirmed and will be driven by customer demand. If SharePoint is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which sites and document libraries matter. That demand is what moves it up the list.
 
-## FAQ: Common Questions
+## What it will do when available
 
-<details>
-<summary><strong>What SharePoint data can ChatGPT access?</strong></summary>
+- Read-only questions across the document libraries and sites you authorize, asked in plain English.
+- Answers that name the document behind each point.
+- Questions that combine SharePoint with the connectors you already have, so a policy question can sit beside revenue or project data.
 
-Sites and subsites with metadata. Document libraries with file listings and metadata. List items with column values. File content for supported formats (Word, Excel, PowerPoint, PDF, text). Site-level permissions and sharing information. All accessed through Microsoft Graph API with read-only permissions - ChatGPT reads content, never modifies it.
-</details>
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-<details>
-<summary><strong>What questions can I ask ChatGPT about SharePoint?</strong></summary>
+## Live connectors for these questions today
 
-Document questions: "Find the latest Q3 financial report in SharePoint", "Show me all policy documents updated this month", "What does the product spec say about the API version?" List questions: "Show me all items in the Vendor Contacts list", "What's in the IT Asset Inventory?", "List all open items in the Facilities Request list." Site questions: "What SharePoint sites do I have access to?", "Show me recent activity on the Marketing team site." Cross-site questions: "Find all documents across SharePoint that mention the rebranding project", "Summarize what our SharePoint documentation says about the security compliance process."
-</details>
+- [OneDrive](/connectors/onedrive) - files, shared documents and recent items
+- [Dropbox](/connectors/dropbox) - files, folders and shared content
+- [Google Workspace](/connectors/google_workspace) - drive, documents and spreadsheets
 
-<details>
-<summary><strong>How does the connection work?</strong></summary>
-
-CorpusIQ connects to SharePoint Online via Microsoft Graph API using OAuth 2.0 with read-only delegated permissions. You authenticate with your Microsoft 365 account, authorize the requested scopes, then connect the CorpusIQ MCP server to ChatGPT. ChatGPT discovers tools for searching SharePoint content, listing sites, reading document content, and querying lists. The MCP server handles Microsoft Graph API pagination, throttling, and content extraction.
-</details>
-
-<details>
-<summary><strong>Is the connection read-only?</strong></summary>
-
-Yes. CorpusIQ requests read-only delegated permissions from Microsoft Graph: Sites.Read.All, Files.Read.All, User.Read. ChatGPT can discover sites, search documents, read file content, and query lists. It cannot upload files, modify documents, create sites, change permissions, or perform any write operation in SharePoint. The read-only guarantee is enforced by the Microsoft Graph permission scopes.
-</details>
-
-<details>
-<summary><strong>What types of SharePoint content can ChatGPT read?</strong></summary>
-
-Document content from Word documents, Excel spreadsheets, PowerPoint presentations, PDFs, and text files stored in SharePoint document libraries. List data from SharePoint lists with their column values and metadata. Site pages and their content. File metadata including author, modification date, and sharing status. Note: content access depends on file format support - complex formatting may be simplified for text extraction.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT search across multiple SharePoint sites?</strong></summary>
-
-Yes. "Search all SharePoint sites for documents about the compliance audit" searches across every site the authenticated user has access to. "Find all Q3 budget documents across the Finance and Operations sites" narrows search to specific sites while spanning them. This cross-site search capability is more powerful than SharePoint's native search, which requires navigating to each site individually.
-</details>
-
-<details>
-<summary><strong>How is this different from SharePoint's built-in search?</strong></summary>
-
-SharePoint's built-in search returns document titles and snippets with relevance ranking. It doesn't synthesize answers from document content. With ChatGPT connected via MCP, you can ask "What does our vacation policy say about carryover days?" and get the answer extracted from the actual policy document content - not just a link to the document. ChatGPT reads the document, finds the relevant section, and presents the answer directly.
-</details>
-
-<details>
-<summary><strong>Does this work with on-premises SharePoint?</strong></summary>
-
-CorpusIQ connects to SharePoint Online through Microsoft Graph API. On-premises SharePoint (SharePoint Server) is not directly supported unless it's configured with a hybrid connection to Microsoft 365. For organizations in transition, the SharePoint Online integration provides a path to conversational knowledge access as content migrates to the cloud.
-</details>
-
-<details>
-<summary><strong>Can ChatGPT respect SharePoint's permission model?</strong></summary>
-
-Yes. Microsoft Graph delegated permissions mean ChatGPT can only access sites, documents, and lists that the authenticated user has permission to view in SharePoint. If a document is restricted to a specific group and the user isn't in that group, ChatGPT can't access it. The SharePoint permission model is fully respected - the MCP connection doesn't expand anyone's access.
-</details>
-
-<details>
-<summary><strong>How does this handle large SharePoint environments with thousands of sites?</strong></summary>
-
-ChatGPT can discover sites and narrow searches. "Show me the SharePoint sites I frequently access." "Search the Finance department site for budget documents." "Find the most recently modified documents across all sites." Targeted queries reduce the scope to relevant content. For extremely large environments, specifying the site or document library in your question improves precision.
-</details>
-
-## How It Works
-
-1. **Connect SharePoint to CorpusIQ.** Dashboard → Connections → SharePoint / Microsoft 365 → sign into Microsoft 365 → authorize read-only delegated permissions. Takes 2 minutes.
-
-2. **Connect CorpusIQ to ChatGPT.** Add the CorpusIQ MCP server. ChatGPT discovers tools for searching SharePoint, reading documents, querying lists, and discovering sites.
-
-3. **Ask knowledge questions.** ChatGPT identifies relevant SharePoint content, reads documents or queries lists, and returns cited answers with source references.
-
-4. **Drill down.** "Show me the full document" or "What else is in that document library?" - follow-ups maintain context.
-
-No SharePoint site navigation. No document library browsing. No manual content reading.
-
-## Benefits
-
-**Conversational enterprise search.** "What does the expense policy say about international travel?" retrieves the policy document, reads the relevant section, and answers directly. Enterprise knowledge becomes answerable without knowing which site or document library holds the answer.
-
-**Cross-document synthesis.** "Summarize all Q3 financial documents - budget updates, forecasts, and variance reports" reads across multiple documents and produces a unified summary. This cross-document comprehension is impossible with SharePoint's native search.
-
-**Self-service knowledge access.** Employees across the organization can get SharePoint answers through ChatGPT without learning SharePoint navigation. "Where do I find the IT request form?" "What's the process for ordering equipment?" The intranet becomes accessible to everyone, not just power users.
-
-**Enterprise-wide visibility.** "What SharePoint sites are active in our tenant?" "Show me recently modified documents across the organization." "Which document libraries have the most content?" IT and knowledge management teams get tenant-level visibility.
-
-**Business-connected knowledge.** "Find the contract document for Acme Corp and cross-reference with their HubSpot deal status." "Show me project plans for initiatives with open Monday.com items." SharePoint documents become connected to CRM, project management, and business data. This is the unique capability of [MCP platforms like CorpusIQ](benefits-of-mcp-for-business.md).
-
-## Use Cases
-
-### Policy and Compliance Access
-
-"What does our data retention policy require?" "Show me the SOC 2 compliance documentation." "What's the process for a security incident response?" Compliance and policy information becomes instantly accessible to anyone who needs it.
-
-### Document Discovery
-
-"Find the latest version of the product roadmap." "Show me all contracts expiring this quarter." "What proposals are currently in review?" Document discovery that would require navigating multiple SharePoint sites becomes a single question.
-
-### Enterprise Search and Knowledge Management
-
-"Search all SharePoint sites for information about the CRM migration project." "Find all documents authored by the marketing team this month." "What training materials exist for the new ERP system?" Enterprise search that understands document content, not just titles.
-
-### HR and Employee Self-Service
-
-"What's our parental leave policy?" "Show me the performance review template." "Where can I find the benefits enrollment guide?" HR knowledge becomes self-service, reducing the burden on HR teams.
-
-### Cross-Source Research
-
-"Find the contract for Client X in SharePoint and show me their current deal status in HubSpot." "Show me project documentation for initiatives with overdue Monday.com items." "What SharePoint documents reference the product that Stripe is showing payment issues for?" Connecting enterprise documents with live business data creates complete context.
-
-## Security: Enterprise-Grade Read-Only Access
-
-The SharePoint integration is built for enterprise security:
-
-- **Microsoft Graph OAuth 2.0** with delegated permissions. Read-only scopes: Sites.Read.All, Files.Read.All, User.Read.
-- **SharePoint Permission Respect.** ChatGPT can only access content the authenticated user has permission to view. Document-level, library-level, and site-level permissions are fully enforced.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **TLS 1.3 Encryption.** All data in transit is encrypted.
-- **Azure AD / Entra ID Integration.** Authentication flows through your Microsoft 365 identity provider. Conditional access policies, MFA, and other identity controls apply.
-- **Admin Revocation.** Microsoft 365 admins can revoke the application consent at any time from the Azure AD / Entra ID admin center.
-
-For enterprises in regulated industries, Microsoft 365 remains the authoritative source. CorpusIQ retrieves permitted SharePoint content through direct MCP; the retention classes and lifecycles described above still apply.
-
-[Content truncated; see the canonical page for the complete text.]
+See the full list on [Connectors](/connectors).
 
 ---
-# Connect SharePoint to Claude: Enterprise Documents Meet AI Intelligence
+
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
+
+---
+# How to Connect SharePoint to Claude with CorpusIQ MCP
 URL: https://www.corpusiq.io/docs/connect-sharepoint-to-claude
 
 
-# Connect SharePoint to Claude: Enterprise Documents Meet AI Intelligence
+# How to Connect SharePoint to Claude with CorpusIQ MCP
 
-Microsoft SharePoint is the document management backbone for most Fortune 500 companies - hosting millions of documents, policies, reports, and presentations. But finding the right document often means navigating complex folder structures, remembering exact file names, or relying on SharePoint's limited search capabilities. Connecting SharePoint to Claude via CorpusIQ's MCP platform transforms your enterprise document library into an AI-queryable knowledge repository.
+**Status: planned. Not available today.**
 
-Ask Claude "Find the Q3 financial close presentation", "What does our data retention policy say about customer PII?", or "Show me all documents related to the [Project Name] initiative" and Claude will search your SharePoint libraries, read relevant documents, and synthesize answers - all in seconds.
+SharePoint is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no SharePoint tool on the CorpusIQ MCP server, so
+this page no longer walks you through a setup that does not exist.
 
-## Why Connect SharePoint to Claude?
+The date is unconfirmed and will be driven by customer demand. If SharePoint is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which sites and document libraries matter. That demand is what moves it up the list.
 
-SharePoint stores your organization's most important documents, but accessing the knowledge inside those documents is hard. Claude reads the content, not just the file names, and delivers answers rather than search results.
+## What it will do when available
 
-**Key benefits:**
+- Read-only questions across the document libraries and sites you authorize, asked in plain English.
+- Answers that name the document behind each point.
+- Questions that combine SharePoint with the connectors you already have, so a policy question can sit beside revenue or project data.
 
-- **Content-level search, not just metadata.** Claude reads Word documents, PowerPoint presentations, Excel spreadsheets, and PDFs stored in SharePoint, not just file names and titles.
-- **Policy and compliance instant answers.** "What's our travel reimbursement policy for international trips?" - Claude reads the actual policy document and answers specifically.
-- **Cross-document synthesis.** "Compare our Q2 and Q3 strategy presentations" - Claude reads both files and delivers a synthesized comparison.
-- **Enterprise search democratized.** Any employee can find institutional knowledge without knowing which folder or site it lives in.
-- **Meeting preparation.** Before a client meeting, ask Claude to find and summarize all relevant documents stored in SharePoint.
-- **Read-only Microsoft Graph integration.** Claude can search and read but can never modify, delete, or upload documents.
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-## How It Works
+## Live connectors for these questions today
 
-1. **Connect Microsoft 365** via OAuth 2.0. CorpusIQ requests read-only access to SharePoint sites and files via Microsoft Graph.
-2. **Ask Claude** any question about your enterprise documents.
-3. **CorpusIQ searches** SharePoint document libraries and reads relevant files using Microsoft Graph API.
-4. **Claude synthesizes** the content into a coherent answer with document citations.
+- [OneDrive](/connectors/onedrive) - files, shared documents and recent items
+- [Dropbox](/connectors/dropbox) - files, folders and shared content
+- [Google Workspace](/connectors/google_workspace) - drive, documents and spreadsheets
 
-Claude accesses documents that the authenticated user has permission to view. SharePoint permissions are fully respected.
-
-## Setup Steps
-
-1. Navigate to **Connectors** in CorpusIQ.
-2. Select **SharePoint** (under Microsoft 365 integrations).
-3. Click **"Connect SharePoint"** - authorize via Microsoft OAuth.
-4. Review permissions: Sites.Read.All, Files.Read.All (read-only access to SharePoint sites and files).
-5. Start asking Claude about your enterprise documents.
-
-For organizations with Conditional Access policies, CorpusIQ supports Microsoft Entra ID (Azure AD) administrative consent workflows.
-
-## Example Claude Queries
-
-**Document Finding:**
-- "Find the latest version of our employee handbook."
-- "Show me all documents related to the GDPR compliance project."
-- "Find the Q4 board deck and summarize the key financial highlights."
-- "Where is our disaster recovery plan document?"
-
-**Policy & Compliance:**
-- "What's our data classification policy for confidential documents?"
-- "What does our procurement policy say about vendor selection criteria?"
-- "Show me all documents that mention 'SOC 2' from the last year."
-- "What's our software approval process according to IT policy?"
-
-**Research & Analysis:**
-- "Find all competitive analysis documents about [competitor]."
-- "Summarize the findings from the last three customer satisfaction surveys."
-- "What were the key takeaways from our annual strategy offsite?"
-
-**Cross-Document Intelligence:**
-- "Compare our product roadmap from Q1 to what was actually delivered in Q3."
-- "Show me all contract templates that include service level agreements."
-- "Which departments have updated their business continuity plans this year?"
-
-**Enterprise Operations:**
-- "Find all documents owned by [department] that haven't been updated in over a year."
-- "What training materials do we have for new sales hires?"
-- "Show me all proposals sent to [client name]."
-
-## Enterprise Security
-
-SharePoint contains some of your organization's most sensitive documents. CorpusIQ's integration is built with enterprise security requirements:
-
-- **Read-only OAuth 2.0.** Claude can search and read documents but can never modify, delete, create, or upload files.
-- **SharePoint permissions respected.** Claude only sees documents the authenticated user has permission to access.
-- **Conditional Access support.** Works with Microsoft Entra ID Conditional Access policies including MFA requirements, device compliance, and location-based restrictions.
-- **Scoped direct-MCP retention.** CorpusIQ uses read-only access for direct MCP live retrieval. It does not retain raw customer files or full connector response payloads; operational logs retain query text, per-user tool-call metadata, and bounded outcome summaries for up to 30 days.
-- **Audit logging.** All queries are logged in CorpusIQ for compliance visibility.
-
-## Enterprise Deployment Considerations
-
-For large organizations deploying SharePoint integration across teams:
-
-- **Admin consent workflow.** IT administrators can pre-authorize the integration for the entire tenant using Microsoft Entra admin consent.
-- **Site collection scoping.** Administrators can configure which SharePoint site collections are accessible.
-- **Sensitivity label awareness.** Documents with Microsoft Information Protection sensitivity labels retain their classification metadata.
-- **Residency review.** Microsoft 365 remains the authoritative source, while CorpusIQ processing, retained operational classes, and the selected AI-provider plan must be evaluated separately against your residency requirements.
-
-## Comparison: MCP vs. SharePoint API Direct
-
-| Aspect | CorpusIQ MCP | SharePoint API Direct |
-|---|---|---|
-| Setup | 5-minute OAuth | Developer + Azure AD app registration |
-| Natural language | Yes - AI reads and understands documents | No - API calls return file listings |
-| Content understanding | Reads document contents, not just metadata | Requires custom parsing |
-| Cross-source | Built-in (SharePoint + Teams + Outlook) | Custom development |
-| Non-technical access | Any employee | Developers and SharePoint admins |
-| Permission model | Inherits user's SharePoint permissions | Must build custom auth layer |
-
-## FAQ
-
-**Q: What file types can Claude read from SharePoint?**
-A: Claude can read Word documents (docx), PowerPoint (pptx), Excel (xlsx), PDFs, and text files stored in SharePoint document libraries.
-
-**Q: Can Claude access SharePoint Online and on-premises SharePoint?**
-A: The integration supports SharePoint Online through Microsoft Graph. On-premises SharePoint is not currently supported.
-
-**Q: How does this work with large document libraries (millions of files)?**
-A: CorpusIQ uses Microsoft Graph search APIs to efficiently find relevant documents. Claude processes only the most relevant results.
-
-**Q: Can I restrict which SharePoint sites Claude can access?**
-A: Yes. Configure site collection scope during OAuth authorization or through Microsoft Entra admin consent.
-
-**Q: Does this work with Teams-shared files?**
-A: Yes. Files shared in Microsoft Teams channels are stored in SharePoint and are accessible through the same integration.
-
-**Q: What about documents protected by Azure Information Protection?**
-A: Documents with sensitivity labels are accessible, and label metadata is preserved. Claude cannot bypass encryption or rights management protections.
-
-## Internal Links
-
-- [Connect Notion to Claude](/connectors) - Knowledge management in Claude.
-- [Connect Slack to Claude](/connect/slack-with-claude) - Team communication in Claude.
-- [Connect Microsoft Teams to Claude](/connectors) - Teams data in Claude via Microsoft 365 integration.
-- [AI for Document Search](https://www.corpusiq.io/private-ai-for-business) - AI-powered document intelligence.
-- [AI for Knowledge Management](https://www.corpusiq.io/private-ai-for-business) - Enterprise knowledge retrieval.
-- [AI for Compliance](https://www.corpusiq.io/private-ai-for-business) - Document compliance with AI.
-- [What is MCP?](https://www.corpusiq.io/answers/what-is-an-mcp-server) - Understanding the Model Context Protocol.
-
----
-
-**Next steps:** [Connect SharePoint to Claude now →](https://corpusiq.io/connect/sharepoint)
-
-*[CorpusIQ](https://www.corpusiq.io) - AI answers grounded in your business data. 30-day free trial.*
+See the full list on [Connectors](/connectors).
 
 ---
 
@@ -24562,152 +24053,36 @@ URL: https://www.corpusiq.io/docs/connect-sharepoint-to-perplexity
 
 # How to Connect SharePoint to Perplexity with CorpusIQ MCP
 
-SharePoint holds the documents a company runs on: policies, board decks, statements of work, close packs, security questionnaires. Finding one is a folder drill or a search box that matches file names and snippets, not meaning.
+**Status: planned. Not available today.**
 
-The harder question is never where the file is. It is what the file says, and whether it still agrees with the one written six months later.
+SharePoint is not a live CorpusIQ connector. There is no connect flow, no
+authorization screen, and no SharePoint tool on the CorpusIQ MCP server, so
+this page no longer walks you through a setup that does not exist.
 
-Connecting SharePoint through CorpusIQ MCP puts the library behind a question. Perplexity reads the documents the connection can open, read-only, and names what it read.
+The date is unconfirmed and will be driven by customer demand. If SharePoint is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io)
+and say which sites and document libraries matter. That demand is what moves it up the list.
 
-### Why Connect SharePoint to Perplexity?
+## What it will do when available
 
-- **Policy questions.** "What does our data retention policy say about customer PII, and which clause covers deletion on request?"
-- **Deck and memo recall.** "Find the Q3 close presentation and summarise the variance commentary."
-- **Version drift.** "Which security questionnaire answers no longer match the current policy?"
-- **Coverage checks.** "Which sites have an incident response plan, and which do not?"
-- **Cross-system context.** "Do the figures in this close pack reconcile with the same period in the accounting system?"
-- **Read-only by capability.** The retrieval tools documented on this page are read-only, and the Microsoft grant carries `Sites.Read.All` and `Files.Read.All`.
+- Read-only questions across the document libraries and sites you authorize, asked in plain English.
+- Answers that name the document behind each point.
+- Questions that combine SharePoint with the connectors you already have, so a policy question can sit beside revenue or project data.
 
-### How It Works
+It will follow the same model as our live connectors: read-only access, no
+writes, no configuration changes.
 
-1. **Connect SharePoint to CorpusIQ** with a Microsoft OAuth grant for your tenant. The consent screen names the two permissions it requests, `Sites.Read.All` and `Files.Read.All`, before you approve anything.
-2. **Add CorpusIQ to Perplexity** as a custom remote MCP server, using the endpoint from your CorpusIQ account settings.
-3. **CorpusIQ reads** the sites and documents the grant reaches, and returns the passages that answer the question.
-4. **Perplexity answers** with the document named, next to the outside context it already provides.
+## Live connectors for these questions today
 
-Direct MCP retrieval is read-only. It does not retain raw customer files or full connector response payloads; operational logs keep query text, per-user tool-call metadata and bounded outcome summaries for up to 30 days.
+- [OneDrive](/connectors/onedrive) - files, shared documents and recent items
+- [Dropbox](/connectors/dropbox) - files, folders and shared content
+- [Google Workspace](/connectors/google_workspace) - drive, documents and spreadsheets
 
-### Setup Steps
-
-**In CorpusIQ**
-
-1. Navigate to **Connectors**.
-2. Select **SharePoint**, under the Microsoft 365 integrations.
-3. Click **Connect SharePoint** and authorise through Microsoft OAuth.
-4. Review the permissions it requests: `Sites.Read.All` and `Files.Read.All`, both read-only, covering SharePoint sites and files.
-
-**In Perplexity**
-
-5. Open **Settings** and find the **MCP servers** section.
-6. Add a custom MCP server and paste the endpoint:
-
-```
-https://mcp2.corpusiq.io/mcp
-```
-
-7. Connect and approve the CorpusIQ authorization page once. Then start a new thread and name a site, a document or a policy.
-
-Organisations running Conditional Access policies can route the grant through a Microsoft Entra ID administrative consent workflow, so the tenant's own policy decides what is approved before anything is read.
-
-### Example Perplexity Questions
-
-**Policies and compliance**
-
-- "What does our data retention policy say about customer PII?"
-- "Which policy documents were not reviewed in the last twelve months?"
-- "Summarise the incident response plan and list the steps with named owners."
-
-**Finance and board material**
-
-- "Find the Q3 close presentation and summarise the variance commentary."
-- "Which board pack figures differ from the previous quarter, and by how much?"
-- "List the documents in the finance site updated since the last close."
-
-**Sales and legal**
-
-- "Find the current MSA template and list the clauses a customer most often redlines."
-- "Which statements of work expire this quarter?"
-- "What does the security questionnaire say about subprocessors?"
-
-**Cross-source**
-
-- "Do the figures in this close pack reconcile with the same period in QuickBooks?" (requires a finance connector)
-- "Which contracts in the CRM have a matching document in SharePoint?" (requires a CRM connector)
-- "Compare the headcount plan document with the people data in the sheet." (requires Google Sheets)
-
-### Security
-
-- **Read-only permissions.** The connection requests `Sites.Read.All` and `Files.Read.All`, both read-only, and the retrieval tools documented on this page only read.
-- **Tenant consent.** Conditional Access organisations can require Microsoft Entra ID administrative consent before the grant becomes active.
-- **No stored credentials on your side.** CorpusIQ holds the encrypted Microsoft grant; a tenant administrator can revoke it in Entra ID, and revocation takes effect on the next call.
-- **Scoped direct-MCP retention.** Raw customer files and full connector payloads are not retained. Operational logs keep query text, tool-call metadata and bounded outcome summaries for up to 30 days.
-- **TLS in transit** between Microsoft 365, CorpusIQ and Perplexity.
-
-### Comparison: SharePoint search and folder navigation
-
-| Aspect | SharePoint search and folder navigation | CorpusIQ MCP with Perplexity |
-|---|---|---|
-| Input | A file name, a phrase, or a folder path | A question about the content |
-| Scope | One site or library at a time | Every site the grant reaches |
-| Reading | Open each document yourself | Passages returned across documents |
-| Outside context | Open a second tab | Same thread, same answer |
-| Cross-system | Copy content out by hand | Asked across connectors |
-| Write access | Yes, by your users | None through the retrieval tools |
-
-Search returns files. The answer needs the parts of them that matter.
-
-### FAQ: Common Questions
-
-<details>
-<summary><strong>Can Perplexity edit or upload a SharePoint document?</strong></summary>
-
-No. The grant carries `Sites.Read.All` and `Files.Read.All`, and the retrieval tools documented on this page only read. Libraries, permissions and versions are untouched.
-</details>
-
-<details>
-<summary><strong>Which sites can it reach?</strong></summary>
-
-The ones the Microsoft grant covers. A tenant administrator approves or restricts that scope, and Conditional Access organisations can require explicit admin consent first.
-</details>
-
-<details>
-<summary><strong>Does it read inside PDFs and Office files?</strong></summary>
-
-Yes. Document content is read, not just file names and metadata.
-</details>
-
-<details>
-<summary><strong>Does it respect SharePoint permissions per user?</strong></summary>
-
-The connection reads with the grant it was given, which is a tenant or account-level authorisation. Review the permissions on the consent screen before approving.
-</details>
-
-<details>
-<summary><strong>How current is the data?</strong></summary>
-
-Live. Each question reads the current version of the document, so an edit made a minute ago appears in the next answer.
-</details>
-
-<details>
-<summary><strong>Does this work only in Perplexity?</strong></summary>
-
-No. SharePoint is exposed to ChatGPT, Claude and Perplexity through the same endpoint on the same subscription.
-</details>
-
-### See Also
-
-- [Connect SharePoint to ChatGPT](connect-sharepoint-to-chatgpt.md) - the same document questions, asked from ChatGPT
-- [Connect SharePoint to Claude](connect-sharepoint-to-claude.md) - the same questions with the Claude Desktop config block
-- [Connect Google Drive to Perplexity](connect-google-drive-to-perplexity.md) - the same reading pattern on a drive-based library
+See the full list on [Connectors](/connectors).
 
 ---
 
-**Next steps:** [Add CorpusIQ to Perplexity now](https://www.corpusiq.io/connectors/perplexity)
-
-*Part of the MCP knowledge base at [corpusiq.io](https://www.corpusiq.io) - connect 40+ business tools to AI.*
-
----
-
-*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.CorpusIQ.io).*
+*This Hermes repo is one of the largest structured collections of public AI, automation, business, and technology documentation. Content remains attributed to original authors and repositories. Indexed and organized by [www.CorpusIQ.io](https://www.corpusiq.io).*
 
 ---
 # How to Connect Shopify to ChatGPT with CorpusIQ MCP
@@ -27282,7 +26657,6 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **Google Drive** | Search files, read document contents, and list folder structures. Supports Google Docs, Sheets, PDFs, and uploaded files. |
 | **OneDrive** | Access Microsoft 365 OneDrive files, shared documents, and recently modified items. Reads Word, Excel, PowerPoint, and PDF content. |
 | **Dropbox** | Browse and search Dropbox files, folders, and shared content. Supports full-text extraction from common document formats. |
-| **AWS S3** | Query object metadata and list buckets. Read text-based objects stored in S3. |
 | **Notion** | Search pages, query databases, read block content, and list workspace users across Notion workspaces. |
 
 ## Analytics & SEO
@@ -27322,7 +26696,6 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **SHOPLINE** | Orders, products, inventory, and customer records from a SHOPLINE store, queried in plain English with cited answers. |
 | **Amazon Seller Central** | Orders, inventory, sales metrics, financial events, and marketplace participations. |
 | **eBay** | Seller orders, transactions, performance overview, seller standards, customer service metrics, traffic reports, and funds summary. |
-| **Etsy** | Shop orders, listings, revenue data, and seller performance metrics. |
 | **GunBroker** | Firearms marketplace: active listings, sold items, orders, inventory summary, feedback, and fraud claims. |
 
 ## Marketing Automation
@@ -27421,7 +26794,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 [Amazon Seller](/connectors/amazon_seller) · [Axonaut](/connectors/axonaut) · [Calendly](/connectors/calendly)
 [Close](/connectors/close) · [Constant Contact](/connectors/constantcontact)
 [Azure Cosmos DB](/connectors/cosmosdb) · [Dropbox](/connectors/dropbox)
-[eBay](/connectors/ebay) · [Etsy](/connectors/etsy) · [Meta (Facebook, Instagram, Ads)](/connectors/facebook_marketing)
+[eBay](/connectors/ebay) · [Meta (Facebook, Instagram, Ads)](/connectors/facebook_marketing)
 [GA4](/connectors/ga4) · [GitHub](/connectors/github) · [GoHighLevel (LeadConnector)](/connectors/gohighlevel)
 [Google Ads](/connectors/google_ads) · [Google Workspace](/connectors/google_workspace)
 [GunBroker](/connectors/gunbroker) · [HubSpot](/connectors/hubspot)
@@ -27441,7 +26814,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 
 Looking for something not in this list? See [how to connect a new data source](#how-do-i-connect-a-new-data-source) or browse the [full connector directory](https://corpusiq.io/connectors).
 
-Planned, not live yet: [MongoDB](/connectors/mongodb), [Asana](connect-asana-to-chatgpt.md), [Jira](connect-jira-to-chatgpt.md) and [NetSuite](connect-netsuite-to-chatgpt.md). Status is driven by customer demand, so those pages document the intended scope rather than a shipping integration.
+Planned, not live yet: [MongoDB](/connectors/mongodb), [Asana](connect-asana-to-chatgpt.md), [Jira](connect-jira-to-chatgpt.md), [NetSuite](connect-netsuite-to-chatgpt.md), [Etsy](connect-etsy-to-chatgpt.md) and [SharePoint](connect-sharepoint-to-chatgpt.md). AWS S3 is not live yet either. Status is driven by customer demand, so those pages document the intended scope rather than a shipping integration.
 
 <script type="application/ld+json">
 {
@@ -33758,7 +33131,7 @@ Where order data, inventory data, and cost data are connected, the promise quest
 
 CorpusIQ is the connector layer between the systems you already run and the AI assistant your team already uses. Retrieval is read-only and cited, and your systems remain the source of record.
 
-- **Orders and fulfilment.** Connect Shopify, Amazon Seller Central, eBay, or Etsy for order and fulfilment data.
+- **Orders and fulfilment.** Connect Shopify, Amazon Seller Central, or eBay for order and fulfilment data.
 - **Financial cost.** Connect QuickBooks for freight, supplier invoices, and cost of goods.
 - **Rate cards and planning sheets.** Connect Google Sheets or Airtable for rate cards, lane plans, and exception logs.
 - **Warehouse and transport systems.** Where a WMS or TMS exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, or Azure Cosmos DB.
@@ -36904,7 +36277,7 @@ Financial teams can use CorpusIQ for analysis against authorized QuickBooks and 
 Healthcare organizations must evaluate any EHR connection, CorpusIQ retention class, and selected AI-provider plan against their own PHI and regulatory requirements. CorpusIQ does not claim that every processing path remains inside a healthcare boundary.
 
 ### Enterprise Knowledge Management
-Large enterprises can connect SharePoint, Google Drive, and Notion while preserving source permissions. Data processing and residency still depend on CorpusIQ's documented retention classes, deployment region, and the selected AI-provider plan.
+Large enterprises can connect Google Drive and Notion while preserving source permissions. Data processing and residency still depend on CorpusIQ's documented retention classes, deployment region, and the selected AI-provider plan.
 
 ### Ecommerce Analytics
 Shopify merchants can connect stores to AI assistants for sales analysis, inventory forecasting, and customer segmentation through the connector's read-only external-source retrieval contract.
@@ -41838,53 +41211,34 @@ URL: https://www.corpusiq.io/docs/connectors/etsy
 
 # Etsy
 
-## What it unlocks
+**Status: planned. Timing to be determined.**
 
-Your Etsy shop in the same answer as everything else you run. Ask which listings convert, how order volume is trending, and what reviewers keep mentioning, without exporting anything out of Etsy's dashboard first. Pair it with Stripe, Shopify, or QuickBooks and the same question spans every channel.
+Etsy is not available as a CorpusIQ connector today. There is no connect
+flow, no credentials form, and no tool behind it, so this page no longer walks
+you through a setup that does not exist.
 
-## Before you connect
+The date is unconfirmed and will be driven by customer demand. If Etsy is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io) and
+say which shop questions matter. That demand is what moves it up the list.
 
-- An Etsy seller account with at least one listing.
-- The shop owner account, or an account with access to the shop's data.
-- About 2 minutes.
+## What it will do when available
 
-## How to connect
+- Read-only questions across the listings, orders, revenue and reviews of the shop you authorize.
+- Answers that cite the listing and order behind each number.
+- Questions that combine Etsy with the connectors you already have.
 
-1. Open your CorpusIQ dashboard and click Connectors.
-2. Find Etsy and click Connect.
-3. Sign in to Etsy if you are not already signed in.
-4. Review the read-only permissions on the consent screen and approve them.
+It will follow the same model as our live connectors: read-only access,
+no write operations, no changes to your shop.
 
-The Etsy card changes from gray to Connected. If you run more than one shop, connect each shop separately so the answers stay scoped to the right store.
+## Live connectors today
 
-## What CorpusIQ can see
+These are connectable now:
 
-- Shop performance: visits, views, orders, and revenue summaries.
-- Listings: title, state, price, and per-listing performance.
-- Orders: receipt-level detail for orders placed in the shop.
-- Review trends: ratings and review volume over time.
+- [eBay](/connectors/ebay)
+- [Amazon Seller Central](/connectors/amazon_seller)
+- [Shopify](/connectors/shopify)
 
-Read-only. CorpusIQ does not edit listings, change prices, refund orders, or message buyers.
-
-## Questions you can ask
-
-- "Which Etsy listings sold best in the last 30 days?"
-- "How did Etsy revenue trend month over month this year?"
-- "What do my recent reviews complain about most?"
-- "Compare Etsy orders with Shopify orders for the same period."
-
-## Troubleshooting
-
-- No shop found: the Etsy account you authorized does not own a shop. Sign in with the shop owner account and reconnect.
-- New orders not showing: recent orders can take a few hours to appear. If a full day passes with no new orders, disconnect and reconnect the connector.
-- Wrong shop connected: disconnect Etsy in the dashboard, switch accounts on etsy.com, then reconnect.
-
-## See also
-
-- [Connect Etsy to ChatGPT](../connect-etsy-to-chatgpt.md) - listing performance, order trends and review themes inside a ChatGPT thread.
-- [Connect Etsy to Claude](../connect-etsy-to-claude.md) - the same listing, order and review questions inside Claude Desktop.
-- [Connect eBay to ChatGPT](../connect-ebay-to-chatgpt.md) - the marketplace numbers beside the handmade ones.
-- [Connect Shopify to ChatGPT](../connect-shopify-to-chatgpt.md) - the store you run on your own domain.
+See the full list on [Connectors](/connectors).
 
 ---
 

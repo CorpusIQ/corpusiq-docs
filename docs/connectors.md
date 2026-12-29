@@ -3,7 +3,7 @@ title: "Connectors - CorpusIQ Docs"
 description: "Complete directory of 40+ CorpusIQ connectors: QuickBooks, Shopify, Stripe, HubSpot, GA4, Google Ads, Meta Ads, Salesforce, Slack, Gmail, Notion, and more"
 category: "Documentation"
 tags: ["corpusiq connectors", "business tools ai", "chatgpt business data", "oauth connectors", "crm integration", "accounting integration", "analytics connectors", "connect business data to chatgpt", "mcp connectors"]
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 canonical: "https://www.corpusiq.io/docs/connectors"
 robots: "index,follow"
 ---
@@ -39,7 +39,6 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **Google Drive** | Search files, read document contents, and list folder structures. Supports Google Docs, Sheets, PDFs, and uploaded files. |
 | **OneDrive** | Access Microsoft 365 OneDrive files, shared documents, and recently modified items. Reads Word, Excel, PowerPoint, and PDF content. |
 | **Dropbox** | Browse and search Dropbox files, folders, and shared content. Supports full-text extraction from common document formats. |
-| **AWS S3** | Query object metadata and list buckets. Read text-based objects stored in S3. |
 | **Notion** | Search pages, query databases, read block content, and list workspace users across Notion workspaces. |
 
 ## Analytics & SEO
@@ -79,7 +78,6 @@ The connector model matters because the MCP ecosystem is large and uneven. Publi
 | **SHOPLINE** | Orders, products, inventory, and customer records from a SHOPLINE store, queried in plain English with cited answers. |
 | **Amazon Seller Central** | Orders, inventory, sales metrics, financial events, and marketplace participations. |
 | **eBay** | Seller orders, transactions, performance overview, seller standards, customer service metrics, traffic reports, and funds summary. |
-| **Etsy** | Shop orders, listings, revenue data, and seller performance metrics. |
 | **GunBroker** | Firearms marketplace: active listings, sold items, orders, inventory summary, feedback, and fraud claims. |
 
 ## Marketing Automation
@@ -178,7 +176,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 [Amazon Seller](/connectors/amazon_seller) · [Axonaut](/connectors/axonaut) · [Calendly](/connectors/calendly)
 [Close](/connectors/close) · [Constant Contact](/connectors/constantcontact)
 [Azure Cosmos DB](/connectors/cosmosdb) · [Dropbox](/connectors/dropbox)
-[eBay](/connectors/ebay) · [Etsy](/connectors/etsy) · [Meta (Facebook, Instagram, Ads)](/connectors/facebook_marketing)
+[eBay](/connectors/ebay) · [Meta (Facebook, Instagram, Ads)](/connectors/facebook_marketing)
 [GA4](/connectors/ga4) · [GitHub](/connectors/github) · [GoHighLevel (LeadConnector)](/connectors/gohighlevel)
 [Google Ads](/connectors/google_ads) · [Google Workspace](/connectors/google_workspace)
 [GunBroker](/connectors/gunbroker) · [HubSpot](/connectors/hubspot)
@@ -198,7 +196,7 @@ Each connector has a dedicated setup guide with required scopes, example questio
 
 Looking for something not in this list? See [how to connect a new data source](#how-do-i-connect-a-new-data-source) or browse the [full connector directory](https://corpusiq.io/connectors).
 
-Planned, not live yet: [MongoDB](/connectors/mongodb), [Asana](connect-asana-to-chatgpt.md), [Jira](connect-jira-to-chatgpt.md) and [NetSuite](connect-netsuite-to-chatgpt.md). Status is driven by customer demand, so those pages document the intended scope rather than a shipping integration.
+Planned, not live yet: [MongoDB](/connectors/mongodb), [Asana](connect-asana-to-chatgpt.md), [Jira](connect-jira-to-chatgpt.md), [NetSuite](connect-netsuite-to-chatgpt.md), [Etsy](connect-etsy-to-chatgpt.md) and [SharePoint](connect-sharepoint-to-chatgpt.md). AWS S3 is not live yet either. Status is driven by customer demand, so those pages document the intended scope rather than a shipping integration.
 
 <script type="application/ld+json">
 {

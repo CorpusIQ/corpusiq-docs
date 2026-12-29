@@ -1,57 +1,38 @@
 ---
 title: "Etsy - CorpusIQ Docs"
-description: "Query Etsy shop performance, listings, orders, and review trends in plain English, in the same answer as your other sales channels."
-last_updated: "2026-11-24"
+description: "Etsy is a planned CorpusIQ connector, not a live one. Status is to be determined and driven by customer demand."
+last_updated: "2026-12-29"
 ---
 # Etsy
 
-## What it unlocks
+**Status: planned. Timing to be determined.**
 
-Your Etsy shop in the same answer as everything else you run. Ask which listings convert, how order volume is trending, and what reviewers keep mentioning, without exporting anything out of Etsy's dashboard first. Pair it with Stripe, Shopify, or QuickBooks and the same question spans every channel.
+Etsy is not available as a CorpusIQ connector today. There is no connect
+flow, no credentials form, and no tool behind it, so this page no longer walks
+you through a setup that does not exist.
 
-## Before you connect
+The date is unconfirmed and will be driven by customer demand. If Etsy is the
+system you need first, tell us at [info@corpusiq.io](mailto:info@corpusiq.io) and
+say which shop questions matter. That demand is what moves it up the list.
 
-- An Etsy seller account with at least one listing.
-- The shop owner account, or an account with access to the shop's data.
-- About 2 minutes.
+## What it will do when available
 
-## How to connect
+- Read-only questions across the listings, orders, revenue and reviews of the shop you authorize.
+- Answers that cite the listing and order behind each number.
+- Questions that combine Etsy with the connectors you already have.
 
-1. Open your CorpusIQ dashboard and click Connectors.
-2. Find Etsy and click Connect.
-3. Sign in to Etsy if you are not already signed in.
-4. Review the read-only permissions on the consent screen and approve them.
+It will follow the same model as our live connectors: read-only access,
+no write operations, no changes to your shop.
 
-The Etsy card changes from gray to Connected. If you run more than one shop, connect each shop separately so the answers stay scoped to the right store.
+## Live connectors today
 
-## What CorpusIQ can see
+These are connectable now:
 
-- Shop performance: visits, views, orders, and revenue summaries.
-- Listings: title, state, price, and per-listing performance.
-- Orders: receipt-level detail for orders placed in the shop.
-- Review trends: ratings and review volume over time.
+- [eBay](/connectors/ebay)
+- [Amazon Seller Central](/connectors/amazon_seller)
+- [Shopify](/connectors/shopify)
 
-Read-only. CorpusIQ does not edit listings, change prices, refund orders, or message buyers.
-
-## Questions you can ask
-
-- "Which Etsy listings sold best in the last 30 days?"
-- "How did Etsy revenue trend month over month this year?"
-- "What do my recent reviews complain about most?"
-- "Compare Etsy orders with Shopify orders for the same period."
-
-## Troubleshooting
-
-- No shop found: the Etsy account you authorized does not own a shop. Sign in with the shop owner account and reconnect.
-- New orders not showing: recent orders can take a few hours to appear. If a full day passes with no new orders, disconnect and reconnect the connector.
-- Wrong shop connected: disconnect Etsy in the dashboard, switch accounts on etsy.com, then reconnect.
-
-## See also
-
-- [Connect Etsy to ChatGPT](../connect-etsy-to-chatgpt.md) - listing performance, order trends and review themes inside a ChatGPT thread.
-- [Connect Etsy to Claude](../connect-etsy-to-claude.md) - the same listing, order and review questions inside Claude Desktop.
-- [Connect eBay to ChatGPT](../connect-ebay-to-chatgpt.md) - the marketplace numbers beside the handmade ones.
-- [Connect Shopify to ChatGPT](../connect-shopify-to-chatgpt.md) - the store you run on your own domain.
+See the full list on [Connectors](/connectors).
 
 ---
 
