@@ -93,7 +93,7 @@ Financial teams can use CorpusIQ for analysis against authorized QuickBooks and 
 Healthcare organizations must evaluate any EHR connection, CorpusIQ retention class, and selected AI-provider plan against their own PHI and regulatory requirements. CorpusIQ does not claim that every processing path remains inside a healthcare boundary.
 
 ### Enterprise Knowledge Management
-Large enterprises can connect SharePoint, Google Drive, and Notion while preserving source permissions. Data processing and residency still depend on CorpusIQ's documented retention classes, deployment region, and the selected AI-provider plan.
+Large enterprises can connect Google Drive and Notion while preserving source permissions. Data processing and residency still depend on CorpusIQ's documented retention classes, deployment region, and the selected AI-provider plan.
 
 ### Ecommerce Analytics
 Shopify merchants can connect stores to AI assistants for sales analysis, inventory forecasting, and customer segmentation through the connector's read-only external-source retrieval contract.

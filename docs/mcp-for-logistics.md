@@ -70,7 +70,7 @@ Where order data, inventory data, and cost data are connected, the promise quest
 
 CorpusIQ is the connector layer between the systems you already run and the AI assistant your team already uses. Retrieval is read-only and cited, and your systems remain the source of record.
 
-- **Orders and fulfilment.** Connect Shopify, Amazon Seller Central, eBay, or Etsy for order and fulfilment data.
+- **Orders and fulfilment.** Connect Shopify, Amazon Seller Central, or eBay for order and fulfilment data.
 - **Financial cost.** Connect QuickBooks for freight, supplier invoices, and cost of goods.
 - **Rate cards and planning sheets.** Connect Google Sheets or Airtable for rate cards, lane plans, and exception logs.
 - **Warehouse and transport systems.** Where a WMS or TMS exposes a supported database, reach it read-only through the database bridge: PostgreSQL, Microsoft SQL Server, or Azure Cosmos DB.
