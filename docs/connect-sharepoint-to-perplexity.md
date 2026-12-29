@@ -1,5 +1,5 @@
 ---
-title: "Connect SharePoint to Perplexity - Planned CorpusIQ"
+title: "Connect SharePoint to Perplexity - Planned Connector"
 description: "SharePoint is a planned CorpusIQ connector, not a live one. There is no connect flow yet; demand sets the priority."
 category: Perplexity Integrations
 tags: ["connect SharePoint to Perplexity", "SharePoint Perplexity integration", "MCP SharePoint connector", "SharePoint documents to AI", "ask SharePoint in plain English", "CorpusIQ MCP"]
