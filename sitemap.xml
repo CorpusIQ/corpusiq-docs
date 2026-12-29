@@ -5257,6 +5257,10 @@
          <lastmod>2026-12-24</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/grain-sql-mcp</loc>
+         <lastmod>2026-12-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/gramclaw-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -9735,6 +9739,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december28-2026-night</loc>
          <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december29-2026-midday-supplement</loc>
+         <lastmod>2026-12-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december29-2026-night</loc>
