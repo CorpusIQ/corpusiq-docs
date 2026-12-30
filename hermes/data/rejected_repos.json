@@ -19946,5 +19946,29 @@
   "rejected_at": "2026-12-29",
   "rejection_reason": "copy of approved NousResearch/hermes-agent: same description (normalised), 0 stars vs 195064",
   "rejection_class": "no_signal"
+ },
+ {
+  "name": "kvnloo/hermes-maintainer",
+  "url": "https://github.com/kvnloo/hermes-maintainer",
+  "description": "Ops board and playbook to drive NousResearch/hermes-agent to 0 open issues and PRs",
+  "stars": 0,
+  "forks": 0,
+  "language": "Python",
+  "topics": [],
+  "updated_at": "2026-09-13T04:49:18Z",
+  "category": "core",
+  "score": 49,
+  "tier": "REVIEW",
+  "score_reasons": [
+   "direct_hermes_reference",
+   "detailed_description",
+   "active_week"
+  ],
+  "near_duplicates": [],
+  "discovered_at": "2026-09-13T05:04:14.859279+00:00",
+  "status": "rejected",
+  "rejected_at": "2026-12-30",
+  "rejection_reason": "repo page not live (404)",
+  "rejection_class": "dead"
  }
 ]
