@@ -75,6 +75,12 @@ IGNORE_SLUGS = {
     # hermes/skills/catalog/apify-mcpc-setup.md. It is a GitHub repo sourced via
     # skills.sh, not an Apify Actor, so /v2/acts naturally 404s.
     "apify/mcpc",
+    # npm package, not an Actor: @apify/actors-mcp-server is the published MCP
+    # server the local stdio install runs via npx (see
+    # hermes/mcp/servers/external/apify-mcp/index.md). The "apify/" inside the
+    # scoped package name is a false positive of the inline apify/<slug> regex;
+    # /v2/acts naturally 404s (same class as apify/mcp and apify/mcpc).
+    "apify/actors-mcp-server",
 }
 REPO_DEFAULT = Path(__file__).resolve().parent.parent
 
