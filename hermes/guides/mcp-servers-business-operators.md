@@ -4,7 +4,7 @@ description: "Business-focused MCP servers that connect AI to real tools. Corpus
 
 canonical: "https://www.corpusiq.io/docs/hermes/guides/mcp-servers-business-operators/"
 robots: "index,follow"
-last_updated: "2026-11-19"
+last_updated: "2026-12-29"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -75,4 +75,4 @@ That is not a feature. That is an operating system for your business.
 
 ---
 
-*Updated: November 18, 2026, with every link above re-checked live that day. The MCP ecosystem evolves fast. Check the [MCP Registry](https://registry.modelcontextprotocol.io), [Glama.ai](https://glama.ai), and [mcpservers.org](https://mcpservers.org) for the latest servers.*
+*Updated: December 29, 2026, with every link above re-checked live that day. The MCP ecosystem evolves fast. Check the [MCP Registry](https://registry.modelcontextprotocol.io), [Glama.ai](https://glama.ai), and [mcpservers.org](https://mcpservers.org) for the latest servers.*
