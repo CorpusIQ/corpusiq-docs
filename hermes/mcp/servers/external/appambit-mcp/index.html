@@ -107,8 +107,8 @@
     "description": "Connect AI agents to AppAmbit - mobile app analytics, crash reporting, build distribution, databases, serverless, and CMS.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/appambit-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AppAmbit MCP - Integration Guide", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/appambit-mcp", "image": "https://www.corpusiq.io/og?title=AppAmbit%20MCP%20-%20Integration%20Guide&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/appambit-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Connect AI agents to AppAmbit - mobile app analytics, crash reporting, build distribution, databases, serverless, and CMS.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AppAmbit MCP - Integration Guide", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/appambit-mcp", "image": "https://www.corpusiq.io/og?title=AppAmbit%20MCP%20-%20Integration%20Guide&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/appambit-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Connect AI agents to AppAmbit - mobile app analytics, crash reporting, build distribution, databases, serverless, and CMS.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AppAmbit MCP - Integration Guide", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/appambit-mcp"}]}</script>
 </head>
   
@@ -15185,31 +15185,33 @@
 
 <h1 id="appambit-mcp-integration-guide">AppAmbit MCP - Integration Guide<a class="headerlink" href="#appambit-mcp-integration-guide" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Provider:</strong> AppAmbit
-<strong>GitHub:</strong> 10 stars
+<strong>GitHub:</strong> <a href="https://github.com/AppAmbit">AppAmbit</a> - open-source SDKs
 <strong>Category:</strong> AI &amp; Agents - Mobile Development Platform
-<strong>Listing:</strong> mcp.so (July 13, 2026)</p>
+<strong>Listing:</strong> mcp.so (July 13, 2026; listing last updated November 11, 2026)</p>
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Anchor link to this section">&para;</a></h2>
-<p>AppAmbit MCP connects AI agents to the AppAmbit platform - an all-in-one solution for mobile app development and operations. It covers the full mobile lifecycle: analytics, crash reporting, build distribution, managed databases, serverless functions, and CMS.</p>
+<p>AppAmbit MCP connects AI agents to the AppAmbit platform - an all-in-one solution for mobile app development and operations. It covers the full mobile lifecycle: analytics, crash reporting, build distribution, managed databases, serverless functions, and CMS, plus push notifications and remote config.</p>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Full mobile lifecycle:</strong> One MCP server covers analytics, crash reporting, builds, databases, serverless, and content - reducing tool sprawl</li>
 <li><strong>AI-driven mobile ops:</strong> Operators can query app performance, investigate crashes, trigger builds, and manage content entirely through AI agent conversations</li>
-<li><strong>10 GitHub stars:</strong> Early but gaining traction in the mobile dev community</li>
+<li><strong>Open-source SDKs:</strong> the iOS, Android, Flutter, React Native, .NET MAUI, .NET and Avalonia SDKs are published on GitHub</li>
 <li><strong>First comprehensive mobile MCP:</strong> Most MCP servers target web/SaaS - AppAmbit is the first to cover the entire mobile development stack</li>
 </ul>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>-y<span class="w"> </span>@appambit/mcp-server
-</code></pre></div>
-<p>Or add to MCP client configuration:</p>
+<p>The MCP server is hosted. Add it to Claude Code, Cursor, Windsurf or GitHub Copilot and get the token from the AI Assistant page in the AppAmbit dashboard:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;appambit&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@appambit/mcp-server&quot;</span><span class="p">]</span>
+<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;http&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://appambit.com/mcp/appambit&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer &lt;your-token&gt;&quot;</span>
+<span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
+<p>The endpoint answers HTTP 401 without a token. There is no local npm MCP server: the AppAmbit packages on npm are the client SDKs (<code>appambit</code>, <code>appambit-push-notifications</code>).</p>
 <h2 id="available-tools">Available Tools<a class="headerlink" href="#available-tools" title="Anchor link to this section">&para;</a></h2>
 <p><em>Categories confirmed from the mcp.so listing - full tool list to be confirmed from AppAmbit documentation:</em></p>
 <table>
@@ -15256,7 +15258,7 @@
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
 <p>CorpusIQ provides business-level data (revenue, customers, marketing). AppAmbit provides the mobile product-level data (analytics, crashes, builds). Together they give operators a complete view - from business metrics to product health - all accessible through AI agents.</p>
 <h2 id="status">Status<a class="headerlink" href="#status" title="Anchor link to this section">&para;</a></h2>
-<p>⚠️ <strong>New listing (July 13, 2026)</strong> - 10 GitHub stars, active development. Strong value proposition for mobile-first operators. Monitor for API stability before production deployment.</p>
+<p>⚠️ <strong>New listing (July 13, 2026)</strong> - active development across the SDKs; the MCP server is hosted and requires a dashboard token. Strong value proposition for mobile-first operators. Monitor for API stability before production deployment.</p>
 
 
 

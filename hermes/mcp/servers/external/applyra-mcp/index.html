@@ -107,8 +107,8 @@
     "description": "App Store and Google Play keyword data for AI assistants - rankings, difficulty, traffic, competitors and ASO health audits.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/applyra-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Applyra MCP - App Store Keyword Data for AI Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/applyra-mcp", "image": "https://www.corpusiq.io/og?title=Applyra%20MCP%20-%20App%20Store%20Keyword%20Data%20for%20AI%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/applyra-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "App Store and Google Play keyword data for AI assistants - rankings, difficulty, traffic, competitors and ASO health audits.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Applyra MCP - App Store Keyword Data for AI Agents", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/applyra-mcp", "image": "https://www.corpusiq.io/og?title=Applyra%20MCP%20-%20App%20Store%20Keyword%20Data%20for%20AI%20Agents&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/applyra-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "App Store and Google Play keyword data for AI assistants - rankings, difficulty, traffic, competitors and ASO health audits.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Applyra MCP - App Store Keyword Data for AI Agents", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/applyra-mcp"}]}</script>
 </head>
   
@@ -15245,11 +15245,11 @@
 
 
 <h1 id="applyra-mcp">Applyra MCP<a class="headerlink" href="#applyra-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>App Store Optimization data inside your AI assistant.</strong> Applyra connects App Store and Google Play keyword data to Claude, Cursor, Codex and other MCP clients: rank tracking, difficulty and traffic scoring, listing audits and metadata simulation, competitor visibility, autocomplete mining, niche clustering and top charts. 25 tools across both stores.</p>
-<div class="highlight"><pre><span></span><code>Server type: Local stdio (npm)
-Auth: Applyra API key (Unlimited plan)
-Endpoint: npx -y @applyra/mcp-server
-Tools: 25 (rank tracking, difficulty and traffic, listing audits, metadata simulation, competitors, autocomplete, niches, top charts)
+<p><strong>App Store Optimization data inside your AI assistant.</strong> Applyra connects App Store and Google Play keyword data to Claude, Cursor, Codex and other MCP clients: rank tracking, difficulty and traffic scoring, listing audits and metadata simulation, competitor visibility, In-App Events, autocomplete mining, niche clustering, top charts and AI Visibility. 39 tools across both stores.</p>
+<div class="highlight"><pre><span></span><code>Server type: Local stdio (npm) or hosted remote (Streamable HTTP, OAuth)
+Auth: Applyra API key (Unlimited plan) for local; OAuth sign-in for the hosted endpoint
+Endpoint: npx -y @applyra/mcp-server (local) or https://www.applyra.io/api/mcp (remote)
+Tools: 39 (rank tracking, difficulty and traffic, listing audits, metadata simulation, competitors, In-App Events, notes, autocomplete, niches, top charts, AI Visibility)
 Pricing: Requires Applyra Unlimited plan (applyra.io pricing)
 Category: Marketing
 Built by: Applyra (github.com/applyra-io/mcp-server, MIT)
@@ -15287,6 +15287,14 @@ Built by: Applyra (github.com/applyra-io/mcp-server, MIT)
 <td>What competitors rank for, with gap analysis</td>
 </tr>
 <tr>
+<td>In-App Events</td>
+<td>The In-App Events (App Store) and events and offers (Google Play) of your apps or a competitor, with dates and status</td>
+</tr>
+<tr>
+<td>Notes and change comparison</td>
+<td>Note what you did on a day and compare visibility, or a keyword's rank, before and after each note, update and event</td>
+</tr>
+<tr>
 <td>Autocomplete mining</td>
 <td>Store autocomplete suggestions as keyword research input</td>
 </tr>
@@ -15298,13 +15306,21 @@ Built by: Applyra (github.com/applyra-io/mcp-server, MIT)
 <td>Top charts</td>
 <td>Category and country top charts for market context</td>
 </tr>
+<tr>
+<td>AI Visibility</td>
+<td>How often ChatGPT and Gemini recommend your app - visibility, share of voice, answers, citations and sentiment (8 read-only tools, needs the AI Visibility option)</td>
+</tr>
 </tbody>
 </table>
-<p>Tool names are served from the endpoint; the vendor documents the full tool set in the repo (github.com/applyra-io/mcp-server).</p>
+<p>The vendor documents the full tool set in the repo (github.com/applyra-io/mcp-server).</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
+<p>Remote (no install, OAuth):</p>
+<div class="highlight"><pre><span></span><code>https://www.applyra.io/api/mcp
+</code></pre></div>
+<p>Add that URL as a remote HTTP MCP server in the client and approve the Applyra sign-in page. Local stdio with an API key:</p>
 <div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>applyra<span class="w"> </span>-e<span class="w"> </span><span class="nv">APPLYRA_API_KEY</span><span class="o">=</span>your_api_key<span class="w"> </span>--<span class="w"> </span>npx<span class="w"> </span>-y<span class="w"> </span>@applyra/mcp-server
 </code></pre></div>
-<p>Generate the API key at applyra.io/dashboard/api after upgrading to the Unlimited plan. Node.js 20 or later is required.</p>
+<p>Generate the API key at applyra.io/dashboard/api after upgrading to the Unlimited plan. Node.js 20 or later is required for the local server.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -15333,13 +15349,13 @@ Built by: Applyra (github.com/applyra-io/mcp-server, MIT)
 <li>Requires the paid Unlimited plan; no free tier access to the MCP server</li>
 <li>Brand new repo (0 GitHub stars), young project</li>
 <li>App stores only - no web SEO data</li>
-<li>Local stdio server with an API key; no OAuth flow</li>
+<li>The local stdio server uses an API key (no OAuth); the hosted endpoint uses OAuth</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="what-plan-do-i-need-for-the-mcp-server">What plan do I need for the MCP server?<a class="headerlink" href="#what-plan-do-i-need-for-the-mcp-server" title="Anchor link to this section">&para;</a></h3>
 <p>The MCP server requires an Applyra account on the Unlimited plan, with an API key generated at applyra.io/dashboard/api.</p>
 <h3 id="does-it-cover-both-stores">Does it cover both stores?<a class="headerlink" href="#does-it-cover-both-stores" title="Anchor link to this section">&para;</a></h3>
-<p>Yes. All 25 tools operate on both the App Store and Google Play, so rankings, difficulty and competitor data are comparable across stores.</p>
+<p>Yes. All 39 tools operate on both the App Store and Google Play, so rankings, difficulty and competitor data are comparable across stores.</p>
 <h3 id="can-it-change-my-listing-for-me">Can it change my listing for me?<a class="headerlink" href="#can-it-change-my-listing-for-me" title="Anchor link to this section">&para;</a></h3>
 <p>No. Applyra is a data and simulation layer - it reads rankings and models metadata changes, but actual listing edits stay in App Store Connect and Google Play Console.</p>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>

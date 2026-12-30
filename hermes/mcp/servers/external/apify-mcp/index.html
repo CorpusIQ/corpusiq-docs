@@ -107,8 +107,8 @@
     "description": "Setup and usage guide for Apify MCP Server \u2605\u2605\u2605 Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evening.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Apify MCP Server ★★★ Official - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp", "image": "https://www.corpusiq.io/og?title=Apify%20MCP%20Server%20%E2%98%85%E2%98%85%E2%98%85%20Official%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Apify MCP Server ★★★ Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evening.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Apify MCP Server ★★★ Official - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp", "image": "https://www.corpusiq.io/og?title=Apify%20MCP%20Server%20%E2%98%85%E2%98%85%E2%98%85%20Official%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Setup and usage guide for Apify MCP Server ★★★ Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evening.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Apify MCP Server ★★★ Official - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp"}]}</script>
 </head>
   
@@ -15143,10 +15143,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-hermes-agent-configyaml" class="md-nav__link">
+  <a href="#2-hermes-agent" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Hermes Agent (config.yaml)
+        2. Hermes Agent
       
     </span>
   </a>
@@ -15246,14 +15246,14 @@
 
 <h1 id="apify-mcp-server-official">Apify MCP Server ★★★ Official<a class="headerlink" href="#apify-mcp-server-official" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Source:</strong> mcpservers.org · <strong>Last updated:</strong> July 26, 2026 (evening sweep)<br />
-<strong>GitHub:</strong> <a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a> ⭐ 2,200+<br />
+<strong>GitHub:</strong> <a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a> ⭐ 23,000+<br />
 <strong>Endpoint:</strong> <code>https://mcp.apify.com</code> (Streamable HTTP, hosted)<br />
 <strong>Auth:</strong> OAuth 2.0 (Apify account) or API token<br />
 <strong>Category:</strong> Web Scraping / Data Extraction</p>
 <hr />
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Anchor link to this section">&para;</a></h2>
 <p>The <strong>official Apify MCP server</strong> connects AI agents to Apify's ecosystem of thousands of ready-made web scrapers, crawlers, and automation tools (called "Actors"). Agents can search the Apify Store for scrapers targeting specific websites, execute them, and retrieve structured data - all through natural language.</p>
-<p>With 2,200+ GitHub stars and official status, this is the definitive web data extraction MCP for AI agents. The hosted endpoint at <code>mcp.apify.com</code> supports OAuth, output schema inference, and the latest features.</p>
+<p>With 23,000+ GitHub stars and official status, this is the definitive web data extraction MCP for AI agents. The hosted endpoint at <code>mcp.apify.com</code> supports OAuth and always runs the latest server version; output schemas work the same on the hosted and the local server.</p>
 <h2 id="key-capabilities">Key Capabilities<a class="headerlink" href="#key-capabilities" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Search Actors</strong> - Find scrapers for any website or data source (<code>search-actors</code>)</li>
@@ -15313,20 +15313,15 @@
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<h3 id="2-hermes-agent-configyaml">2. Hermes Agent (config.yaml)<a class="headerlink" href="#2-hermes-agent-configyaml" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="nt">mcp</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">servers</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">apify</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http</span>
-<span class="w">      </span><span class="nt">url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://mcp.apify.com</span>
-<span class="w">      </span><span class="nt">auth</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oauth</span>
+<h3 id="2-hermes-agent">2. Hermes Agent<a class="headerlink" href="#2-hermes-agent" title="Anchor link to this section">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>apify<span class="w"> </span>--url<span class="w"> </span>https://mcp.apify.com<span class="w"> </span>--auth<span class="w"> </span>oauth
 </code></pre></div>
 <h3 id="3-local-alternative-stdio">3. Local Alternative (stdio)<a class="headerlink" href="#3-local-alternative-stdio" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;apify&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;apify-mcp-server&quot;</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@apify/actors-mcp-server&quot;</span><span class="p">],</span>
 <span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nt">&quot;APIFY_TOKEN&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-apify-token&quot;</span>
 <span class="w">      </span><span class="p">}</span>
@@ -15334,7 +15329,7 @@
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>⚠️ The hosted endpoint at <code>mcp.apify.com</code> supports output schema inference not available in the local stdio version.</p>
+<p>Local stdio requires Node.js 22 or later. Both the hosted endpoint and the local server return the same Actor output schemas; the hosted server is the recommended path because it always runs the latest version.</p>
 <h2 id="business-operator-use-cases">Business Operator Use Cases<a class="headerlink" href="#business-operator-use-cases" title="Anchor link to this section">&para;</a></h2>
 <ol>
 <li><strong>Competitor Price Monitoring</strong> - "Scrape Amazon for all competitors' prices on [product category] weekly"</li>
@@ -15346,7 +15341,7 @@
 <h2 id="pricing">Pricing<a class="headerlink" href="#pricing" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Apify MCP server:</strong> Free (Apify platform feature)</li>
-<li><strong>Apify platform:</strong> Free tier ($5/month credit), paid plans from $49/month</li>
+<li><strong>Apify platform:</strong> Free plan includes $5 of monthly platform usage; paid plans start at $19/month (Starter), then $199/month (Scale) and $999/month (Business)</li>
 <li><strong>Actor execution costs</strong> vary - most are pennies per 1,000 results</li>
 <li><strong>OAuth:</strong> No additional cost</li>
 </ul>

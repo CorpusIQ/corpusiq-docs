@@ -107,8 +107,8 @@
     "description": "Python MCP server wrapping Angel One\u0027s SmartAPI with 32 tools for trading, portfolio, market data, GTT rules, and margin across Indian markets.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/angelone-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AngelOne MCP - Indian Market Trading and Portfolio Data", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/angelone-mcp", "image": "https://www.corpusiq.io/og?title=AngelOne%20MCP%20-%20Indian%20Market%20Trading%20and%20Portfolio%20Data&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/angelone-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Python MCP server wrapping Angel One's SmartAPI with 32 tools for trading, portfolio, market data, GTT rules, and margin across Indian markets.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "AngelOne MCP - Indian Market Trading and Portfolio Data", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/angelone-mcp", "image": "https://www.corpusiq.io/og?title=AngelOne%20MCP%20-%20Indian%20Market%20Trading%20and%20Portfolio%20Data&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/angelone-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Python MCP server wrapping Angel One's SmartAPI with 32 tools for trading, portfolio, market data, GTT rules, and margin across Indian markets.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "AngelOne MCP - Indian Market Trading and Portfolio Data", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/angelone-mcp"}]}</script>
 </head>
   
@@ -15197,7 +15197,7 @@
 <h1 id="angelone-mcp">AngelOne MCP<a class="headerlink" href="#angelone-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>A Python MCP server wrapping Angel One's SmartAPI - trading, portfolio, market data, GTT rules, and margin/brokerage - so any MCP client can query an account and place orders through natural conversation.</strong> Thirty-two tools cover the documented SmartAPI surface, with TOTP login, automatic re-login on token expiry, and self-pacing against the broker's rate limits. Apache-2.0 licensed.</p>
 <div class="highlight"><pre><span></span><code>Server type: Local (Python, stdio)
-Auth: SmartAPI API key + TOTP base32 secret (Angel One trading account required)
+Auth: SmartAPI API key + PIN + TOTP base32 secret (Angel One trading account required)
 Endpoint: n/a (local; talks to Angel One SmartAPI)
 Tools: 32 (orders, positions, holdings, GTT, options, market data, margin)
 Pricing: Free open source; broker charges are your own account
@@ -15251,7 +15251,7 @@ Built by: pyalgobot/angelone-mcp; Apache-2.0
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
 python<span class="w"> </span>-m<span class="w"> </span>angelone_mcp.server
 </code></pre></div>
-<p>Prerequisites: an Angel One trading account with SmartAPI access, a SmartAPI app (for the API key), and the TOTP base32 secret from the authenticator setup. The repo documents per-client MCP config (Claude Desktop, Claude Code).</p>
+<p>Prerequisites: Python 3.10+, an Angel One trading account with SmartAPI access, a SmartAPI app (for the API key), your Angel One PIN, and the TOTP base32 secret from the authenticator setup. A virtualenv (<code>python3 -m venv .venv &amp;&amp; source .venv/bin/activate</code>) is the documented install. The repo documents per-client MCP config (Claude Desktop, Claude Code).</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -15259,9 +15259,10 @@ python<span class="w"> </span>-m<span class="w"> </span>angelone_mcp.server
 <span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;python&quot;</span><span class="p">,</span>
 <span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-m&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;angelone_mcp.server&quot;</span><span class="p">],</span>
 <span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;SMARTAPI_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-key&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">&quot;SMARTAPI_CLIENT_CODE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-client-code&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">&quot;SMARTAPI_TOTP_SECRET&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-base32-secret&quot;</span>
+<span class="w">        </span><span class="nt">&quot;ANGELONE_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-key&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;ANGELONE_CLIENT_CODE&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-client-code&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;ANGELONE_PIN&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-pin&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;ANGELONE_TOTP_SECRET&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-base32-secret&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>

@@ -107,8 +107,8 @@
     "description": "A neutral, dated record of which online stores AI agents can actually buy from, with readiness checks, fix lists and monitoring for e-commerce teams.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arc-agentic-report-card-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ARC MCP - Agent Commerce Checkout Reachability", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arc-agentic-report-card-mcp", "image": "https://www.corpusiq.io/og?title=ARC%20MCP%20-%20Agent%20Commerce%20Checkout%20Reachability&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arc-agentic-report-card-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A neutral, dated record of which online stores AI agents can actually buy from, with readiness checks, fix lists and monitoring for e-commerce teams.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "ARC MCP - Agent Commerce Checkout Reachability", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arc-agentic-report-card-mcp", "image": "https://www.corpusiq.io/og?title=ARC%20MCP%20-%20Agent%20Commerce%20Checkout%20Reachability&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arc-agentic-report-card-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "A neutral, dated record of which online stores AI agents can actually buy from, with readiness checks, fix lists and monitoring for e-commerce teams.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "ARC MCP - Agent Commerce Checkout Reachability", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arc-agentic-report-card-mcp"}]}</script>
 </head>
   
@@ -15258,8 +15258,8 @@
 <h1 id="arc-agentic-report-card-mcp">ARC Agentic Report Card MCP<a class="headerlink" href="#arc-agentic-report-card-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>Hosted MCP service (Streamable HTTP, keyless for reads)</strong> - ARC, the Agentic Report Card, is a free and neutral record of which online stores AI agents can actually buy from, with dated evidence, plus readiness testing and fix lists for the stores themselves.</p>
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP), hosted service at arcreport.ai
-Auth: None for the record reads and checkout reporting (vendor stated); the monitor tools manage your store checks
-Connectors: https://www.arcreport.ai/api/mcp (store checks, 19 tools) and https://www.arcreport.ai/api/ask (public index, 15 tools)
+Auth: None for the record reads and checkout reporting (vendor stated, keyless)
+Connectors: https://www.arcreport.ai/api/mcp (store checks, 8 tools) and https://www.arcreport.ai/api/ask (public index, 27 tools)
 Registry: ai.arcreport/mcp and ai.arcreport/ask (official MCP Registry)
 Pricing: Free; the underlying dataset is open (CC-BY-4.0) at arcreport.ai/data
 Built by: ARC (arcreport.ai)
@@ -15267,9 +15267,9 @@ Listing: mcp.so feed, October 13, 2026 evening sweep
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
 <p>Agent commerce turns "can a customer check out on my store" into "can an agent check out on my store", and that question is about to sit in front of every product conversation an assistant has. ARC keeps the checkable record: which stores support machine checkout, which protocols they speak, when the last verification ran, and which checks are failing.</p>
-<p>For an e-commerce team the useful half is the second one. The readiness checks and the fix list turn "agents may not be able to buy from us" into a work queue: product data, checkout surface, protocol support. The monitors then keep watching, so the answer stays current instead of being a one-time audit.</p>
+<p>For an e-commerce team the useful half is the second one. The readiness checks and the fix list turn "agents may not be able to buy from us" into a work queue: product data, checkout surface, protocol support. The weekly rundown and the dated change lists keep the answer current instead of being a one-time audit.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
-<p>Store checks connector (<code>/api/mcp</code>, 19 tools):</p>
+<p>Store checks connector (<code>/api/mcp</code>, 8 tools):</p>
 <table>
 <thead>
 <tr>
@@ -15280,51 +15280,39 @@ Listing: mcp.so feed, October 13, 2026 evening sweep
 <tbody>
 <tr>
 <td>check_store</td>
-<td>Check a store for agent checkout reachability, with dated evidence</td>
+<td>Check whether an AI agent can reach checkout on a store, with dated evidence</td>
 </tr>
 <tr>
 <td>find_stores</td>
-<td>Search the record for stores by reachability and result</td>
+<td>Find stores where a saved check shows an agent can reach checkout; filter by platform, protocol, category, min_grade or in_product_data</td>
 </tr>
 <tr>
 <td>can_agent_checkout</td>
-<td>One-call answer for whether an agent can complete a checkout on a store</td>
+<td>Saved plain-HTTP checkout-link check for any public store URL</td>
 </tr>
 <tr>
 <td>google_checkout_readiness</td>
-<td>A store against Google's agent checkout requirements</td>
+<td>Saved public Google agentic checkout readiness checks for a store</td>
 </tr>
 <tr>
 <td>product_data_check</td>
-<td>Whether product data is ready for agent purchase</td>
-</tr>
-<tr>
-<td>check_agent_readiness / get_readiness_result / list_readiness_checks</td>
-<td>Run readiness checks and read the results and the check catalogue</td>
-</tr>
-<tr>
-<td>get_fixes</td>
-<td>The fix list for failing checks</td>
+<td>Latest saved product data and return/shipping policy check for one store</td>
 </tr>
 <tr>
 <td>get_store_hub</td>
-<td>A store's hub: checks, history and evidence</td>
-</tr>
-<tr>
-<td>ask_agents_about_brand</td>
-<td>Agent-perspective lookups for a brand</td>
+<td>A store card by host: saved measurements and brand-claim ownership metadata</td>
 </tr>
 <tr>
 <td>report_checkout</td>
-<td>Report a checkout attempt as dated community evidence</td>
+<td>Report how far one agent got at one store, as dated community evidence</td>
 </tr>
 <tr>
-<td>bulk_create_monitors / list_monitors / monitor_summary / update_monitor / pause_monitor / resume_monitor / run_monitor_now</td>
-<td>The monitoring suite for store checks</td>
+<td>weekly_rundown</td>
+<td>What changed this week across ARC's Store Ledger, as totals per change kind</td>
 </tr>
 </tbody>
 </table>
-<p>Public index connector (<code>/api/ask</code>, 15 tools):</p>
+<p>Public index connector (<code>/api/ask</code>, 27 tools):</p>
 <table>
 <thead>
 <tr>
@@ -15334,36 +15322,100 @@ Listing: mcp.so feed, October 13, 2026 evening sweep
 </thead>
 <tbody>
 <tr>
+<td>before_checkout</td>
+<td>Decide whether a store's checkout has current evidence before an agent tries it</td>
+</tr>
+<tr>
+<td>why_blocked_and_fix</td>
+<td>Diagnose why an agent cannot reach checkout at a store, with the recorded fix</td>
+</tr>
+<tr>
+<td>find_stores</td>
+<td>Pick stores for a product need where a saved check shows an agent reached checkout</td>
+</tr>
+<tr>
+<td>find_agent_ready_stores</td>
+<td>Every store whose saved check returned a checkout link in the last 30 days, with grade and freshness</td>
+</tr>
+<tr>
+<td>store_record</td>
+<td>Cite what ARC published about one store: verdict, dated readings and fix</td>
+</tr>
+<tr>
+<td>store_card</td>
+<td>A store's public card: badge, platform, claim links and any brand statement</td>
+</tr>
+<tr>
+<td>compare</td>
+<td>Choose between 2 to 10 named stores: the one where an agent is most likely to reach checkout</td>
+</tr>
+<tr>
+<td>guide</td>
+<td>Advise a store operator on its stage and the next 3 steps</td>
+</tr>
+<tr>
+<td>precheck / precheck_bulk</td>
+<td>The full saved precheck record for one store, or one record each for a list of up to 100 domains</td>
+</tr>
+<tr>
+<td>can_agent_checkout</td>
+<td>Inspect the agent-catalog HTTP lane alone for one URL: catalog, product, checkout link, UCP profile, blocks and one fix</td>
+</tr>
+<tr>
 <td>ask_arc</td>
-<td>Ask questions of the ARC index</td>
+<td>Answer a free-text question about AI agent checkout, or look up a brand on the ARC Index</td>
 </tr>
 <tr>
-<td>find_agent_ready_stores / store_card</td>
-<td>Find agent-ready stores and read shareable store cards</td>
+<td>agent_commerce_adoption</td>
+<td>Count agent commerce adoption across ARC's sample, by category and commerce platform</td>
 </tr>
 <tr>
-<td>agent_commerce_adoption / agent_leaderboard</td>
-<td>Adoption statistics and the readiness leaderboard</td>
+<td>product_data_check</td>
+<td>Saved product data and return and shipping policy check for one store</td>
 </tr>
 <tr>
-<td>protocol_matrix</td>
-<td>Which agent commerce protocols each store supports</td>
-</tr>
-<tr>
-<td>validate_ucp_profile</td>
-<td>Validate a UCP profile</td>
+<td>google_checkout_readiness</td>
+<td>Pre-check one store against Google's agentic checkout from saved public evidence</td>
 </tr>
 <tr>
 <td>get_agent_facts / list_category_agent_facts</td>
-<td>Structured facts for a brand or a category</td>
+<td>Typed agent facts for one page or store, or for every store in a category</td>
 </tr>
 <tr>
 <td>dataset_info</td>
-<td>The open dataset: scope, licence, refresh cadence</td>
+<td>Download links for ARC's latest open dataset snapshot (CSV and Parquet)</td>
 </tr>
 <tr>
-<td>submit_store / submit_leaderboard_run</td>
-<td>Submit a store or a leaderboard run</td>
+<td>protocol_matrix</td>
+<td>Store support per agentic commerce protocol (UCP, ACP, PAP, WebMCP, MCP, agent payments)</td>
+</tr>
+<tr>
+<td>agent_leaderboard / submit_leaderboard_run</td>
+<td>Rank shopping agents on ARC's open leaderboard; submit your agent's run against ARC-100 v1</td>
+</tr>
+<tr>
+<td>validate_ucp_profile</td>
+<td>Validate a UCP business profile against the published JSON Schema and spec rules</td>
+</tr>
+<tr>
+<td>get_benchmark</td>
+<td>ARC Agent Shopping Index pilot results (3 AI models called through the OpenRouter API)</td>
+</tr>
+<tr>
+<td>generate_fixes</td>
+<td>Draft starter files and snippets for the failed Agent Readiness Grade audits of one store</td>
+</tr>
+<tr>
+<td>what_changed</td>
+<td>Dated changes at one store, or across the ~1,230 well-known stores in ARC's Store Ledger, over up to 7 days</td>
+</tr>
+<tr>
+<td>weekly_rundown</td>
+<td>Tally the newest 7 days of measured changes per change kind across the Store Ledger</td>
+</tr>
+<tr>
+<td>report_outcome</td>
+<td>Log one checkout attempt an agent already made at one store</td>
 </tr>
 </tbody>
 </table>
@@ -15384,7 +15436,7 @@ claude mcp add --transport http arc-ask https://www.arcreport.ai/api/ask
 </code></pre></div>
 <h2 id="business-relevance">Business Relevance<a class="headerlink" href="#business-relevance" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>E-commerce and DTC teams</strong> test whether agents can complete a checkout on their store, get the fix list for what is broken, and monitor the result over time</li>
+<li><strong>E-commerce and DTC teams</strong> test whether agents can complete a checkout on their store, get the fix list for what is broken, and re-check the result over time</li>
 <li><strong>Agencies and platforms</strong> check client stores in one call and compare protocol coverage before recommending changes</li>
 <li><strong>Agent builders</strong> find agent-ready stores to route purchases to, and read the protocol matrix and the adoption numbers</li>
 <li><strong>Brands and marketplaces</strong> submit their store, add dated evidence, and watch the leaderboard</li>
@@ -15395,15 +15447,15 @@ claude mcp add --transport http arc-ask https://www.arcreport.ai/api/ask
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>A store absent from the record is not proven non-buyable; coverage depends on the checks that have been run, so read the dates on the evidence</li>
-<li>The monitor tools manage your store checks and may involve an account flow; the record reads and checkout reporting need no sign-in</li>
+<li>The record reads and checkout reporting need no sign-in; the evidence is only as current as the last saved check, so read the dates</li>
 <li>The agent checkout space is young and moving fast; protocol support changes, so re-check before making claims to customers</li>
 <li>Operated as a free service by ARC; the dataset is published openly (CC-BY-4.0)</li>
 </ul>
 <h2 id="faq">FAQ<a class="headerlink" href="#faq" title="Anchor link to this section">&para;</a></h2>
 <h3 id="is-it-really-keyless">Is it really keyless?<a class="headerlink" href="#is-it-really-keyless" title="Anchor link to this section">&para;</a></h3>
-<p>Yes for the record: reading saved checks (<code>check_store</code>, <code>find_stores</code>) and reporting a checkout attempt need no sign-in. A live probe returned 200 with all 19 tools on the store checks connector and all 15 on the public index connector.</p>
+<p>Yes for the record: reading saved checks (<code>check_store</code>, <code>find_stores</code>) and reporting a checkout attempt need no sign-in. A live probe returned 200 with all 8 tools on the store checks connector and all 27 on the public index connector.</p>
 <h3 id="what-can-an-assistant-actually-do-with-it">What can an assistant actually do with it?<a class="headerlink" href="#what-can-an-assistant-actually-do-with-it" title="Anchor link to this section">&para;</a></h3>
-<p>Ask whether a store is agent-buyable and see the dated evidence, run readiness checks and read the fix list, compare protocol support across stores, read adoption and leaderboard numbers, and keep monitors watching a store over time.</p>
+<p>Ask whether a store is agent-buyable and see the dated evidence, run readiness checks and read the fix list, compare protocol support across stores, read adoption and leaderboard numbers, and check what changed at a store or across the Store Ledger.</p>
 <h3 id="who-is-it-for">Who is it for?<a class="headerlink" href="#who-is-it-for" title="Anchor link to this section">&para;</a></h3>
 <p>E-commerce and DTC operators, agencies that manage stores, agent builders that need to route purchases, and brands that want their store on the record.</p>
 <h3 id="what-does-it-cost">What does it cost?<a class="headerlink" href="#what-does-it-cost" title="Anchor link to this section">&para;</a></h3>
