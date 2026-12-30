@@ -4,7 +4,7 @@ description: "Connect CorpusIQ to Claude Code via MCP. Ask revenue, orders, and 
 
 canonical: "https://www.corpusiq.io/docs/hermes/guides/corpusiq-claude-code/"
 robots: "index,follow"
-last_updated: "2026-11-19"
+last_updated: "2026-12-29"
 tags: ["hermes agent", "ai agent", "nous research"]
 
 ---
@@ -42,7 +42,7 @@ claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp \
 
 The `type` field matters: Claude Code reads an entry that has a `url` but no `type` as a stdio server and skips it. Use `http` (or its alias `streamable-http`).
 
-Get your JWT from the CorpusIQ dashboard at [corpusiq.io/dashboard](https://corpusiq.io).
+Get your JWT from the CorpusIQ dashboard at [corpusiq.io/dashboard](https://www.corpusiq.io/dashboard).
 
 Before you plug the token in, confirm the endpoint is live and speaking the current protocol (revision `2026-07-28`, `server/discover`):
 
@@ -59,7 +59,7 @@ An unauthenticated call answers with a JSON-RPC `-32001 Authentication required`
 
 Before Claude Code can answer business questions, connect your tools once:
 
-1. Go to [corpusiq.io/dashboard](https://corpusiq.io)
+1. Go to [corpusiq.io/dashboard](https://www.corpusiq.io/dashboard)
 2. Connect Shopify, Stripe, QuickBooks, GA4, Meta Ads - or any of the 40+ supported tools
 3. Each connection uses read-only external-source retrieval with no write access; direct MCP does not retain raw customer files or full connector response payloads
 
