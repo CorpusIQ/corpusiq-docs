@@ -29932,5 +29932,109 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2026-12-29T11:36:23.140454+00:00"
+  },
+  {
+    "repo": "sour-merge/nousresearch_hermes-agent",
+    "score": 47,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "timestamp": "2026-12-30T11:36:52.769529+00:00"
+  },
+  {
+    "repo": "Lord1Egypt/RA-Skills",
+    "score": 75,
+    "tier": "AUTO_APPROVE",
+    "action": "auto_approved",
+    "timestamp": "2026-12-30T11:37:22.695623+00:00"
+  },
+  {
+    "repo": "mrbeandev/hermes-widgets",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695627+00:00"
+  },
+  {
+    "repo": "hanyangkai/narna",
+    "score": 48,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695630+00:00"
+  },
+  {
+    "repo": "atakann/hermes-tensorfold",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695632+00:00"
+  },
+  {
+    "repo": "jobos-tech/jobos",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695634+00:00"
+  },
+  {
+    "repo": "bluet/tokenbar-cli",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695636+00:00"
+  },
+  {
+    "repo": "luban-hermes/loki-cua",
+    "score": 24,
+    "tier": "LOW_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695638+00:00"
+  },
+  {
+    "repo": "ARay-lab/Talaria",
+    "score": 59,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695640+00:00"
+  },
+  {
+    "repo": "MartellOnell/agy-hermes-kit",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695641+00:00"
+  },
+  {
+    "repo": "dragonzlotovich-create/hermes-sim-memory",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695643+00:00"
+  },
+  {
+    "repo": "notsoravii/open-source-contributions",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695645+00:00"
+  },
+  {
+    "repo": "Tacos4lifebro/hermes-pulse",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-30T11:37:22.695647+00:00"
+  },
+  {
+    "repo": "flashpoint-ai/mcp-examples",
+    "action": "pending_review",
+    "score": 26,
+    "tier": "LOW_PRIORITY",
+    "source": "community_submission",
+    "issue": 1061,
+    "timestamp": "2026-12-30T11:40:21.751994+00:00"
   }
 ]
