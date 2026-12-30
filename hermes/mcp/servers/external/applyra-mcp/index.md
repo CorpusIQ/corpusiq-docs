@@ -7,18 +7,18 @@ added: 2026-09-29
 source: mcpservers.org
 relevance: ★★★
 tags: [aso, app-store, google-play, keywords, rankings, competitor-analysis, marketing, self-hosted]
-last_updated: "2026-11-01"
+last_updated: "2026-12-30"
 ---
 
 # Applyra MCP
 
-**App Store Optimization data inside your AI assistant.** Applyra connects App Store and Google Play keyword data to Claude, Cursor, Codex and other MCP clients: rank tracking, difficulty and traffic scoring, listing audits and metadata simulation, competitor visibility, autocomplete mining, niche clustering and top charts. 25 tools across both stores.
+**App Store Optimization data inside your AI assistant.** Applyra connects App Store and Google Play keyword data to Claude, Cursor, Codex and other MCP clients: rank tracking, difficulty and traffic scoring, listing audits and metadata simulation, competitor visibility, In-App Events, autocomplete mining, niche clustering, top charts and AI Visibility. 39 tools across both stores.
 
 ```
-Server type: Local stdio (npm)
-Auth: Applyra API key (Unlimited plan)
-Endpoint: npx -y @applyra/mcp-server
-Tools: 25 (rank tracking, difficulty and traffic, listing audits, metadata simulation, competitors, autocomplete, niches, top charts)
+Server type: Local stdio (npm) or hosted remote (Streamable HTTP, OAuth)
+Auth: Applyra API key (Unlimited plan) for local; OAuth sign-in for the hosted endpoint
+Endpoint: npx -y @applyra/mcp-server (local) or https://www.applyra.io/api/mcp (remote)
+Tools: 39 (rank tracking, difficulty and traffic, listing audits, metadata simulation, competitors, In-App Events, notes, autocomplete, niches, top charts, AI Visibility)
 Pricing: Requires Applyra Unlimited plan (applyra.io pricing)
 Category: Marketing
 Built by: Applyra (github.com/applyra-io/mcp-server, MIT)
@@ -39,19 +39,30 @@ The metadata simulation is the practical win. Instead of shipping a title or sub
 | Listing audits | App listing audits with concrete improvement findings |
 | Metadata simulation | Model title, subtitle and keyword-field changes against current rankings |
 | Competitor visibility | What competitors rank for, with gap analysis |
+| In-App Events | The In-App Events (App Store) and events and offers (Google Play) of your apps or a competitor, with dates and status |
+| Notes and change comparison | Note what you did on a day and compare visibility, or a keyword's rank, before and after each note, update and event |
 | Autocomplete mining | Store autocomplete suggestions as keyword research input |
 | Niche clustering | Keyword grouping into niches for structured roadmaps |
 | Top charts | Category and country top charts for market context |
+| AI Visibility | How often ChatGPT and Gemini recommend your app - visibility, share of voice, answers, citations and sentiment (8 read-only tools, needs the AI Visibility option) |
 
-Tool names are served from the endpoint; the vendor documents the full tool set in the repo (github.com/applyra-io/mcp-server).
+The vendor documents the full tool set in the repo (github.com/applyra-io/mcp-server).
 
 ## Installation
+
+Remote (no install, OAuth):
+
+```text
+https://www.applyra.io/api/mcp
+```
+
+Add that URL as a remote HTTP MCP server in the client and approve the Applyra sign-in page. Local stdio with an API key:
 
 ```bash
 claude mcp add applyra -e APPLYRA_API_KEY=your_api_key -- npx -y @applyra/mcp-server
 ```
 
-Generate the API key at applyra.io/dashboard/api after upgrading to the Unlimited plan. Node.js 20 or later is required.
+Generate the API key at applyra.io/dashboard/api after upgrading to the Unlimited plan. Node.js 20 or later is required for the local server.
 
 ## Configuration
 
@@ -87,7 +98,7 @@ Applyra covers store visibility while CorpusIQ covers business performance. A co
 - Requires the paid Unlimited plan; no free tier access to the MCP server
 - Brand new repo (0 GitHub stars), young project
 - App stores only - no web SEO data
-- Local stdio server with an API key; no OAuth flow
+- The local stdio server uses an API key (no OAuth); the hosted endpoint uses OAuth
 
 ## FAQ
 
@@ -97,7 +108,7 @@ The MCP server requires an Applyra account on the Unlimited plan, with an API ke
 
 ### Does it cover both stores?
 
-Yes. All 25 tools operate on both the App Store and Google Play, so rankings, difficulty and competitor data are comparable across stores.
+Yes. All 39 tools operate on both the App Store and Google Play, so rankings, difficulty and competitor data are comparable across stores.
 
 ### Can it change my listing for me?
 
