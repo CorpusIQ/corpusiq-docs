@@ -8365,6 +8365,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/teleq-tv-mcp</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/tenable-mssp-mcp</loc>
          <lastmod>2026-11-01</lastmod>
     </url>
@@ -9775,6 +9779,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december3-2026-night</loc>
          <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december30-2026-night</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december4-2026-evening</loc>

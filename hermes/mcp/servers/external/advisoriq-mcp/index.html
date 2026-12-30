@@ -15318,9 +15318,9 @@ Registry: com.advisoriq/advisoriq (version 0.2.0, active)
 <p>One transport gotcha from a live probe on 2026-12-26: the endpoint sits behind Cloudflare, and a request carrying a default Python user agent got HTTP 403 (error 1010, browser signature) while the same <code>initialize</code> with a browser user agent returned HTTP 200 with <code>serverInfo</code> advisoriq 0.2.1. A client whose user agent looks like a script may need one set.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"advisoriq"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://mcp.advisoriq.com"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;advisoriq&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://mcp.advisoriq.com&quot;</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
