@@ -4717,6 +4717,10 @@
          <lastmod>2026-12-27</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/eu-epr-packaging-mcp</loc>
+         <lastmod>2026-12-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/eurodns-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -8889,6 +8893,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/vitela-mcp</loc>
+         <lastmod>2026-12-29</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/vizbl-mcp</loc>
          <lastmod>2026-11-17</lastmod>
     </url>
@@ -9739,6 +9747,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december28-2026-night</loc>
          <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december29-2026-evening</loc>
+         <lastmod>2026-12-29</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december29-2026-midday-supplement</loc>
