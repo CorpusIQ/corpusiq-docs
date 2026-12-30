@@ -8,22 +8,22 @@ github: https://github.com/Inferensys/apollo-io-mcp
 date_added: 2026-07-28
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apollo-io-mcp/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-30"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 ---
 
 # Apollo.io MCP
 
-MCP server wrapping Apollo.io's full API - 45+ tools giving AI agents access to the world's largest B2B contact database (275M+ contacts, 30M+ companies). Combined with the LinkedIn MCP by GTM API, this forms an end-to-end AI-driven outbound pipeline.
+MCP server wrapping Apollo.io's API - 50 tools giving AI agents access to Apollo's B2B contact database (240M+ contacts and 30M+ accounts, the figures Apollo publishes). Combined with the LinkedIn MCP by GTM API, this forms an end-to-end AI-driven outbound pipeline.
 
 ## What It Does
 
-- **Lead Search:** Query Apollo's database by title, company, industry, location, technologies used, funding, and 100+ other filters
-- **Contact Enrichment:** Get direct dials, verified emails, and firmographic data for any person or company
-- **Sequence Management:** Create, update, and monitor email sequences from your AI agent
-- **CRM Sync:** Push enriched contacts to Salesforce, HubSpot, or any connected CRM
-- **Job Changes:** Track when prospects change companies (trigger for outreach)
+- **Lead Search:** Query Apollo's people and organization database by title, company domain, location, seniority, headcount range, technologies used and funding stage
+- **Contact Enrichment:** Get verified emails, direct dials and firmographic data for any person or company
+- **Sequence Management:** Search email sequences and add contacts to a sequence from your AI agent
+- **CRM Records:** Create, update and search contacts, accounts, opportunities, tasks, notes and labels
+- **Job Postings:** Read the current job postings of an organization (a hiring signal)
 
 ## Why It Matters for Operators
 
@@ -32,25 +32,29 @@ Apollo.io is the dominant B2B data platform. Before this MCP:
 2. Human uploads CSVs to CRM or outreach tool
 3. Human writes sequences and triggers them manually
 
-Now: AI agent searches Apollo → qualifies leads → enriches with direct contact data → pushes to CRM → triggers sequences - in one conversation.
+Now: AI agent searches Apollo → qualifies leads → enriches with direct contact data → creates the CRM records → adds contacts to a sequence - in one conversation.
 
 Paired with LinkedIn MCP, the workflow becomes:
 1. AI agent searches LinkedIn for target personas
 2. AI agent enriches those profiles with Apollo (email, phone, company data)
 3. AI agent sends LinkedIn connection request
-4. AI agent triggers email sequence in Apollo
-5. AI agent logs everything to CRM
+4. AI agent adds the contact to an email sequence in Apollo
+5. AI agent logs everything to the CRM
 
 ## Setup
 
 ### Prerequisites
 - Apollo.io account ([apollo.io](https://www.apollo.io))
 - Apollo.io API key (Settings → Integrations → API Keys)
-- Node.js ≥ 18
+- Node.js 18+
 
 ### Install
+The repo is not published on npm, so build it from source:
 ```bash
-npx @inferensys/apollo-io-mcp
+git clone https://github.com/Inferensys/apollo-io-mcp
+cd apollo-io-mcp
+npm install
+npm run build
 ```
 
 ### Claude Desktop
@@ -58,8 +62,8 @@ npx @inferensys/apollo-io-mcp
 {
   "mcpServers": {
     "apollo-io": {
-      "command": "npx",
-      "args": ["@inferensys/apollo-io-mcp"],
+      "command": "node",
+      "args": ["/path/to/apollo-io-mcp/dist/index.js"],
       "env": {
         "APOLLO_API_KEY": "your-apollo-api-key"
       }
@@ -73,8 +77,8 @@ npx @inferensys/apollo-io-mcp
 {
   "mcpServers": {
     "apollo-io": {
-      "command": "npx",
-      "args": ["@inferensys/apollo-io-mcp"],
+      "command": "node",
+      "args": ["/path/to/apollo-io-mcp/dist/index.js"],
       "env": {
         "APOLLO_API_KEY": "${APOLLO_API_KEY}"
       }
@@ -88,56 +92,117 @@ npx @inferensys/apollo-io-mcp
 # ~/.hermes/config.yaml
 mcp_servers:
   apollo-io:
-    command: npx
-    args: ["@inferensys/apollo-io-mcp"]
+    command: node
+    args: ["/path/to/apollo-io-mcp/dist/index.js"]
     env:
       APOLLO_API_KEY: "${APOLLO_API_KEY}"
 ```
 
-## Tools (45+ total)
+## Tools (50 total)
 
-### Search & Discovery
+### People search & enrichment
 | Tool | Description |
 |------|-------------|
-| `search_contacts` | Search 275M+ contacts with 100+ filter dimensions |
-| `search_companies` | Search 30M+ companies by industry, size, tech stack, revenue |
-| `people_search` | Find people matching specific criteria |
-| `organization_search` | Find organizations by name, domain, or attributes |
-| `bulk_people_enrichment` | Enrich up to 100 contacts at once |
-| `saved_searches` | List and run saved Apollo searches |
+| `search_people` | Search Apollo's contact database by title, company domain, location, seniority, headcount, technologies and funding; FREE |
+| `enrich_person` | Verified email, phone and full profile for one person; 1 credit per match |
+| `bulk_enrich_people` | Enrich multiple people in one request; 1 credit per person matched |
 
-### Contact Data
+### Company / organization data
 | Tool | Description |
 |------|-------------|
-| `enrich_person` | Get full contact details: email, phone, title, company, social profiles |
-| `enrich_organization` | Get company details: employees, revenue, tech stack, funding |
-| `reveal_email` | Get verified email addresses for contacts |
-| `reveal_phone` | Get direct dial phone numbers |
-| `job_change_monitor` | Check if contacts changed jobs recently |
+| `search_organizations` | Search companies by name, industry, employee count, revenue; 1 credit per page |
+| `enrich_organization` | Company details by domain: size, industry, funding, tech stack; 1 credit |
+| `get_organization` | Organization details by Apollo ID; FREE |
+| `get_organization_job_postings` | Current job postings for an organization; 1 credit |
 
-### Sequences & Outreach
+### CRM - contacts
 | Tool | Description |
 |------|-------------|
-| `list_sequences` | Get all active email sequences |
-| `create_sequence` | Create a new outreach sequence |
-| `add_to_sequence` | Add contacts to an existing sequence |
-| `pause_contact` | Pause a contact in a sequence |
-| `get_sequence_stats` | Get open/click/reply rates for a sequence |
+| `create_contact` | Create a contact with automatic deduplication |
+| `update_contact` | Update an existing contact |
+| `get_contact` | Retrieve a contact by ID |
+| `search_contacts` | Search your saved contacts (not the global database - use `search_people` for prospecting) |
+| `delete_contact` | Permanently delete a contact |
+| `bulk_create_contacts` | Create up to 100 contacts at once |
+| `bulk_update_contacts` | Update up to 100 contacts at once |
 
-### CRM & Integrations
+### CRM - accounts
 | Tool | Description |
 |------|-------------|
-| `push_to_crm` | Push enriched contacts to Salesforce/HubSpot |
-| `sync_status` | Check CRM sync status |
-| `export_contacts` | Export contact lists to CSV or CRM |
+| `create_account` | Create a company record in your CRM |
+| `update_account` | Update an existing account |
+| `search_accounts` | Search your saved accounts |
+
+### CRM - opportunities / deals
+| Tool | Description |
+|------|-------------|
+| `search_opportunities` | Search deals by keyword, stage or owner |
+| `get_opportunity` | Get a single deal by ID |
+| `create_opportunity` | Create a deal with name, amount, stage and contacts |
+| `update_opportunity` | Update deal details, stage or amount |
+
+### CRM - tasks
+| Tool | Description |
+|------|-------------|
+| `search_tasks` | Search manual, call and sequence-triggered tasks |
+| `get_task` | Get a single task by ID |
+| `create_task` | Create a task and assign it with a `user_id` |
+| `update_task` | Update a task or mark it completed |
+
+### CRM - notes
+| Tool | Description |
+|------|-------------|
+| `search_notes` | Search notes in your workspace |
+| `create_note` | Create a note, optionally attached to a contact |
+| `delete_note` | Delete a note |
+
+### Sequences & outreach
+| Tool | Description |
+|------|-------------|
+| `search_sequences` | Search email sequences with status, stats and IDs |
+| `add_contacts_to_sequence` | Add contacts to an email sequence |
+| `update_sequence_status` | Remove or stop contacts in a sequence |
+| `search_outreach_emails` | Search sent outreach emails with open/click tracking |
+| `get_email_activities` | Opens, clicks and replies for one outreach email |
+| `list_email_accounts` | List connected sending email accounts |
+
+### Labels & pipeline stages
+| Tool | Description |
+|------|-------------|
+| `list_labels` | List labels (tags/lists) in your workspace |
+| `create_label` | Create a label for contacts or accounts |
+| `update_label` | Rename an existing label |
+| `delete_label` | Delete a label |
+| `list_contact_stages` | Contact pipeline stages (Cold, Approaching, Replied) |
+| `list_account_stages` | Account pipeline stages |
+| `list_opportunity_stages` | Deal pipeline stages (Lead, Qualified, Won) |
+
+### Team, activity & custom fields
+| Tool | Description |
+|------|-------------|
+| `search_users` | Search team members by name or email |
+| `search_activities` | Search activity logs: email sends, opens, clicks, replies, calls |
+| `search_phone_calls` | Search phone call records and outcomes |
+| `list_fields` | List available fields for contacts and accounts |
+| `create_custom_field` | Create a custom field for contacts or accounts |
+| `list_custom_fields_deprecated` | List custom fields via the legacy endpoint (prefer `list_fields`) |
+
+### News, usage & health
+| Tool | Description |
+|------|-------------|
+| `search_news_articles` | Search recent news about companies; costs credits |
+| `get_api_usage_stats` | Credit usage, remaining credits and rate limit info |
+| `health_check` | Verify the API key and check Apollo API health |
 
 ## Pricing
 
 Apollo.io plans (required):
-- **Free:** 100 email credits/month, basic search
-- **Basic:** $59/user/month - 900 email credits, sequences
-- **Professional:** $99/user/month - 1,200 email credits, advanced filters, A/B testing
-- **Organization:** $149/user/month - 2,400 email credits, CRM sync, job changes
+- **Free:** $0 - 900 credits per seat per year, granted monthly
+- **Basic:** $49/user/month billed annually - 30,000 credits per seat per year
+- **Professional:** $79/user/month billed annually - 48,000 credits per seat per year
+- **Organization:** custom pricing
+
+Credit costs from Apollo's pricing page: an email costs 1 credit, a phone number 8 credits, enrichment 1-8 credits, AI research 1 credit per run, and the US dialer 1 credit per 30 seconds.
 
 The MCP server itself is free and open source (MIT).
 
@@ -146,36 +211,36 @@ The MCP server itself is free and open source (MIT).
 ### Automated Lead Qualification
 ```
 Agent: "Find companies using Snowflake that raised Series B in the last 12 months and have 50-200 employees"
-→ search_companies(filters) → enrich_organization for each → qualify by tech stack + funding
+→ search_organizations(filters) → enrich_organization for each → qualify by tech stack + funding
 ```
 
 ### Contact Discovery Pipeline
 ```
 Agent: "Find the Head of Data at every company in our target account list and get their email and phone"
-→ search_contacts(company_list) → bulk_enrich → export to CRM
+→ search_people(q_organization_domains, person_titles) → enrich_person or bulk_enrich_people → create_contact
 ```
 
 ### Job Change Monitoring
 ```
-Agent: "Check our CRM contacts for job changes this month and flag anyone who moved to a target account"
-→ job_change_monitor(all_contacts) → filter by target_accounts → alert for outreach
+Agent: "Check our target accounts for job postings this month and flag anyone hiring a data team"
+→ get_organization_job_postings(organization_id) → filter by target accounts → alert for outreach
 ```
 
 ### Sequence Automation
 ```
 Agent: "Add these 50 qualified leads to our 'Enterprise Outbound' sequence and start tomorrow at 8 AM"
-→ add_to_sequence(sequence_id, contacts) → schedule
+→ search_sequences → add_contacts_to_sequence(sequence_id, contact_ids)
 ```
 
 ## Limitations
 
 - **Apollo.io plan required:** The MCP server needs an Apollo API key, which requires at minimum a Free plan.
-- **Email credits:** Each enrichment consumes Apollo email credits. Bulk operations can exhaust credits quickly.
-- **Job change data:** Available on Organization plan only ($149/mo).
+- **Credits:** Enrichment and some searches consume Apollo credits (email 1, phone 8, organization search 1 per page). Bulk operations can exhaust credits quickly.
+- **Job change data:** Apollo lists Job Change Enrichment under its data-enrichment features; check your plan for availability.
 - **Not a LinkedIn replacement:** Apollo provides contact data, not LinkedIn engagement. Pair with LinkedIn MCP for full coverage.
 
 ## See Also
 
-- [[linkedin-mcp-gtm]] - LinkedIn automation (complementary)
-- [[atlassian-mcp]] - Jira/Confluence for product teams
-- [[stripe-mcp]] - Billing and payments
+- [LinkedIn MCP (GTM API)](/hermes/mcp/servers/external/linkedin-mcp-gtm) - LinkedIn automation (complementary)
+- [Atlassian MCP](/hermes/mcp/servers/external/atlassian-mcp) - Jira/Confluence for product teams
+- [Stripe MCP](/hermes/mcp/servers/external/stripe-mcp) - Billing and payments

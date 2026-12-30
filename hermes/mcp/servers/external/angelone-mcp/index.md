@@ -7,7 +7,7 @@ added: 2026-08-29
 source: mcpservers.org /all page 2
 relevance: ★★
 tags: [mcp-server, trading, portfolio, market-data, indian-markets, smartapi, options, self-hosted]
-last_updated: "2026-11-01"
+last_updated: "2026-12-30"
 ---
 
 # AngelOne MCP
@@ -16,7 +16,7 @@ last_updated: "2026-11-01"
 
 ```
 Server type: Local (Python, stdio)
-Auth: SmartAPI API key + TOTP base32 secret (Angel One trading account required)
+Auth: SmartAPI API key + PIN + TOTP base32 secret (Angel One trading account required)
 Endpoint: n/a (local; talks to Angel One SmartAPI)
 Tools: 32 (orders, positions, holdings, GTT, options, market data, margin)
 Pricing: Free open source; broker charges are your own account
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 python -m angelone_mcp.server
 ```
 
-Prerequisites: an Angel One trading account with SmartAPI access, a SmartAPI app (for the API key), and the TOTP base32 secret from the authenticator setup. The repo documents per-client MCP config (Claude Desktop, Claude Code).
+Prerequisites: Python 3.10+, an Angel One trading account with SmartAPI access, a SmartAPI app (for the API key), your Angel One PIN, and the TOTP base32 secret from the authenticator setup. A virtualenv (`python3 -m venv .venv && source .venv/bin/activate`) is the documented install. The repo documents per-client MCP config (Claude Desktop, Claude Code).
 
 ## Configuration
 
@@ -62,9 +62,10 @@ Prerequisites: an Angel One trading account with SmartAPI access, a SmartAPI app
       "command": "python",
       "args": ["-m", "angelone_mcp.server"],
       "env": {
-        "SMARTAPI_API_KEY": "your-key",
-        "SMARTAPI_CLIENT_CODE": "your-client-code",
-        "SMARTAPI_TOTP_SECRET": "your-base32-secret"
+        "ANGELONE_API_KEY": "your-key",
+        "ANGELONE_CLIENT_CODE": "your-client-code",
+        "ANGELONE_PIN": "your-pin",
+        "ANGELONE_TOTP_SECRET": "your-base32-secret"
       }
     }
   }

@@ -9,7 +9,7 @@ rating: ★★
 status: active
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apiosk-mcp/"
 robots: "index,follow"
-last_updated: "2026-11-01"
+last_updated: "2026-12-30"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 ---
@@ -18,7 +18,9 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 ## What is Apiosk?
 
-AI-native payments infrastructure for tools and APIs. Agents discover, pay for, execute, and publish monetized APIs directly through MCP, settled per call in USDC over x402 protocol. Think "Stripe for AI agents" - 42 tools covering discovery, wallet management, payment execution, and API publishing.
+A data-buying layer for AI assistants. Apiosk finds data sources for a question, shows one total price before a purchase, and returns the source documents with the actual charge. You connect it through the hosted MCP server, the app, or the buyer API.
+
+The server changed shape since this page was first written. The MCP surface now runs the Ask workflow - find matching sources, quote one total price ceiling, approve, then read the saved results - over a hosted Streamable HTTP endpoint, and the npm package `@apiosk/mcp` is at 2.0.0 (published September 28, 2026). The repository's main branch tracks 3.0.0, which the maintainers note is not the same as a published or deployed version.
 
 **Category:** Developer Tools / Commerce  
 **Author:** obcraft  
@@ -26,64 +28,68 @@ AI-native payments infrastructure for tools and APIs. Agents discover, pay for, 
 
 ## Why It Matters for Operators
 
-Apiosk is the most complete agent-payments infrastructure observed to date. While FiatDock is a marketplace, Apiosk is the *payment rail* - the layer that makes per-call API monetization work.
+Apiosk prices the purchase before anything is bought: the assistant proposes a plan with one total price ceiling, and the person approves that exact quote in the interactive card.
 
 For operators, the significance is:
-1. **Monetization path for tools** - Operators could publish their own APIs and get paid per call by other agents
-2. **Pay-as-you-go data** - Instead of monthly SaaS subscriptions, agents pay $0.001-$0.01 per data call
-3. **Federated discovery** - `apiosk_discover` searches across Apiosk catalog + external x402 listings
-4. **No platform lock-in** - Non-custodial wallets; agent holds its own keys
+1. **One price before the spend** - preparation never approves a purchase; the quoted total is a spending ceiling across the sources in the request
+2. **Pay for the data call, not another seat** - the account is billed for the sources it actually bought
+3. **Source-backed results** - results keep source dates, citations, coverage and gaps
+4. **Bounded connections** - a connection carries a per-request and daily limit, changeable or revocable under Integrations in the app
 
 ## Connection Details
 
 ```json
 {
   "mcpServers": {
-    "apiosk-mcp": {
-      "command": "npx",
-      "args": ["-y", "@apiosk/mcp"]
+    "apiosk": {
+      "type": "http",
+      "url": "https://mcp.apiosk.com/mcp"
     }
   }
 }
 ```
 
-**Transport:** stdio (local)  
-**Auth:** Local wallet or Apiosk dashboard account  
-**Pricing:** Varies by API called. Wallet management tools are free.
+**Transport:** Streamable HTTP (hosted, account OAuth); a local stdio package also exists at `npx -y @apiosk/mcp`  
+**Auth:** Account OAuth for the hosted endpoint; an organisation API key for server integrations with no person in the loop  
+**Pricing:** Billed for the data purchased after approval; the connection's limits bound the spend
 
-## Key Tools (42 total)
+## Key Tools
 
-| Category | Key Tools |
-|----------|-----------|
-| **Discovery** | `apiosk_explore`, `apiosk_search`, `apiosk_discover`, `apiosk_get_api` |
-| **Execution** | `apiosk_execute`, `apiosk_inspect_x402`, `apiosk_get_started` |
-| **Wallet** | `apiosk_wallet_create`, `apiosk_wallet_list`, `apiosk_wallet_select`, `apiosk_wallet_fund` |
-| **Publishing** | `apiosk_publish_api`, `apiosk_update_api` |
-| **Dashboard** | `apiosk_create_account`, `apiosk_sign_in`, managed wallet tools |
-| **Payments** | `apiosk_payment_guide`, payment tracking, transaction history |
+The documentation lists four tools the assistant sees:
+
+| Tool | Purpose | Can buy data? |
+|------|---------|---------------|
+| `apiosk_sources` | Browse and filter the source directory | No |
+| `apiosk_discover` | Plan a question, price it, or ask for missing context | No |
+| `apiosk_execute` | Continue a saved task using a returned action | Only after purchase approval |
+| `apiosk_status` | Read saved status, results and charges | No |
+
+The interactive card has a separate approval action that the person uses to approve the displayed total price ceiling. The repository's 3.0.0 README describes a wider Ask toolset (36 public tools plus six private component operations); the published npm package is 2.0.0.
 
 ## Verified Use Cases
 
-1. **Paid Data APIs** - Agent pays $0.01 for live market data, company financials, or SEO metrics
-2. **Tool Monetization** - Developer publishes a data-enrichment API; earns USDC per call from other agents
-3. **Autonomous Budget Management** - Agent manages its own wallet with spending limits and transaction history
-4. **Federated Discovery** - One `discover` call searches multiple marketplaces for the best-priced API
+1. **Source-backed company lookup** - Ask about a company; Apiosk matches a verified register (the docs use the KVK Dutch business register) and prices the call before it runs
+2. **Priced research plans** - `apiosk_discover` returns a plan and a total; the person approves the exact quote, then `apiosk_status` reads the result
+3. **Bounded spending** - Per-request and daily limits on the connection, plus revocation under Integrations
+4. **Missing-context recovery** - `needs_input` and `needs_selection` return the missing fact or candidate list so the saved task continues instead of a new purchase
 
 ## CorpusIQ Integration Opportunity
 
-**Priority: LOW (monitor only).** Apiosk, like FiatDock, is an ecosystem infrastructure play. It's not directly useful for CorpusIQ operations today, but the pattern matters:
+**Priority: LOW (monitor only).** Apiosk is an agent data-buying layer rather than a system of record: it prices and buys one sourced answer per question, and it does not overlap with CorpusIQ's connectors.
 
-- **Future opportunity**: Publish CorpusIQ research/reports as paid MCP endpoints
-- **Competitive moat**: If operators can pay $0.01 for a competitive brief via Apiosk, that changes the competitive landscape
-- **API economy**: Watch for mainstream business APIs (Clearbit, ZoomInfo, Semrush) to list on Apiosk
+- **Watch item**: whether business-data sources (credit, firmographic, accounting, analytics) enter the Apiosk catalogue where a CorpusIQ workflow could price one call against a connected ledger
+- **Pattern**: a quote-then-approve purchase flow is the shape any paid data step needs
+- **Not a connector competitor**: CorpusIQ reads the sources an operator already owns; Apiosk buys individual lookups
 
 ## Verdict
 
-**★★★☆☆ Best-in-class agent payments infrastructure.** 42 tools, federated discovery, non-custodial wallets, and API publishing make this the most complete agent-payments solution. Currently populated with developer/DeFi APIs; business-data APIs are the missing piece that would make this operational for CorpusIQ.
+**★★★☆☆ Now an agent data-buying workflow, not a payments rail.** The Ask workflow - quote one total, approve, read sourced results - is a cleaner product than the wallet-and-publish shape this page first described. Currently populated with developer, public-register and DeFi sources; business-data sources are the missing piece.
 
 ## Resources
 
 - **Homepage:** https://apiosk.com/
 - **Documentation:** https://docs.apiosk.com/
+- **MCP server docs:** https://docs.apiosk.com/mcp/overview
 - **Repository:** https://github.com/obcraft/apiosk-mcp
+- **npm:** https://www.npmjs.com/package/@apiosk/mcp
 - **mcp.so:** https://mcp.so/servers/apiosk

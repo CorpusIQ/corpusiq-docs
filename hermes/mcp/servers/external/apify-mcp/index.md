@@ -1,7 +1,7 @@
 ---
 title: "Apify MCP Server ★★★ Official - CorpusIQ Docs"
 description: "Setup and usage guide for Apify MCP Server ★★★ Official. Part of the Hermes resource directory. Source: mcpservers.org Last updated: July 26, 2026 (evening."
-last_updated: 2026-11-01
+last_updated: 2026-12-30
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/apify-mcp/"
 robots: "index,follow"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
@@ -11,7 +11,7 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 # Apify MCP Server ★★★ Official
 
 **Source:** mcpservers.org · **Last updated:** July 26, 2026 (evening sweep)  
-**GitHub:** [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ⭐ 2,200+  
+**GitHub:** [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) ⭐ 23,000+  
 **Endpoint:** `https://mcp.apify.com` (Streamable HTTP, hosted)  
 **Auth:** OAuth 2.0 (Apify account) or API token  
 **Category:** Web Scraping / Data Extraction
@@ -22,7 +22,7 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 The **official Apify MCP server** connects AI agents to Apify's ecosystem of thousands of ready-made web scrapers, crawlers, and automation tools (called "Actors"). Agents can search the Apify Store for scrapers targeting specific websites, execute them, and retrieve structured data - all through natural language.
 
-With 2,200+ GitHub stars and official status, this is the definitive web data extraction MCP for AI agents. The hosted endpoint at `mcp.apify.com` supports OAuth, output schema inference, and the latest features.
+With 23,000+ GitHub stars and official status, this is the definitive web data extraction MCP for AI agents. The hosted endpoint at `mcp.apify.com` supports OAuth and always runs the latest server version; output schemas work the same on the hosted and the local server.
 
 ## Key Capabilities
 
@@ -60,15 +60,10 @@ With 2,200+ GitHub stars and official status, this is the definitive web data ex
 }
 ```
 
-### 2. Hermes Agent (config.yaml)
+### 2. Hermes Agent
 
-```yaml
-mcp:
-  servers:
-    apify:
-      type: http
-      url: https://mcp.apify.com
-      auth: oauth
+```bash
+hermes mcp add apify --url https://mcp.apify.com --auth oauth
 ```
 
 ### 3. Local Alternative (stdio)
@@ -78,7 +73,7 @@ mcp:
   "mcpServers": {
     "apify": {
       "command": "npx",
-      "args": ["-y", "apify-mcp-server"],
+      "args": ["-y", "@apify/actors-mcp-server"],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
       }
@@ -87,7 +82,7 @@ mcp:
 }
 ```
 
-⚠️ The hosted endpoint at `mcp.apify.com` supports output schema inference not available in the local stdio version.
+Local stdio requires Node.js 22 or later. Both the hosted endpoint and the local server return the same Actor output schemas; the hosted server is the recommended path because it always runs the latest version.
 
 ## Business Operator Use Cases
 
@@ -100,7 +95,7 @@ mcp:
 ## Pricing
 
 - **Apify MCP server:** Free (Apify platform feature)
-- **Apify platform:** Free tier ($5/month credit), paid plans from $49/month
+- **Apify platform:** Free plan includes $5 of monthly platform usage; paid plans start at $19/month (Starter), then $199/month (Scale) and $999/month (Business)
 - **Actor execution costs** vary - most are pennies per 1,000 results
 - **OAuth:** No additional cost
 
