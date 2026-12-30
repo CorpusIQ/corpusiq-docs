@@ -122,8 +122,8 @@ The vendor page shows setup for Claude desktop, claude.ai, Claude Code, ChatGPT 
 
 ## Related guides
 
-- [Granola MCP - AI Meeting Notes for Hermes Agent](/hermes/mcp/servers/external/granola-mcp/)
-- [Plaud MCP - AI Recording Integration for Hermes Agent](/hermes/mcp/servers/external/plaud-mcp/)
+- [Granola MCP - AI Meeting Notes for Hermes Agent](/hermes/mcp/servers/external/granola-mcp)
+- [Plaud MCP - AI Recording Integration for Hermes Agent](/hermes/mcp/servers/external/plaud-mcp)
 - [ParrotNotes MCP - Meeting Notes Search for Agents](/hermes/mcp/servers/external/parrotnotes-mcp/)
-- [Cal.com MCP - Scheduling Automation for AI Agents](/hermes/mcp/servers/external/calcom-mcp/)
+- [Cal.com MCP - Scheduling Automation for AI Agents](/hermes/mcp/servers/external/calcom-mcp)
 - [External MCP Server Catalog](/hermes/mcp/servers/external/)
