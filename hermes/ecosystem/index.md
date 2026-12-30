@@ -221,7 +221,7 @@ Moved to NousResearch/hermes-official-plugins/memory-wiki
 ### Lord1Egypt/RA-Skills
 ⭐ **13** · [github.com/Lord1Egypt/RA-Skills](https://github.com/Lord1Egypt/RA-Skills)
 
-90,896 Hermes Agent skills — 79k+ shipped as COMPLETE offline folders (SKILL.md + scripts, references & assets). Instant offline search across ClawHub, skills.sh, LobeHub, gstack & more.
+90,896 Hermes Agent skills - 79k+ shipped as COMPLETE offline folders (SKILL.md + scripts, references & assets). Instant offline search across ClawHub, skills.sh, LobeHub, gstack & more.
 
 **Key capabilities:** agent, ai, ai-agents, claude-code, clawhub, cli, hermes, lobehub
 
