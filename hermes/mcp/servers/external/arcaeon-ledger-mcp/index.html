@@ -107,8 +107,8 @@
     "description": "Tamper-evident action logging for AI agents - hash-chained ledger tools over one JSONL file with an external witness, built toward EU AI Act Article 12 logging.",
     "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcaeon-ledger-mcp",
     
-    "datePublished": "2026-11-01",
-    "dateModified": "2026-11-01",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
     
     "author": {
       "@type": "Organization",
@@ -132,7 +132,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-11-01">
+  <meta name="last-updated" content="2026-12-30">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -184,7 +184,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Arcaeon Ledger MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcaeon-ledger-mcp", "image": "https://www.corpusiq.io/og?title=Arcaeon%20Ledger%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcaeon-ledger-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-11-01", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Tamper-evident action logging for AI agents - hash-chained ledger tools over one JSONL file with an external witness, built toward EU AI Act Article 12 logging.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Arcaeon Ledger MCP - CorpusIQ Docs", "url": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcaeon-ledger-mcp", "image": "https://www.corpusiq.io/og?title=Arcaeon%20Ledger%20MCP%20-%20CorpusIQ%20Docs&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcaeon-ledger-mcp"}, "datePublished": "2026-11-01", "dateModified": "2026-12-30", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Tamper-evident action logging for AI agents - hash-chained ledger tools over one JSONL file with an external witness, built toward EU AI Act Article 12 logging.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "MCP", "item": "https://www.corpusiq.io/docs/hermes/mcp"}, {"@type": "ListItem", "position": 4, "name": "Servers", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers"}, {"@type": "ListItem", "position": 5, "name": "External", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external"}, {"@type": "ListItem", "position": 6, "name": "Arcaeon Ledger MCP - CorpusIQ Docs", "item": "https://www.corpusiq.io/docs/hermes/mcp/servers/external/arcaeon-ledger-mcp"}]}</script>
 </head>
   
@@ -15195,18 +15195,19 @@
 
 
 <h1 id="arcaeon-ledger-mcp">Arcaeon Ledger MCP<a class="headerlink" href="#arcaeon-ledger-mcp" title="Anchor link to this section">&para;</a></h1>
-<p><strong>MCP tools (stdio, self-hosted via pip)</strong> - Arcaeon Ledger is a tamper-evident, hash-chained action log for AI agents: <code>ledger_append</code> and <code>ledger_verify</code> tools over a single JSONL file with zero dependencies. An edit, deletion, or reorder breaks the record and names the exact line. Artifact binding records what the agent actually read, and an optional external witness catches the two attacks a chain alone cannot see - truncation and re-minting.</p>
-<div class="highlight"><pre><span></span><code>Server type: Self-hosted (stdio, pip install)
-Auth: None (local files)
-Endpoint: local JSONL file
-Tools: ledger_append, ledger_verify, publish_head, verify_against_witness
-Pricing: Free; hosted witness 100 pins/month free, $9/month for 2,000
+<p><strong>MCP tools (stdio, self-hosted via pip)</strong> - Arcaeon ships one package now: <code>arcaeon</code>, a command line and MCP server. It keeps a tamper-evident, hash-chained action log for AI agents, grades MCP server source, and pins ledger heads with a hosted witness. <code>ledger_append</code> and <code>ledger_verify</code> write and check a single JSONL chain with zero dependencies; an edit, deletion, or reorder breaks the record and <code>ledger_verify</code> names the line. <code>witness_pin</code> records the ledger head with the hosted witness, which catches the two attacks a chain alone cannot see - truncation and re-minting.</p>
+<div class="highlight"><pre><span></span><code>Server type: Self-hosted (stdio, pip install &quot;arcaeon[mcp]&quot;)
+Auth: None locally; ARCAEON_KEY only for the two paid witness tools
+Endpoint: local JSONL file (stdio command: arcaeon mcp)
+Tools: 19 (17 free, 2 paid: witness_pin, witness_renew)
+Version: 0.11.1
+Pricing: Free; hosted witness 10 pins/month free, membership $9/month or $99/year, pin packs $5 (200) and $20 (1,000)
 Category: Compliance / Agent Governance
 Built by: Arcaeon (arcaeon.io, sole-proprietor studio)
 </code></pre></div>
 <h2 id="why-this-matters-for-operators">Why This Matters for Operators<a class="headerlink" href="#why-this-matters-for-operators" title="Anchor link to this section">&para;</a></h2>
-<p>When an agent acts on your behalf, the first compliance question is always the same: can you prove what it did, in order, without trusting the record keeper? Arcaeon's answer is a hash chain over plain JSONL - cheap, local, and verifiable by anyone, with the vendor's own limits named in the README before the features. The companion <code>arcaeon-audit</code> package wraps it into an EU AI Act Article 12-style tamper-evident agent audit log with a regulator-ready export bundle.</p>
-<p><strong>The differentiator is the honesty doctrine</strong> - the vendor publishes what the ledger does NOT prove (truncation without a witness, truth of recorded content, authorship) next to every claim, and ships a mutation harness where every verifier check is observed catching its own planted defect.</p>
+<p>When an agent acts on your behalf, the first compliance question is always the same: can you prove what it did, in order, without trusting the record keeper? Arcaeon's answer is a hash chain over plain JSONL - cheap, local, and verifiable by anyone, with the vendor's own limits named in the README before the features. <code>evidence_pack_build</code> assembles one folder for one agent and one time window, aimed at the EU AI Act logging duties, and <code>evidence_pack_verify</code> rehashes every file in it against the manifest.</p>
+<p><strong>The differentiator is the honesty doctrine</strong> - the vendor publishes what the ledger does NOT prove (truncation without a witness, truth of recorded content, authorship) next to every claim, and the package ships <code>arcaeon selftest</code>, a bundled self-check suite.</p>
 <h2 id="tools-capabilities">Tools &amp; Capabilities<a class="headerlink" href="#tools-capabilities" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -15218,55 +15219,96 @@ Built by: Arcaeon (arcaeon.io, sole-proprietor studio)
 <tbody>
 <tr>
 <td><code>ledger_append</code></td>
-<td>Append an action record to the hash-chained JSONL log</td>
+<td>Append one action record to the hash-chained JSONL log; returns the chain hash</td>
 </tr>
 <tr>
 <td><code>ledger_verify</code></td>
-<td>Verify chain integrity; a broken chain names the exact line and the failure</td>
+<td>Verify the chain over a log; a broken chain names the line</td>
 </tr>
 <tr>
-<td><code>publish_head</code></td>
-<td>Pin the ledger head to the hosted witness (public GitHub repo of pins)</td>
+<td><code>ledger_declare_break</code></td>
+<td>Append a row naming an out-of-band break in your own ledger instead of hiding it</td>
 </tr>
 <tr>
-<td><code>verify_against_witness</code></td>
-<td>Detect truncation and re-minting by comparing against the external pin</td>
+<td><code>ledger_prove_my_conduct</code></td>
+<td>Log a batch of actions and return one chain head to hand a principal</td>
+</tr>
+<tr>
+<td><code>ledger_verify_peer_ledger</code></td>
+<td>Recompute the chain over another agent's exported ledger text</td>
+</tr>
+<tr>
+<td><code>witness_pin</code></td>
+<td>Paid (needs <code>ARCAEON_KEY</code>): record the ledger head (rows + chain) with the hosted witness</td>
+</tr>
+<tr>
+<td><code>witness_renew</code></td>
+<td>Paid (needs <code>ARCAEON_KEY</code>): restate an unchanged head so a finished log stops looking abandoned</td>
+</tr>
+<tr>
+<td><code>vet_scan</code> / <code>vet_grade</code></td>
+<td>Statically scan and grade a Python MCP server's source, with a re-testable grade artifact</td>
+</tr>
+<tr>
+<td><code>vet_audit_verify</code></td>
+<td>Recompute the hash chain over mcp-vet's own call-record ledger</td>
+</tr>
+<tr>
+<td><code>deal_mandate</code> / <code>deal_commit</code> / <code>deal_dispute</code></td>
+<td>Record a purchase on both sides' ledgers and return one verdict (MATCHED, MISSING, ALTERED)</td>
+</tr>
+<tr>
+<td><code>mandate_check</code></td>
+<td>Check whether one tool call sits inside a mandate file (spend cap, time window, allowed acts)</td>
+</tr>
+<tr>
+<td><code>second_read_submit</code> / <code>second_read_compare</code></td>
+<td>File an independent reading of a claim and compare two readings ledgers claim by claim</td>
+</tr>
+<tr>
+<td><code>evidence_pack_build</code> / <code>evidence_pack_verify</code></td>
+<td>Build and verify an evidence pack folder for one agent and one time window</td>
+</tr>
+<tr>
+<td><code>arcaeon_status</code></td>
+<td>Report versions, the free/paid tool split, and whether an <code>ARCAEON_KEY</code> is set</td>
 </tr>
 </tbody>
 </table>
-<p>Companion packages: <code>arcaeon-audit</code> (audit log + export bundle), <code>arcaeon-dedup</code> (context deduplication), <code>arcaeon-compact</code> (tamper-evident compaction receipts), <code>arcaeon-meter</code> (tool metering that chains decisions into the ledger), <code>arcaeon-baseline</code> (pre-registered probe sets for model swaps), <code>arcaeon-distill</code> (tool-output distiller with drop receipts).</p>
+<p>The earlier thirteen packages (<code>arcaeon-ledger</code>, <code>arcaeon-audit</code>, <code>arcaeon-compact</code>, <code>arcaeon-dedup</code>, <code>arcaeon-meter</code>, <code>arcaeon-baseline</code>, <code>arcaeon-distill</code> and the rest) are consolidated into <code>arcaeon</code>. Each old name ships one last release that installs <code>arcaeon</code> and keeps the old command working; <code>arcaeon-ledger</code> is now a compatibility shim.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>arcaeon-ledger
-python<span class="w"> </span>-m<span class="w"> </span>arcaeon_ledger.selftest<span class="w">          </span><span class="c1"># recipe + witness proofs on your machine</span>
-python<span class="w"> </span>-m<span class="w"> </span>arcaeon_ledger.mutation_harness<span class="w">  </span><span class="c1"># every check observed catching its planted defect</span>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;arcaeon[mcp]&quot;</span>
+arcaeon<span class="w"> </span>mcp<span class="w"> </span>--tools<span class="w">      </span><span class="c1"># list the 19 tools without starting the server</span>
+arcaeon<span class="w"> </span>selftest<span class="w">         </span><span class="c1"># run every bundled self-check</span>
 </code></pre></div>
-<p>The MCP tools run locally over the JSONL file - no server, no keys. The witness pin store is a public GitHub repository where every pin is a commit, so the witness's own record is verifiable by strangers without trusting the API.</p>
+<p>The base <code>pip install arcaeon</code> has zero dependencies; the <code>[mcp]</code> extra pulls the MCP Python SDK so <code>arcaeon mcp</code> can start the server on stdio. Python 3.10 or newer. <code>arcaeon connect &lt;client&gt;</code> prints the config a client needs.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;arcaeon-ledger&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;python&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-m&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;arcaeon_ledger&quot;</span><span class="p">]</span>
+<span class="w">    </span><span class="nt">&quot;arcaeon&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;arcaeon&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp&quot;</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>Auth notes: none locally. The hosted witness (arcaeon-witness.vercel.app) is optional and free up to 100 pins/month; every pin carries a <code>next_pin_due_by</code> deadline so a missed pin is visible to a stranger.</p>
+<p>Auth notes: the free tools need no key and run locally against the JSONL file. The hosted witness sits at witness.arcaeon.io and uses a bearer key (<code>ARCAEON_KEY</code>): 10 pins a month are free per key, membership is $9/month or $99/year (unlimited pins, up to 15 an hour), and pin packs are 200 pins for $5 and 1,000 pins for $20.</p>
 <h2 id="business-relevance">Business Relevance<a class="headerlink" href="#business-relevance" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>Compliance operators</strong> get a regulator-ready tamper-evident agent log with an export bundle, aimed at EU AI Act Article 12</li>
+<li><strong>Compliance operators</strong> get a tamper-evident agent log plus an evidence pack built toward EU AI Act logging duties</li>
 <li><strong>Agencies running agents for clients</strong> get receipts that survive hostile review, not just internal dashboards</li>
-<li><strong>Engineering managers</strong> get pre-registered baseline probes for model swaps and quantization passes</li>
-<li><strong>Security teams</strong> get artifact binding - the ledger records what the agent actually read, URL plus content digest</li>
+<li><strong>Engineering managers</strong> get pre-registered baseline probes for model swaps (<code>arcaeon baseline</code>)</li>
+<li><strong>Security teams</strong> get static MCP-server grading (<code>vet_scan</code>, <code>vet_grade</code>) and peer-ledger verification</li>
 </ul>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>
-<p>Arcaeon composes with the catalogued compliance layer rather than competing with it. A composed workflow: AgenticRail Gate MCP enforces step order and writes signed receipts, glc PromptGuard gates prompts and tool outputs, and Arcaeon Ledger binds everything to a hash-chained record an auditor can verify offline - CorpusIQ's own OAuth-grant-scoped connectors then become the data sources whose reads get artifact-bound. For operators building ISO 42001 or EU AI Act evidence packs, the <code>arcaeon-audit</code> export bundle is the artifact that pairs with CorpusIQ connector access logs.</p>
+<p>Arcaeon composes with the catalogued compliance layer rather than competing with it. A composed workflow: AgenticRail Gate MCP enforces step order and writes signed receipts, glc PromptGuard gates prompts and tool outputs, and Arcaeon binds everything to a hash-chained record an auditor can verify offline - CorpusIQ's own OAuth-grant-scoped connectors then become the data sources whose reads get logged. For operators building ISO 42001 or EU AI Act evidence packs, <code>evidence_pack_build</code> is the artifact that pairs with CorpusIQ connector access logs.</p>
 <h2 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li>Brand new listing - no long track record yet</li>
 <li>Self-hosted stdio only - no hosted MCP endpoint</li>
 <li>Named non-proofs: truncation without a witness, truth of recorded content, and authorship are outside the ledger's scope</li>
-<li>Witness is Stage-0 (free tier 100 pins/month; vendor pre-commits incident disclosure in writing)</li>
+<li>The hosted witness is operated by the vendor (arcaeon.io) - a pin there shows the head as it stood, not a second independent party</li>
+<li>Two tools are paid and need an <code>ARCAEON_KEY</code>; free tools work without a key</li>
 <li>Sole-proprietor studio - bus factor of one, stated plainly by the vendor</li>
 </ul>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Anchor link to this section">&para;</a></h2>
