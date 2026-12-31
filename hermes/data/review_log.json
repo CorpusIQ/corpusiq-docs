@@ -30036,5 +30036,146 @@
     "source": "community_submission",
     "issue": 1061,
     "timestamp": "2026-12-30T11:40:21.751994+00:00"
+  },
+  {
+    "repo": "DelphyrM/hermes-mcp-setup",
+    "score": 40,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "hermes_mention",
+      "active_week"
+    ],
+    "timestamp": "2026-12-31T11:36:42.809469+00:00"
+  },
+  {
+    "repo": "Ehaton/Hermes-Agent-Plugins-and-Skills",
+    "score": 47,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "timestamp": "2026-12-31T11:36:50.701079+00:00"
+  },
+  {
+    "repo": "jingcjie/hermes-magpie-provider",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566651+00:00"
+  },
+  {
+    "repo": "Sahil4Git/hermes-termux-build",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566663+00:00"
+  },
+  {
+    "repo": "mdbook/hermes-zulip",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566665+00:00"
+  },
+  {
+    "repo": "errerererrerer/roost",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566666+00:00"
+  },
+  {
+    "repo": "hiworldlain/antigravity-family-bot",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566667+00:00"
+  },
+  {
+    "repo": "DashCoder/agent-api",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566668+00:00"
+  },
+  {
+    "repo": "mohammadchehab/brewser-releases",
+    "score": 58,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566669+00:00"
+  },
+  {
+    "repo": "R7lab/hermes-r7",
+    "score": 64,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566670+00:00"
+  },
+  {
+    "repo": "postory-io/postory-hermes-plugin",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566672+00:00"
+  },
+  {
+    "repo": "akashpandey/agent-relay",
+    "score": 60,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566672+00:00"
+  },
+  {
+    "repo": "MythEclipse/web-design-skill",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566674+00:00"
+  },
+  {
+    "repo": "rajnishmanitiwari/hermes-agent",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566675+00:00"
+  },
+  {
+    "repo": "SOLLBAI/Ortres",
+    "score": 44,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566676+00:00"
+  },
+  {
+    "repo": "sw-3/dgxspark-local-voice",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566677+00:00"
+  },
+  {
+    "repo": "Krill113/symbiosis-brain",
+    "score": 65,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566678+00:00"
+  },
+  {
+    "repo": "zhangwenfei200507-gif/hermes-city-ops",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566679+00:00"
+  },
+  {
+    "repo": "aston668334/hermes",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2026-12-31T11:39:03.566680+00:00"
   }
 ]
