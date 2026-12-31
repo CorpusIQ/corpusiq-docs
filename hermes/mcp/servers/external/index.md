@@ -3,7 +3,7 @@ title: "External MCP Server Catalog - CorpusIQ Docs"
 description: "Curated catalog of notable third-party MCP servers for business operators - finance, analytics, document intelligence, security, and productivity"
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/servers/external/"
 robots: "index,follow"
-last_updated: "2026-12-30"
+last_updated: "2026-12-31"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
 ---
 
@@ -11,7 +11,16 @@ tags: ["mcp server", "model context protocol", "hermes mcp"]
 
 Beyond CorpusIQ's 40+ built-in connectors, the MCP ecosystem now has 22,000+ servers spanning every domain. This catalog tracks the most relevant third-party MCP servers for business operators - curated from [mcp.so](https://mcp.so) and [mcpservers.org](https://mcpservers.org).
 
-> > **Last updated:** December 30, 2026 (evening) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+> > **Last updated:** December 31, 2026 (night) · The newest sweep reports are below. The condensed pass-by-pass history, back to the first pass, is in the [catalog sweep log](/hermes/mcp/servers/external/changelog)
+
+## 🆕 December 31, 2026 - Night (2 Directory Additions, 3 Removed, 1 Feed Card Held, 2 Guides)
+
+Fired on the **03:00 MST** tick about six hours after the **21:00 MST** evening capture (**04:00Z**). `/sitemap.xml` names **24** maps and **22** are server-bearing, all answered **200**; the index, `static.xml`, `skills.xml` and `remote-mcp-servers.xml` are unchanged while the twenty shards reflowed and `priority-servers.xml` moved: the twenty shards hold **56,184** raw `<loc>` rows against 56,319, priority 258 rows over 34 keys against 243, remote 15 over 15. Union **39,989 to 39,988 = 2 additions and 3 removals** (both additions in `servers/20`: `ato-tax-invoice-checker-mcp`, the slug form of the held PolicyWorks feed card, and `gtla-airspace-signals-and-quietsky-mcp`; removals `bifrost-mcp/rippling-mcp`, `finpin-himion-com-ai`, `finpin-himion-com-dodari-mcp`), **52,600** lastmod rows, **37,633** distinct stamps, **402** rows at or after 04:00Z over 213 keys. The **feed** swapped one card: Grip (outbound and sales shelf) in, `rt-probe-server` out. The **queue** ran #11088-#11111, **24** filings.
+
+- [GTLA Airspace Signals MCP - California Airspace & QuietSky](/hermes/mcp/servers/external/gtla-airspace-signals-mcp/) - **Keyless sandbox MCP for California airspace activity: police helicopter holds, wildfire tankers, pursuit corridors and neighborhood quietness scores.** Measured: `https://gtla.live/api/v1/commercial/mcp` answered `initialize` **200** with no Authorization header as `gtla-airspace-intel` **2026-12-12** on protocol 2025-03-26, **14** tools all `readOnlyHint: true`, all 14 driven; `get_socal_active_events` 8 events; `check_location_airspace_risk` Beverly Hills `verdictLevel: unusual`; `get_statewide_fire_resource_saturation` 4 airborne assets, elevated; QuietSky Beverly Hills **73.8** (Quiet) and 75.7 (B+), Studio City 65.7 (B); `lat: 999` refused `-32602` maximum 36.5; fire-latency, saturation and QuietSky tools carry `dataStatus: sandbox_preview` (live capture began 2026-12-23 for commercial keys); registry `live.gtla/gtla-airspace-intel` 1.2.0 isLatest.
+- [IC50 Calculator MCP - 4PL Dose-Response Curves](/hermes/mcp/servers/external/ic50-calculator-mcp/) - **Keyless MCP that fits a 4PL dose-response curve for IC50/EC50 with a 95% confidence interval, Hill slope, R-squared and ELISA back-calculation.** Measured: `https://ic50.jarbaslabs.dev/mcp` answered `initialize` **200** as `ic50-calculator` **0.1.1** on 2025-06-18, **2** tools; 8-point rising curve EC50 **3.267** (CI 3.040-3.512) Hill 1.120 R² 0.9999; falling curve labelled IC50 3.138; `fix_bottom: 0` + `fix_top: 100` EC50 5.477; `interpolate_samples` u1 0.980, u2 30.198 at dilution 10; two-dose fit refused by name; registry `dev.jarbaslabs.ic50/ic50-calculator` 0.1.1 isLatest.
+
+**Also held, with the shelf named.** **23 queue filings**: License As-Of (licence and developer-tooling shelf), IdeaAize (AI aggregator shelf), VsNews (news shelf), Arbeitnow EU Jobs, Naukri Jobs, Newsletter Scraper, CoinGecko Crypto Intelligence, Smart Email Finder, Open Food Facts, Product Hunt Scraper (Apify actor hold class; jobs, newsletter, crypto, email-verification and food shelves named), Content Snare (accounting shelf), MatchMeStudio (AI video generation shelf), MaxHub (repeat filing of #10548 on the Chinese social data shelf), Focus Trail for SkyDive (desktop-utility shelf), ContentMation (social content writing shelf), Shubham Nigam AI Tech Notes and Rich Explorer AI Marketing Notes (notes shelf), Causivo Brain (agent memory shelf), WareRushAI (repeat filing of #11065 on the e-commerce operations shelf), BrandMate Grow (geo-niche retail analytics shelf), AskingFate (astrology shelf), API Change Radar (API change monitoring shelf, Versionly precedent). **1 feed card held**: Grip (outbound and sales shelf, OAuth 401 with a protected-resource pointer). The `ato-tax-invoice-checker-mcp` addition is the slug form of the held PolicyWorks card and stays held on the e-invoicing shelf.
 
 ## 🆕 December 30, 2026 - Evening (1,134 Directory Additions, 2 Removed, 2 Feed Cards Held, 3 Guides)
 
