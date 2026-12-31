@@ -3,7 +3,7 @@ title: "Upgrading Hermes Agent - Breaking Changes and Migration"
 description: "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step."
 category: setup
 tags: [hermes-agent, upgrade, migration, breaking-changes, release-notes, browser-tools]
-last_updated: 2026-12-20
+last_updated: 2026-12-31
 canonical: "https://www.corpusiq.io/docs/hermes/setup/upgrading/"
 robots: "index,follow"
 
@@ -35,6 +35,48 @@ hermes update
 ```
 
 The command pulls the new code (or updates the package), reinstalls dependencies and restarts the services that were running. Pre-update backups run by default: `--no-backup` skips both the quick state snapshot and the full archive, and `--backup` forces a full one. Take your own snapshot first if the machine holds work you cannot rebuild - see [Backup and Restore](/hermes/setup/backup-and-restore).
+
+## Breaking changes in v1.1.0 (December 23, 2026)
+
+v1.1.0 is the Marquee release - directed video, the Python plugin SDK beta, computer use that plans several steps at a time, faster Voice Chat, background compaction and agents across machines - and it rolls up every v1.0.1 to v1.0.8 patch tag. Most of it is additive, so the table below is only what changes for an install you already run.
+
+| Change | What stops working | Fix |
+|---|---|---|
+| skills.sh and ClawHub as skill sources | Search, install, preview, snapshot import and updates refuse both registries | Install from GitHub instead: `hermes skills install owner/repo/path-to-skill`; skills already installed from them stay but get no updates, and scripts using `skills-sh/...` or `clawhub/...` need the GitHub path |
+| Revoked skills | A skill on the new revoked list stops loading, and `--force` does not override it | Files stay until you run `hermes skills uninstall NAME`; if the notice says the computer may be compromised, change passwords and replace API keys from a clean device |
+| Terminal secrets | Terminal commands no longer see Hermes, plugin or MCP-header secrets | Allow a plugin's variable with `terminal.env_passthrough` |
+| `hermes proxy` | Clients must send the token the proxy prints at start | Add the printed token to the client |
+| `hermes dashboard` | Opens through a one-use link | Behind a proxy that rewrites the host, set `dashboard.public_url` |
+| Docker workspace | Docker no longer mounts your home folder or a Hermes home as the workspace | Mount the project directory explicitly |
+| `hermes cloud transfer` | It now adds agents beside the ones already on the cloud machine instead of replacing them | Scripts that want the old replace behaviour need `--replace` |
+| Language servers | Off by default, and a saved `lsp.enabled: true` is reset once | `hermes config set lsp.enabled true` |
+| Voice notes | No longer pick a paid transcriber just because a key exists | Set `stt.provider` to keep a paid transcriber |
+| Remote relay addresses | Must use `wss://` | Update the relay address |
+| NeMo Relay | Now 1.x; older Relay plugins and Guardrails or response-cache settings need migrating | `hermes doctor` reports the problems |
+| Photon | Needs Node 24 or newer | Upgrade Node before updating |
+| Retired xAI main models | Those model names no longer resolve | `hermes migrate xai --apply` |
+| FAL video model names | An unknown video model name is now an error, and `video_gen.model` wins over `FAL_VIDEO_MODEL` | Correct or remove the unknown name |
+| Removed options | `--address` and `--keep-webapp-address` from `hermes gateway migrate`, and `display.file_mutation_verifier` | Drop them from scripts and config |
+| Plugin authoring | `register(ctx)` is deprecated for new Python plugins | New plugins use the `hermes_sdk` package; existing plugins keep working, with no removal date set |
+
+Also changed by default: Hermes suggests scheduled jobs (`cron.proactive: false` stops it), suggested next prompts are on and cost one model request each (`display.prompt_suggestions: false`), goals run up to 250 turns (`goals.max_turns`), plugins update themselves, and Google Workspace is an optional skill on new installs (`hermes skills install official/productivity/google-workspace`).
+
+### Why did hermes skills install stop finding a skill from skills.sh?
+
+v1.1.0 removed skills.sh and ClawHub as skill sources. Search, install, preview, snapshot import and updates refuse both registries, so a command that worked before now reports the source is gone. Skills you already installed from them keep working but stop receiving updates, and any script that names them by prefix (`skills-sh/...`, `clawhub/...`) needs the GitHub path instead: `hermes skills install owner/repo/path-to-skill`.
+
+### Why did my plugin lose access to a secret in a terminal command?
+
+Terminal commands no longer see Hermes, plugin or MCP-header secrets. A plugin that reads its variable through the terminal now gets an empty value. Add the variable name to `terminal.env_passthrough` to allow it, and keep everything else out of the command environment - that is the point of the change.
+
+## Patch windows after v1.1.0
+
+The v1.1 patch releases change nothing in a config file and rename no command. A machine on v1.1.0 can go straight to the newest v1.1.x patch.
+
+| Release | What it changes for an install you already run | What to do |
+|---|---|---|
+| v1.1.1 | Patch rollup of 45 pull requests since v1.1.0, and fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway: Android failed at sign-in and iOS got stuck once its first access token expired | Update the gateway to v1.1.1; installed mobile apps then work again without an app update |
+| v1.1.2 | Patch rollup of 343 pull requests since v1.1.1 for the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud; adds a trial offer to repeat a finished task on a schedule, shown to new installs that share usage metrics | Nothing beyond the normal update; the trial offer is not shown to existing installs |
 
 ## Breaking changes in v0.23.0 (November 5, 2026)
 
@@ -103,7 +145,7 @@ The older signature scheme covered the request body only, so a captured body cou
 
 ## Patch windows after v1.0.0
 
-The patch releases in the v1.0 line change nothing in a config file and rename no command. Three of them carry a one-time step - two for a Windows desktop install and one for Hermes Cloud mobile setup - and the rest are ordinary rollups. A machine on v1.0.0 can go straight to the newest v1.0.x patch.
+The patch releases in the v1.0 line change nothing in a config file and rename no command. Three of them carry a one-time step - two for a Windows desktop install and one for Hermes Cloud mobile setup - and the rest are ordinary rollups. A machine on v1.0.0 can go straight to the newest v1.0.x patch. To move past the v1.0 line, read the v1.1.0 section above first.
 
 | Release | What it changes for an install you already run | What to do |
 |---|---|---|
