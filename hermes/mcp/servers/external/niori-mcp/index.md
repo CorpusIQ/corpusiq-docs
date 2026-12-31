@@ -125,6 +125,6 @@ Any Streamable HTTP MCP client. The vendor documents Claude, Claude Code, Cursor
 ## Related guides
 
 - [MagicSlides MCP - Presentation Generation](/hermes/mcp/servers/external/magicslides-mcp)
-- [Mowgli MCP](/hermes/mcp/servers/external/mowgli-mcp/)
+- [Mowgli MCP](/hermes/mcp/servers/external/mowgli-mcp)
 - [FigureDeck MCP - FHFA Loan Limits and Mortgage Math](/hermes/mcp/servers/external/figuredeck-mcp)
 - [External MCP Server Catalog](/hermes/mcp/servers/external/)
