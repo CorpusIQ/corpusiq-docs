@@ -343,7 +343,7 @@ Complete official documentation: quickstart, CLI, configuration, messaging gatew
 ### Hermes Official Release Notes
 [github.com/NousResearch/hermes-agent/releases](https://github.com/NousResearch/hermes-agent/releases)
 
-Official changelog with feature highlights, migration notes, and fixes for each version. v1.1.2 is current (December 2026).
+Official changelog with feature highlights, migration notes, and fixes for each version. v1.1.3 is current (January 2027).
 
 ---
 
