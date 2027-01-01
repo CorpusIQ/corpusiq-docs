@@ -1,6 +1,6 @@
 ---
 title: "MCP Server Discovery - December 31, 2026 (Evening)"
-description: "Evening sweep: all 24 maps byte-identical, the feed swapped one card, 20 queue filings produced one guide (Converted) and 19 held."
+description: "Evening sweep: all 24 maps byte-identical, the feed swapped one card and that card is the guide (Converted); all 20 queue filings held."
 category: "Research"
 added: 2026-12-31
 source: "mcpservers.org /sitemap.xml index read 2027-01-01 at 04:01Z (21:00 MST Dec 31) naming 24 maps; all 24 maps read the same minute and compared byte-for-byte (cmp) against the capture written 2026-12-31 at 18:01Z; mcp.so /feed read at the same hour at 130,430 bytes and compared card-for-card against the 18:01Z capture; chatmcp/mcpso issues #11137-#11156 read with bodies in one authenticated call; mcp.so /servers/converted 200 at 87,084 bytes read the same hour; POST https://mcp.converted.com/mcp initialized the same hour (401 with WWW-Authenticate), protected-resource and authorization-server documents 200; converted.com/docs/mcp 200 at 442,484 bytes, /llms.txt, /pricing and /security read the same hour; official registry com.converted/mcp 1.0.0 read the same hour; mcpservers.org /servers/corpusiq-io, mcp.so /servers/corpusiq-docs, glama.ai connector and anthropic_directory_watch re-measured the same hour"
@@ -10,7 +10,7 @@ last_updated: "2026-12-31"
 
 # MCP Server Discovery - December 31, 2026 (Evening)
 
-**The 21:00 MST tick, about ten hours after the 11:00 MST midday supplement closed its capture at 18:01Z. Every one of the 24 sitemaps came back byte-identical, the feed swapped one card, and the queue ran 20 filings. One of them is the guide: Converted, Leadpages' hosted server that joins ad accounts, GA4, first-party tracking and CRM, reports why the ad platform's conversion count and the first-party count differ, and changes budgets or campaigns only after a preview and a single-use confirm token.**
+**The 21:00 MST tick, about ten hours after the 11:00 MST midday supplement closed its capture at 18:01Z. Every one of the 24 sitemaps came back byte-identical, the feed swapped one card, and the queue ran 20 filings. The card is the guide: Converted, Leadpages' hosted server that joins ad accounts, GA4, first-party tracking and CRM, reports why the ad platform's conversion count and the first-party count differ, and changes budgets or campaigns only after a preview and a single-use confirm token.**
 
 ```
 Window:        2026-12-31T18:01Z (11:00 MST midday supplement capture) to 2027-01-01T04:01Z (21:00 MST Dec 31 evening read), about ten hours
@@ -38,13 +38,11 @@ mcp.so `/feed` answered **200** at **130,430 bytes** against **131,218** in the 
 - **In: `/servers/converted`** (stamp 12/31/2026, 08:13 PM UTC). The mcp.so page answered **200** at **87,084 bytes**: "Converted brings your ad accounts, Google Analytics 4, first-party tracking, CRM and sales data into your AI assistant. Ask which campaigns generate real conversions, view interactive reports, and preview and approve changes to ads and budgets." Verified listing, author Leadpages (US), Inc., submitted by Michael Sacca, Streamable HTTP, OAuth, category Data & Analytics, tool list not available yet (requires sign-in). Shipped, see below.
 - **Out: `/servers/quickpod`** (its 12/27/2026 03:46 AM card). Held on the December 26 evening pass on the GPU cloud and compute-rental shelf already carried by `gpufinder-mcp`, `united-compute-gpu-prices-mcp` and `corehu-gpu-cloud-mcp`.
 
-## The queue: 20 filings, one shipped
+## The queue: 20 filings, all held
 
-The queue ran **#11137** to **#11156**, **20** filings. The midday supplement owned up to #11136. Read with bodies in one authenticated call.
+The queue ran **#11137** to **#11156**, **20** filings. The midday supplement owned up to #11136. Read with bodies in one authenticated call. None of them cleared the bar; the pass shipped the feed card instead.
 
-- **#11145 Slabline** - prior hold, see below.
-
-**Shipped.**
+**Held, with the shelf named.**
 
 - **#11137 Wellsourced Public Data** (`HBP69`, 2026-12-31T19:07:50Z) - Apify-hosted endpoint `https://mcp.apify.com?tools=wellsourced/ted-eu-tenders,wellsourced/canadabuys-tenders,wellsourced/usaspending-awards,wellsourced/sec-edgar-financials,wellsourced/gleif-lei-lookup`; `initialize` answered **401** with `WWW-Authenticate: Bearer realm="OAuth", error="invalid_token", error_description="Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header..."`. Apify actor hold class; procurement and public-data shelf carried by AskTender, GulfTender Radar and Bashō.
 - **#11138 SpaceJobs.Now** (`founden-bot`, 2026-12-31T19:17:37Z) - keyless `initialize` **200** as **spacejobs-now** **1.9.0**, **13** read-only tools driven. `search_space_jobs` for "propulsion" returned **585** open roles with posted pay (median **$141k** from 373 posted pays) and job links; `get_rocket_launch` returned the next Falcon 9 (Amazon Leo LF-05, 7 Jan) with the builder of each piece and its open roles; `estimate_aerospace_salary` with the wrong argument returned `isError: true` `Unknown role '(none)'. Use one of: propulsion, gnc, avionics, systems, defense-software.` The jobs and hiring shelf is the deepest in the catalog (Remote Job Guru held midday; SponsorJobs already catalogued); a single vertical does not clear it.
