@@ -30177,5 +30177,100 @@
     "tier": "REVIEW",
     "action": "pending_review",
     "timestamp": "2026-12-31T11:39:03.566680+00:00"
+  },
+  {
+    "repo": "sourmerge-org/nousresearch_hermes-agent",
+    "score": 47,
+    "tier": "REJECTED",
+    "action": "skipped_no_relevance",
+    "reasons": [
+      "direct_hermes_reference",
+      "active_week"
+    ],
+    "timestamp": "2027-01-01T11:38:52.069050+00:00"
+  },
+  {
+    "repo": "Glittering/hermes-person",
+    "score": 54,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764017+00:00"
+  },
+  {
+    "repo": "edgarstool/dsh-agent-doctor",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764030+00:00"
+  },
+  {
+    "repo": "jjjs5546/lg-ps-layout",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764034+00:00"
+  },
+  {
+    "repo": "meviusisback/browser-plus-agent-firefox",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764036+00:00"
+  },
+  {
+    "repo": "rhgo1749/hermes-antigravity-acp",
+    "score": 67,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764038+00:00"
+  },
+  {
+    "repo": "sharma-mohit-2005/context-hub",
+    "score": 40,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764040+00:00"
+  },
+  {
+    "repo": "yw0nam/yui-hermes",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764042+00:00"
+  },
+  {
+    "repo": "KMGeon/hermes-hyperfocus-plugin",
+    "score": 49,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764044+00:00"
+  },
+  {
+    "repo": "soulsteads/soulsteads-agent-skillstore",
+    "score": 62,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764046+00:00"
+  },
+  {
+    "repo": "SoftwareBeesy/hermes-agent",
+    "score": 45,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764048+00:00"
+  },
+  {
+    "repo": "kashals/hermes-cityops-agent",
+    "score": 52,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764049+00:00"
+  },
+  {
+    "repo": "ctkaruppiah/hermes-ai-os-aws-enterprise",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-01T11:39:27.764051+00:00"
   }
 ]
