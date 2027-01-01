@@ -15230,7 +15230,7 @@
 <p>The manual route clones the repository (or unzips a release asset), then symlinks each skill folder into the agent's skills directory:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/baidu-maps/jsapi-skills.git
 <span class="nb">cd</span><span class="w"> </span>jsapi-skills
-ln<span class="w"> </span>-sfn<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/bmap-jsapi-gl&quot;</span><span class="w"> </span>~/.claude/skills/bmap-jsapi-gl
+ln<span class="w"> </span>-sfn<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/skills/bmap-jsapi-gl"</span><span class="w"> </span>~/.claude/skills/bmap-jsapi-gl
 </code></pre></div>
 <p>The README repeats the same symlink pattern for Cursor (<code>~/.cursor/skills/</code>) and covers all four skill folders.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

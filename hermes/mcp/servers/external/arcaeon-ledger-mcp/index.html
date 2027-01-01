@@ -15196,7 +15196,7 @@
 
 <h1 id="arcaeon-ledger-mcp">Arcaeon Ledger MCP<a class="headerlink" href="#arcaeon-ledger-mcp" title="Anchor link to this section">&para;</a></h1>
 <p><strong>MCP tools (stdio, self-hosted via pip)</strong> - Arcaeon ships one package now: <code>arcaeon</code>, a command line and MCP server. It keeps a tamper-evident, hash-chained action log for AI agents, grades MCP server source, and pins ledger heads with a hosted witness. <code>ledger_append</code> and <code>ledger_verify</code> write and check a single JSONL chain with zero dependencies; an edit, deletion, or reorder breaks the record and <code>ledger_verify</code> names the line. <code>witness_pin</code> records the ledger head with the hosted witness, which catches the two attacks a chain alone cannot see - truncation and re-minting.</p>
-<div class="highlight"><pre><span></span><code>Server type: Self-hosted (stdio, pip install &quot;arcaeon[mcp]&quot;)
+<div class="highlight"><pre><span></span><code>Server type: Self-hosted (stdio, pip install "arcaeon[mcp]")
 Auth: None locally; ARCAEON_KEY only for the two paid witness tools
 Endpoint: local JSONL file (stdio command: arcaeon mcp)
 Tools: 19 (17 free, 2 paid: witness_pin, witness_renew)
@@ -15277,17 +15277,17 @@ Built by: Arcaeon (arcaeon.io, sole-proprietor studio)
 </table>
 <p>The earlier thirteen packages (<code>arcaeon-ledger</code>, <code>arcaeon-audit</code>, <code>arcaeon-compact</code>, <code>arcaeon-dedup</code>, <code>arcaeon-meter</code>, <code>arcaeon-baseline</code>, <code>arcaeon-distill</code> and the rest) are consolidated into <code>arcaeon</code>. Each old name ships one last release that installs <code>arcaeon</code> and keeps the old command working; <code>arcaeon-ledger</code> is now a compatibility shim.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;arcaeon[mcp]&quot;</span>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"arcaeon[mcp]"</span>
 arcaeon<span class="w"> </span>mcp<span class="w"> </span>--tools<span class="w">      </span><span class="c1"># list the 19 tools without starting the server</span>
 arcaeon<span class="w"> </span>selftest<span class="w">         </span><span class="c1"># run every bundled self-check</span>
 </code></pre></div>
 <p>The base <code>pip install arcaeon</code> has zero dependencies; the <code>[mcp]</code> extra pulls the MCP Python SDK so <code>arcaeon mcp</code> can start the server on stdio. Python 3.10 or newer. <code>arcaeon connect &lt;client&gt;</code> prints the config a client needs.</p>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;arcaeon&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;arcaeon&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp&quot;</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"arcaeon"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"arcaeon"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"mcp"</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
