@@ -4257,7 +4257,7 @@ Run AI agents solo or in teams from your terminal. Hand off work with A2A, get a
 ### akashpandey/agent-relay
 ⭐ **7** · `JavaScript` · [github.com/akashpandey/agent-relay](https://github.com/akashpandey/agent-relay)
 
-Local MCP server & CLI for delegating coding tasks and rate-limit handoffs between Claude Code, Codex, OpenCode, and Antigravity, usable from Hermes Agent too — with a live dashboard.
+Local MCP server & CLI for delegating coding tasks and rate-limit handoffs between Claude Code, Codex, OpenCode, and Antigravity, usable from Hermes Agent too - with a live dashboard.
 
 **Key capabilities:** ai-agents, claude-code, cli, codex, coding-agent, developer-tools, llm-agents, mcp
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
@@ -7873,9 +7873,9 @@ Zero-key Hermes Agent plugin for 20 live R7Lab MCP intelligence feeds: Naver Kor
 ### zhangwenfei200507-gif/hermes-city-ops
 ⭐ **0** · `Python` · [github.com/zhangwenfei200507-gif/hermes-city-ops](https://github.com/zhangwenfei200507-gif/hermes-city-ops)
 
-Transit MY (Hermes City Ops) — Malaysian smart-city transit monitor built with NousResearch Hermes Agent, Python FastMCP, PostgreSQL + pgvector hybrid memory & 3D rail flow dashboard | Live: https://hermes.zwf-hub.duckdns.org
+Transit MY (Hermes City Ops) - Malaysian smart-city transit monitor built with NousResearch Hermes Agent, Python FastMCP, PostgreSQL + pgvector hybrid memory & 3D rail flow dashboard | Live: https://hermes.zwf-hub.duckdns.org
 
-**Key capabilities:** Transit MY (Hermes City Ops) — Malaysian smart-city transit monitor built with NousResearch Hermes Agent, Python FastMCP
+**Key capabilities:** Transit MY (Hermes City Ops) - Malaysian smart-city transit monitor built with NousResearch Hermes Agent, Python FastMCP
 **Related:** [MCP Ecosystem →](/hermes/mcp-ecosystem)
 
 ---
