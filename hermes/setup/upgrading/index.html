@@ -111,8 +111,8 @@
     "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.",
     "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading",
     
-    "datePublished": "2026-12-20",
-    "dateModified": "2026-12-20",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
     
     "author": {
       "@type": "Organization",
@@ -136,7 +136,7 @@
     }
   }
   </script>
-  <meta name="last-updated" content="2026-12-20">
+  <meta name="last-updated" content="2026-12-31">
   
   <!-- WebMCP: read-only docs tools registered via navigator.modelContext.registerTool() (webmcp.js) -->
   <script type="text/mcp">
@@ -188,7 +188,7 @@
   </script>
 
   
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-20", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["Article", "TechArticle"], "headline": "Upgrading Hermes Agent", "url": "https://www.corpusiq.io/docs/hermes/setup/upgrading", "image": "https://www.corpusiq.io/og?title=Upgrading%20Hermes%20Agent&category=Docs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}, "datePublished": "2026-11-27", "dateModified": "2026-12-31", "author": {"@id": "https://www.corpusiq.io#organization"}, "publisher": {"@id": "https://www.corpusiq.io#organization"}, "isPartOf": {"@id": "https://www.corpusiq.io#website"}, "inLanguage": "en-US", "description": "Track Hermes Agent breaking changes by release: removed tools, renamed commands and the exact replacement for each migration step.", "articleSection": "Hermes"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Docs", "item": "https://www.corpusiq.io/docs"}, {"@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://www.corpusiq.io/docs/hermes"}, {"@type": "ListItem", "position": 3, "name": "Setup", "item": "https://www.corpusiq.io/docs/hermes/setup"}, {"@type": "ListItem", "position": 4, "name": "Upgrading Hermes Agent", "item": "https://www.corpusiq.io/docs/hermes/setup/upgrading"}]}</script>
 </head>
   
@@ -12955,6 +12955,56 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#breaking-changes-in-v110-december-23-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breaking changes in v1.1.0 (December 23, 2026)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Breaking changes in v1.1.0 (December 23, 2026)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-did-hermes-skills-install-stop-finding-a-skill-from-skillssh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did hermes skills install stop finding a skill from skills.sh?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-did-my-plugin-lose-access-to-a-secret-in-a-terminal-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did my plugin lose access to a secret in a terminal command?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#patch-windows-after-v110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch windows after v1.1.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#breaking-changes-in-v0230-november-5-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15438,6 +15488,56 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#breaking-changes-in-v110-december-23-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breaking changes in v1.1.0 (December 23, 2026)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Breaking changes in v1.1.0 (December 23, 2026)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-did-hermes-skills-install-stop-finding-a-skill-from-skillssh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did hermes skills install stop finding a skill from skills.sh?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-did-my-plugin-lose-access-to-a-secret-in-a-terminal-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why did my plugin lose access to a secret in a terminal command?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#patch-windows-after-v110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch windows after v1.1.0
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#breaking-changes-in-v0230-november-5-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15742,6 +15842,127 @@
 <div class="highlight"><pre><span></span><code>hermes<span class="w"> </span>update
 </code></pre></div>
 <p>The command pulls the new code (or updates the package), reinstalls dependencies and restarts the services that were running. Pre-update backups run by default: <code>--no-backup</code> skips both the quick state snapshot and the full archive, and <code>--backup</code> forces a full one. Take your own snapshot first if the machine holds work you cannot rebuild - see <a href="https://www.corpusiq.io/docs/hermes/setup/backup-and-restore">Backup and Restore</a>.</p>
+<h2 id="breaking-changes-in-v110-december-23-2026">Breaking changes in v1.1.0 (December 23, 2026)<a class="headerlink" href="#breaking-changes-in-v110-december-23-2026" title="Anchor link to this section">&para;</a></h2>
+<p>v1.1.0 is the Marquee release - directed video, the Python plugin SDK beta, computer use that plans several steps at a time, faster Voice Chat, background compaction and agents across machines - and it rolls up every v1.0.1 to v1.0.8 patch tag. Most of it is additive, so the table below is only what changes for an install you already run.</p>
+<table>
+<thead>
+<tr>
+<th>Change</th>
+<th>What stops working</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>skills.sh and ClawHub as skill sources</td>
+<td>Search, install, preview, snapshot import and updates refuse both registries</td>
+<td>Install from GitHub instead: <code>hermes skills install owner/repo/path-to-skill</code>; skills already installed from them stay but get no updates, and scripts using <code>skills-sh/...</code> or <code>clawhub/...</code> need the GitHub path</td>
+</tr>
+<tr>
+<td>Revoked skills</td>
+<td>A skill on the new revoked list stops loading, and <code>--force</code> does not override it</td>
+<td>Files stay until you run <code>hermes skills uninstall NAME</code>; if the notice says the computer may be compromised, change passwords and replace API keys from a clean device</td>
+</tr>
+<tr>
+<td>Terminal secrets</td>
+<td>Terminal commands no longer see Hermes, plugin or MCP-header secrets</td>
+<td>Allow a plugin's variable with <code>terminal.env_passthrough</code></td>
+</tr>
+<tr>
+<td><code>hermes proxy</code></td>
+<td>Clients must send the token the proxy prints at start</td>
+<td>Add the printed token to the client</td>
+</tr>
+<tr>
+<td><code>hermes dashboard</code></td>
+<td>Opens through a one-use link</td>
+<td>Behind a proxy that rewrites the host, set <code>dashboard.public_url</code></td>
+</tr>
+<tr>
+<td>Docker workspace</td>
+<td>Docker no longer mounts your home folder or a Hermes home as the workspace</td>
+<td>Mount the project directory explicitly</td>
+</tr>
+<tr>
+<td><code>hermes cloud transfer</code></td>
+<td>It now adds agents beside the ones already on the cloud machine instead of replacing them</td>
+<td>Scripts that want the old replace behaviour need <code>--replace</code></td>
+</tr>
+<tr>
+<td>Language servers</td>
+<td>Off by default, and a saved <code>lsp.enabled: true</code> is reset once</td>
+<td><code>hermes config set lsp.enabled true</code></td>
+</tr>
+<tr>
+<td>Voice notes</td>
+<td>No longer pick a paid transcriber just because a key exists</td>
+<td>Set <code>stt.provider</code> to keep a paid transcriber</td>
+</tr>
+<tr>
+<td>Remote relay addresses</td>
+<td>Must use <code>wss://</code></td>
+<td>Update the relay address</td>
+</tr>
+<tr>
+<td>NeMo Relay</td>
+<td>Now 1.x; older Relay plugins and Guardrails or response-cache settings need migrating</td>
+<td><code>hermes doctor</code> reports the problems</td>
+</tr>
+<tr>
+<td>Photon</td>
+<td>Needs Node 24 or newer</td>
+<td>Upgrade Node before updating</td>
+</tr>
+<tr>
+<td>Retired xAI main models</td>
+<td>Those model names no longer resolve</td>
+<td><code>hermes migrate xai --apply</code></td>
+</tr>
+<tr>
+<td>FAL video model names</td>
+<td>An unknown video model name is now an error, and <code>video_gen.model</code> wins over <code>FAL_VIDEO_MODEL</code></td>
+<td>Correct or remove the unknown name</td>
+</tr>
+<tr>
+<td>Removed options</td>
+<td><code>--address</code> and <code>--keep-webapp-address</code> from <code>hermes gateway migrate</code>, and <code>display.file_mutation_verifier</code></td>
+<td>Drop them from scripts and config</td>
+</tr>
+<tr>
+<td>Plugin authoring</td>
+<td><code>register(ctx)</code> is deprecated for new Python plugins</td>
+<td>New plugins use the <code>hermes_sdk</code> package; existing plugins keep working, with no removal date set</td>
+</tr>
+</tbody>
+</table>
+<p>Also changed by default: Hermes suggests scheduled jobs (<code>cron.proactive: false</code> stops it), suggested next prompts are on and cost one model request each (<code>display.prompt_suggestions: false</code>), goals run up to 250 turns (<code>goals.max_turns</code>), plugins update themselves, and Google Workspace is an optional skill on new installs (<code>hermes skills install official/productivity/google-workspace</code>).</p>
+<h3 id="why-did-hermes-skills-install-stop-finding-a-skill-from-skillssh">Why did hermes skills install stop finding a skill from skills.sh?<a class="headerlink" href="#why-did-hermes-skills-install-stop-finding-a-skill-from-skillssh" title="Anchor link to this section">&para;</a></h3>
+<p>v1.1.0 removed skills.sh and ClawHub as skill sources. Search, install, preview, snapshot import and updates refuse both registries, so a command that worked before now reports the source is gone. Skills you already installed from them keep working but stop receiving updates, and any script that names them by prefix (<code>skills-sh/...</code>, <code>clawhub/...</code>) needs the GitHub path instead: <code>hermes skills install owner/repo/path-to-skill</code>.</p>
+<h3 id="why-did-my-plugin-lose-access-to-a-secret-in-a-terminal-command">Why did my plugin lose access to a secret in a terminal command?<a class="headerlink" href="#why-did-my-plugin-lose-access-to-a-secret-in-a-terminal-command" title="Anchor link to this section">&para;</a></h3>
+<p>Terminal commands no longer see Hermes, plugin or MCP-header secrets. A plugin that reads its variable through the terminal now gets an empty value. Add the variable name to <code>terminal.env_passthrough</code> to allow it, and keep everything else out of the command environment - that is the point of the change.</p>
+<h2 id="patch-windows-after-v110">Patch windows after v1.1.0<a class="headerlink" href="#patch-windows-after-v110" title="Anchor link to this section">&para;</a></h2>
+<p>The v1.1 patch releases change nothing in a config file and rename no command. A machine on v1.1.0 can go straight to the newest v1.1.x patch.</p>
+<table>
+<thead>
+<tr>
+<th>Release</th>
+<th>What it changes for an install you already run</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v1.1.1</td>
+<td>Patch rollup of 45 pull requests since v1.1.0, and fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway: Android failed at sign-in and iOS got stuck once its first access token expired</td>
+<td>Update the gateway to v1.1.1; installed mobile apps then work again without an app update</td>
+</tr>
+<tr>
+<td>v1.1.2</td>
+<td>Patch rollup of 343 pull requests since v1.1.1 for the desktop apps, Microsoft Store app, CLI, Docker and Hermes Cloud; adds a trial offer to repeat a finished task on a schedule, shown to new installs that share usage metrics</td>
+<td>Nothing beyond the normal update; the trial offer is not shown to existing installs</td>
+</tr>
+</tbody>
+</table>
 <h2 id="breaking-changes-in-v0230-november-5-2026">Breaking changes in v0.23.0 (November 5, 2026)<a class="headerlink" href="#breaking-changes-in-v0230-november-5-2026" title="Anchor link to this section">&para;</a></h2>
 <p>v0.23.0 rolls up the v0.22.1 to v0.22.7 patch window and is the release most likely to touch an existing setup.</p>
 <table>
@@ -15901,7 +16122,7 @@
 <h3 id="which-slash-command-replaced-reload-mcp">Which slash command replaced /reload-mcp?<a class="headerlink" href="#which-slash-command-replaced-reload-mcp" title="Anchor link to this section">&para;</a></h3>
 <p><code>/reload mcp</code>. The same consolidation turned <code>/reload-skills</code> into <code>/reload skills</code> and folded <code>/heartbeat</code> into <code>/loop</code>, and <code>/reload</code> on its own reloads both MCP servers and skills. A retired spelling still works: it replies with the new form rather than raising an error, which is why a stale script can look healthy while teaching a command that no longer appears in help.</p>
 <h2 id="patch-windows-after-v100">Patch windows after v1.0.0<a class="headerlink" href="#patch-windows-after-v100" title="Anchor link to this section">&para;</a></h2>
-<p>The patch releases in the v1.0 line change nothing in a config file and rename no command. Three of them carry a one-time step - two for a Windows desktop install and one for Hermes Cloud mobile setup - and the rest are ordinary rollups. A machine on v1.0.0 can go straight to the newest v1.0.x patch.</p>
+<p>The patch releases in the v1.0 line change nothing in a config file and rename no command. Three of them carry a one-time step - two for a Windows desktop install and one for Hermes Cloud mobile setup - and the rest are ordinary rollups. A machine on v1.0.0 can go straight to the newest v1.0.x patch. To move past the v1.0 line, read the v1.1.0 section above first.</p>
 <table>
 <thead>
 <tr>
