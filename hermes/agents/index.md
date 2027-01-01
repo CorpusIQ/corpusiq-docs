@@ -8,7 +8,7 @@ tags:
   - hermes-agents
   - role-configurations
   - production-agents
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 canonical: "https://www.corpusiq.io/docs/hermes/agents/"
 robots: "index,follow"
 
