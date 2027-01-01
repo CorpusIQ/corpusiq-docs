@@ -15292,7 +15292,7 @@
 <p><strong>A local MCP server for the database you already run: ten connectors (PostgreSQL, MySQL, SQLite, DuckDB, SQL Server, Trino, Snowflake, BigQuery, StarRocks, Elasticsearch) plus CSV, Parquet and JSON files, read-only safe mode on by default, and every agent query shown with its SQL and its rows in the Grain panel.</strong></p>
 <div class="highlight"><pre><span></span><code>Server type:   Local (stdio, npm grain-tools 1.0.1)
 Install:       npx -y grain-tools --stdio   (or the Grain installer plus: grain connect)
-Auth:          none for the MCP surface; database passwords are typed in Grain&#39;s own workspace, never in chat
+Auth:          none for the MCP surface; database passwords are typed in Grain's own workspace, never in chat
 serverInfo:    grain-daemon-stdio 1.0.1, protocol 2025-06-18
 Tools:         25 (query, schema, connection, saved-query and chart tools)
 Resources:     2 (grain://guides/welcome, grain://skills/grain/SKILL)
@@ -15377,10 +15377,10 @@ curl<span class="w"> </span>-fsSL<span class="w"> </span>https://grain.tools/ins
 grain<span class="w"> </span>connect
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;grain&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;npx&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;-y&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;grain-tools&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;--stdio&quot;</span><span class="p">]</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"grain"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"npx"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-y"</span><span class="p">,</span><span class="w"> </span><span class="s2">"grain-tools"</span><span class="p">,</span><span class="w"> </span><span class="s2">"--stdio"</span><span class="p">]</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
