@@ -178,6 +178,18 @@ The catalog is a living resource. Skills are added weekly. Check back often, and
 
 ## All Skills Catalog Pages
 
+### New - December 31, 2026 Evening Sweep (11 publisher guides)
+- [Claude Context Optimizer - Setup Guide](/hermes/skills/catalog/egorfedorov-claude-context-optimizer-setup) - egorfedorov/claude-context-optimizer, 3.6K combined, 27 listings, 164 stars, MIT, a Claude Code plugin for tracking token usage and wasted context
+- [ArtCraft Skills - Creative Apps Agent Skills Setup](/hermes/skills/catalog/dnviti-artcraft-skills-setup) - dnviti/artcraft-skills, 1.0K combined, 20 listings, 19 stars, MIT, agent skills that teach an agent the ArtCraft creative apps and their MCP servers
+- [Minecraft Agent Skills Bundle - Setup Guide](/hermes/skills/catalog/aikusan-minecraft-agent-skills-bundle-setup) - aikusan/minecraft-agent-skills-bundle, 0.7K combined, 20 listings, 15 stars, MIT, Minecraft server, mod, plugin and datapack agent skills
+- [Agent Data Skills - Website Data API Suite Setup](/hermes/skills/catalog/agent-data-skills-setup) - agent-data/skills, 0.6K combined, 5 listings, 1 stars, no LICENSE file, skills for discovering, building, extending, and monitoring website data APIs
+- [Rafael Quintanilha Skills - Orchestration and PT-BR Setup](/hermes/skills/catalog/rafaelquintanilha-skills-setup) - rafaelquintanilha/skills, 0.5K combined, 2 listings, 53 stars, no LICENSE file, Codex subagent orchestration and native Brazilian Portuguese writing skills
+- [21st.dev Web Builder v2 - Website Building Skill Setup](/hermes/skills/catalog/trin-zenityx-21st-dev-builder-v2-setup) - trin-zenityx/21st-dev-builder-v2, 0.5K combined, 1 listings, 3 stars, no LICENSE file, Claude Code skill for building websites from 21st.dev shadcn/ui components
+- [Electrobun Skills - Desktop App Development Setup](/hermes/skills/catalog/rajavijayach-electrobun-skills-setup) - rajavijayach/electrobun-skills, 0.4K combined, 5 listings, 11 stars, MIT, specialized skills for building Electrobun TypeScript desktop applications
+- [EUrouter Integration Skill - EU/GDPR AI Gateway Setup](/hermes/skills/catalog/eurouter-eurouter-skill-setup) - eurouter/eurouter-skill, 0.2K combined, 1 listings, 5 stars, no LICENSE file, OpenAI-compatible AI gateway skill for EU/GDPR compliance and EU data residency
+- [API Anything - Website-to-API Data Access Setup](/hermes/skills/catalog/goodnight000-api-anything-setup) - goodnight000/api-anything, 0.2K combined, 1 listings, 4837 stars, MIT, turn any website into a self-healing API your agent can call
+- [Pro 3D Animator - Setup Guide](/hermes/skills/catalog/matinsizen-ai-3d-animator-skill-setup) - matinsizen/ai-3d-animator-skill, 0.1K combined, 1 listings, 131 stars, MIT, Three.js and Blender 3D animation agent skill with 14 art styles
+- [Zalo Mini App Skills - Zalo Super-App Web Apps Setup](/hermes/skills/catalog/suminhthanh-zalo-mini-app-skills-setup) - suminhthanh/zalo-mini-app-skills, 0.1K combined, 1 listings, 90 stars, no LICENSE file, a skill for Zalo Mini Apps with ZaUI components, JS APIs and Checkout SDK
 ### New - December 31, 2026 Morning Sweep (22 publisher guides)
 - [BM629 Agent Skills - Authoring and Review Suite Setup](/hermes/skills/catalog/bm629-agent-skills-setup) - bm629/agent-skills, 9.5K combined, 80 listings, 13 stars, MIT, paired author-and-review skills for docs, prior-art surveys and CLI ops
 - [Claude Global Skills - Galaxy and Bioinformatics Setup](/hermes/skills/catalog/delphine-l-claude_global-setup) - delphine-l/claude_global, 5.2K combined, 34 listings, 23 stars, no LICENSE file, Claude Code skills and commands for Galaxy workflows and bioinformatics research
