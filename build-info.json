@@ -1,6 +1,6 @@
 {
-  "commit": "fb8bc7da891715112a6dd13c127aa502a806e03c",
-  "built_at": "2027-01-01T10:34:23Z",
+  "commit": "9fb8add812e5b4ea4724e6edb64a67816c6f8c94",
+  "built_at": "2027-01-01T12:06:50Z",
   "source": "mkdocs-post-build-hook",
   "feeds": [
     "llms.txt",
