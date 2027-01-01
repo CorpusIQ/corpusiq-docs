@@ -1,7 +1,7 @@
 ---
 title: "MCP Ecosystem Sweeps - CorpusIQ Docs"
 description: "Automated discovery of MCP servers and tools: daily sweeps catalog new servers, their capabilities and integration potential"
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 canonical: "https://www.corpusiq.io/docs/hermes/mcp/sweeps/"
 robots: "index,follow"
 tags: ["mcp server", "model context protocol", "hermes mcp"]
@@ -16,6 +16,7 @@ Automated discovery of MCP servers and tools from across the ecosystem. These sw
 
 The sweep reports document newly discovered MCP servers, categorized by business function and evaluated for integration with the CorpusIQ platform.
 
+- [MCP Server Discovery - January 1, 2027 (Night)](sweep-january1-2027-night)
 - [MCP Server Discovery - December 31, 2026 (Evening)](sweep-december31-2026-evening)
 - [MCP Server Discovery - December 31, 2026 (Midday Supplement)](sweep-december31-2026-midday-supplement)
 - [MCP Server Discovery - December 31, 2026 (Midday)](sweep-december31-2026-midday)
