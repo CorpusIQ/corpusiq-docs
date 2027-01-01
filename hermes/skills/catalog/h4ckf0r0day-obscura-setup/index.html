@@ -15227,10 +15227,10 @@
 <p>The README carries no <code>npx skills add</code> line; <code>npx skills add h4ckf0r0day/obscura</code> is the skills.sh listing command. The engine itself installs as a standalone binary from the release archives:</p>
 <div class="highlight"><pre><span></span><code>curl<span class="w"> </span>-LO<span class="w"> </span>https://github.com/h4ckf0r0day/obscura/releases/latest/download/obscura-x86_64-linux.tar.gz
 tar<span class="w"> </span>xzf<span class="w"> </span>obscura-x86_64-linux.tar.gz
-./obscura<span class="w"> </span>fetch<span class="w"> </span>https://example.com<span class="w"> </span>--eval<span class="w"> </span><span class="s2">"document.title"</span>
+./obscura<span class="w"> </span>fetch<span class="w"> </span>https://example.com<span class="w"> </span>--eval<span class="w"> </span><span class="s2">&quot;document.title&quot;</span>
 </code></pre></div>
 <p>Prebuilt archives cover Linux (x86_64 and ARM64), macOS (Apple Silicon and Intel) and Windows, and require no Chrome or Node.js. A Docker image is also available:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">OBSCURA_CDP_TOKEN</span><span class="o">=</span><span class="s2">"</span><span class="k">$(</span>openssl<span class="w"> </span>rand<span class="w"> </span>-hex<span class="w"> </span><span class="m">32</span><span class="k">)</span><span class="s2">"</span>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">OBSCURA_CDP_TOKEN</span><span class="o">=</span><span class="s2">&quot;</span><span class="k">$(</span>openssl<span class="w"> </span>rand<span class="w"> </span>-hex<span class="w"> </span><span class="m">32</span><span class="k">)</span><span class="s2">&quot;</span>
 docker<span class="w"> </span>run<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span>obscura<span class="w"> </span>-p<span class="w"> </span><span class="m">127</span>.0.0.1:9222:9222<span class="w"> </span>-e<span class="w"> </span>OBSCURA_CDP_TOKEN<span class="w"> </span>h4ckf0r0day/obscura
 </code></pre></div>
 <p>To build from source, clone the repo and run <code>cargo build --release -p obscura-cli --bins --features render</code>; the stealth build adds BoringSSL and needs CMake, Clang and libclang-dev. The skill file itself sits at <code>skills/obscura/SKILL.md</code> in the repo.</p>

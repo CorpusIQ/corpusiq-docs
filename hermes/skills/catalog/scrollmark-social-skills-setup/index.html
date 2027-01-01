@@ -15230,7 +15230,7 @@ npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </s
 </code></pre></div>
 <p>The two routes take a single skill differently: <code>npx skills add</code> wants the <code>-s</code> flag, while the repo's <code>install.sh</code> takes bare names and symlinks skills into your skills directory. A Node-free route extracts the master tarball with <code>--strip-components=1</code> into a permanent directory, then runs <code>install.sh</code>. The video skills also want the engine package:</p>
 <div class="highlight"><pre><span></span><code>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>--python<span class="w"> </span><span class="m">3</span>.12<span class="w"> </span>--refresh<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span><span class="s1">'video-studio-engine[standard] @ https://github.com/scrollmark/social-skills/archive/refs/heads/master.tar.gz'</span>
+<span class="w">  </span><span class="s1">&#39;video-studio-engine[standard] @ https://github.com/scrollmark/social-skills/archive/refs/heads/master.tar.gz&#39;</span>
 </code></pre></div>
 <p>The engine installs from the repository, not PyPI; the URL is the install. Each skill states its own dependency in a <code>## Requires</code> section.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
