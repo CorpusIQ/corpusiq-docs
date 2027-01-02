@@ -64,7 +64,7 @@ The REST route behaves the same. `GET https://quarry-data-api.netlify.app/v1/sp5
 
 ## Where this earns its place
 
-Financial-data surfaces in this catalog are mostly free-tier or key-gated; [StockDatum MCP](/hermes/mcp/servers/external/stockdatum-mcp) (SEC filings) and the x402 pay-per-call shelf are the nearest precedents. Quarry Data is the first pay-per-call market dataset bundle: **point-in-time** S&P 500 constituents with a change history, plus a GPU cloud rental price history, each priced per call at one or two cents in USDC and readable keylessly through `list_endpoints`.
+Financial-data surfaces in this catalog are mostly free-tier or key-gated; [StockDatum MCP](/hermes/mcp/servers/external/stockdatum-mcp) (SEC filings, free with an API key) and the x402 pay-per-call shelf are the nearest precedents. Quarry Data is the first pay-per-call market dataset bundle: **point-in-time** S&P 500 constituents with a change history, plus a GPU cloud rental price history, each priced per call at one or two cents in USDC and readable keylessly through `list_endpoints`.
 
 ## Frequently asked
 
@@ -87,5 +87,5 @@ No record was found. Searches of the Official MCP Registry for Quarry Data retur
 ## See also
 
 - [External MCP Server Catalog](/hermes/mcp/servers/external/)
-- [StockDatum MCP - SEC Filings, Free to Sample](/hermes/mcp/servers/external/stockdatum-mcp)
+- [StockDatum MCP - SEC Filings, Free With an API Key](/hermes/mcp/servers/external/stockdatum-mcp)
 - [MCP Server Discovery - December 17, 2026 (Midday)](/hermes/mcp/sweeps/sweep-december17-2026-midday)
