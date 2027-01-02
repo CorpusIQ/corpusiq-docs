@@ -7,7 +7,7 @@ added: 2026-12-17
 source: "mcpservers.org /sitemaps/servers/17.xml (December 17, 2026 midday sweep); https://quarry-data-api.netlify.app/mcp answered initialize 200 keylessly on 2026-12-17; the REST root and a sample GET were read the same day; not found in the Official MCP Registry"
 relevance: "★★★☆☆"
 tags: [mcp, discovery, sweep, midday, finance, sp500, sec-edgar, gpu-pricing, x402, usdc]
-last_updated: "2026-12-17"
+last_updated: "2027-01-02"
 ---
 
 # Quarry Data API MCP

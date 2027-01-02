@@ -7,7 +7,7 @@ added: 2026-12-23
 source: "chatmcp/mcpso issue #10578 (radargghq-ui, December 23, 2026 evening sweep); https://web-production-5b4f3753.up.railway.app/mcp driven on 2026-12-24 over keyless initialize, tools/list and six tools/call; registry io.github.radargghq-ui/endpoint-factory 1.2.0 and 1.2.1 read the same day; https://endpoint-factory.up.railway.app/v1/catalog read 2026-12-24"
 relevance: "★★★★☆"
 tags: [mcp, discovery, sweep, evening, sec, edgar, 8-k, deadlines, mergers, reverse-splits, python, x402, keyless]
-last_updated: "2026-12-23"
+last_updated: "2027-01-02"
 ---
 
 # Endpoint Factory MCP

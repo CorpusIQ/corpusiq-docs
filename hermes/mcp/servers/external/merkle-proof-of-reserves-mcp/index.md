@@ -7,7 +7,7 @@ added: 2026-12-23
 source: "chatmcp/mcpso issue #10592 (marginsystems, December 23, 2026 evening sweep); https://themerkle.com/mcp driven on 2026-12-24 over keyless initialize, tools/list and four tools/call; registry io.github.marginsystems/merkle-proof-of-reserves 1.0.0 read the same day; https://themerkle.com/tools/merkle-proof-of-reserves read 2026-12-24"
 relevance: "★★★☆☆"
 tags: [mcp, discovery, sweep, evening, merkle, proof-of-reserves, bitcoin, sha256, keccak256, crypto, keyless]
-last_updated: "2026-12-23"
+last_updated: "2027-01-02"
 ---
 
 # Merkle Proofs and Proof of Reserves MCP
