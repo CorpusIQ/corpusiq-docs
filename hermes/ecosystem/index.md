@@ -2341,7 +2341,7 @@ A widget dashboard for Hermes Agent: a blank canvas that you and your agents fil
 ### Glittering/hermes-person
 ⭐ **0** · `Python` · [github.com/Glittering/hermes-person](https://github.com/Glittering/hermes-person)
 
-A 2D companion front-end for Hermes Agent — talk by text or push-to-talk voice while she reacts with expressions and actions. Web + always-on-top Electron window + Hermes Dashboard plugin.
+A 2D companion front-end for Hermes Agent - talk by text or push-to-talk voice while she reacts with expressions and actions. Web + always-on-top Electron window + Hermes Dashboard plugin.
 
 **Key capabilities:** 2d-avatar, ai-companion, desktop-pet, electron, fastapi, hermes, hermes-agent, text-to-speech
 
@@ -16193,7 +16193,7 @@ Is the app you built with AI safe to ship? One audit on your own computer: leake
 ### ctkaruppiah/hermes-ai-os-aws-enterprise
 ⭐ **0** · `Python` · [github.com/ctkaruppiah/hermes-ai-os-aws-enterprise](https://github.com/ctkaruppiah/hermes-ai-os-aws-enterprise)
 
-Hermes AI OS — AWS Enterprise Governance & Model Routing Kernel (v1.0.7 Technical Design Baseline • 32/32 Sandbox Security Verified)
+Hermes AI OS - AWS Enterprise Governance & Model Routing Kernel (v1.0.7 Technical Design Baseline • 32/32 Sandbox Security Verified)
 
 **Key capabilities:** agentic-ai, aml-compliance, aml-compliance-software, aws, bedrock, enterprise-ai, enterprise-architecture, finops
 
