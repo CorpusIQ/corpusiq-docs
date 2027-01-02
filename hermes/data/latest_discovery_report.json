@@ -1,5 +1,5 @@
 {
-  "run_time": "2027-01-01T11:39:27.911431+00:00",
+  "run_time": "2027-01-02T11:39:57.340863+00:00",
   "new_approved": [],
   "integration": {
     "published_file": "hermes/ecosystem/index.md",
@@ -9,7 +9,7 @@
     "total_found": 12,
     "auto_approved": 0,
     "pending_review": 12,
-    "total_approved": 1594,
-    "total_pending": 3904
+    "total_approved": 1602,
+    "total_pending": 3916
   }
 }

@@ -30272,5 +30272,89 @@
     "tier": "HIGH_PRIORITY",
     "action": "pending_review",
     "timestamp": "2027-01-01T11:39:27.764051+00:00"
+  },
+  {
+    "repo": "Flopsstuff/keryx",
+    "score": 39,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205076+00:00"
+  },
+  {
+    "repo": "melounvitek/thinny",
+    "score": 34,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205088+00:00"
+  },
+  {
+    "repo": "ollioppa/Hermes-agent",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205090+00:00"
+  },
+  {
+    "repo": "madebyksl/agent-standards",
+    "score": 57,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205093+00:00"
+  },
+  {
+    "repo": "michaelbeatman/ARCHON-OS",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205095+00:00"
+  },
+  {
+    "repo": "SaidimM/agent-skills",
+    "score": 30,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205096+00:00"
+  },
+  {
+    "repo": "gaupe75/hermes-lang-no",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205098+00:00"
+  },
+  {
+    "repo": "lixiang999666/Trust-Personal-Agent",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205100+00:00"
+  },
+  {
+    "repo": "P-Hoep/hermes-dash",
+    "score": 47,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205102+00:00"
+  },
+  {
+    "repo": "yuzi001a/hippocampus-memory",
+    "score": 50,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205104+00:00"
+  },
+  {
+    "repo": "madronis/mad-hermes",
+    "score": 42,
+    "tier": "REVIEW",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205105+00:00"
+  },
+  {
+    "repo": "meomato/slm-agent-evaluation",
+    "score": 53,
+    "tier": "HIGH_PRIORITY",
+    "action": "pending_review",
+    "timestamp": "2027-01-02T11:39:57.205107+00:00"
   }
 ]
