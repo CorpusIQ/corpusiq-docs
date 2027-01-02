@@ -1,6 +1,6 @@
 ---
 title: "StockDatum MCP - SEC Filings, Free With an API Key"
-description: "Eight SEC tools over 629,816 filing rows: two keyless sample lanes and six data tools free with an email-verified API key (30 req/min burst, commercial use allowed)."
+description: "Eight SEC tools over 629,816 filing rows: two keyless sample lanes and six data tools free with an email-verified API key (30 req/min burst)."
 category: "Finance"
 stars: "n/a (hosted; two keyless tools, six free with an API key)"
 added: 2026-12-12
