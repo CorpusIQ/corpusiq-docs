@@ -1574,7 +1574,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2027-01-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v0.10.0</loc>
@@ -1834,7 +1834,11 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.1.2</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/changelog/v1.1.3</loc>
+         <lastmod>2027-01-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/commander</loc>
@@ -11318,7 +11322,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup</loc>
-         <lastmod>2026-12-28</lastmod>
+         <lastmod>2027-01-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/setup/backup-and-restore</loc>
@@ -11378,7 +11382,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog</loc>
-         <lastmod>2026-12-31</lastmod>
+         <lastmod>2027-01-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/skills/catalog/01coder-agent-skills-setup</loc>

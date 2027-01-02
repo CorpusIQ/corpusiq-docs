@@ -15230,10 +15230,10 @@ npx<span class="w"> </span>clawhub@latest<span class="w"> </span>install<span cl
 </code></pre></div>
 <p>Create a new identity from a generated key, or reuse an existing Ethereum private key:</p>
 <div class="highlight"><pre><span></span><code>node<span class="w"> </span>scripts/createNewEthereumIdentity.js
-<span class="nv">BILLIONS_NETWORK_MASTER_KMS_KEY</span><span class="o">=</span><span class="s2">"&lt;your-strong-secret&gt;"</span><span class="w"> </span>node<span class="w"> </span>scripts/createNewEthereumIdentity.js<span class="w"> </span>--key<span class="w"> </span>&lt;your-ethereum-private-key&gt;
+<span class="nv">BILLIONS_NETWORK_MASTER_KMS_KEY</span><span class="o">=</span><span class="s2">&quot;&lt;your-strong-secret&gt;&quot;</span><span class="w"> </span>node<span class="w"> </span>scripts/createNewEthereumIdentity.js<span class="w"> </span>--key<span class="w"> </span>&lt;your-ethereum-private-key&gt;
 </code></pre></div>
 <p>Generate a verification link that connects a human identity to the agent:</p>
-<div class="highlight"><pre><span></span><code>node<span class="w"> </span>scripts/manualLinkHumanToAgent.js<span class="w"> </span>--challenge<span class="w"> </span><span class="s1">'{"name": "Agent Name", "description": "Short description of the agent"}'</span>
+<div class="highlight"><pre><span></span><code>node<span class="w"> </span>scripts/manualLinkHumanToAgent.js<span class="w"> </span>--challenge<span class="w"> </span><span class="s1">&#39;{&quot;name&quot;: &quot;Agent Name&quot;, &quot;description&quot;: &quot;Short description of the agent&quot;}&#39;</span>
 </code></pre></div>
 <p>Open the printed URL in a browser to finish linking. Only pass a dedicated identity key to <code>--key</code>, never an Ethereum wallet key that holds assets.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
