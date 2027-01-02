@@ -2222,7 +2222,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/1clickreport-mcp</loc>
@@ -3727,6 +3727,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/caibaoct-mcp</loc>
          <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/cairnscale-uk-compliance-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/calcbloc-mcp</loc>
@@ -5313,6 +5317,10 @@
          <lastmod>2026-11-19</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/gridloop-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/gridwhy-mcp</loc>
          <lastmod>2026-11-14</lastmod>
     </url>
@@ -5585,6 +5593,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/indiainsurances-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/indices-ar-mcp</loc>
          <lastmod>2026-11-18</lastmod>
     </url>
@@ -5709,6 +5721,10 @@
          <lastmod>2026-12-05</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/japan-startup-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/jawz-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -5775,6 +5791,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kirah-local-services-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kitchenforge-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/kitscout-mcp</loc>
@@ -6939,6 +6959,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/pairbook-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/pakki-packaging-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/pandus-mcp</loc>
@@ -8246,7 +8270,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stockdatum-mcp</loc>
-         <lastmod>2026-12-12</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/stocks-team-mcp</loc>
@@ -8703,6 +8727,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/tx-esbd-procurement-mcp</loc>
          <lastmod>2026-11-19</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/tyretest-mcp</loc>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/tyton-mcp</loc>
@@ -9326,7 +9354,7 @@
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-aug26-2026-afternoon</loc>
@@ -9987,6 +10015,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-january1-2027-night</loc>
          <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-january2-2027-night</loc>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-july19-2026</loc>

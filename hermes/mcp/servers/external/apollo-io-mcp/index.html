@@ -15481,12 +15481,12 @@ npm<span class="w"> </span>run<span class="w"> </span>build
 </code></pre></div></p>
 <h3 id="claude-desktop">Claude Desktop<a class="headerlink" href="#claude-desktop" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"apollo-io"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"node"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"/path/to/apollo-io-mcp/dist/index.js"</span><span class="p">],</span>
-<span class="w">      </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">"APOLLO_API_KEY"</span><span class="p">:</span><span class="w"> </span><span class="s2">"your-apollo-api-key"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;apollo-io&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;node&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;/path/to/apollo-io-mcp/dist/index.js&quot;</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;APOLLO_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;your-apollo-api-key&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
@@ -15494,12 +15494,12 @@ npm<span class="w"> </span>run<span class="w"> </span>build
 </code></pre></div>
 <h3 id="cursor-vs-code">Cursor / VS Code<a class="headerlink" href="#cursor-vs-code" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">"apollo-io"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"node"</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"/path/to/apollo-io-mcp/dist/index.js"</span><span class="p">],</span>
-<span class="w">      </span><span class="nt">"env"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">"APOLLO_API_KEY"</span><span class="p">:</span><span class="w"> </span><span class="s2">"${APOLLO_API_KEY}"</span>
+<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;apollo-io&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;node&quot;</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;/path/to/apollo-io-mcp/dist/index.js&quot;</span><span class="p">],</span>
+<span class="w">      </span><span class="nt">&quot;env&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">&quot;APOLLO_API_KEY&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;${APOLLO_API_KEY}&quot;</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
@@ -15510,9 +15510,9 @@ npm<span class="w"> </span>run<span class="w"> </span>build
 <span class="nt">mcp_servers</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">apollo-io</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">node</span>
-<span class="w">    </span><span class="nt">args</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">"/path/to/apollo-io-mcp/dist/index.js"</span><span class="p p-Indicator">]</span>
+<span class="w">    </span><span class="nt">args</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">&quot;/path/to/apollo-io-mcp/dist/index.js&quot;</span><span class="p p-Indicator">]</span>
 <span class="w">    </span><span class="nt">env</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">APOLLO_API_KEY</span><span class="p">:</span><span class="w"> </span><span class="s">"${APOLLO_API_KEY}"</span>
+<span class="w">      </span><span class="nt">APOLLO_API_KEY</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;${APOLLO_API_KEY}&quot;</span>
 </code></pre></div>
 <h2 id="tools-50-total">Tools (50 total)<a class="headerlink" href="#tools-50-total" title="Anchor link to this section">&para;</a></h2>
 <h3 id="people-search-enrichment">People search &amp; enrichment<a class="headerlink" href="#people-search-enrichment" title="Anchor link to this section">&para;</a></h3>
@@ -15846,19 +15846,19 @@ npm<span class="w"> </span>run<span class="w"> </span>build
 <p>The MCP server itself is free and open source (MIT).</p>
 <h2 id="use-cases">Use Cases<a class="headerlink" href="#use-cases" title="Anchor link to this section">&para;</a></h2>
 <h3 id="automated-lead-qualification">Automated Lead Qualification<a class="headerlink" href="#automated-lead-qualification" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>Agent: "Find companies using Snowflake that raised Series B in the last 12 months and have 50-200 employees"
+<div class="highlight"><pre><span></span><code>Agent: &quot;Find companies using Snowflake that raised Series B in the last 12 months and have 50-200 employees&quot;
 → search_organizations(filters) → enrich_organization for each → qualify by tech stack + funding
 </code></pre></div>
 <h3 id="contact-discovery-pipeline">Contact Discovery Pipeline<a class="headerlink" href="#contact-discovery-pipeline" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>Agent: "Find the Head of Data at every company in our target account list and get their email and phone"
+<div class="highlight"><pre><span></span><code>Agent: &quot;Find the Head of Data at every company in our target account list and get their email and phone&quot;
 → search_people(q_organization_domains, person_titles) → enrich_person or bulk_enrich_people → create_contact
 </code></pre></div>
 <h3 id="job-change-monitoring">Job Change Monitoring<a class="headerlink" href="#job-change-monitoring" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>Agent: "Check our target accounts for job postings this month and flag anyone hiring a data team"
+<div class="highlight"><pre><span></span><code>Agent: &quot;Check our target accounts for job postings this month and flag anyone hiring a data team&quot;
 → get_organization_job_postings(organization_id) → filter by target accounts → alert for outreach
 </code></pre></div>
 <h3 id="sequence-automation">Sequence Automation<a class="headerlink" href="#sequence-automation" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>Agent: "Add these 50 qualified leads to our 'Enterprise Outbound' sequence and start tomorrow at 8 AM"
+<div class="highlight"><pre><span></span><code>Agent: &quot;Add these 50 qualified leads to our &#39;Enterprise Outbound&#39; sequence and start tomorrow at 8 AM&quot;
 → search_sequences → add_contacts_to_sequence(sequence_id, contact_ids)
 </code></pre></div>
 <h2 id="integration-with-corpusiq">Integration with CorpusIQ<a class="headerlink" href="#integration-with-corpusiq" title="Anchor link to this section">&para;</a></h2>

@@ -15225,7 +15225,7 @@
 <p>The README also documents an optional T3 Code workflow and a full installer (<code>install.sh</code>) that pulls in third-party skills alongside ystack. Several macOS skills read local app data, so they only work on a Mac.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>Install every skill globally, or pick single skills by name:</p>
-<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>yonnock/ystack<span class="w"> </span>--global<span class="w"> </span>--skill<span class="w"> </span><span class="s1">'*'</span>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>yonnock/ystack<span class="w"> </span>--global<span class="w"> </span>--skill<span class="w"> </span><span class="s1">&#39;*&#39;</span>
 npx<span class="w"> </span>skills<span class="w"> </span>add<span class="w"> </span>yonnock/ystack<span class="w"> </span>--skill<span class="w"> </span>unknown-unknowns<span class="w"> </span>test-audit
 </code></pre></div>
 <p>List skills before choosing with <code>npx skills add yonnock/ystack --list</code>, and update later with <code>npx skills update --global</code>. The optional <code>install.sh</code> installs ystack plus the third-party skills the author uses (<code>curl -fsSL https://raw.githubusercontent.com/yonnock/ystack/main/install.sh | bash</code>); run <code>./install.sh --own-only</code> to skip the third-party set.</p>

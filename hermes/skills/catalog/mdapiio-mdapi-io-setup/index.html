@@ -15225,7 +15225,7 @@
 <p>The conversion path is deterministic: every format is read by its own native reader with no model in the loop, so text costs no tokens to produce, and model work is a separate opt-in step (a prompt, a schema, or OCR). A paid request stores nothing unless the caller names a <code>ttl</code>.</p>
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The GitHub README carries no <code>npx skills add</code> line. The skills.sh listing command is <code>npx skills add mdapiio/mdapi.io</code>, and the README instead documents the hosted service: call the conversion endpoint directly, or connect the MCP server at <code>https://mdapi.io/mcp</code> and use the skill definition at <code>https://mdapi.io/.well-known/skill.md</code>.</p>
-<div class="highlight"><pre><span></span><code>curl<span class="w"> </span><span class="s1">'https://mdapi.io/?input=https://example.com'</span>
+<div class="highlight"><pre><span></span><code>curl<span class="w"> </span><span class="s1">&#39;https://mdapi.io/?input=https://example.com&#39;</span>
 </code></pre></div>
 <p>The answer is the page as Markdown. Add <code>prompt</code> for a question over the document, <code>schema</code> for structured data, or <code>part</code> and <code>find</code> for a large document. A prompt is the paid stage; a conversion starts at 0.01 USD.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>
