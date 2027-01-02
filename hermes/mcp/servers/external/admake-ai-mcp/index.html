@@ -15210,7 +15210,7 @@
 <div class="highlight"><pre><span></span><code>Server type: Remote (Streamable HTTP)
 Auth: OAuth 2.1, or an API key in an x-api-key header
 Endpoint: https://admakeai.com/api/mcp
-Tools: 60 (40 free, 20 need a paid plan) per the vendor&#39;s MCP page
+Tools: 60 (40 free, 20 need a paid plan) per the vendor's MCP page
 Pricing: Plans from $39/mo - Starter $39, Professional $79, Business $139; 30 free credits, no card
 Category: Marketing / Ad Creative
 </code></pre></div>
@@ -15260,16 +15260,16 @@ Category: Marketing / Ad Creative
 </table>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Anchor link to this section">&para;</a></h2>
 <p>The vendor's MCP page gives the Claude Code one-liner:</p>
-<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>admakeai<span class="w"> </span>https://admakeai.com/api/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">&quot;x-api-key: &lt;YOUR_API_KEY&gt;&quot;</span>
+<div class="highlight"><pre><span></span><code>claude<span class="w"> </span>mcp<span class="w"> </span>add<span class="w"> </span>--transport<span class="w"> </span>http<span class="w"> </span>admakeai<span class="w"> </span>https://admakeai.com/api/mcp<span class="w"> </span>--header<span class="w"> </span><span class="s2">"x-api-key: &lt;YOUR_API_KEY&gt;"</span>
 </code></pre></div>
 <p>Or add it to your MCP client configuration:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;admake-ai&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;streamableHttp&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://admakeai.com/api/mcp&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;x-api-key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&lt;YOUR_ADMAKEAI_API_KEY&gt;&quot;</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"admake-ai"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"streamableHttp"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://admakeai.com/api/mcp"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"x-api-key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;YOUR_ADMAKEAI_API_KEY&gt;"</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>

@@ -15226,12 +15226,12 @@
 <h2 id="installation">Installation<a class="headerlink" href="#installation" title="Anchor link to this section">&para;</a></h2>
 <p>The README documents a git clone and symlink install rather than a skills CLI command. Set up a local environment and link the repository into your assistant:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/digitalocean-labs/do-app-platform-skills.git
-<span class="nb">cd</span><span class="w"> </span><span class="k">do</span>-app-platform-skills
+<span class="nb">cd</span><span class="w"> </span>do-app-platform-skills
 python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 <span class="nb">source</span><span class="w"> </span>.venv/bin/activate
 pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements-dev.txt
 mkdir<span class="w"> </span>-p<span class="w"> </span>~/.claude/skills
-ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$PWD</span><span class="s2">&quot;</span><span class="w"> </span>~/.claude/skills/do-app-platform-skills
+ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">"</span><span class="w"> </span>~/.claude/skills/do-app-platform-skills
 </code></pre></div>
 <p>The README carries no <code>npx skills add</code> line; the skills.sh listing command is <code>npx skills add digitalocean-labs/do-app-platform-skills</code>. Authenticated platform workflows also need <code>doctl auth init</code>.</p>
 <h2 id="what-it-provides">What It Provides<a class="headerlink" href="#what-it-provides" title="Anchor link to this section">&para;</a></h2>

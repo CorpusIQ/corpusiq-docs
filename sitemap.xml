@@ -4009,6 +4009,10 @@
          <lastmod>2026-11-01</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/codebase-diagnostics-mcp</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/coderbuds-mcp</loc>
          <lastmod>2026-11-19</lastmod>
     </url>
@@ -5583,6 +5587,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/indices-ar-mcp</loc>
          <lastmod>2026-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/infofundos-mcp</loc>
+         <lastmod>2027-01-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/infracircle-mcp</loc>
@@ -8337,6 +8345,10 @@
          <lastmod>2026-11-25</lastmod>
     </url>
     <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/suranyx-ledger-core-mcp</loc>
+         <lastmod>2027-01-01</lastmod>
+    </url>
+    <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/servers/external/surroscore-mcp</loc>
          <lastmod>2026-12-17</lastmod>
     </url>
@@ -9963,6 +9975,10 @@
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-december9-2026-night</loc>
          <lastmod>2026-12-09</lastmod>
+    </url>
+    <url>
+         <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-january1-2027-evening</loc>
+         <lastmod>2027-01-01</lastmod>
     </url>
     <url>
          <loc>https://www.corpusiq.io/docs/hermes/mcp/sweeps/sweep-january1-2027-midday</loc>
