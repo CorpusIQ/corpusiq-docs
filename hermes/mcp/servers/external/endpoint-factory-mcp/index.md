@@ -105,6 +105,6 @@ It filters on `changed_at` after the timestamp you send, intended to be the `dat
 ## Related guides
 
 - [SEC Filing Deadlines MCP - 10-K, 10-Q and Form 4 Due Dates](/hermes/mcp/servers/external/sec-filing-deadlines-mcp/)
-- [StockDatum MCP - SEC Filings, Free to Sample, Half a Cent](/hermes/mcp/servers/external/stockdatum-mcp/)
+- [StockDatum MCP - SEC Filings, Free With an API Key](/hermes/mcp/servers/external/stockdatum-mcp/)
 - [SEC EDGAR MCP - Full-Text Filing Search for Agents](/hermes/mcp/servers/external/sec-edgar-mcp/)
 - [Edgrapi MCP - SEC EDGAR Structured Data for Agents](/hermes/mcp/servers/external/edgrapi-mcp/)

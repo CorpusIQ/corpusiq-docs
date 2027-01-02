@@ -96,5 +96,5 @@ For Binance, Bitget, Bybit, Gate and Kraken, yes: `verify_exchange_proof` recomp
 
 ## Related guides
 
-- [StockDatum MCP - SEC Filings, Free to Sample, Half a Cent](/hermes/mcp/servers/external/stockdatum-mcp/)
+- [StockDatum MCP - SEC Filings, Free With an API Key](/hermes/mcp/servers/external/stockdatum-mcp/)
 - [Endpoint Factory MCP - SEC 8-K Deadlines for Agents](/hermes/mcp/servers/external/endpoint-factory-mcp/)
